@@ -132,7 +132,12 @@ export function initGamePage() {
 	})();
 
 	if (playerFrame) {
-		playerFrame.src = `/easyrpg-player.html?game=${encodeURIComponent(gameId)}`;
+		// Forward every URL search parameter (except the game selector itself)
+		// to the player iframe so e.g. debug/launch options reach the engine.
+		const playerParams = new URLSearchParams(window.location.search);
+		playerParams.delete("game");
+		playerParams.set("game", gameId);
+		playerFrame.src = `/easyrpg-player.html?${playerParams.toString()}`;
 		// The player iframe only exposes `easyrpgPlayer` after its wasm runtime
 		// boots, which happens after `auth.init()` resolves. Re-send the name
 		// once it is ready so reloads (logged in or guest) keep the nametag.
