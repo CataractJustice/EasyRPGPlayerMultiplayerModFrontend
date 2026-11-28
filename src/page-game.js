@@ -65,6 +65,7 @@ export function initGamePage() {
 	}, (result) => {
 		currentUsername = result.username ?? null;
 		sendNameToPlayer();
+		updateAccountMenu(auth);
 	});
 
 	const saveDialog = new SaveDialogController({
@@ -124,7 +125,7 @@ export function initGamePage() {
 		whenPlayerReady(playerFrame, sendNameToPlayer);
 	}
 
-	auth.init();
+	auth.init().then(() => updateAccountMenu(auth));
 	playerCount.start();
 	startPlaytimeTracker(auth, gameId);
 
@@ -188,18 +189,15 @@ function updateAccountMenu(auth) {
 	const loadGuestBtn = document.getElementById("load-guest-btn");
 	const logoutBtn = document.getElementById("logout-btn");
 
+	// Only a registered (logged in) user may log out. Guests and anonymous
+	// visitors keep the register/login/load-guest options instead.
 	if (auth.isAuthenticated) {
 		registerBtn?.setAttribute("hidden", "");
 		loginBtn?.setAttribute("hidden", "");
 		loadGuestBtn?.setAttribute("hidden", "");
 		logoutBtn?.removeAttribute("hidden");
-	} else if (auth.accountType === "guest") {
-		registerBtn?.removeAttribute("hidden");
-		loginBtn?.removeAttribute("hidden");
-		loadGuestBtn?.removeAttribute("hidden");
-		logoutBtn?.removeAttribute("hidden");
 	} else {
-		registerBtn?.setAttribute("hidden", "");
+		registerBtn?.removeAttribute("hidden");
 		loginBtn?.removeAttribute("hidden");
 		loadGuestBtn?.removeAttribute("hidden");
 		logoutBtn?.setAttribute("hidden", "");

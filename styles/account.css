@@ -35,6 +35,12 @@
 	transition: background-color 0.15s ease;
 }
 
+/* The `hidden` attribute must win over the flex display above, otherwise
+   menu items never disappear when toggled by updateAccountMenu(). */
+.account-menu-item[hidden] {
+	display: none;
+}
+
 .account-menu-item:hover {
 	background: var(--color-bg-panel-hover);
 }
