@@ -399,6 +399,7 @@
 			<button type="button" class="account-dialog__close" aria-label="Close" onclick="closeRegisterDialog()">&times;</button>
 		</header>
 		<p class="register-description">Create a registered account to keep your progress permanently. Optionally paste a guest UUID below to convert that guest account instead of creating a new one.</p>
+		<p class="account-dialog__notice" role="note">Submitting will reload the page. Any unsaved game progress will be lost.</p>
 		<form id="register-form" class="account-form" novalidate>
 			<div class="form-group">
 				<label for="register-username">Username</label>
@@ -434,6 +435,7 @@
 			<h2 id="login-title">Log In</h2>
 			<button type="button" class="account-dialog__close" aria-label="Close" onclick="closeLoginDialog()">&times;</button>
 		</header>
+		<p class="account-dialog__notice" role="note">Submitting will reload the page. Any unsaved game progress will be lost.</p>
 		<form id="login-form" class="account-form" novalidate>
 			<div class="form-group">
 				<label for="login-username">Username</label>
@@ -461,6 +463,7 @@
 			<button type="button" class="account-dialog__close" aria-label="Close" onclick="closeLoadGuestDialog()">&times;</button>
 		</header>
 		<p class="recover-description">Paste a guest UUID to switch to that guest account. Your guest name is saved on the server, so it will be restored.</p>
+		<p class="account-dialog__notice" role="note">Submitting will reload the page. Any unsaved game progress will be lost.</p>
 		<form id="load-guest-form" class="account-form" novalidate>
 			<div class="form-group">
 				<label for="load-guest-uuid">Guest UUID</label>

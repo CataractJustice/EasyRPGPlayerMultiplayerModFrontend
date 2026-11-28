@@ -9,6 +9,10 @@ import { createMultiplayerApi, forwardChatMessage, forwardName } from "./multipl
 import { getApiBaseUrl } from "./config.js";
 import { formatPlaytime } from "./page-account.js";
 
+// Set to true right before a deliberate reload (register/login/load guest/
+// logout) so the beforeunload guard below stays quiet for those.
+let allowUnload = false;
+
 /**
  * Entry point for the dedicated game/player page.
  *
@@ -101,6 +105,16 @@ export function initGamePage() {
 	// Add account menu and dialog handlers
 	setupAccountMenu(auth);
 	setupAuthDialogs(auth);
+
+	// Warn before the tab/window is closed or navigated away so unsaved game
+	// progress is not lost silently. Deliberate reloads set allowUnload first.
+	window.addEventListener("beforeunload", (event) => {
+		if (allowUnload) {
+			return;
+		}
+		event.preventDefault();
+		event.returnValue = "";
+	});
 
 	const gameIndexReady = (async () => {
 		try {
@@ -459,8 +473,12 @@ function openLoadGuestDialog(auth) {
 /**
  * Reload the page after the account identity changes (register, login, load
  * guest, logout) so the player iframe reconnects with the new credentials.
+ *
+ * Sets `allowUnload` so the beforeunload guard added in initGamePage() does
+ * not prompt for these deliberate reloads; only user-initiated leaves warn.
  */
 function reloadPage() {
+	allowUnload = true;
 	window.location.reload();
 }
 
