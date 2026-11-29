@@ -465,8 +465,3 @@
 	color: var(--color-text-dim);
 	cursor: not-allowed;
 }
-
-.integrated-chat-input 
-{
-	display: none;
-}
