@@ -89,6 +89,19 @@ export class ChatController {
 		return this.#isGlobal;
 	}
 
+	/**
+	 * Focus the chat text input so the user can start typing immediately.
+	 *
+	 * No-ops when the input is disabled (e.g. while disconnected).
+	 */
+	focusInput() {
+		const input = this.#elements.chatInput;
+		if (!input || input.disabled) {
+			return;
+		}
+		input.focus();
+	}
+
 	async receiveMessage(data) {
 		if (!data || typeof data.message !== "string") {
 			return;

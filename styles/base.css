@@ -190,7 +190,7 @@ main {
 .workspace {
 	flex: 1;
 
-	display: grid;
+	display: flex;
 	grid-template-columns:
 		minmax(0, 1fr)
 		var(--player-width)
@@ -322,4 +322,7 @@ main {
 	.header-logo {
 		font-size: var(--font-size-xl);
 	}
+}
+[hidden] {
+  display: none !important;
 }

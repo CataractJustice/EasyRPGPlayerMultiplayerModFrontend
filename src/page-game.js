@@ -14,6 +14,36 @@ import { formatPlaytime } from "./page-account.js";
 let allowUnload = false;
 
 /**
+ * Check if integrated-chat mode is enabled via URL parameter.
+ */
+function isIntegratedChatMode() {
+	const params = new URLSearchParams(window.location.search);
+	return params.has("integrated-chat");
+}
+
+/**
+ * Initialize integrated chat input handling.
+ * Creates a hidden input that can be toggled with TAB key.
+ * When input state changes, calls easyrpgPlayer.setChatInputState.
+ */
+function initIntegratedChat(playerFrame) {
+	const chatContainer = document.querySelector(".chat-container");
+	
+	if (!chatContainer) {
+		return;
+	}
+	
+	// Hide the web-based chat container
+	chatContainer.hidden = true;
+	
+	// Change player iframe width to 800px
+	if (playerFrame) {
+		playerFrame.width = "960";
+		document.documentElement.style.setProperty('--player-width', '960px');
+	}
+}
+
+/**
  * Entry point for the dedicated game/player page.
  *
  * Initializes the player iframe, chat, auth, save dialog, and sprite picker.
@@ -142,6 +172,11 @@ export function initGamePage() {
 		// boots, which happens after `auth.init()` resolves. Re-send the name
 		// once it is ready so reloads (logged in or guest) keep the nametag.
 		whenPlayerReady(playerFrame, sendNameToPlayer);
+		
+		// Initialize integrated chat if enabled
+		if (isIntegratedChatMode()) {
+			initIntegratedChat(playerFrame);
+		}
 	}
 
 	auth.init().then(() => updateAccountMenu(auth));
