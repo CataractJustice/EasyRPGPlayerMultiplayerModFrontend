@@ -8,6 +8,7 @@ import { setSystemImageStyles } from "./system-theme.js";
 import { createMultiplayerApi, forwardChatMessage, forwardName } from "./multiplayer-api.js";
 import { getApiBaseUrl } from "./config.js";
 import { formatPlaytime } from "./page-account.js";
+import { setupIntegratedChat } from "./integrated-chat.js";
 
 // Set to true right before a deliberate reload (register/login/load guest/
 // logout) so the beforeunload guard below stays quiet for those.
@@ -22,25 +23,35 @@ function isIntegratedChatMode() {
 }
 
 /**
- * Initialize integrated chat input handling.
- * Creates a hidden input that can be toggled with TAB key.
- * When input state changes, calls easyrpgPlayer.setChatInputState.
+ * Integrated chat mode: the chat is drawn inside the game. The web chat keeps
+ * running (visually hidden) and is mirrored into the game, see integrated-chat.js.
  */
-function initIntegratedChat(playerFrame) {
+function initIntegratedChat(playerFrame, chat) {
 	const chatContainer = document.querySelector(".chat-container");
-	
-	if (!chatContainer) {
+
+	if (!chatContainer || !playerFrame) {
 		return;
 	}
-	
-	// Hide the web-based chat container
-	chatContainer.hidden = true;
-	
-	// Change player iframe width to 800px
-	if (playerFrame) {
-		playerFrame.width = "960";
-		document.documentElement.style.setProperty('--player-width', '960px');
-	}
+
+	const bridge = setupIntegratedChat({
+		chat,
+		playerFrame,
+		elements: {
+			chatContainer,
+			chatForm: document.getElementById("chat-form"),
+			chatInput: document.getElementById("chat-input"),
+			usernamePrompt: document.getElementById("username-prompt"),
+			usernameInput: document.getElementById("username-input"),
+			usernameError: document.getElementById("username-error"),
+		},
+	});
+	// Tab in the game focuses the (hidden) web chat input
+	window.EasyRPGMultiplayer.focusChatInput = () => bridge.focusInput();
+	whenPlayerReady(playerFrame, bridge.onPlayerReady);
+
+	// Game (320) + in-game chat panel (160), at 2x
+	playerFrame.width = "960";
+	document.documentElement.style.setProperty('--player-width', '960px');
 }
 
 /**
@@ -175,7 +186,7 @@ export function initGamePage() {
 		
 		// Initialize integrated chat if enabled
 		if (isIntegratedChatMode()) {
-			initIntegratedChat(playerFrame);
+			initIntegratedChat(playerFrame, chat);
 		}
 	}
 

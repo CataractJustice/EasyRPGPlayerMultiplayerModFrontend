@@ -13,6 +13,10 @@ export class ChatController {
 	#onSend = null;
 	#mapRequestId = 0;
 
+	/** Optional observers, used to mirror the chat into the in-game (integrated) chat */
+	onMessageDisplayed = null;
+	onMessagesCleared = null;
+
 	/**
 	 * @param {Object} elements - DOM element references.
 	 * @param {HTMLElement} elements.chatMessages
@@ -163,6 +167,7 @@ export class ChatController {
 
 		messageElement.append(metaElement, textElement);
 		this.#elements.chatMessages.appendChild(messageElement);
+		this.onMessageDisplayed?.({ author: authorElement.textContent, message: data.message, isGlobal });
 
 		this.#refreshVisibility();
 		this.#elements.chatMessages.scrollTop = this.#elements.chatMessages.scrollHeight;
@@ -170,6 +175,7 @@ export class ChatController {
 
 	clearMessages() {
 		this.#elements.chatMessages.replaceChildren();
+		this.onMessagesCleared?.();
 	}
 
 	#onSubmit(event) {
