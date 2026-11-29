@@ -87,6 +87,10 @@ export function createMultiplayerApi(chat, auth, options = {}) {
 
 		clearMessages() {
 			chat.clearMessages();
+		},
+
+		focusChatInput() {
+			chat.focusInput();
 		}
 	};
 }
