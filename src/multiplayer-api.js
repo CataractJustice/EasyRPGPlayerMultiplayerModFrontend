@@ -4,6 +4,7 @@
  * External callers register callbacks; the chat/auth controllers consume them.
  */
 import { fetchUsernameById } from "./api-users.js";
+import { setSystemImageStyles } from "./system-theme.js";
 
 export function createMultiplayerApi(chat, auth, options = {}) {
 	let sendMessageCallback = options.onSendMessage || (() => {});
@@ -91,6 +92,15 @@ export function createMultiplayerApi(chat, auth, options = {}) {
 
 		focusChatInput() {
 			chat.focusInput();
+		},
+
+		async setSystemTheme(systemName) {
+			const gameId = window.gameId;
+			if (!gameId) {
+				console.warn("No gameId available for setSystemTheme");
+				return;
+			}
+			await setSystemImageStyles(gameId, systemName);
 		}
 	};
 }
