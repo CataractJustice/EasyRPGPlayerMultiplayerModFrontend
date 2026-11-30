@@ -1,10 +1,19 @@
 import { getMapLocationByGameIdAndMapId } from './map-names.js';
 import { getGameName } from "./url.js";
+import { createSmoothScroller } from "./smooth-scroll.js";
+
+// Pixels the message log scrolls per Up/Down key press in the chat input
+const ARROW_SCROLL_STEP = 40;
+
 /**
  * Chat UI controller.
  *
  * Manages the chat message list, the message input form, the local/global
  * scope toggle, and the global chat visibility toggle.
+ *
+ * A message starting with "!" is sent to the global chat whatever the scope
+ * toggle says. The message log scrolls smoothly with the mouse wheel and with
+ * Up/Down in the chat input.
  */
 export class ChatController {
 	#isGlobal = false;
@@ -12,10 +21,13 @@ export class ChatController {
 	#elements = {};
 	#onSend = null;
 	#mapRequestId = 0;
+	#scroller = null;
 
 	/** Optional observers, used to mirror the chat into the in-game (integrated) chat */
 	onMessageDisplayed = null;
 	onMessagesCleared = null;
+	/** Up/Down in the chat input scroll the message log (the in-game chat turns this off) */
+	arrowKeysScrollLog = true;
 
 	/**
 	 * @param {Object} elements - DOM element references.
@@ -32,7 +44,10 @@ export class ChatController {
 		this.#elements = elements;
 		this.#onSend = onSend;
 
+		this.#scroller = createSmoothScroller(this.#elements.chatMessages);
+
 		this.#elements.chatForm.addEventListener("submit", (event) => this.#onSubmit(event));
+		this.#elements.chatInput.addEventListener("keydown", (event) => this.#onInputKeyDown(event));
 		this.#elements.chatScopeToggle?.addEventListener("click", () => this.toggleScope());
 		this.#elements.showGlobalToggle?.addEventListener("change", () => {
 			this.#showGlobal = this.#elements.showGlobalToggle.checked;
@@ -166,11 +181,15 @@ export class ChatController {
 		textElement.textContent = data.message;
 
 		messageElement.append(metaElement, textElement);
+		// Follow new messages, unless scrolled up to read older ones
+		const follow = this.#scroller.isAtBottom();
 		this.#elements.chatMessages.appendChild(messageElement);
 		this.onMessageDisplayed?.({ author: authorElement.textContent, message: data.message, isGlobal });
 
 		this.#refreshVisibility();
-		this.#elements.chatMessages.scrollTop = this.#elements.chatMessages.scrollHeight;
+		if (follow) {
+			this.#scroller.scrollToBottom();
+		}
 	}
 
 	clearMessages() {
@@ -181,15 +200,33 @@ export class ChatController {
 	#onSubmit(event) {
 		event.preventDefault();
 
-		const message = this.#elements.chatInput.value.trim();
+		let message = this.#elements.chatInput.value.trim();
+		let isGlobal = this.#isGlobal;
+		// "!" at the start sends this one message to the global chat
+		if (message.startsWith("!")) {
+			isGlobal = true;
+			message = message.slice(1).trim();
+		}
 		if (!message) return;
 
 		if (typeof this.#onSend === "function") {
-			this.#onSend(message, this.#isGlobal);
+			this.#onSend(message, isGlobal);
 		}
 
 		this.#elements.chatInput.value = "";
 		this.#elements.chatInput.focus();
+		// Show the conversation again, the own message arrives at the bottom
+		this.#scroller.scrollToBottom();
+	}
+
+	#onInputKeyDown(event) {
+		if (!this.arrowKeysScrollLog || event.shiftKey || event.ctrlKey || event.altKey || event.metaKey) {
+			return;
+		}
+		if (event.key === "ArrowUp" || event.key === "ArrowDown") {
+			event.preventDefault();
+			this.#scroller.scrollBy(event.key === "ArrowUp" ? -ARROW_SCROLL_STEP : ARROW_SCROLL_STEP);
+		}
 	}
 
 	#updateScopeButton() {
@@ -198,13 +235,13 @@ export class ChatController {
 
 		if (this.#isGlobal) {
 			toggle.textContent = "[G]";
-			toggle.title = "Global chat (click to switch to local)";
+			toggle.title = "Global chat (click to switch to local, or start a message with ! to send it to global)";
 			toggle.setAttribute("aria-pressed", "true");
 			toggle.classList.add("chat-scope-toggle--global");
 			toggle.classList.remove("chat-scope-toggle--local");
 		} else {
 			toggle.textContent = "[L]";
-			toggle.title = "Local chat (click to switch to global)";
+			toggle.title = "Local chat (click to switch to global, or start a message with ! to send it to global)";
 			toggle.setAttribute("aria-pressed", "false");
 			toggle.classList.add("chat-scope-toggle--local");
 			toggle.classList.remove("chat-scope-toggle--global");
