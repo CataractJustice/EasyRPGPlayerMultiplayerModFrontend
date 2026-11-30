@@ -43,10 +43,13 @@ function initIntegratedChat(playerFrame, chat) {
 			usernamePrompt: document.getElementById("username-prompt"),
 			usernameInput: document.getElementById("username-input"),
 			usernameError: document.getElementById("username-error"),
+			fullscreenArea: document.getElementById("game-main"),
 		},
 	});
 	// Tab in the game focuses the (hidden) web chat input
 	window.EasyRPGMultiplayer.focusChatInput = () => bridge.focusInput();
+	// The player's fullscreen button makes the whole game area fullscreen
+	window.EasyRPGMultiplayer.fullscreen = bridge.fullscreen;
 	whenPlayerReady(playerFrame, bridge.onPlayerReady);
 
 	// Game (320) + in-game chat panel (160), at 2x
