@@ -52,8 +52,6 @@ function initIntegratedChat(playerFrame, chat) {
 	window.EasyRPGMultiplayer.fullscreen = bridge.fullscreen;
 	whenPlayerReady(playerFrame, bridge.onPlayerReady);
 
-	// Game (320) + in-game chat panel (160), at 2x
-	playerFrame.width = "960";
 	document.documentElement.style.setProperty('--player-width', '960px');
 }
 

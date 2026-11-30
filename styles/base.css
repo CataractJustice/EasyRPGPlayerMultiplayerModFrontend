@@ -209,9 +209,6 @@ main {
 .player-container {
 	grid-column: 2;
 
-	width: var(--player-width);
-	height: var(--player-height);
-
 	margin: 0;
 	padding: 0;
 }
