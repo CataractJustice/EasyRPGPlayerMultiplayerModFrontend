@@ -1,12 +1,106 @@
+/*
+ * Frame of the system graphic around the player iframe (#player-wrapper).
+ *
+ * RPG Maker reserves 8 pixels for the frame on every side, but the stroke is
+ * often thinner: there can be transparent pixels outside it and inside it, a
+ * different amount per graphic and side (measured in src/system-border.js).
+ * The frame is drawn from the original 8 pixel tile at its natural size
+ * (border-image-width), scaled by --system-border-scale like the game itself
+ * (320x240 shown at 640x480 is 2x), and positioned so that only the opaque
+ * stroke takes space:
+ *   --sb-<side>      stroke thickness: the border width, i.e. the space it takes
+ *   --sb-out-<side>  transparent pixels outside the stroke: the image is drawn
+ *                    this far outside the box (border-image-outset), so the
+ *                    stroke starts exactly at the edge of the box and the
+ *                    transparent pixels hang in the air, invisible.
+ * Modes (data-system-border on the wrapper, or ?system-border= in the URL):
+ *   outside   the frame sits around the iframe in space of its own. The border
+ *             of an element is painted below its children: the game is never
+ *             covered, and there is no gap between stroke and game either.
+ *   overlay   the frame is drawn over the iframe, which keeps its size. Only
+ *             the opaque stroke covers game pixels; transparent parts show the
+ *             game. Does not take any space and never blocks mouse or keyboard
+ *             (pointer-events: none).
+ */
+:root {
+	--system-border-scale: 2;
+	--sb-top: 0;
+	--sb-right: 0;
+	--sb-bottom: 0;
+	--sb-left: 0;
+	--sb-out-top: 0;
+	--sb-out-right: 0;
+	--sb-out-bottom: 0;
+	--sb-out-left: 0;
+}
+
 #player-wrapper {
-	box-sizing: border-box;
+	position: relative;
+	box-sizing: content-box;
 	display: block;
+	width: fit-content;
 	border: 0 solid transparent;
 }
 
 #player-wrapper > iframe {
 	border: none;
 	display: block;
+}
+
+/* Shared by both modes: the frame drawn as a border image */
+#player-wrapper.system-border-ready[data-system-border="outside"],
+#player-wrapper.system-border-ready[data-system-border="overlay"]::after {
+	border-style: solid;
+	border-color: transparent;
+	border-width:
+		calc(var(--sb-top) * var(--system-border-scale) * 1px)
+		calc(var(--sb-right) * var(--system-border-scale) * 1px)
+		calc(var(--sb-bottom) * var(--system-border-scale) * 1px)
+		calc(var(--sb-left) * var(--system-border-scale) * 1px);
+	border-image-source: var(--system-border-source);
+	border-image-slice: var(--system-border-slice, 8);
+	border-image-width: calc(var(--system-border-slice, 8) * var(--system-border-scale) * 1px);
+	border-image-outset:
+		calc(var(--sb-out-top) * var(--system-border-scale) * 1px)
+		calc(var(--sb-out-right) * var(--system-border-scale) * 1px)
+		calc(var(--sb-out-bottom) * var(--system-border-scale) * 1px)
+		calc(var(--sb-out-left) * var(--system-border-scale) * 1px);
+	border-image-repeat: repeat;
+	image-rendering: pixelated;
+}
+
+/* outside: the system background only fills the area of the iframe (what shows while
+   the game loads). Under the frame it would turn the transparent corners into squares. */
+#player-wrapper.system-border-ready[data-system-border="outside"] {
+	background-clip: padding-box;
+}
+
+/* overlay: a layer exactly as big as the iframe, on top of it */
+#player-wrapper.system-border-ready[data-system-border="overlay"] {
+	background-image: none;
+	border-image: none;
+}
+
+#player-wrapper.system-border-ready[data-system-border="overlay"]::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 2;
+	box-sizing: border-box;
+	pointer-events: none;
+}
+
+/* Fullscreen shows the game alone, as before */
+#game-main:fullscreen #player-wrapper {
+	width: 100%;
+	height: 100%;
+	border-width: 0;
+	border-image: none;
+	background-image: none;
+}
+
+#game-main:fullscreen #player-wrapper::after {
+	display: none;
 }
 
 .rpg-ui-system-window {

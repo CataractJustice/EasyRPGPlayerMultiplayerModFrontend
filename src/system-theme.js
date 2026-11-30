@@ -1,4 +1,135 @@
 import { loadXYZ } from "./xyz-loader.js";
+import { readPalettedPNG } from "./png-palette.js";
+import { BORDER_TILE, cropTile, removeFakeTransparency, measureBorder } from "./system-border.js";
+
+const BORDER_MODES = ["outside", "overlay", "off"];
+
+
+/**
+ * How the border is drawn around the player iframe:
+ *  - "outside": around the iframe, in space of its own. Never covers the game.
+ *  - "overlay": on top of the iframe, covering only the opaque pixels of the
+ *    frame (the transparent parts let the game show through).
+ *  - "off":     no border.
+ * `?system-border=` in the page URL wins over the `data-system-border`
+ * attribute of the wrapper element.
+ */
+export function getSystemBorderMode(wrapper) {
+	const fromUrl = new URLSearchParams(window.location.search).get("system-border");
+	if (BORDER_MODES.includes(fromUrl)) {
+		return fromUrl;
+	}
+	const fromPage = wrapper?.dataset.systemBorder;
+	return BORDER_MODES.includes(fromPage) ? fromPage : "outside";
+}
+
+function toCanvas(image) {
+	const canvas = document.createElement("canvas");
+	canvas.width = image.width;
+	canvas.height = image.height;
+	canvas.getContext("2d").putImageData(new ImageData(image.data, image.width, image.height), 0, 0);
+	return canvas;
+}
+
+/**
+ * Cut the window frame out of a decoded system graphic (RGBA, transparency
+ * already applied the RPG Maker way), repair fake transparency and measure how
+ * much of the 8 pixel allocation is really used.
+ *
+ * @param {{width:number,height:number,data:Uint8ClampedArray}} sheet
+ * @returns {{url:string, empty:boolean, sides:object, fake:object}}
+ */
+export function buildSystemBorder(sheet) {
+	if (sheet.width < BORDER_TILE.x + BORDER_TILE.size || sheet.height < BORDER_TILE.size) {
+		// Not a system graphic sheet: no frame in it
+		const sides = Object.fromEntries(["top", "right", "bottom", "left"].map((side) => [side, { outer: BORDER_TILE.alloc, thickness: 0, inner: 0 }]));
+		return { url: "", empty: true, sides, fake: { changed: false, removed: 0, keyColor: null, reason: "sheet-too-small" } };
+	}
+	const tile = cropTile(sheet, BORDER_TILE.x, BORDER_TILE.y, BORDER_TILE.size);
+	const fake = removeFakeTransparency(tile);
+	const { empty, sides } = measureBorder(tile);
+	return { url: toCanvas(tile).toDataURL("image/png"), empty, sides, fake };
+}
+
+/**
+ * Publish a built border as CSS variables and switch the wrapper on.
+ *
+ * Variables (all in system graphic pixels, scaled by --system-border-scale):
+ *   --sb-<side>      pixels of the allocation that are really used (the width of
+ *                    the border: layout space in "outside" mode)
+ *   --sb-out-<side>  transparent pixels outside the stroke. The image is drawn
+ *                    this far outside the box (border-image-outset) so that the
+ *                    stroke starts exactly at the edge of the box.
+ */
+export function applySystemBorder(border, wrapper = document.getElementById("player-wrapper")) {
+	const root = document.documentElement;
+	root.style.setProperty("--system-border-image", `url("${border.url}") ${BORDER_TILE.alloc} repeat`);
+	root.style.setProperty("--system-border-source", `url("${border.url}")`);
+	root.style.setProperty("--system-border-slice", String(BORDER_TILE.alloc));
+	for (const [side, measured] of Object.entries(border.sides)) {
+		root.style.setProperty(`--sb-${side}`, String(measured.thickness));
+		root.style.setProperty(`--sb-out-${side}`, String(measured.outer === BORDER_TILE.alloc ? 0 : measured.outer));
+	}
+
+	if (!wrapper) {
+		return;
+	}
+	const mode = getSystemBorderMode(wrapper);
+	wrapper.dataset.systemBorder = mode;
+	// Nothing opaque in the frame (e.g. a fully transparent graphic): no border
+	wrapper.classList.toggle("system-border-ready", mode !== "off" && !border.empty);
+}
+
+/**
+ * Load a system graphic file (.xyz or .png).
+ *
+ * @param {string} url
+ * @returns {Promise<{img: HTMLImageElement, sheet: {width:number,height:number,data:Uint8ClampedArray}}|null>}
+ *   `img` is the graphic as the browser shows it, `sheet` its pixels with RPG
+ *   Maker's transparency applied (palette index 0 is see-through). Null for a
+ *   file type that is not a system graphic.
+ */
+export async function loadSystemSheet(url) {
+	let imageUrl;
+	// The system graphic with RPG Maker's transparency applied (palette index 0)
+	let sheet = null;
+	if (url.endsWith(".xyz")) {
+		const canvas = await loadXYZ(url);
+		imageUrl = canvas.toDataURL("image/png");
+		const { width, height } = canvas;
+		sheet = { width, height, data: canvas.getContext("2d").getImageData(0, 0, width, height).data };
+	} else if (url.endsWith(".png")) {
+		imageUrl = url;
+		try {
+			const bytes = new Uint8Array(await (await fetch(url)).arrayBuffer());
+			sheet = await readPalettedPNG(bytes);
+		} catch (error) {
+			console.warn("Could not read system graphic palette, using the browser image", error);
+		}
+	} else {
+		return null;
+	}
+
+	const img = new Image();
+	img.crossOrigin = "anonymous";
+
+	await new Promise((resolve, reject) => {
+		img.onload = resolve;
+		img.onerror = reject;
+		img.src = imageUrl;
+	});
+
+	if (!sheet) {
+		// 24/32 bit PNG: whatever the browser decodes (real alpha, or solid fake colours)
+		const canvas = document.createElement("canvas");
+		canvas.width = img.naturalWidth;
+		canvas.height = img.naturalHeight;
+		const ctx = canvas.getContext("2d", { willReadFrequently: true });
+		ctx.drawImage(img, 0, 0);
+		sheet = { width: canvas.width, height: canvas.height, data: ctx.getImageData(0, 0, canvas.width, canvas.height).data };
+	}
+	return { img, sheet };
+}
 
 /**
  * Load the system theme images for a game and apply them as CSS variables.
@@ -14,23 +145,11 @@ export async function setSystemImageStyles(gameId, systemName) {
 		const filename = index.cache.system[systemName];
 		const url = `${basePath}/System/${filename}`;
 
-		let imageUrl;
-		if (filename.endsWith(".xyz")) {
-			imageUrl = (await loadXYZ(url)).toDataURL("image/png");
-		} else if (filename.endsWith(".png")) {
-			imageUrl = url;
-		} else {
+		const loaded = await loadSystemSheet(url);
+		if (!loaded) {
 			return;
 		}
-
-		const img = new Image();
-		img.crossOrigin = "anonymous";
-
-		await new Promise((resolve, reject) => {
-			img.onload = resolve;
-			img.onerror = reject;
-			img.src = imageUrl;
-		});
+		const { img, sheet } = loaded;
 
 		function crop(x, y, width, height) {
 			const canvas = document.createElement("canvas");
@@ -44,25 +163,14 @@ export async function setSystemImageStyles(gameId, systemName) {
 		}
 
 		const background = crop(0, 0, 32, 32);
-		const border = crop(32, 0, 32, 32);
 		const textBackground = crop(0, 48, 16, 16);
 
 		const root = document.documentElement;
 		root.style.setProperty("--system-background-image", `url("${background}")`);
-		root.style.setProperty("--system-border-image", `url("${border}") 8 repeat`);
 		root.style.setProperty("--system-text-background-image", `url("${textBackground}")`);
 
-		// Apply document background
-		//document.body.style.backgroundImage = `url("${background}")`;
-		//document.body.style.backgroundRepeat = "repeat";
-
-		// Apply system window styles to player wrapper
-		const playerWrapper = document.getElementById("player-wrapper");
-		if (playerWrapper) {
-			playerWrapper.style.borderWidth = "16px";
-			playerWrapper.style.borderImage = `url("${border}") 8 repeat`;
-			playerWrapper.style.backgroundImage = `url("${background}")`;
-		}
+		// The frame around the player iframe
+		applySystemBorder(buildSystemBorder(sheet));
 	} catch (error) {
 		console.warn("Could not apply system theme images", error);
 	}
