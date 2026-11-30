@@ -120,6 +120,7 @@
 	/* System theme images, populated by JS */
 	--system-background-image: none;
 	--system-border-image: none;
+	--system-border-source: none;
 	--system-text-background-image: none;
 }
 

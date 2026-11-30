@@ -24,7 +24,9 @@ src/
   save-storage.js      # IndexedDB save upload/download
   save-dialog.js       # Save dialog controller
   xyz-loader.js        # RPG Maker XYZ decoder
-  system-theme.js      # Apply game system theme images as CSS variables
+  system-theme.js      # Apply game system theme images as CSS variables, draw the player frame
+  system-border.js     # Frame of the system graphic: fake transparency repair, measuring (pure, tested)
+  png-palette.js       # Paletted PNG decoder with RPG Maker transparency (palette index 0)
   sprites.js           # Animated sprite loader + sprite picker controller
   page-picker.js       # Picker page implementation
   page-game.js         # Game page implementation
