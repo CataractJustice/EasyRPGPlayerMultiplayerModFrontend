@@ -1,5 +1,15 @@
+#player-wrapper {
+	box-sizing: border-box;
+	display: block;
+	border: 0 solid transparent;
+}
+
+#player-wrapper > iframe {
+	border: none;
+	display: block;
+}
+
 .rpg-ui-system-window {
-	border: 16px solid transparent;
 	border-image: var(--system-border-image);
 	background-image: var(--system-background-image);
 	image-rendering: pixelated;

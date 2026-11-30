@@ -51,6 +51,18 @@ export async function setSystemImageStyles(gameId, systemName) {
 		root.style.setProperty("--system-background-image", `url("${background}")`);
 		root.style.setProperty("--system-border-image", `url("${border}") 8 repeat`);
 		root.style.setProperty("--system-text-background-image", `url("${textBackground}")`);
+
+		// Apply document background
+		//document.body.style.backgroundImage = `url("${background}")`;
+		//document.body.style.backgroundRepeat = "repeat";
+
+		// Apply system window styles to player wrapper
+		const playerWrapper = document.getElementById("player-wrapper");
+		if (playerWrapper) {
+			playerWrapper.style.borderWidth = "16px";
+			playerWrapper.style.borderImage = `url("${border}") 8 repeat`;
+			playerWrapper.style.backgroundImage = `url("${background}")`;
+		}
 	} catch (error) {
 		console.warn("Could not apply system theme images", error);
 	}
