@@ -11,15 +11,22 @@
  *  - every message displayed in the web chat log
  *  - the state of the active input (username prompt or chat input)
  *  - username errors
+ *  - chat keys pressed in the web input: Up/Down scroll the in-game log,
+ *    F8 shows/hides global messages
  * and hands keyboard focus back and forth between the game and the web input.
+ *
+ * It also provides fullscreen for the player's fullscreen button: the whole
+ * game area goes fullscreen, see `fullscreen` below.
  */
 export function setupIntegratedChat({ chat, playerFrame, elements }) {
-	const { chatContainer, chatForm, chatInput, usernamePrompt, usernameInput, usernameError } = elements;
+	const { chatContainer, chatForm, chatInput, usernamePrompt, usernameInput, usernameError, fullscreenArea } = elements;
 
 	chatContainer.hidden = false;
 	chatContainer.classList.add("visually-hidden");
 	// Clicks always belong to the game; the inputs are focused from code
 	chatContainer.style.pointerEvents = "none";
+	// Up/Down scroll the in-game log instead of the hidden web log
+	chat.arrowKeysScrollLog = false;
 
 	const player = () => playerFrame?.contentWindow?.easyrpgPlayer;
 	const isReady = () => typeof player()?.setChatInputState === "function";
@@ -64,7 +71,9 @@ export function setupIntegratedChat({ chat, playerFrame, elements }) {
 		const backward = input.selectionDirection === "backward";
 		const anchor = toCodePoints(text, backward ? end : start);
 		const caret = toCodePoints(text, backward ? start : end);
-		const label = promptVisible() ? "Name" : (chat.isGlobal ? "[G]" : "[L]");
+		// A message starting with "!" goes to the global chat (see chat.js)
+		const global = chat.isGlobal || text.trimStart().startsWith("!");
+		const label = promptVisible() ? "Name" : (global ? "[G]" : "[L]");
 		// The username form is always visible in the web chat, so keep it shown in game too
 		const visible = promptVisible();
 		player().setChatInputState(visible, document.activeElement === input, label, text, anchor, caret);
@@ -108,9 +117,38 @@ export function setupIntegratedChat({ chat, playerFrame, elements }) {
 				returnFocusToGame();
 				return;
 			}
+			if (handleChatKey(event)) {
+				event.preventDefault();
+				return;
+			}
 			// The caret moves after the default action of the key
 			scheduleForward();
 		});
+		// In fullscreen the browser uses Escape to leave fullscreen. While typing,
+		// Escape closes the chat instead (holding it still leaves fullscreen).
+		// Keyboard lock only exists in Chromium browsers and only acts in fullscreen.
+		input.addEventListener("focus", () => navigator.keyboard?.lock?.(["Escape"])?.catch(() => {}));
+		input.addEventListener("blur", () => navigator.keyboard?.unlock?.());
+	}
+
+	// Same chat keys as the desktop in-game chat
+	function handleChatKey(event) {
+		if (event.shiftKey || event.ctrlKey || event.altKey || event.metaKey) {
+			return false;
+		}
+		switch (event.key) {
+			case "ArrowUp":
+				player()?.scrollChat?.(1);
+				return true;
+			case "ArrowDown":
+				player()?.scrollChat?.(-1);
+				return true;
+			case "F8":
+				player()?.toggleChatGlobalVisibility?.();
+				return true;
+			default:
+				return false;
+		}
 	}
 	document.addEventListener("selectionchange", () => {
 		if (document.activeElement === chatInput || document.activeElement === usernameInput) {
@@ -132,12 +170,44 @@ export function setupIntegratedChat({ chat, playerFrame, elements }) {
 		}
 	}).observe(usernameError, { childList: true, characterData: true, subtree: true });
 
+	// Tab in the game opens the chat (handled by the player). Stop the
+	// browser's own Tab focus navigation inside the player frame, otherwise it
+	// can move focus elsewhere at the same time and the chat doesn't open.
+	function blockTabNavigation() {
+		const playerWindow = playerFrame?.contentWindow;
+		if (!playerWindow || playerWindow.__chatTabBlocked) {
+			return;
+		}
+		playerWindow.__chatTabBlocked = true;
+		playerWindow.addEventListener("keydown", (event) => {
+			if (event.key === "Tab") {
+				event.preventDefault();
+			}
+		}, true);
+	}
+
 	function onPlayerReady() {
+		blockTabNavigation();
 		const queued = pendingMessages;
 		pendingMessages = [];
 		queued.forEach(forwardMessage);
 		forwardInputState();
 	}
 
-	return { focusInput, onPlayerReady };
+	// Used by the player's fullscreen button (easyrpg-player.html). The whole
+	// game area goes fullscreen, not just the player frame: the browser won't
+	// focus anything outside the fullscreen element, so with only the frame
+	// fullscreen, Tab could not move the keyboard to the web chat input.
+	const fullscreen = {
+		enabled: document.fullscreenEnabled && !!fullscreenArea,
+		isActive: () => !!fullscreenArea && document.fullscreenElement === fullscreenArea,
+		toggle() {
+			if (document.fullscreenElement) {
+				return document.exitFullscreen();
+			}
+			return fullscreenArea.requestFullscreen();
+		},
+	};
+
+	return { focusInput, onPlayerReady, fullscreen };
 }
