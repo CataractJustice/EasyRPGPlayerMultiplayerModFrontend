@@ -7,6 +7,7 @@ import {
 } from "./config.js";
 import { loadItem, saveItem, removeItem } from "./storage.js";
 import { getApiBaseUrl } from "./config.js";
+import { invalidateUsernameById } from "./api-users.js";
 
 export class AuthController {
     #username = null;
@@ -506,6 +507,7 @@ export class AuthController {
             });
             const data = await response.json();
             if (data.accountId) {
+                invalidateUsernameById(data.accountId);
                 this.#username = data.username;
                 this.#saveToStorage({
                     accountId: this.#accountId,

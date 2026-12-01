@@ -3,6 +3,6 @@
     "express": "^5.3.0"
   },
   "scripts": {
-    "test": "node --test tests/system-border.test.mjs"
+    "test": "node --experimental-default-type=module --test tests/*.test.mjs"
   }
 }
