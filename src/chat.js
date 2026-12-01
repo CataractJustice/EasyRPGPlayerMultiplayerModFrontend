@@ -197,6 +197,51 @@ export class ChatController {
 		this.onMessagesCleared?.();
 	}
 
+	/**
+	 * Display an informational system message in the chat log.
+	 *
+	 * System messages come from the server/game, not from a player: they have
+	 * no scope, author or map, are always visible regardless of the
+	 * global/local toggle, and are styled as system messages.
+	 *
+	 * @param {string} message - The system message text.
+	 */
+	receiveSystemMessage(message) {
+		if (typeof message !== "string" || message.trim() === "") {
+			return;
+		}
+
+		const messageElement = document.createElement("div");
+		messageElement.className = "chat-message chat-message--system";
+		messageElement.dataset.system = "true";
+
+		const metaElement = document.createElement("div");
+		metaElement.className = "message-meta";
+
+		const received = new Date();
+		const timeElement = document.createElement("time");
+		timeElement.className = "message-time";
+		timeElement.dateTime = received.toISOString();
+		timeElement.textContent = received.toLocaleTimeString([], {
+			hour: "2-digit",
+			minute: "2-digit"
+		});
+		timeElement.title = received.toLocaleString();
+		metaElement.textContent = message;
+		metaElement.append(timeElement);
+
+		messageElement.append(metaElement);
+		// Follow new messages, unless scrolled up to read older ones
+		const follow = this.#scroller.isAtBottom();
+		this.#elements.chatMessages.appendChild(messageElement);
+		this.onMessageDisplayed?.({ author: "[info]", message, isGlobal: false });
+
+		this.#refreshVisibility();
+		if (follow) {
+			this.#scroller.scrollToBottom();
+		}
+	}
+
 	#onSubmit(event) {
 		event.preventDefault();
 

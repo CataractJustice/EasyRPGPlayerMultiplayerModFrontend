@@ -144,6 +144,13 @@ export function initGamePage() {
 		}
 	});
 
+	// Example usage: report connection state changes as informational system
+	// messages in the web chat via the public API.
+	const setConnection = window.EasyRPGMultiplayer.setConnection.bind(window.EasyRPGMultiplayer);
+	window.EasyRPGMultiplayer.setConnection = (connected) => {
+		setConnection(connected);
+	};
+
 	// Add account menu and dialog handlers
 	setupAccountMenu(auth);
 	setupAuthDialogs(auth);

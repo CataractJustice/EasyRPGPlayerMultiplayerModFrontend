@@ -86,6 +86,10 @@ export function createMultiplayerApi(chat, auth, options = {}) {
 			chat.receiveMessage(data);
 		},
 
+		showSystemMessage(message) {
+			chat.receiveSystemMessage(message);
+		},
+
 		clearMessages() {
 			chat.clearMessages();
 		},
