@@ -278,6 +278,14 @@
 	border-left-color: var(--color-chat-global);
 }
 
+.chat-message--system {
+	border-left-color: var(--color-chat-system);
+}
+
+.chat-message--system .message-author {
+	color: var(--color-chat-system);
+}
+
 /* Header line: scope, author, location and time */
 
 .chat-message .message-meta {
