@@ -371,6 +371,10 @@ body.chat-open #touch-controls {
 	display: none;
 }
 
+body.account-overlay-open #touch-controls {
+	display: none;
+}
+
 #mobile-stage:fullscreen {
 	width: 100%;
 	height: 100%;

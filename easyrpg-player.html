@@ -284,6 +284,7 @@
       document.addEventListener("fullscreenchange", onFullscreenChange);
       hostDocument?.addEventListener("fullscreenchange", onFullscreenChange);
 
+      // Stop the browser's default for keys the game uses.
       window.addEventListener("keydown", (event) => {
         if (preventNativeKeys.includes(event.key)) {
           event.preventDefault();
@@ -293,7 +294,6 @@
       canvas.addEventListener("contextmenu", (event) => {
         event.preventDefault();
       });
-
     </script>
   </body>
 </html>
