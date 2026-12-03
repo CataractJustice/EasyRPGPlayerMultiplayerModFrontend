@@ -79,18 +79,19 @@ export function setupIntegratedChat({ chat, playerFrame, elements }) {
 		player().setChatInputState(visible, document.activeElement === input, label, text, anchor, caret);
 	}
 
+	function focusInputNow() {
+		const input = activeInput();
+		if (input.disabled) {
+			return;
+		}
+		input.focus({ preventScroll: true });
+		scheduleForward();
+	}
+
 	function focusInput() {
-		// Called from inside the player (Tab). Defer, so the focus events that
-		// call back into the player don't run while the player is still busy.
-		setTimeout(() => {
-			const input = activeInput();
-			if (input.disabled) {
-				// Same as the web chat: nothing to type into yet (e.g. not connected)
-				return;
-			}
-			input.focus();
-			scheduleForward();
-		});
+		// Called from inside the player (Tab). Defer focus events until the
+		// player has finished handling the key.
+		setTimeout(focusInputNow);
 	}
 
 	function returnFocusToGame() {
@@ -209,5 +210,5 @@ export function setupIntegratedChat({ chat, playerFrame, elements }) {
 		},
 	};
 
-	return { focusInput, onPlayerReady, fullscreen };
+	return { focusInput, focusInputNow, onPlayerReady, fullscreen };
 }
