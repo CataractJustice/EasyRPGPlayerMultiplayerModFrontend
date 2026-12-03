@@ -1,0 +1,520 @@
+import { loadItem, saveItem } from "./storage.js";
+
+const gameFrame = document.getElementById("game-page");
+const stage = document.getElementById("mobile-stage");
+const menu = document.getElementById("mobile-menu");
+const menuToggle = document.getElementById("mobile-menu-toggle");
+const menuClose = document.getElementById("mobile-menu-close");
+const chatToggle = document.getElementById("mobile-chat-toggle");
+const fullscreenToggle = document.getElementById("mobile-fullscreen-toggle");
+const touchControls = document.getElementById("touch-controls");
+const touchActions = document.getElementById("touch-actions");
+const extraControlSettings = document.getElementById("mobile-extra-control-settings");
+const testPlayButtons = document.querySelectorAll("[data-test-play]");
+const mobileError = document.getElementById("mobile-error");
+const params = new URLSearchParams(window.location.search);
+const routeGame = decodeURIComponent(
+	window.location.pathname.replace(/\/+$/, "").split("/").pop() || "",
+);
+const gameId = params.get("game") || (routeGame.includes(".") ? "" : routeGame);
+const usesIntegratedChat = params.has("integrated-chat");
+const testPlayEnabled = params.has("test-play");
+
+if (!gameId) {
+	mobileError.textContent = "The game could not be determined. Open the mobile page from a game's page.";
+	mobileError.hidden = false;
+} else {
+	document.title = `${gameId} – EasyRPG Multiplayer`;
+	params.set("game", gameId);
+	document.getElementById("desktop-version-link").href = `/game.html?${params}`;
+	gameFrame.src = `/game.html?${params}`;
+	setupMobileGame();
+}
+
+function setupMobileGame() {
+	const readyButtons = [
+		chatToggle,
+		fullscreenToggle,
+		document.getElementById("mobile-theme-toggle"),
+		document.getElementById("mobile-account-toggle"),
+		document.getElementById("mobile-savefiles"),
+		document.getElementById("mobile-sprite-picker"),
+		document.getElementById("mobile-player-scope"),
+	];
+	readyButtons.forEach((button) => {
+		button.disabled = true;
+	});
+
+	const keyByControl = new Map(
+		[...touchControls.querySelectorAll("[data-key]")].map((control) => [
+			control,
+			control.dataset.key,
+		]),
+	);
+	const pressedPointers = new Map();
+	const pressedKeyCounts = new Map();
+	let gamePageWindow;
+	let infoObserver;
+	let wakeLock;
+	const connectedGamepads = new Set();
+
+	function getPlayerCanvas() {
+		const playerFrame = gamePageWindow?.document.getElementById("Player");
+		return playerFrame?.contentDocument?.getElementById("canvas") ?? null;
+	}
+
+	function sendKey(type, code) {
+		const canvas = getPlayerCanvas();
+		if (!canvas) {
+			return;
+		}
+		const KeyboardEvent = canvas.ownerDocument.defaultView.KeyboardEvent;
+		const key = ({
+			ControlLeft: "Control",
+			Digit0: "0",
+			Digit1: "1",
+			Digit2: "2",
+			Digit3: "3",
+			Digit4: "4",
+			Digit5: "5",
+			Digit6: "6",
+			Digit7: "7",
+			Digit8: "8",
+			Digit9: "9",
+			KeyF: "f",
+			KeyG: "g",
+			ShiftLeft: "Shift",
+		})[code] ?? code;
+		canvas.dispatchEvent(new KeyboardEvent(type, { code, key, bubbles: true }));
+		canvas.focus({ preventScroll: true });
+	}
+
+	function releasePointer(pointerId) {
+		const pressed = pressedPointers.get(pointerId);
+		if (!pressed) {
+			return;
+		}
+
+		pressedPointers.delete(pointerId);
+		const remaining = (pressedKeyCounts.get(pressed.key) ?? 1) - 1;
+		if (![...pressedPointers.values()].some((entry) => entry.control === pressed.control)) {
+			pressed.control.classList.remove("active");
+		}
+		if (remaining > 0) {
+			pressedKeyCounts.set(pressed.key, remaining);
+			return;
+		}
+
+		pressedKeyCounts.delete(pressed.key);
+		sendKey("keyup", pressed.key);
+	}
+
+	function pressControl(pointerId, control) {
+		const key = keyByControl.get(control);
+		if (!key || pressedPointers.get(pointerId)?.control === control) {
+			return;
+		}
+
+		releasePointer(pointerId);
+		pressedPointers.set(pointerId, { control, key });
+		const count = pressedKeyCounts.get(key) ?? 0;
+		pressedKeyCounts.set(key, count + 1);
+		if (count === 0) {
+			sendKey("keydown", key);
+		}
+		control.classList.add("active");
+		void requestWakeLock();
+	}
+
+	touchControls.addEventListener("pointerdown", (event) => {
+		const control = event.target.closest("[data-key]");
+		if (!control) {
+			return;
+		}
+
+		event.preventDefault();
+		pressControl(event.pointerId, control);
+		try {
+			control.setPointerCapture(event.pointerId);
+		} catch {
+			// Pointer capture is optional; pointer events still work without it.
+		}
+	});
+
+	touchControls.addEventListener("pointermove", (event) => {
+		if (!pressedPointers.has(event.pointerId)) {
+			return;
+		}
+
+		const control = document
+			.elementFromPoint(event.clientX, event.clientY)
+			?.closest("[data-key]");
+		if (control) {
+			pressControl(event.pointerId, control);
+		} else {
+			releasePointer(event.pointerId);
+		}
+	});
+
+	for (const eventName of ["pointerup", "pointercancel", "lostpointercapture"]) {
+		touchControls.addEventListener(eventName, (event) => {
+			releasePointer(event.pointerId);
+		});
+	}
+
+	function getExtraControlButton(setting) {
+		const code = setting.dataset.extraControlSetting;
+		const button = touchActions.querySelector(`[data-extra-control="${code}"]`);
+		if (!button) {
+			throw new Error(`The touch button for ${code} is missing.`);
+		}
+		return button;
+	}
+
+	function setExtraControlEnabled(setting, enabled) {
+		const code = setting.dataset.extraControlSetting;
+		const button = getExtraControlButton(setting);
+		if (!enabled) {
+			for (const [pointerId, pressed] of pressedPointers) {
+				if (pressed.control === button) {
+					releasePointer(pointerId);
+				}
+			}
+		}
+		button.hidden = !enabled;
+		saveItem(`mobile-extra-touch-button-${code}`, String(enabled));
+	}
+
+	for (const setting of extraControlSettings.querySelectorAll("[data-extra-control-setting]")) {
+		const code = setting.dataset.extraControlSetting;
+		const enabled = loadItem(`mobile-extra-touch-button-${code}`) === "true";
+		setting.checked = enabled;
+		getExtraControlButton(setting).hidden = !enabled;
+	}
+	extraControlSettings.addEventListener("change", (event) => {
+		const setting = event.target.closest("[data-extra-control-setting]");
+		if (setting) {
+			setExtraControlEnabled(setting, setting.checked);
+		}
+	});
+	testPlayButtons.forEach((button) => {
+		button.hidden = !testPlayEnabled;
+	});
+
+	function setMenuOpen(open, restoreFocus = true) {
+		menu.hidden = !open;
+		menuToggle.setAttribute("aria-expanded", String(open));
+		if (open) {
+			menuClose.focus();
+		} else if (restoreFocus) {
+			menuToggle.focus();
+		}
+	}
+
+	menuToggle.addEventListener("click", () => setMenuOpen(menu.hidden));
+	menuClose.addEventListener("click", () => setMenuOpen(false));
+	document.addEventListener("pointerdown", (event) => {
+		if (
+			!menu.hidden &&
+			!menu.contains(event.target) &&
+			event.target !== menuToggle
+		) {
+			setMenuOpen(false, false);
+		}
+	});
+
+	function getGameDocument() {
+		return gamePageWindow?.document ?? null;
+	}
+
+	function setChatOpen(open) {
+		const gameDocument = getGameDocument();
+		const chatContainer = gameDocument?.querySelector(".chat-container");
+		if (!chatContainer) {
+			throw new Error("The game chat panel is not available.");
+		}
+
+		if (!open && gameDocument.activeElement?.matches("#chat-input, #username-input")) {
+			gameDocument.activeElement.blur();
+		}
+		chatContainer.dataset.mobileClosed = String(!open);
+		chatToggle.setAttribute("aria-expanded", String(open));
+		chatToggle.setAttribute("aria-label", open ? "Close web chat" : "Open web chat");
+		document.body.classList.toggle("chat-open", open);
+		syncChatButtonState();
+	}
+
+	function syncChatButtonState() {
+		const activeElement = getGameDocument()?.activeElement;
+		const inputFocused = activeElement?.matches("#chat-input, #username-input") ?? false;
+		const webChatOpen =
+			!usesIntegratedChat && chatToggle.getAttribute("aria-expanded") === "true";
+		chatToggle.classList.toggle("is-chat-focused", inputFocused || webChatOpen);
+	}
+
+	chatToggle.addEventListener("click", () => {
+		const api = gamePageWindow?.EasyRPGMultiplayer;
+		if (usesIntegratedChat) {
+			if (typeof api?.focusChatInput !== "function") {
+				throw new Error("Integrated chat is not ready.");
+			}
+			api.focusChatInput();
+			return;
+		}
+
+		const isOpen = chatToggle.getAttribute("aria-expanded") === "true";
+		setChatOpen(!isOpen);
+		if (!isOpen && !menu.hidden) {
+			setMenuOpen(false, false);
+		}
+	});
+
+	document.getElementById("mobile-theme-toggle").addEventListener("click", () => {
+		const themeToggle = getGameDocument()?.getElementById("theme-toggle");
+		if (!themeToggle) {
+			return;
+		}
+		themeToggle.click();
+		syncTheme();
+	});
+
+	document.getElementById("mobile-account-toggle").addEventListener("click", () => {
+		getGameDocument()?.getElementById("account-menu-toggle")?.click();
+		setMenuOpen(false, false);
+	});
+
+	document.getElementById("mobile-savefiles").addEventListener("click", () => {
+		if (typeof gamePageWindow?.openSaveFileManager !== "function") {
+			throw new Error("The save file manager is not ready.");
+		}
+		gamePageWindow.openSaveFileManager(gameId);
+		setMenuOpen(false, false);
+	});
+
+	document.getElementById("mobile-sprite-picker").addEventListener("click", () => {
+		if (typeof gamePageWindow?.openSpritePicker !== "function") {
+			throw new Error("The sprite picker is not ready.");
+		}
+		gamePageWindow.openSpritePicker();
+		setMenuOpen(false, false);
+	});
+
+	document.getElementById("mobile-player-scope").addEventListener("click", () => {
+		getGameDocument()?.getElementById("player-count-toggle")?.click();
+		updateGameInfo();
+	});
+
+	function syncTheme() {
+		document.documentElement.classList.toggle(
+			"light",
+			getGameDocument()?.documentElement.classList.contains("light") ?? false,
+		);
+	}
+
+	function updateGameInfo() {
+		const gameDocument = getGameDocument();
+		if (!gameDocument) {
+			return;
+		}
+
+		const info = [
+			["connection-status", "mobile-connection-status"],
+			["map-id", "mobile-map-id"],
+			["player-count", "mobile-player-count"],
+		];
+		for (const [sourceId, targetId] of info) {
+			const source = gameDocument.getElementById(sourceId);
+			const target = document.getElementById(targetId);
+			if (source && target) {
+				target.textContent = source.textContent || "—";
+			}
+		}
+
+		const username = gameDocument.getElementById("user-info-name");
+		const badge = gameDocument.getElementById("user-info-badge");
+		document.getElementById("mobile-username").textContent = [
+			username?.textContent,
+			badge?.textContent,
+		].filter(Boolean).join(" ");
+
+		const scopeToggle = gameDocument.getElementById("player-count-toggle");
+		const mobileScope = document.getElementById("mobile-player-scope");
+		if (scopeToggle) {
+			mobileScope.textContent = scopeToggle.textContent || "Game";
+			mobileScope.setAttribute(
+				"aria-pressed",
+				scopeToggle.getAttribute("aria-pressed") || "false",
+			);
+		}
+	}
+
+	function installMobileLayout() {
+		gamePageWindow = gameFrame.contentWindow;
+		const gameDocument = getGameDocument();
+		if (!gameDocument) {
+			throw new Error("The game page could not be accessed.");
+		}
+
+		const mobileStyles = gameDocument.createElement("style");
+		mobileStyles.textContent = `
+			html, body { width: 100%; height: 100%; overflow: hidden; }
+			body { display: block; min-height: 0; }
+			.header, #side-menu, .footer { display: none !important; }
+			main#game-main {
+				position: fixed; inset: 0; display: block; width: 100%; height: 100dvh;
+				min-height: 0; margin: 0; padding: 0; overflow: hidden;
+			}
+			.player-container, #player-wrapper, #Player {
+				position: absolute; inset: 0; display: block; width: 100% !important;
+				height: 100% !important; max-width: none; margin: 0; padding: 0;
+			}
+			#player-wrapper { border: 0 !important; border-radius: 0 !important; }
+			#controls { display: none !important; }
+			.chat-container {
+				position: fixed; z-index: 20; inset: 0 0 0 auto;
+				width: min(78vw, 22rem) !important; max-width: calc(100vw - 4.5rem);
+				height: 100dvh !important; margin: 0; border-radius: 0;
+				box-shadow: -0.5rem 0 1.5rem rgb(0 0 0 / 40%);
+			}
+			.chat-container[data-mobile-closed="true"] { display: none !important; }
+			.mobile-chat-close {
+				position: absolute; top: 0.25rem; right: 0.25rem; z-index: 1;
+				min-width: 44px; min-height: 44px; border: 1px solid var(--color-border-default);
+				border-radius: var(--radius-md); background: var(--color-bg-button);
+				color: var(--color-text-primary); font-size: 1.4rem; cursor: pointer;
+			}
+			.chat-header { position: relative; padding-right: 3.25rem; }
+		`;
+		gameDocument.head.append(mobileStyles);
+
+		const chatContainer = gameDocument.querySelector(".chat-container");
+		chatToggle.disabled = false;
+		if (usesIntegratedChat) {
+			chatToggle.removeAttribute("aria-expanded");
+			chatToggle.setAttribute("aria-label", "Focus integrated chat (Tab)");
+		} else {
+			chatToggle.setAttribute("aria-expanded", "false");
+			chatToggle.setAttribute("aria-label", "Open web chat");
+		}
+		chatToggle.classList.remove("is-chat-focused");
+		document.body.classList.remove("chat-open");
+		if (chatContainer && !usesIntegratedChat) {
+			chatContainer.dataset.mobileClosed = "true";
+			const closeButton = gameDocument.createElement("button");
+			closeButton.type = "button";
+			closeButton.className = "mobile-chat-close";
+			closeButton.setAttribute("aria-label", "Close chat");
+			closeButton.textContent = "×";
+			closeButton.addEventListener("click", () => setChatOpen(false));
+			gameDocument.querySelector(".chat-header")?.append(closeButton);
+
+		}
+
+		infoObserver?.disconnect();
+		const chatHeader = gameDocument.querySelector(".chat-header");
+		if (chatHeader) {
+			infoObserver = new gamePageWindow.MutationObserver(updateGameInfo);
+			infoObserver.observe(chatHeader, {
+				childList: true,
+				characterData: true,
+				subtree: true,
+			});
+		}
+		gameDocument.addEventListener("focusin", syncChatButtonState);
+		gameDocument.addEventListener("focusout", () => {
+			window.requestAnimationFrame(syncChatButtonState);
+		});
+
+		const fullscreen = {
+			enabled: document.fullscreenEnabled && typeof stage.requestFullscreen === "function",
+			isActive: () => document.fullscreenElement === stage,
+			toggle() {
+				if (document.fullscreenElement) {
+					return document.exitFullscreen();
+				}
+				return stage.requestFullscreen();
+			},
+		};
+		if (gamePageWindow.EasyRPGMultiplayer) {
+			gamePageWindow.EasyRPGMultiplayer.fullscreen = fullscreen;
+		}
+		readyButtons.forEach((button) => {
+			button.disabled = false;
+		});
+		fullscreenToggle.hidden = !fullscreen.enabled;
+
+		const playerFrame = gameDocument.getElementById("Player");
+		const hidePlayerFullscreen = () => {
+			const playerDocument = playerFrame?.contentDocument;
+			if (!playerDocument || playerDocument.getElementById("mobile-shell-overrides")) {
+				return;
+			}
+			const style = playerDocument.createElement("style");
+			style.id = "mobile-shell-overrides";
+			style.textContent = "#controls { display: none !important; }";
+			playerDocument.head.append(style);
+		};
+		playerFrame?.addEventListener("load", hidePlayerFullscreen);
+		if (playerFrame?.contentDocument?.readyState === "complete") {
+			hidePlayerFullscreen();
+		}
+
+		syncTheme();
+		updateGameInfo();
+		syncChatButtonState();
+	}
+
+	gameFrame.addEventListener("load", installMobileLayout);
+
+	fullscreenToggle.addEventListener("click", () => {
+		const api = gamePageWindow?.EasyRPGMultiplayer?.fullscreen;
+		if (!api?.enabled) {
+			return;
+		}
+		Promise.resolve(api.toggle()).catch((error) => {
+			console.error("Could not toggle fullscreen", error);
+		});
+	});
+
+	function updateFullscreenState() {
+		const active = document.fullscreenElement === stage;
+		stage.classList.toggle("is-fullscreen", active);
+		const label = active ? "Exit fullscreen" : "Enter fullscreen";
+		fullscreenToggle.setAttribute("aria-label", label);
+		fullscreenToggle.title = label;
+	}
+	document.addEventListener("fullscreenchange", updateFullscreenState);
+
+	window.addEventListener("gamepadconnected", (event) => {
+		connectedGamepads.add(event.gamepad.index);
+		updateTouchControlsVisibility();
+	});
+	window.addEventListener("gamepaddisconnected", (event) => {
+		connectedGamepads.delete(event.gamepad.index);
+		updateTouchControlsVisibility();
+	});
+
+	function updateTouchControlsVisibility() {
+		document.body.classList.toggle("gamepad-connected", connectedGamepads.size > 0);
+	}
+
+	async function requestWakeLock() {
+		if (!navigator.wakeLock?.request || wakeLock) {
+			return;
+		}
+		try {
+			wakeLock = await navigator.wakeLock.request("screen");
+			wakeLock.addEventListener("release", () => {
+				wakeLock = null;
+			});
+		} catch (error) {
+			console.info("Screen wake lock is unavailable", error);
+		}
+	}
+
+	document.addEventListener("visibilitychange", () => {
+		if (document.visibilityState === "visible") {
+			void requestWakeLock();
+		}
+	});
+}
