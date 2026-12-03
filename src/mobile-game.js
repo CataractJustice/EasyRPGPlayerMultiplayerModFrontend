@@ -255,10 +255,10 @@ function setupMobileGame() {
 	chatToggle.addEventListener("click", () => {
 		const api = gamePageWindow?.EasyRPGMultiplayer;
 		if (usesIntegratedChat) {
-			if (typeof api?.focusChatInput !== "function") {
+			if (typeof api?.focusChatInputNow !== "function") {
 				throw new Error("Integrated chat is not ready.");
 			}
-			api.focusChatInput();
+			api.focusChatInputNow();
 			return;
 		}
 
@@ -354,6 +354,35 @@ function setupMobileGame() {
 		if (!gameDocument) {
 			throw new Error("The game page could not be accessed.");
 		}
+
+		gameDocument.addEventListener("click", (event) => {
+			const anchor = event.target.closest("a[href]");
+			if (
+				!anchor ||
+				event.defaultPrevented ||
+				event.button !== 0 ||
+				event.metaKey ||
+				event.ctrlKey ||
+				event.shiftKey ||
+				event.altKey ||
+				(anchor.target && anchor.target.toLowerCase() !== "_self") ||
+				anchor.hasAttribute("download")
+			) {
+				return;
+			}
+
+			const destination = new URL(anchor.href, gamePageWindow.location.href);
+			if (
+				destination.origin !== window.location.origin ||
+				(destination.pathname === gamePageWindow.location.pathname &&
+					destination.search === gamePageWindow.location.search)
+			) {
+				return;
+			}
+
+			event.preventDefault();
+			window.location.assign(destination.href);
+		});
 
 		const mobileStyles = gameDocument.createElement("style");
 		mobileStyles.textContent = `

@@ -48,6 +48,7 @@ function initIntegratedChat(playerFrame, chat) {
 	});
 	// Tab in the game focuses the (hidden) web chat input
 	window.EasyRPGMultiplayer.focusChatInput = () => bridge.focusInput();
+	window.EasyRPGMultiplayer.focusChatInputNow = () => bridge.focusInputNow();
 	// The player's fullscreen button makes the whole game area fullscreen
 	window.EasyRPGMultiplayer.fullscreen = bridge.fullscreen;
 	whenPlayerReady(playerFrame, bridge.onPlayerReady);
