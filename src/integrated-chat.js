@@ -195,7 +195,7 @@ export function setupIntegratedChat({ chat, playerFrame, elements }) {
 		forwardInputState();
 	}
 
-	// Used by the player's fullscreen button (easyrpg-player.html). The whole
+	// Used by the game page's fullscreen button. The whole
 	// game area goes fullscreen, not just the player frame: the browser won't
 	// focus anything outside the fullscreen element, so with only the frame
 	// fullscreen, Tab could not move the keyboard to the web chat input.
