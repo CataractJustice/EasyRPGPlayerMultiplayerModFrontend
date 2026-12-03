@@ -237,16 +237,60 @@ a {
 	cursor: pointer;
 }
 
-#mobile-extra-control-settings {
+#mobile-extra-control-settings,
+#mobile-touch-control-settings {
 	margin: 1rem 0 0;
 	padding: 0.5rem 0.75rem 0.75rem;
 	border: 1px solid var(--color-border-subtle);
 	border-radius: 0.5rem;
 }
 
-#mobile-extra-control-settings legend {
+#mobile-extra-control-settings legend,
+#mobile-touch-control-settings legend {
 	padding: 0 0.25rem;
 	font-size: 0.9rem;
+}
+
+.mobile-touch-control-options {
+	display: grid;
+	gap: 0.5rem;
+}
+
+.mobile-touch-control-options label {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 0.5rem;
+	min-height: 44px;
+	font-size: 0.85rem;
+}
+
+.mobile-touch-control-options select {
+	min-height: 36px;
+	max-width: 8rem;
+	padding: 0.25rem 0.4rem;
+	border: 1px solid var(--color-border-default);
+	border-radius: 0.35rem;
+	background: var(--color-bg-button);
+	color: var(--color-text-primary);
+	font: inherit;
+}
+
+.mobile-touch-control-options .mobile-touch-opacity-setting {
+	grid-template-columns: minmax(0, 1fr);
+	gap: 0.25rem;
+}
+
+.mobile-touch-opacity-setting span {
+	display: flex;
+	justify-content: space-between;
+	gap: 0.5rem;
+}
+
+.mobile-touch-opacity-setting input {
+	width: 100%;
+	margin: 0;
+	accent-color: var(--color-text-info);
 }
 
 .mobile-extra-control-options {
@@ -367,12 +411,35 @@ a {
 	position: absolute;
 	left: calc(env(safe-area-inset-left, 0px) + 0.75rem);
 	bottom: calc(env(safe-area-inset-bottom, 0px) + 0.5rem);
-	width: clamp(6.5rem, 27vmin, 9rem);
-	height: clamp(6.5rem, 27vmin, 9rem);
+	width: clamp(8rem, 33vmin, 11rem);
+	height: clamp(8rem, 33vmin, 11rem);
 	overflow: visible;
 	fill: rgb(210 210 210 / 40%);
+	opacity: var(--touch-dpad-opacity, 1);
 	pointer-events: auto;
 	touch-action: none;
+}
+
+#touch-controls[data-dpad-size="small"] #touch-dpad {
+	width: clamp(6.5rem, 27vmin, 9rem);
+	height: clamp(6.5rem, 27vmin, 9rem);
+}
+
+#touch-controls[data-dpad-size="large"] #touch-dpad {
+	width: clamp(10rem, 40vmin, 13rem);
+	height: clamp(10rem, 40vmin, 13rem);
+}
+
+#touch-controls[data-dpad-alignment="center"] #touch-dpad {
+	top: 50%;
+	bottom: auto;
+	transform: translateY(-50%);
+}
+
+#touch-controls[data-dpad-alignment="bottom"] #touch-dpad {
+	top: auto;
+	bottom: calc(env(safe-area-inset-bottom, 0px) + 0.5rem);
+	transform: none;
 }
 
 #touch-dpad path {
@@ -387,22 +454,39 @@ a {
 }
 
 #touch-actions {
+	--touch-action-button-size: clamp(3.5rem, 17vmin, 5rem);
+
 	position: absolute;
 	right: calc(env(safe-area-inset-right, 0px) + 1rem);
 	top: 50%;
 	display: grid;
-	grid-template-columns: repeat(2, clamp(3.5rem, 17vmin, 5rem));
+	grid-template-columns: repeat(2, var(--touch-action-button-size));
 	gap: 0.5rem;
 	justify-items: center;
 	transform: translateY(-50%);
 	pointer-events: auto;
 }
 
+#touch-controls[data-actions-size="small"] #touch-actions {
+	--touch-action-button-size: clamp(2.75rem, 13vmin, 4rem);
+}
+
+#touch-controls[data-actions-size="large"] #touch-actions {
+	--touch-action-button-size: clamp(4.5rem, 22vmin, 6.5rem);
+}
+
+#touch-controls[data-actions-alignment="bottom"] #touch-actions {
+	top: auto;
+	bottom: calc(env(safe-area-inset-bottom, 0px) + 0.5rem);
+	transform: none;
+}
+
 #touch-actions button {
-	width: clamp(3.5rem, 17vmin, 5rem);
-	height: clamp(3.5rem, 17vmin, 5rem);
+	width: var(--touch-action-button-size);
+	height: var(--touch-action-button-size);
 	border-radius: 50%;
 	background: rgb(185 185 185 / 38%);
+	opacity: var(--touch-apad-opacity, 1);
 	font-size: 1.25rem;
 	touch-action: none;
 	-webkit-tap-highlight-color: transparent;
@@ -435,7 +519,7 @@ body.account-overlay-open #touch-controls {
 }
 
 @media (orientation: landscape) {
-	#touch-dpad {
+	#touch-controls[data-dpad-alignment="auto"] #touch-dpad {
 		top: 50%;
 		bottom: auto;
 		transform: translateY(-50%);
@@ -444,15 +528,18 @@ body.account-overlay-open #touch-controls {
 
 @media (hover: hover) and (pointer: fine) {
 	#touch-dpad {
-		opacity: 0.28;
+		opacity: var(--touch-dpad-opacity, 0.28);
 	}
 
 	#touch-actions button {
-		opacity: 0.28;
+		opacity: var(--touch-apad-opacity, 0.28);
 	}
 
-	#touch-dpad:hover,
+	#touch-dpad:hover {
+		opacity: var(--touch-dpad-opacity, 0.85);
+	}
+
 	#touch-actions button:hover {
-		opacity: 0.85;
+		opacity: var(--touch-apad-opacity, 0.85);
 	}
 }

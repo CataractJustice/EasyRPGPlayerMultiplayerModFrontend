@@ -11,6 +11,7 @@ const screenshotStatus = document.getElementById("mobile-screenshot-status");
 const fullscreenToggle = document.getElementById("mobile-fullscreen-toggle");
 const touchControls = document.getElementById("touch-controls");
 const touchActions = document.getElementById("touch-actions");
+const touchControlSettings = document.getElementById("mobile-touch-control-settings");
 const extraControlSettings = document.getElementById("mobile-extra-control-settings");
 const testPlayButtons = document.querySelectorAll("[data-test-play]");
 const mobileError = document.getElementById("mobile-error");
@@ -195,6 +196,61 @@ function setupMobileGame() {
 		const enabled = loadItem(`mobile-extra-touch-button-${code}`) === "true";
 		setting.checked = enabled;
 		getExtraControlButton(setting).hidden = !enabled;
+	}
+	const opacityProperties = {
+		"dpad-opacity": "--touch-dpad-opacity",
+		"apad-opacity": "--touch-apad-opacity",
+	};
+	for (const setting of touchControlSettings.querySelectorAll("[data-touch-control-setting]")) {
+		const name = setting.dataset.touchControlSetting;
+		const storageKey = `mobile-touch-control-${name}`;
+		let savedValue = loadItem(storageKey);
+		let migratedValue = false;
+		if (savedValue === null && opacityProperties[name]) {
+			const oldName = name.replace("-opacity", "-transparency");
+			const oldValue = loadItem(`mobile-touch-control-${oldName}`);
+			const oldNumber = Number(oldValue);
+			if (oldValue !== null && Number.isFinite(oldNumber)) {
+				savedValue = String(Math.min(100, Math.max(5, 100 - oldNumber)));
+				migratedValue = true;
+			}
+		}
+		if (
+			setting instanceof HTMLSelectElement &&
+			[...setting.options].some((option) => option.value === savedValue)
+		) {
+			setting.value = savedValue;
+		} else if (setting instanceof HTMLInputElement && setting.type === "range") {
+			const numericValue = Number(savedValue);
+			if (savedValue !== null && Number.isFinite(numericValue)) {
+				setting.value = String(numericValue);
+			}
+		}
+		const applySetting = () => {
+			touchControls.setAttribute(`data-${name}`, setting.value);
+			const opacityVariable = opacityProperties[name];
+			if (opacityVariable) {
+				touchControls.style.setProperty(
+					opacityVariable,
+					String(Number(setting.value) / 100),
+				);
+			}
+			const output = touchControlSettings.querySelector(
+				`[data-touch-control-output="${name}"]`,
+			);
+			if (output) {
+				output.value = `${setting.value}%`;
+			}
+		};
+		applySetting();
+		if (migratedValue) {
+			saveItem(storageKey, setting.value);
+		}
+		setting.addEventListener("input", applySetting);
+		setting.addEventListener("change", () => {
+			applySetting();
+			saveItem(`mobile-touch-control-${name}`, setting.value);
+		});
 	}
 	extraControlSettings.addEventListener("change", (event) => {
 		const setting = event.target.closest("[data-extra-control-setting]");
