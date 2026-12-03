@@ -68,6 +68,12 @@ export function initGamePage() {
 	}
 
 	window.gameId = gameId;
+	const mobileVersionLink = document.getElementById("mobile-version-link");
+	if (mobileVersionLink) {
+		const params = new URLSearchParams(window.location.search);
+		params.set("game", gameId);
+		mobileVersionLink.href = `/mobile-game.html?${params}`;
+	}
 
 	const playerFrame = document.getElementById("Player");
 

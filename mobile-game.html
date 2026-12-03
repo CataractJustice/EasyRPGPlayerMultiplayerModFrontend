@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en" data-ws-path="/ws">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+	<meta name="description" content="EasyRPG Multiplayer">
+	<meta name="theme-color" content="#000000">
+	<title>EasyRPG Multiplayer</title>
+	<link rel="stylesheet" href="/styles/variables.css">
+	<link rel="stylesheet" href="/styles/mobile-game.css">
+	<script type="module" src="/src/mobile-game.js"></script>
+</head>
+<body>
+	<main id="mobile-stage">
+		<iframe id="game-page" title="EasyRPG Multiplayer game" allowfullscreen></iframe>
+		<p id="mobile-error" role="alert" hidden></p>
+
+		<nav id="mobile-toolbar" aria-label="Game controls">
+			<button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+				Menu
+			</button>
+			<button id="mobile-chat-toggle" type="button" aria-expanded="false">
+				Chat
+			</button>
+			<button id="mobile-fullscreen-toggle" type="button" aria-label="Enter fullscreen">
+				<svg class="icon-fullscreen-enter" viewBox="0 0 15 15" aria-hidden="true">
+					<path d="M13.5 13.5H10m3.5 0V10m0 3.5l-4-4m.5-8h3.5m0 0V5m0-3.5l-4 4M5 1.5H1.5m0 0V5m0-3.5l4 4m-4 4.5v3.5m0 0H5m-3.5 0l4-4" />
+				</svg>
+				<svg class="icon-fullscreen-exit" viewBox="0 0 15 15" aria-hidden="true">
+					<path d="M9.5 9.5H13m-3.5 0V13m0-3.5l4 4M13 5.5H9.5m0 0V2m0 3.5l4-4M2 5.5h3.5m0 0V2m0 3.5l-4-4M5.5 13V9.5m0 0H2m3.5 0l-4 4" />
+				</svg>
+			</button>
+		</nav>
+
+		<section id="mobile-menu" role="dialog" aria-modal="false" aria-labelledby="mobile-menu-title" hidden>
+			<header class="mobile-menu-header">
+				<h1 id="mobile-menu-title">Game menu</h1>
+				<button id="mobile-menu-close" type="button" aria-label="Close menu">&times;</button>
+			</header>
+
+			<div class="mobile-menu-actions">
+				<a href="/">Games</a>
+				<button id="mobile-theme-toggle" type="button">Switch theme</button>
+				<button id="mobile-account-toggle" type="button">Account</button>
+				<button id="mobile-savefiles" type="button">Manage savefiles</button>
+				<button id="mobile-sprite-picker" type="button">Change sprite</button>
+				<a id="desktop-version-link" href="/game.html">Desktop version</a>
+			</div>
+			<fieldset id="mobile-extra-control-settings">
+				<legend>Extra touch buttons</legend>
+				<p>Select buttons to add beside A and B.</p>
+				<div class="mobile-extra-control-options">
+					<label><input type="checkbox" data-extra-control-setting="Digit0"> 0</label>
+					<label><input type="checkbox" data-extra-control-setting="Digit1"> 1</label>
+					<label><input type="checkbox" data-extra-control-setting="Digit2"> 2</label>
+					<label><input type="checkbox" data-extra-control-setting="Digit3"> 3</label>
+					<label><input type="checkbox" data-extra-control-setting="Digit4"> 4</label>
+					<label><input type="checkbox" data-extra-control-setting="Digit5"> 5</label>
+					<label><input type="checkbox" data-extra-control-setting="Digit6"> 6</label>
+					<label><input type="checkbox" data-extra-control-setting="Digit7"> 7</label>
+					<label><input type="checkbox" data-extra-control-setting="Digit8"> 8</label>
+					<label><input type="checkbox" data-extra-control-setting="Digit9"> 9</label>
+					<label><input type="checkbox" data-extra-control-setting="ShiftLeft"> Shift</label>
+				</div>
+			</fieldset>
+			<p class="mobile-brand">EasyRPG Multiplayer · Powered by EasyRPG</p>
+
+			<section class="mobile-game-info" aria-labelledby="mobile-game-info-title">
+				<h2 id="mobile-game-info-title">Game information</h2>
+				<dl>
+					<div><dt>Connection</dt><dd id="mobile-connection-status">Not connected</dd></div>
+					<div><dt>Location</dt><dd id="mobile-map-id">none</dd></div>
+					<div><dt>Players</dt><dd class="mobile-player-value"><span id="mobile-player-count">—</span><button id="mobile-player-scope" type="button" aria-pressed="false">Game</button></dd></div>
+					<div><dt>Username</dt><dd id="mobile-username">—</dd></div>
+				</dl>
+			</section>
+		</section>
+
+		<div id="touch-controls" role="group" aria-label="Touch controls">
+			<svg id="touch-dpad" viewBox="0 0 72 72" aria-hidden="true">
+				<path id="touch-up" data-key="ArrowUp" d="M48,5.8C48,2.5,45.4,0,42,0H29.9C26.6,0,24,2.4,24,5.8V24h24V5.8z" />
+				<path id="touch-right" data-key="ArrowRight" d="M66.2,24H48v24h18.2c3.3,0,5.8-2.7,5.8-6V29.9C72,26.5,69.5,24,66.2,24z" />
+				<path id="touch-down" data-key="ArrowDown" d="M24,66.3c0,3.3,2.6,5.7,5.9,5.7H42c3.3,0,6-2.4,6-5.7V48H24V66.3z" />
+				<path id="touch-left" data-key="ArrowLeft" d="M5.7,24C2.4,24,0,26.5,0,29.9V42c0,3.3,2.3,6,5.7,6H24V24H5.7z" />
+			</svg>
+			<div id="touch-actions" role="group" aria-label="Action buttons">
+				<button id="touch-enter" type="button" data-key="Enter" aria-label="Confirm">A</button>
+				<button id="touch-escape" type="button" data-key="Escape" aria-label="Cancel">B</button>
+				<button type="button" data-key="Digit1" data-extra-control="Digit1" aria-label="1" hidden>1</button>
+				<button type="button" data-key="Digit2" data-extra-control="Digit2" aria-label="2" hidden>2</button>
+				<button type="button" data-key="Digit3" data-extra-control="Digit3" aria-label="3" hidden>3</button>
+				<button type="button" data-key="Digit4" data-extra-control="Digit4" aria-label="4" hidden>4</button>
+				<button type="button" data-key="Digit5" data-extra-control="Digit5" aria-label="5" hidden>5</button>
+				<button type="button" data-key="Digit6" data-extra-control="Digit6" aria-label="6" hidden>6</button>
+				<button type="button" data-key="Digit7" data-extra-control="Digit7" aria-label="7" hidden>7</button>
+				<button type="button" data-key="Digit8" data-extra-control="Digit8" aria-label="8" hidden>8</button>
+				<button type="button" data-key="Digit9" data-extra-control="Digit9" aria-label="9" hidden>9</button>
+				<button type="button" data-key="Digit0" data-extra-control="Digit0" aria-label="0" hidden>0</button>
+				<button type="button" data-key="ShiftLeft" data-extra-control="ShiftLeft" aria-label="Shift" hidden>SHIFT</button>
+				<button type="button" data-key="KeyF" data-test-play aria-label="Fast forward at 3 times speed" hidden>F ×3</button>
+				<button type="button" data-key="KeyG" data-test-play aria-label="Fast forward at 10 times speed" hidden>G ×10</button>
+				<button type="button" data-key="ControlLeft" data-test-play aria-label="Walk through walls" hidden>CTRL</button>
+			</div>
+		</div>
+	</main>
+</body>
+</html>

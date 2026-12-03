@@ -18,6 +18,8 @@ The game selection page is `index.html`. It does **not** load or initialize the 
 
 The player page is `game.html`. It initializes the player for the game discovered from the URL path (with `?game=` still supported as a fallback).
 
+Mobile browsers are automatically served the touch-first page at `/<game-name>/`. It wraps the regular game page so the same chat, account, save-file, and sprite features remain available from the mobile menu. The page can also be opened explicitly at `/mobile-game.html?game=<game-name>`. The mobile menu lets players individually add number and Shift buttons beside A/B; adding `?test-play` also shows F, G, and Ctrl debug controls beside them.
+
 ## Game folder layout
 
 Place game folders under `frontend/games/`:
