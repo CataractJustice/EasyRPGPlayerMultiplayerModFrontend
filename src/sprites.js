@@ -302,7 +302,17 @@ export class SpritePickerController {
             this.#gameIndex = await gameIndexPromise;
             const charset = this.#gameIndex?.cache?.charset || {};
 
-            this.#items = Object.entries(charset).flatMap(
+            // The index lists every file twice (with and without its extension) and also
+            // holds entries that are not sprite sheets (_dirname, Thumbs.db). Only the key
+            // without extension is a sheet name the game can load, so keep just those.
+            const IMAGE_FILE = /\.(png|bmp|xyz)$/i;
+            this.#items = Object.entries(charset)
+                .filter(([sheet, filename]) =>
+                    typeof filename === "string" &&
+                    IMAGE_FILE.test(filename) &&
+                    !IMAGE_FILE.test(sheet)
+                )
+                .flatMap(
                 ([sheet, filename]) =>
                     Array.from({ length: 8 }, (_, index) => ({
                         sheet,
