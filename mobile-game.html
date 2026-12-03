@@ -53,6 +53,46 @@
 				<button id="mobile-sprite-picker" type="button">Change sprite</button>
 				<a id="desktop-version-link" href="/game.html">Desktop version</a>
 			</div>
+			<fieldset id="mobile-touch-control-settings">
+				<legend>Touch controls</legend>
+				<div class="mobile-touch-control-options">
+					<label>Directions size
+						<select data-touch-control-setting="dpad-size">
+							<option value="small">Small</option>
+							<option value="medium" selected>Default</option>
+							<option value="large">Large</option>
+						</select>
+					</label>
+					<label>Action buttons size
+						<select data-touch-control-setting="actions-size">
+							<option value="small">Small</option>
+							<option value="medium" selected>Default</option>
+							<option value="large">Large</option>
+						</select>
+					</label>
+					<label>Directions vertical position
+						<select data-touch-control-setting="dpad-alignment">
+							<option value="auto" selected>Automatic</option>
+							<option value="center">Center</option>
+							<option value="bottom">Bottom</option>
+						</select>
+					</label>
+					<label>Action buttons vertical position
+						<select data-touch-control-setting="actions-alignment">
+							<option value="center" selected>Center</option>
+							<option value="bottom">Bottom</option>
+						</select>
+					</label>
+					<label class="mobile-touch-opacity-setting">
+						<span>D-pad opacity <output data-touch-control-output="dpad-opacity">100%</output></span>
+						<input type="range" min="5" max="100" step="5" value="100" data-touch-control-setting="dpad-opacity">
+					</label>
+					<label class="mobile-touch-opacity-setting">
+						<span>Action pad opacity <output data-touch-control-output="apad-opacity">100%</output></span>
+						<input type="range" min="5" max="100" step="5" value="100" data-touch-control-setting="apad-opacity">
+					</label>
+				</div>
+			</fieldset>
 			<fieldset id="mobile-extra-control-settings">
 				<legend>Extra touch buttons</legend>
 				<p>Select buttons to add beside A and B.</p>
