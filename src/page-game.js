@@ -22,6 +22,41 @@ function isIntegratedChatMode() {
 	return params.has("integrated-chat");
 }
 
+async function downloadGameScreenshot(playerFrame, gameId) {
+	const canvas = playerFrame?.contentDocument?.getElementById("canvas");
+	if (!canvas || typeof canvas.toBlob !== "function" || !canvas.width || !canvas.height) {
+		throw new Error("The game canvas is not ready for a screenshot.");
+	}
+
+	const blob = await new Promise((resolve, reject) => {
+		try {
+			canvas.toBlob((result) => {
+				if (result) {
+					resolve(result);
+				} else {
+					reject(new Error("The game screenshot could not be created."));
+				}
+			}, "image/png");
+		} catch (error) {
+			reject(error);
+		}
+	});
+
+	const safeGameId = gameId.replace(/[^a-z0-9._-]+/gi, "-").replace(/^-+|-+$/g, "") || "game";
+	const timestamp = new Date().toISOString().replaceAll(":", "-");
+	const imageUrl = URL.createObjectURL(blob);
+	const link = document.createElement("a");
+	link.href = imageUrl;
+	link.download = `${safeGameId}-${timestamp}.png`;
+	document.body.append(link);
+	try {
+		link.click();
+	} finally {
+		link.remove();
+		window.setTimeout(() => URL.revokeObjectURL(imageUrl), 1000);
+	}
+}
+
 /**
  * Integrated chat mode: the chat is drawn inside the game. The web chat keeps
  * running (visually hidden) and is mirrored into the game, see integrated-chat.js.
@@ -49,7 +84,7 @@ function initIntegratedChat(playerFrame, chat) {
 	// Tab in the game focuses the (hidden) web chat input
 	window.EasyRPGMultiplayer.focusChatInput = () => bridge.focusInput();
 	window.EasyRPGMultiplayer.focusChatInputNow = () => bridge.focusInputNow();
-	// The player's fullscreen button makes the whole game area fullscreen
+	// The page fullscreen button makes the whole game area fullscreen.
 	window.EasyRPGMultiplayer.fullscreen = bridge.fullscreen;
 	whenPlayerReady(playerFrame, bridge.onPlayerReady);
 
@@ -71,6 +106,17 @@ export function initGamePage() {
 	const gameMain = document.getElementById("game-main");
 	const integratedChatEnabled = isIntegratedChatMode();
 	gameMain?.classList.toggle("integrated-chat", integratedChatEnabled);
+	if (!integratedChatEnabled) {
+		const playerActions = document.getElementById("game-player-actions");
+		const chatHeaderActions = document.getElementById("chat-header-actions");
+		const screenshotStatus = document.getElementById("game-screenshot-status");
+		const chatHeader = document.querySelector(".chat-header");
+		if (!playerActions || !chatHeaderActions || !screenshotStatus || !chatHeader) {
+			throw new Error("The game action controls could not be moved into the chat header.");
+		}
+		chatHeaderActions.append(playerActions);
+		chatHeader.append(screenshotStatus);
+	}
 
 	window.gameId = gameId;
 	const mobileVersionLink = document.getElementById("mobile-version-link");
@@ -154,6 +200,7 @@ export function initGamePage() {
 			forwardChatMessage(playerFrame, message, username, isGlobal);
 		}
 	});
+	window.EasyRPGMultiplayer.downloadScreenshot = () => downloadGameScreenshot(playerFrame, gameId);
 	window.EasyRPGMultiplayer.fullscreen = {
 		enabled: document.fullscreenEnabled && !!gameMain,
 		isActive: () => document.fullscreenElement === gameMain,
@@ -164,6 +211,62 @@ export function initGamePage() {
 			return gameMain.requestFullscreen();
 		},
 	};
+	const screenshotButton = document.getElementById("game-screenshot-button");
+	const screenshotStatus = document.getElementById("game-screenshot-status");
+	let screenshotStatusTimeout;
+	if (screenshotButton && screenshotStatus) {
+		screenshotButton.disabled = false;
+		screenshotButton.addEventListener("click", async () => {
+			window.clearTimeout(screenshotStatusTimeout);
+			screenshotButton.disabled = true;
+			screenshotStatus.textContent = "";
+			try {
+				await window.EasyRPGMultiplayer.downloadScreenshot();
+				screenshotStatus.textContent = "Screenshot downloaded.";
+				screenshotStatusTimeout = window.setTimeout(() => {
+					screenshotStatus.textContent = "";
+				}, 2500);
+			} catch (error) {
+				console.error("Could not download game screenshot:", error);
+				screenshotStatus.textContent = error instanceof Error ? error.message : String(error);
+			} finally {
+				screenshotButton.disabled = false;
+			}
+		});
+	}
+
+	const fullscreenButton = document.getElementById("game-fullscreen-button");
+	if (fullscreenButton) {
+		const getFullscreenApi = () => window.EasyRPGMultiplayer?.fullscreen;
+		const updateFullscreenButton = () => {
+			const fullscreen = getFullscreenApi();
+			const enabled = !!fullscreen?.enabled;
+			const active = fullscreen?.isActive() ?? false;
+			fullscreenButton.hidden = !enabled;
+			fullscreenButton.disabled = !enabled;
+			fullscreenButton.classList.toggle("is-fullscreen", active);
+			const label = active ? "Exit fullscreen" : "Enter fullscreen";
+			fullscreenButton.setAttribute("aria-label", label);
+			fullscreenButton.title = label;
+		};
+		fullscreenButton.addEventListener("click", async () => {
+			const fullscreen = getFullscreenApi();
+			if (!fullscreen?.enabled) {
+				updateFullscreenButton();
+				return;
+			}
+			fullscreenButton.disabled = true;
+			try {
+				await fullscreen.toggle();
+			} catch (error) {
+				console.error("Could not toggle fullscreen", error);
+			} finally {
+				updateFullscreenButton();
+			}
+		});
+		document.addEventListener("fullscreenchange", updateFullscreenButton);
+		updateFullscreenButton();
+	}
 
 	// Example usage: report connection state changes as informational system
 	// messages in the web chat via the public API.

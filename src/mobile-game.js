@@ -6,6 +6,8 @@ const menu = document.getElementById("mobile-menu");
 const menuToggle = document.getElementById("mobile-menu-toggle");
 const menuClose = document.getElementById("mobile-menu-close");
 const chatToggle = document.getElementById("mobile-chat-toggle");
+const screenshotButton = document.getElementById("mobile-screenshot-button");
+const screenshotStatus = document.getElementById("mobile-screenshot-status");
 const fullscreenToggle = document.getElementById("mobile-fullscreen-toggle");
 const touchControls = document.getElementById("touch-controls");
 const touchActions = document.getElementById("touch-actions");
@@ -34,6 +36,7 @@ if (!gameId) {
 function setupMobileGame() {
 	const readyButtons = [
 		chatToggle,
+		screenshotButton,
 		fullscreenToggle,
 		document.getElementById("mobile-theme-toggle"),
 		document.getElementById("mobile-account-toggle"),
@@ -57,6 +60,7 @@ function setupMobileGame() {
 	let infoObserver;
 	let accountOverlayObserver;
 	let wakeLock;
+	let screenshotStatusTimeout;
 	const connectedGamepads = new Set();
 
 	function getPlayerCanvas() {
@@ -291,6 +295,32 @@ function setupMobileGame() {
 		}
 	});
 
+	screenshotButton.addEventListener("click", async () => {
+		window.clearTimeout(screenshotStatusTimeout);
+		screenshotButton.disabled = true;
+		screenshotStatus.hidden = true;
+		screenshotStatus.textContent = "";
+		try {
+			const takeScreenshot = gamePageWindow?.EasyRPGMultiplayer?.downloadScreenshot;
+			if (typeof takeScreenshot !== "function") {
+				throw new Error("The game screenshot is not ready.");
+			}
+			await takeScreenshot();
+			screenshotStatus.textContent = "Screenshot downloaded.";
+			screenshotStatus.hidden = false;
+			screenshotStatusTimeout = window.setTimeout(() => {
+				screenshotStatus.textContent = "";
+				screenshotStatus.hidden = true;
+			}, 2500);
+		} catch (error) {
+			console.error("Could not download game screenshot:", error);
+			screenshotStatus.textContent = error instanceof Error ? error.message : String(error);
+		} finally {
+			screenshotStatus.hidden = false;
+			screenshotButton.disabled = false;
+		}
+	});
+
 	document.getElementById("mobile-theme-toggle").addEventListener("click", () => {
 		const themeToggle = getGameDocument()?.getElementById("theme-toggle");
 		if (!themeToggle) {
@@ -420,7 +450,6 @@ function setupMobileGame() {
 				height: 100% !important; max-width: none; margin: 0; padding: 0;
 			}
 			#player-wrapper { border: 0 !important; border-radius: 0 !important; }
-			#controls { display: none !important; }
 			.chat-container {
 				position: fixed; z-index: 20; inset: 0 0 0 auto;
 				width: min(78vw, 22rem) !important; max-width: calc(100vw - 4.5rem);
@@ -451,6 +480,14 @@ function setupMobileGame() {
 			}
 		`;
 		gameDocument.head.append(mobileStyles);
+		const desktopPlayerActions = gameDocument.getElementById("game-player-actions");
+		if (desktopPlayerActions) {
+			desktopPlayerActions.hidden = true;
+		}
+		const chatHeaderActions = gameDocument.getElementById("chat-header-actions");
+		if (chatHeaderActions) {
+			chatHeaderActions.hidden = true;
+		}
 
 		accountOverlayObserver?.disconnect();
 		accountOverlayObserver = new gamePageWindow.MutationObserver(syncAccountOverlay);
@@ -563,21 +600,6 @@ function setupMobileGame() {
 			button.disabled = false;
 		});
 		fullscreenToggle.hidden = !fullscreen.enabled;
-
-		const hidePlayerFullscreen = () => {
-			const playerDocument = playerFrame?.contentDocument;
-			if (!playerDocument || playerDocument.getElementById("mobile-shell-overrides")) {
-				return;
-			}
-			const style = playerDocument.createElement("style");
-			style.id = "mobile-shell-overrides";
-			style.textContent = "#controls { display: none !important; }";
-			playerDocument.head.append(style);
-		};
-		playerFrame?.addEventListener("load", hidePlayerFullscreen);
-		if (playerFrame?.contentDocument?.readyState === "complete") {
-			hidePlayerFullscreen();
-		}
 
 		syncTheme();
 		updateGameInfo();

@@ -88,6 +88,42 @@ a {
 	padding: 0.45rem 0.75rem;
 }
 
+#mobile-screenshot-button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	padding: 0.55rem !important;
+}
+
+#mobile-screenshot-button,
+#mobile-fullscreen-toggle {
+	border-color: rgb(255 255 255 / 22%) !important;
+	background: rgb(0 0 0 / 28%) !important;
+	color: rgb(255 255 255 / 78%);
+	opacity: 0.72;
+	transition: opacity 120ms ease, background-color 120ms ease, border-color 120ms ease;
+}
+
+#mobile-screenshot-button:hover,
+#mobile-screenshot-button:focus-visible,
+#mobile-fullscreen-toggle:hover,
+#mobile-fullscreen-toggle:focus-visible {
+	border-color: rgb(255 255 255 / 55%) !important;
+	background: rgb(0 0 0 / 48%) !important;
+	opacity: 1;
+}
+
+#mobile-screenshot-button svg {
+	width: 20px;
+	height: 20px;
+	fill: none;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 1.8;
+}
+
 #mobile-toolbar button:active,
 #touch-actions button:active,
 #touch-controls .active {
@@ -115,6 +151,24 @@ a {
 	justify-content: center;
 	width: 44px;
 	padding: 0.5rem !important;
+}
+
+#mobile-screenshot-status {
+	position: absolute;
+	top: calc(env(safe-area-inset-top, 0px) + 3.75rem);
+	left: calc(env(safe-area-inset-left, 0px) + 0.5rem);
+	z-index: 20;
+	max-width: calc(100vw - 1rem);
+	margin: 0;
+	padding: 0.4rem 0.6rem;
+	border-radius: 0.4rem;
+	background: rgb(0 0 0 / 80%);
+	color: #fff;
+	font-size: 0.85rem;
+}
+
+#mobile-screenshot-status[hidden] {
+	display: none;
 }
 
 #mobile-fullscreen-toggle svg {

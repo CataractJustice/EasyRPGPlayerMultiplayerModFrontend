@@ -63,6 +63,36 @@
 	<main class="workspace rgp-window" id="game-main">
 
 		<section class="player-container">
+			<div id="game-player-actions" class="game-player-actions">
+				<span class="game-player-action-placeholder" aria-hidden="true"></span>
+				<button
+					id="game-screenshot-button"
+					class="game-player-action game-screenshot-button"
+					type="button"
+					aria-label="Download game screenshot"
+					title="Download game screenshot"
+					disabled>
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<path d="M4 7h3l1.5-2h7L17 7h3v12H4z" />
+						<circle cx="12" cy="13" r="3.5" />
+					</svg>
+				</button>
+				<button
+					id="game-fullscreen-button"
+					class="game-player-action game-fullscreen-button"
+					type="button"
+					aria-label="Enter fullscreen"
+					title="Enter fullscreen"
+					disabled>
+					<svg class="icon-enter" viewBox="0 0 15 15" aria-hidden="true">
+						<path d="M13.5 13.5H10m3.5 0V10m0 3.5l-4-4m.5-8h3.5m0 0V5m0-3.5l-4 4M5 1.5H1.5m0 0V5m0-3.5l4 4m-4 4.5v3.5m0 0H5m-3.5 0l4-4" />
+					</svg>
+					<svg class="icon-exit" viewBox="0 0 15 15" aria-hidden="true">
+						<path d="M9.5 9.5H13m-3.5 0V13m0-3.5l4 4M13 5.5H9.5m0 0V2m0 3.5l4-4M2 5.5h3.5m0 0V2m0 3.5l-4-4M5.5 13V9.5m0 0H2m3.5 0l-4 4" />
+					</svg>
+				</button>
+			</div>
+			<span id="game-screenshot-status" class="game-screenshot-status" role="status" aria-live="polite"></span>
 			<div id="player-wrapper" class="rpg-ui-system-window" data-system-border="outside">
 				<iframe
 					id="Player"
@@ -76,34 +106,37 @@
 
 		<aside class="chat-container">
 			<div class="chat-header">
-				<div class="connection-info">
-					<div class="connection-info-entry">
-					<span>Connection:</span>
-					<span id="connection-status">Not connected</span>
+				<div class="chat-header-content">
+					<div class="connection-info">
+						<div class="connection-info-entry">
+							<span>Connection:</span>
+							<span id="connection-status">Not connected</span>
+						</div>
+						<div class="connection-info-entry">
+							<span>Location:</span>
+							<span id="map-id">none</span>
+						</div>
+						<div class="connection-info-entry connection-info-entry--players">
+							<button
+								type="button"
+								id="player-count-toggle"
+								class="player-count-toggle"
+								aria-pressed="false"
+								title="Showing game players (click to show current map)">
+								Game
+							</button>
+							<span>Players:</span>
+							<span id="player-count">—</span>
+						</div>
+						<div class="connection-info-entry">
+							<span>Username:</span>
+							<span id="user-info-name" class="user-info-name">—</span>
+							<span id="user-info-badge" class="user-info-badge"></span>
+						</div>
 					</div>
-					<div class="connection-info-entry">
-					<span>Location:</span>
-					<span id="map-id">none</span>
-					</div>
-					<div class="connection-info-entry connection-info-entry--players">
-					<button
-						type="button"
-						id="player-count-toggle"
-						class="player-count-toggle"
-						aria-pressed="false"
-						title="Showing game players (click to show current map)">
-						Game
-					</button>
-					<span>Players:</span>
-					<span id="player-count">—</span>
-					</div>
-					<div class="connection-info-entry">
-						<span>Username:</span>
-						<span id="user-info-name" class="user-info-name">—</span>
-						<span id="user-info-badge" class="user-info-badge"></span>
-					</div>
+					<div id="chat-header-actions" class="chat-header-actions" role="group" aria-label="Game actions"></div>
+				</div>
 			</div>
-		</div>
 
 			<div
 				id="chat-messages"

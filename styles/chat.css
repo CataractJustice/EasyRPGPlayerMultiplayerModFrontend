@@ -30,6 +30,88 @@
 	border-bottom: 1px solid var(--color-border-default);
 }
 
+.chat-header-content {
+	display: flex;
+	align-items: flex-start;
+	justify-content: space-between;
+	gap: var(--space-sm);
+}
+
+.chat-header-content .connection-info {
+	flex: 1;
+	min-width: 0;
+	margin-right: 0;
+}
+
+.chat-header-actions {
+	display: grid;
+	flex: none;
+	grid-template-columns: repeat(3, 26px);
+	grid-auto-rows: 26px;
+	gap: 3px;
+	width: 84px;
+	min-height: 84px;
+	margin: var(--space-md) var(--space-md) 0 0;
+	align-content: start;
+}
+
+.chat-header-actions[hidden] {
+	display: none;
+}
+
+.chat-header-actions .game-player-actions {
+	position: static;
+	display: contents;
+}
+
+.chat-header-actions .game-player-actions[hidden] {
+	display: none;
+}
+
+.chat-header-actions .game-player-action-placeholder {
+	display: block;
+	grid-column: 1;
+	grid-row: 1;
+	width: 26px;
+	height: 26px;
+	visibility: hidden;
+	pointer-events: none;
+}
+
+.chat-header-actions .game-player-action {
+	width: 26px;
+	height: 26px;
+	padding: 0.3rem;
+	border-radius: var(--radius-sm);
+	border-color: var(--color-border-default);
+	background: var(--color-bg-button);
+	color: var(--color-text-primary);
+	opacity: 1;
+}
+
+.chat-header-actions .game-player-action:hover,
+.chat-header-actions .game-player-action:focus-visible {
+	border-color: var(--color-border-accent);
+	background: var(--color-bg-button-hover);
+	opacity: 1;
+}
+
+.chat-header-actions .game-player-action:active {
+	background: var(--color-bg-button-active);
+}
+
+.chat-header-actions .game-player-action:disabled {
+	opacity: 1;
+}
+
+.chat-header > .game-screenshot-status {
+	position: static;
+	max-width: 100%;
+	margin: 0 var(--space-xl) var(--space-xs);
+	background: rgb(0 0 0 / 22%);
+	text-align: right;
+}
+
 .chat-header h2 {
 	margin: var(--space-xl);
 	font-size: var(--font-size-2xl);

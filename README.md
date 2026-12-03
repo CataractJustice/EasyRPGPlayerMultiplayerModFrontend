@@ -18,7 +18,7 @@ The game selection page is `index.html`. It does **not** load or initialize the 
 
 The player page is `game.html`. It initializes the player for the game discovered from the URL path (with `?game=` still supported as a fallback).
 
-Mobile browsers are automatically served the touch-first page at `/<game-name>/`. It wraps the regular game page so the same chat, account, save-file, and sprite features remain available from the mobile menu. Account menus and dialogs are touch-friendly, and touch controls hide while they are open. On desktop, fullscreen keeps the web chat visible beside the 4:3 game pane. The mobile page can also be opened explicitly at `/mobile-game.html?game=<game-name>`. The mobile menu lets players individually add number and Shift buttons beside A/B; adding `?test-play` also shows F, G, and Ctrl debug controls beside them.
+Mobile browsers are automatically served the touch-first page at `/<game-name>/`. It wraps the regular game page so the same chat, account, save-file, and sprite features remain available from the mobile menu. Account menus and dialogs are touch-friendly, and touch controls hide while they are open. Screenshot buttons on desktop and mobile download the current game canvas as a PNG. In regular desktop mode, screenshot and fullscreen actions appear in an opaque, theme-matched 3x3 grid beside the chat's game information; integrated chat keeps them over the game. Fullscreen keeps the web chat visible beside the 4:3 game pane. The mobile page can also be opened explicitly at `/mobile-game.html?game=<game-name>`. The mobile menu lets players individually add number and Shift buttons beside A/B; adding `?test-play` also shows F, G, and Ctrl debug controls beside them.
 
 ## Game folder layout
 
