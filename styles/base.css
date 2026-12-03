@@ -226,16 +226,47 @@ main {
 	background: #000000;
 }
 
-/* Integrated chat fullscreen: the whole game area is the fullscreen element
-   (see integrated-chat.js), the player frame fills the screen */
+/* Fullscreen uses the whole game area so the page chat remains available. */
 #game-main:fullscreen {
-	display: block;
+	display: flex;
+	align-items: center;
+	justify-content: flex-start;
+	gap: 0;
+	width: 100vw;
+	height: 100vh;
 	padding: 0;
+	overflow: hidden;
 	background: #000000;
 }
 
-#game-main:fullscreen .player-container,
-#game-main:fullscreen #Player {
+#game-main:not(.integrated-chat):fullscreen .player-container {
+	flex: 0 0 auto;
+	width: min(133.333vh, calc(100vw - min(320px, 30vw)));
+	height: auto;
+	aspect-ratio: 4 / 3;
+}
+
+#game-main:not(.integrated-chat):fullscreen #player-wrapper,
+#game-main:not(.integrated-chat):fullscreen #Player {
+	width: 100%;
+	height: 100%;
+}
+
+#game-main:not(.integrated-chat):fullscreen .chat-container {
+	flex: 1 1 0;
+	width: auto;
+	height: 100%;
+	min-width: 0;
+	margin: 0;
+	border-radius: 0;
+}
+
+#game-main.integrated-chat:fullscreen {
+	display: block;
+}
+
+#game-main.integrated-chat:fullscreen .player-container,
+#game-main.integrated-chat:fullscreen #Player {
 	width: 100%;
 	height: 100%;
 }

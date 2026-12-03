@@ -90,7 +90,7 @@
 	pointer-events: none;
 }
 
-/* Fullscreen shows the game alone, as before */
+/* Remove the system border while the game area is fullscreen. */
 #game-main:fullscreen #player-wrapper {
 	width: 100%;
 	height: 100%;

@@ -68,6 +68,10 @@ export function initGamePage() {
 		return;
 	}
 
+	const gameMain = document.getElementById("game-main");
+	const integratedChatEnabled = isIntegratedChatMode();
+	gameMain?.classList.toggle("integrated-chat", integratedChatEnabled);
+
 	window.gameId = gameId;
 	const mobileVersionLink = document.getElementById("mobile-version-link");
 	if (mobileVersionLink) {
@@ -150,6 +154,16 @@ export function initGamePage() {
 			forwardChatMessage(playerFrame, message, username, isGlobal);
 		}
 	});
+	window.EasyRPGMultiplayer.fullscreen = {
+		enabled: document.fullscreenEnabled && !!gameMain,
+		isActive: () => document.fullscreenElement === gameMain,
+		toggle() {
+			if (document.fullscreenElement) {
+				return document.exitFullscreen();
+			}
+			return gameMain.requestFullscreen();
+		},
+	};
 
 	// Example usage: report connection state changes as informational system
 	// messages in the web chat via the public API.
@@ -200,7 +214,7 @@ export function initGamePage() {
 		whenPlayerReady(playerFrame, sendNameToPlayer);
 		
 		// Initialize integrated chat if enabled
-		if (isIntegratedChatMode()) {
+		if (integratedChatEnabled) {
 			initIntegratedChat(playerFrame, chat);
 		}
 	}
