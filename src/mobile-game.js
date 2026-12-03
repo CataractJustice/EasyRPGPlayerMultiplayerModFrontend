@@ -55,6 +55,7 @@ function setupMobileGame() {
 	const pressedKeyCounts = new Map();
 	let gamePageWindow;
 	let infoObserver;
+	let accountOverlayObserver;
 	let wakeLock;
 	const connectedGamepads = new Set();
 
@@ -225,6 +226,27 @@ function setupMobileGame() {
 
 	function getGameDocument() {
 		return gamePageWindow?.document ?? null;
+	}
+
+	function syncAccountOverlay() {
+		const gameDocument = getGameDocument();
+		if (!gameDocument) {
+			return;
+		}
+		const menuOpen = gameDocument
+			.getElementById("account-menu")
+			?.classList.contains("account-menu--open") ?? false;
+		const dialogOpen = [...gameDocument.querySelectorAll(".account-dialog")]
+			.some((dialog) => dialog.open);
+		document.body.classList.toggle("account-overlay-open", menuOpen || dialogOpen);
+	}
+
+	function closeAccountMenu() {
+		const accountMenu = getGameDocument()?.getElementById("account-menu");
+		if (!accountMenu?.classList.contains("account-menu--open")) {
+			return;
+		}
+		getGameDocument()?.getElementById("account-menu-toggle")?.click();
 	}
 
 	function setChatOpen(open) {
@@ -413,8 +435,78 @@ function setupMobileGame() {
 				color: var(--color-text-primary); font-size: 1.4rem; cursor: pointer;
 			}
 			.chat-header { position: relative; padding-right: 3.25rem; }
+			.account-menu {
+				position: fixed; top: calc(env(safe-area-inset-top, 0px) + 3.75rem);
+				left: calc(env(safe-area-inset-left, 0px) + 0.5rem); right: auto;
+				width: min(22rem, calc(100vw - 1rem));
+				max-height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 4.5rem);
+				overflow-y: auto; overscroll-behavior: contain;
+			}
+			.account-menu-item { min-height: 48px; padding-right: 3.5rem; }
+			.mobile-account-menu-close {
+				position: absolute; top: 0.25rem; right: 0.25rem;
+				width: 44px; height: 44px; border: 1px solid var(--color-border-default);
+				border-radius: var(--radius-md); background: var(--color-bg-button);
+				color: var(--color-text-primary); font-size: 1.4rem; cursor: pointer;
+			}
 		`;
 		gameDocument.head.append(mobileStyles);
+
+		accountOverlayObserver?.disconnect();
+		accountOverlayObserver = new gamePageWindow.MutationObserver(syncAccountOverlay);
+		const accountMenu = gameDocument.getElementById("account-menu");
+		if (accountMenu) {
+			accountOverlayObserver.observe(accountMenu, {
+				attributes: true,
+				attributeFilter: ["class", "hidden"],
+			});
+			gameDocument.addEventListener("pointerdown", (event) => {
+				if (
+					accountMenu.classList.contains("account-menu--open") &&
+					!accountMenu.contains(event.target)
+				) {
+					closeAccountMenu();
+				}
+			}, true);
+			if (!accountMenu.querySelector(".mobile-account-menu-close")) {
+				const closeButton = gameDocument.createElement("button");
+				closeButton.type = "button";
+				closeButton.className = "mobile-account-menu-close";
+				closeButton.setAttribute("aria-label", "Close account menu");
+				closeButton.textContent = "×";
+				closeButton.addEventListener("click", (event) => {
+					event.stopPropagation();
+					gameDocument.getElementById("account-menu-toggle")?.click();
+				});
+				accountMenu.prepend(closeButton);
+			}
+		}
+		const playerFrame = gameDocument.getElementById("Player");
+		let playerDocumentWithAccountListener;
+		const listenForOutsidePlayerTap = () => {
+			const playerDocument = playerFrame?.contentDocument;
+			if (!playerDocument || playerDocument === playerDocumentWithAccountListener) {
+				return;
+			}
+			playerDocumentWithAccountListener = playerDocument;
+			playerDocument.addEventListener("pointerdown", (event) => {
+				if (accountMenu?.classList.contains("account-menu--open")) {
+					event.preventDefault();
+					event.stopPropagation();
+					closeAccountMenu();
+				}
+			}, true);
+		};
+		playerFrame?.addEventListener("load", listenForOutsidePlayerTap);
+		listenForOutsidePlayerTap();
+		document.addEventListener("pointerdown", closeAccountMenu);
+		for (const dialog of gameDocument.querySelectorAll(".account-dialog")) {
+			accountOverlayObserver.observe(dialog, {
+				attributes: true,
+				attributeFilter: ["open"],
+			});
+		}
+		syncAccountOverlay();
 
 		const chatContainer = gameDocument.querySelector(".chat-container");
 		chatToggle.disabled = false;
@@ -472,7 +564,6 @@ function setupMobileGame() {
 		});
 		fullscreenToggle.hidden = !fullscreen.enabled;
 
-		const playerFrame = gameDocument.getElementById("Player");
 		const hidePlayerFullscreen = () => {
 			const playerDocument = playerFrame?.contentDocument;
 			if (!playerDocument || playerDocument.getElementById("mobile-shell-overrides")) {
