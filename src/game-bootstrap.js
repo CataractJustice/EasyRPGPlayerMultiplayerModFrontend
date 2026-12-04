@@ -263,7 +263,7 @@ export async function initGamePage() {
 				runFriendAction(() => respondFriendRequest(player.id, false))
 			));
 		} else {
-			actions.append(makeButton("Remove", "player-action--cancel", () =>
+			actions.append(makeButton("Unfriend", "player-action--cancel", () =>
 				runFriendAction(() => removeFriend(player.id))
 			));
 		}
@@ -297,7 +297,7 @@ export async function initGamePage() {
 				runFriendAction(() => removeFriend(friend.id))
 			));
 		} else {
-			actions.append(makeButton("Remove", "player-action--cancel", () =>
+			actions.append(makeButton("Unfriend", "player-action--cancel", () =>
 				runFriendAction(() => removeFriend(friend.id))
 			));
 		}
