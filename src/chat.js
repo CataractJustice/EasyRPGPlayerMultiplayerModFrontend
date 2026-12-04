@@ -58,7 +58,8 @@ export class ChatController {
 	}
 
 	setConnection(connected) {
-		this.#elements.connectionStatus.textContent = connected ? "Connected" : "Disconnected";
+		this.#elements.connectionStatus.classList.toggle("connected", connected);
+		this.#elements.connectionStatus.setAttribute("aria-label", connected ? "Connected" : "Disconnected");
 		this.#elements.chatInput.disabled = !connected;
 		this.#elements.chatForm.querySelector("button[type='submit']").disabled = !connected;
 

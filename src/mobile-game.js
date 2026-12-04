@@ -426,7 +426,6 @@ function setupMobileGame() {
 		}
 
 		const info = [
-			["connection-status", "mobile-connection-status"],
 			["map-id", "mobile-map-id"],
 			["player-count", "mobile-player-count"],
 		];
@@ -436,6 +435,13 @@ function setupMobileGame() {
 			if (source && target) {
 				target.textContent = source.textContent || "—";
 			}
+		}
+
+		const sourceConn = gameDocument.getElementById("connection-status");
+		const targetConn = document.getElementById("mobile-connection-status");
+		if (sourceConn && targetConn) {
+			targetConn.classList.toggle("connected", sourceConn.classList.contains("connected"));
+			targetConn.setAttribute("aria-label", sourceConn.getAttribute("aria-label") || "Not connected");
 		}
 
 		const username = gameDocument.getElementById("user-info-name");
