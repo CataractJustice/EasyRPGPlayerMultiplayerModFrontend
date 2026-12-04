@@ -1,5 +1,4 @@
 import { getGameName } from "./url.js";
-import { PlayerCountController } from "./player-count.js";
 import { ChatController } from "./chat.js";
 import {
 	getPlayerList,
@@ -93,14 +92,6 @@ export async function initGamePage() {
 
 	const playerFrame = document.getElementById("Player");
 
-	const playerCount = new PlayerCountController({
-		count: document.getElementById("player-count"),
-		toggle: document.getElementById("player-count-toggle")
-	}, {
-		gameId,
-		getMapPlayerCount: () => playerFrame?.contentWindow?.easyrpgPlayer?.getMapPlayerCount?.()
-	});
-
 	const chat = new ChatController({
 		chatMessages: document.getElementById("chat-messages"),
 		chatForm: document.getElementById("chat-form"),
@@ -118,12 +109,32 @@ export async function initGamePage() {
 	const friendsList = document.getElementById("friends-list");
 	const playersModeToggle = document.getElementById("players-mode-toggle");
 	const friendsModeToggle = document.getElementById("friends-mode-toggle");
+	const playersCount = document.getElementById("players-count");
+	const friendsCount = document.getElementById("friends-count");
 	let currentPlayersMode = "game";
 	let currentFriendsMode = "friends";
 	let currentMapId = null;
 	let friendsData = { friends: [], outgoing: [], incoming: [] };
 
 	const currentAccountId = () => window.EasyRPGMultiplayer?.getAccountId?.() ?? null;
+
+	// Your own account is always shown first in every list.
+	function sortSelfFirst(list, selfId) {
+		if (selfId == null) return list;
+		const self = String(selfId);
+		return [...list].sort((a, b) => {
+			const aSelf = String(a.id) === self;
+			const bSelf = String(b.id) === self;
+			if (aSelf !== bSelf) return aSelf ? -1 : 1;
+			return 0;
+		});
+	}
+
+	function setCount(element, value) {
+		if (element) {
+			element.textContent = String(value);
+		}
+	}
 
 	function playerName(p) {
 		return p?.name || p?.id || "Unknown";
@@ -297,14 +308,16 @@ export async function initGamePage() {
 			console.warn("Could not load player list", error);
 		}
 
+		const selfId = currentAccountId();
+		setCount(playersCount, players.length);
+
 		if (!players.length) {
 			emptyRow(playersList, "No players");
 			return;
 		}
 
-		const selfId = currentAccountId();
 		playersList.replaceChildren();
-		for (const player of players) {
+		for (const player of sortSelfFirst(players, selfId)) {
 			playersList.append(buildPlayerRow(player, selfId));
 		}
 	}
@@ -316,12 +329,15 @@ export async function initGamePage() {
 				? friendsData.incoming
 				: friendsData.friends;
 
-		const sorted = sortOnlineFirst(list);
+		const selfId = currentAccountId();
+		const sorted = sortSelfFirst(sortOnlineFirst(list), selfId);
 		const emptyLabel = currentFriendsMode === "outgoing"
 			? "No outgoing requests"
 			: currentFriendsMode === "incoming"
 				? "No incoming requests"
 				: "No friends";
+
+		setCount(friendsCount, sorted.length);
 
 		if (!sorted.length) {
 			emptyRow(friendsList, emptyLabel);
@@ -401,8 +417,6 @@ export async function initGamePage() {
 		usernamePrompt: document.getElementById("username-prompt"),
 		chatForm: document.getElementById("chat-form"),
 		chatInput: document.getElementById("chat-input"),
-		userInfoName: document.getElementById("user-info-name"),
-		userInfoBadge: document.getElementById("user-info-badge"),
 	}, (result) => {
 		currentUsername = result.username ?? null;
 		sendNameToPlayer();
@@ -497,7 +511,6 @@ export async function initGamePage() {
 	}
 
 	auth.init().then(() => updateAccountMenu(auth));
-	playerCount.start();
 	startPlaytimeTracker(auth, gameId);
 
 	gameIndexReady.then((index) => {

@@ -43,7 +43,6 @@ function setupMobileGame() {
 		document.getElementById("mobile-account-toggle"),
 		document.getElementById("mobile-savefiles"),
 		document.getElementById("mobile-sprite-picker"),
-		document.getElementById("mobile-player-scope"),
 	];
 	readyButtons.forEach((button) => {
 		button.disabled = true;
@@ -407,11 +406,6 @@ function setupMobileGame() {
 		setMenuOpen(false, false);
 	});
 
-	document.getElementById("mobile-player-scope").addEventListener("click", () => {
-		getGameDocument()?.getElementById("player-count-toggle")?.click();
-		updateGameInfo();
-	});
-
 	function syncTheme() {
 		document.documentElement.classList.toggle(
 			"light",
@@ -427,7 +421,6 @@ function setupMobileGame() {
 
 		const info = [
 			["map-id", "mobile-map-id"],
-			["player-count", "mobile-player-count"],
 		];
 		for (const [sourceId, targetId] of info) {
 			const source = gameDocument.getElementById(sourceId);
@@ -442,23 +435,6 @@ function setupMobileGame() {
 		if (sourceConn && targetConn) {
 			targetConn.classList.toggle("connected", sourceConn.classList.contains("connected"));
 			targetConn.setAttribute("aria-label", sourceConn.getAttribute("aria-label") || "Not connected");
-		}
-
-		const username = gameDocument.getElementById("user-info-name");
-		const badge = gameDocument.getElementById("user-info-badge");
-		document.getElementById("mobile-username").textContent = [
-			username?.textContent,
-			badge?.textContent,
-		].filter(Boolean).join(" ");
-
-		const scopeToggle = gameDocument.getElementById("player-count-toggle");
-		const mobileScope = document.getElementById("mobile-player-scope");
-		if (scopeToggle) {
-			mobileScope.textContent = scopeToggle.textContent || "Game";
-			mobileScope.setAttribute(
-				"aria-pressed",
-				scopeToggle.getAttribute("aria-pressed") || "false",
-			);
 		}
 	}
 

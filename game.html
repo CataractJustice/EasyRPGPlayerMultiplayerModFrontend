@@ -112,22 +112,6 @@
 							<span id="connection-status" class="connection-indicator" role="status" aria-label="Not connected"></span>
 							<span id="map-id" class="connection-info-value">Not connected</span>
 						</div>
-						<div class="connection-info-entry connection-info-entry--players">
-							<button
-								type="button"
-								id="player-count-toggle"
-								class="player-count-toggle"
-								aria-pressed="false"
-								title="Showing game players (click to show current map)">
-								Game
-							</button>
-							<span class="connection-info-label">Players</span>
-							<span id="player-count" class="connection-info-value">—</span>
-						</div>
-						<div class="connection-info-entry">
-							<span id="user-info-name" class="connection-info-value user-info-name">—</span>
-							<span id="user-info-badge" class="user-info-badge"></span>
-						</div>
 					</div>
 					<div id="chat-header-actions" class="chat-header-actions" role="group" aria-label="Game actions"></div>
 				</div>
@@ -141,11 +125,13 @@
 			<div id="players-mode-toggle" class="players-mode-toggle" hidden>
 				<button type="button" class="players-mode active" data-mode="game">Game</button>
 				<button type="button" class="players-mode" data-mode="map">Map</button>
+				<span id="players-count" class="players-count">—</span>
 			</div>
 			<div id="friends-mode-toggle" class="players-mode-toggle" hidden>
 				<button type="button" class="friends-mode active" data-friends-mode="friends">Friends</button>
 				<button type="button" class="friends-mode" data-friends-mode="outgoing">Outgoing</button>
 				<button type="button" class="friends-mode" data-friends-mode="incoming">Incoming</button>
+				<span id="friends-count" class="players-count">—</span>
 			</div>
 			<div id="players-list" class="players-list" hidden></div>
 			<div id="friends-list" class="friends-list" hidden></div>

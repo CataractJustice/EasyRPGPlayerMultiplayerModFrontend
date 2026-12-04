@@ -50,7 +50,6 @@
 	grid-auto-rows: 26px;
 	gap: 3px;
 	width: 84px;
-	margin: var(--space-md) var(--space-md) 0 0;
 	align-content: start;
 }
 
@@ -576,8 +575,6 @@
 }
 .chat-tabs {
 	display: flex;
-	gap: var(--space-xs);
-	padding: var(--space-xs) var(--space-sm);
 }
 
 .chat-tab, .players-mode, .friends-mode {
@@ -586,8 +583,8 @@
 	color: var(--color-text-muted);
 	padding: 2px 8px;
 	cursor: pointer;
-	border-radius: 4px;
 	font-size: var(--font-size-sm);
+	flex: 1;
 }
 
 .chat-tab.active, .players-mode.active, .friends-mode.active {
@@ -597,8 +594,14 @@
 
 .players-mode-toggle {
 	display: flex;
-	gap: var(--space-xs);
-	padding: 0 var(--space-sm) var(--space-xs);
+}
+
+.players-count {
+	margin-left: auto;
+	align-self: center;
+	color: var(--color-text-muted);
+	font-size: var(--font-size-sm);
+	font-weight: 700;
 }
 
 .players-list, .friends-list {
