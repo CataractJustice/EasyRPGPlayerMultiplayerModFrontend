@@ -7,6 +7,16 @@ export function setupAuthDialogs(auth) {
 	window.openRegisterDialog = () => {
 		registerError.textContent = "";
 		registerForm.reset();
+		// A logged-in guest converts their own account: prefill their guest
+		// UUID so registering preserves all their existing data.
+		const guestUuidField = document.getElementById("register-guest-uuid");
+		if (guestUuidField) {
+			guestUuidField.value = auth.accountType === "guest" ? (auth.guestUuid || "") : "";
+		}
+		const usernameField = document.getElementById("register-username");
+		if (usernameField && auth.accountType === "guest" && auth.username) {
+			usernameField.value = auth.username;
+		}
 		registerDialog.showModal();
 	};
 	window.closeRegisterDialog = () => registerDialog.close();

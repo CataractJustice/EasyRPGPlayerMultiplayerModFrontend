@@ -76,33 +76,116 @@ export async function getPlayerList(scope = "game", mapId = null, game = null) {
 }
 
 /**
- * Fetch the current user's friend list.
+ * Fetch the current user's friends and friend requests.
  *
- * There is no friends system on the server yet, so this always resolves with
- * an empty list. The shape is stable so a real implementation can be dropped
- * in without touching callers.
+ * Returns three lists: accepted friends, outgoing requests and incoming
+ * requests. Each entry is { id, name, accountType, online }. Online entries
+ * are sorted first by the server.
  *
- * @returns {Promise<Array<{id: string, name: string|null}>>}
+ * @returns {Promise<{friends: Array, outgoing: Array, incoming: Array}>}
  */
-export async function getFriendList() {
+export async function getFriends() {
 	const base = getApiBaseUrl();
 	const url = !base || base === "/"
 		? "/api/friends"
 		: `${base.replace(/\/$/, "")}/api/friends`;
 
-	try {
-		const response = await fetch(url, {
-			method: "GET",
-			headers: { Accept: "application/json" }
-		});
+	const response = await fetch(url, {
+		method: "GET",
+		headers: { Accept: "application/json" }
+	});
 
-		if (!response.ok) {
-			return [];
-		}
-
-		const data = await response.json();
-		return Array.isArray(data?.friends) ? data.friends : [];
-	} catch {
-		return [];
+	if (!response.ok) {
+		throw new Error(`Server returned ${response.status}`);
 	}
+
+	const data = await response.json();
+	return {
+		friends: Array.isArray(data?.friends) ? data.friends : [],
+		outgoing: Array.isArray(data?.outgoing) ? data.outgoing : [],
+		incoming: Array.isArray(data?.incoming) ? data.incoming : []
+	};
+}
+
+/**
+ * Send a friend request to another account.
+ *
+ * @param {string|number} accountId
+ * @returns {Promise<void>}
+ */
+export async function sendFriendRequest(accountId) {
+	const base = getApiBaseUrl();
+	const url = !base || base === "/"
+		? "/api/friends/request"
+		: `${base.replace(/\/$/, "")}/api/friends/request`;
+
+	const response = await fetch(url, {
+		method: "POST",
+		headers: { "Content-Type": "application/json", Accept: "application/json" },
+		body: JSON.stringify({ accountId: String(accountId) })
+	});
+
+	if (!response.ok) {
+		const data = await response.json().catch(() => ({}));
+		throw new Error(data?.error || `Server returned ${response.status}`);
+	}
+}
+
+/**
+ * Accept or decline an incoming friend request.
+ *
+ * @param {string|number} accountId - The requester's account id.
+ * @param {boolean} accept
+ * @returns {Promise<void>}
+ */
+export async function respondFriendRequest(accountId, accept) {
+	const base = getApiBaseUrl();
+	const url = !base || base === "/"
+		? "/api/friends/respond"
+		: `${base.replace(/\/$/, "")}/api/friends/respond`;
+
+	const response = await fetch(url, {
+		method: "POST",
+		headers: { "Content-Type": "application/json", Accept: "application/json" },
+		body: JSON.stringify({ accountId: String(accountId), accept: !!accept })
+	});
+
+	if (!response.ok) {
+		const data = await response.json().catch(() => ({}));
+		throw new Error(data?.error || `Server returned ${response.status}`);
+	}
+}
+
+/**
+ * Remove a friend or cancel an outgoing request.
+ *
+ * @param {string|number} accountId
+ * @returns {Promise<void>}
+ */
+export async function removeFriend(accountId) {
+	const base = getApiBaseUrl();
+	const url = !base || base === "/"
+		? "/api/friends/remove"
+		: `${base.replace(/\/$/, "")}/api/friends/remove`;
+
+	const response = await fetch(url, {
+		method: "POST",
+		headers: { "Content-Type": "application/json", Accept: "application/json" },
+		body: JSON.stringify({ accountId: String(accountId) })
+	});
+
+	if (!response.ok) {
+		const data = await response.json().catch(() => ({}));
+		throw new Error(data?.error || `Server returned ${response.status}`);
+	}
+}
+
+/**
+ * Backwards-compatible helper returning only the accepted friends list.
+ *
+ * @returns {Promise<Array<{id: string, name: string|null, accountType: string, online: boolean}>>}
+ */
+export async function getFriendList() {
+	const { friends } = await getFriends();
+	return friends;
 }

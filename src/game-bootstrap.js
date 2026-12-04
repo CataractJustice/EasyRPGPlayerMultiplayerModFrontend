@@ -1,7 +1,13 @@
 import { getGameName } from "./url.js";
 import { PlayerCountController } from "./player-count.js";
 import { ChatController } from "./chat.js";
-import { getPlayerList, getFriendList } from "./api-players.js";
+import {
+	getPlayerList,
+	getFriends,
+	sendFriendRequest,
+	respondFriendRequest,
+	removeFriend
+} from "./api-players.js";
 import { PLAYER_LIST_REFRESH_MS } from "./config.js";
 import { AuthController } from "./auth/index.js";
 import { SaveDialogController } from "./save-dialog.js";
@@ -111,52 +117,231 @@ export async function initGamePage() {
 	const playersList = document.getElementById("players-list");
 	const friendsList = document.getElementById("friends-list");
 	const playersModeToggle = document.getElementById("players-mode-toggle");
+	const friendsModeToggle = document.getElementById("friends-mode-toggle");
 	let currentPlayersMode = "game";
+	let currentFriendsMode = "friends";
 	let currentMapId = null;
+	let friendsData = { friends: [], outgoing: [], incoming: [] };
+
+	const currentAccountId = () => window.EasyRPGMultiplayer?.getAccountId?.() ?? null;
 
 	function playerName(p) {
 		return p?.name || p?.id || "Unknown";
 	}
 
-	function renderPlayerEntries(container, players, emptyLabel) {
+	function accountTypeLabel(accountType) {
+		return accountType === "registered" ? "Registered" : "Guest";
+	}
+
+	function friendState(accountId) {
+		if (!accountId) return "none";
+		const id = String(accountId);
+		if (friendsData.friends.some((f) => String(f.id) === id)) return "friend";
+		if (friendsData.outgoing.some((f) => String(f.id) === id)) return "outgoing";
+		if (friendsData.incoming.some((f) => String(f.id) === id)) return "incoming";
+		return "none";
+	}
+
+	async function refreshFriends() {
+		try {
+			friendsData = await getFriends();
+		} catch (error) {
+			console.warn("Could not load friends", error);
+			friendsData = { friends: [], outgoing: [], incoming: [] };
+		}
+	}
+
+	function sortOnlineFirst(list) {
+		return [...list].sort((a, b) => {
+			if (!!a.online !== !!b.online) return a.online ? -1 : 1;
+			return String(a.name ?? "").localeCompare(String(b.name ?? ""));
+		});
+	}
+
+	function makeButton(label, className, onClick) {
+		const button = document.createElement("button");
+		button.type = "button";
+		button.className = `player-action ${className}`;
+		button.textContent = label;
+		button.addEventListener("click", onClick);
+		return button;
+	}
+
+	function makeBadge(accountType) {
+		const badge = document.createElement("span");
+		badge.className = `player-badge ${accountType === "registered" ? "player-badge--auth" : "player-badge--guest"}`;
+		badge.textContent = accountTypeLabel(accountType);
+		return badge;
+	}
+
+	function makeOnlineDot(online) {
+		const dot = document.createElement("span");
+		dot.className = `player-online-dot ${online ? "player-online-dot--on" : "player-online-dot--off"}`;
+		dot.title = online ? "Online" : "Offline";
+		return dot;
+	}
+
+	function emptyRow(container, label) {
 		container.replaceChildren();
-		if (!players.length) {
-			const empty = document.createElement("div");
-			empty.className = "players-list-empty";
-			empty.textContent = emptyLabel;
-			container.append(empty);
-			return;
+		const empty = document.createElement("div");
+		empty.className = "players-list-empty";
+		empty.textContent = label;
+		container.append(empty);
+	}
+
+	function runFriendAction(action) {
+		return (async () => {
+			try {
+				await action();
+			} catch (error) {
+				console.warn("Friend action failed", error);
+			}
+			await refreshFriends();
+			if (!friendsList.hidden) renderFriends();
+			if (!playersList.hidden) renderPlayers();
+		})();
+	}
+
+	function buildPlayerRow(player, selfId) {
+		const row = document.createElement("div");
+		row.className = "player-entry";
+		row.dataset.accountId = player.id ?? "";
+
+		row.append(makeOnlineDot(true));
+
+		const name = document.createElement("span");
+		name.className = "player-entry-name";
+		name.textContent = playerName(player);
+		row.append(name, makeBadge(player.accountType));
+
+		const isSelf = selfId != null && String(player.id) === String(selfId);
+		if (isSelf) {
+			const you = document.createElement("span");
+			you.className = "player-you";
+			you.textContent = "You";
+			row.append(you);
+			return row;
 		}
-		for (const p of players) {
-			const row = document.createElement("div");
-			row.className = "player-entry";
-			row.dataset.accountId = p.id ?? "";
-			const name = document.createElement("span");
-			name.className = "player-entry-name";
-			name.textContent = playerName(p);
-			row.append(name);
-			container.append(row);
+
+		// Anonymous connections (conn-...) have no persistent account and
+		// cannot be friended.
+		const canFriend = !String(player.id).startsWith("conn-");
+		const state = canFriend ? friendState(player.id) : "none";
+		const actions = document.createElement("span");
+		actions.className = "player-actions";
+		if (!canFriend) {
+			// no actions
+		} else if (state === "none") {
+			actions.append(makeButton("Add friend", "player-action--add", () =>
+				runFriendAction(() => sendFriendRequest(player.id))
+			));
+		} else if (state === "outgoing") {
+			actions.append(makeButton("Cancel", "player-action--cancel", () =>
+				runFriendAction(() => removeFriend(player.id))
+			));
+		} else if (state === "incoming") {
+			actions.append(makeButton("Accept", "player-action--accept", () =>
+				runFriendAction(() => respondFriendRequest(player.id, true))
+			));
+			actions.append(makeButton("Decline", "player-action--cancel", () =>
+				runFriendAction(() => respondFriendRequest(player.id, false))
+			));
+		} else {
+			actions.append(makeButton("Remove", "player-action--cancel", () =>
+				runFriendAction(() => removeFriend(player.id))
+			));
 		}
+		row.append(actions);
+		return row;
+	}
+
+	function buildFriendRow(friend) {
+		const row = document.createElement("div");
+		row.className = "player-entry";
+		row.dataset.accountId = friend.id ?? "";
+
+		row.append(makeOnlineDot(!!friend.online));
+
+		const name = document.createElement("span");
+		name.className = "player-entry-name";
+		name.textContent = playerName(friend);
+		row.append(name, makeBadge(friend.accountType));
+
+		const actions = document.createElement("span");
+		actions.className = "player-actions";
+		if (currentFriendsMode === "incoming") {
+			actions.append(makeButton("Accept", "player-action--accept", () =>
+				runFriendAction(() => respondFriendRequest(friend.id, true))
+			));
+			actions.append(makeButton("Decline", "player-action--cancel", () =>
+				runFriendAction(() => respondFriendRequest(friend.id, false))
+			));
+		} else if (currentFriendsMode === "outgoing") {
+			actions.append(makeButton("Cancel", "player-action--cancel", () =>
+				runFriendAction(() => removeFriend(friend.id))
+			));
+		} else {
+			actions.append(makeButton("Remove", "player-action--cancel", () =>
+				runFriendAction(() => removeFriend(friend.id))
+			));
+		}
+		row.append(actions);
+		return row;
 	}
 
 	async function renderPlayers() {
+		let players = [];
 		try {
-			const players = await getPlayerList(currentPlayersMode, currentMapId, gameId);
-			renderPlayerEntries(playersList, players, "No players");
+			players = await getPlayerList(currentPlayersMode, currentMapId, gameId);
 		} catch (error) {
 			console.warn("Could not load player list", error);
-			renderPlayerEntries(playersList, [], "No players");
+		}
+
+		if (!players.length) {
+			emptyRow(playersList, "No players");
+			return;
+		}
+
+		const selfId = currentAccountId();
+		playersList.replaceChildren();
+		for (const player of players) {
+			playersList.append(buildPlayerRow(player, selfId));
 		}
 	}
 
-	async function renderFriends() {
-		try {
-			const friends = await getFriendList();
-			renderPlayerEntries(friendsList, friends, "No friends");
-		} catch (error) {
-			console.warn("Could not load friend list", error);
-			renderPlayerEntries(friendsList, [], "No friends");
+	function renderFriends() {
+		const list = currentFriendsMode === "outgoing"
+			? friendsData.outgoing
+			: currentFriendsMode === "incoming"
+				? friendsData.incoming
+				: friendsData.friends;
+
+		const sorted = sortOnlineFirst(list);
+		const emptyLabel = currentFriendsMode === "outgoing"
+			? "No outgoing requests"
+			: currentFriendsMode === "incoming"
+				? "No incoming requests"
+				: "No friends";
+
+		if (!sorted.length) {
+			emptyRow(friendsList, emptyLabel);
+			return;
 		}
+
+		friendsList.replaceChildren();
+		for (const friend of sorted) {
+			friendsList.append(buildFriendRow(friend));
+		}
+	}
+
+	async function refreshPlayers() {
+		await refreshFriends();
+		await renderPlayers();
+	}
+
+	async function refreshFriendsAndRender() {
+		await refreshFriends();
+		renderFriends();
 	}
 
 	document.querySelectorAll(".chat-tab").forEach((tab) => {
@@ -169,8 +354,9 @@ export async function initGamePage() {
 			playersList.hidden = mode !== "players";
 			friendsList.hidden = mode !== "friends";
 			playersModeToggle.hidden = mode !== "players";
-			if (mode === "players") renderPlayers();
-			if (mode === "friends") renderFriends();
+			friendsModeToggle.hidden = mode !== "friends";
+			if (mode === "players") refreshPlayers();
+			if (mode === "friends") refreshFriendsAndRender();
 		});
 	});
 
@@ -183,11 +369,21 @@ export async function initGamePage() {
 		});
 	});
 
-	// Keep the players list live while its tab is open.
-	const playersRefreshTimer = setInterval(() => {
-		if (!playersList.hidden) {
-			renderPlayers();
-		}
+	document.querySelectorAll(".friends-mode").forEach((btn) => {
+		btn.addEventListener("click", () => {
+			document.querySelectorAll(".friends-mode").forEach((b) => b.classList.remove("active"));
+			btn.classList.add("active");
+			currentFriendsMode = btn.dataset.friendsMode;
+			renderFriends();
+		});
+	});
+
+	// Keep the players and friends lists live while their tabs are open.
+	setInterval(() => {
+		if (!playersList.hidden) refreshPlayers();
+	}, PLAYER_LIST_REFRESH_MS);
+	setInterval(() => {
+		if (!friendsList.hidden) refreshFriendsAndRender();
 	}, PLAYER_LIST_REFRESH_MS);
 
 	let currentUsername = null;
