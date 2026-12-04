@@ -128,20 +128,26 @@ export class AuthController {
 	}
 
 	#updateUserInfoName() {
-		this.#elements.userInfoName.textContent = authSession.username || "—";
+		if (this.#elements.userInfoName) {
+			this.#elements.userInfoName.textContent = authSession.username || "—";
+		}
 		this.#updateUserInfoBadge();
 	}
 
 	#updateUserInfoBadge() {
+		const badge = this.#elements.userInfoBadge;
+		if (!badge) {
+			return;
+		}
 		if (authSession.isAuthenticated) {
-			this.#elements.userInfoBadge.textContent = "Logged in";
-			this.#elements.userInfoBadge.className = "user-info-badge user-info-badge--auth";
+			badge.textContent = "Logged in";
+			badge.className = "user-info-badge user-info-badge--auth";
 		} else if (authSession.accountType === "guest") {
-			this.#elements.userInfoBadge.textContent = "Guest";
-			this.#elements.userInfoBadge.className = "user-info-badge user-info-badge--guest";
+			badge.textContent = "Guest";
+			badge.className = "user-info-badge user-info-badge--guest";
 		} else {
-			this.#elements.userInfoBadge.textContent = "";
-			this.#elements.userInfoBadge.className = "user-info-badge";
+			badge.textContent = "";
+			badge.className = "user-info-badge";
 		}
 	}
 
