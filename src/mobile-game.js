@@ -495,13 +495,6 @@ function setupMobileGame() {
 				box-shadow: -0.5rem 0 1.5rem rgb(0 0 0 / 40%);
 			}
 			.chat-container[data-mobile-closed="true"] { display: none !important; }
-			.mobile-chat-close {
-				position: absolute; top: 0.25rem; right: 0.25rem; z-index: 1;
-				min-width: 44px; min-height: 44px; border: 1px solid var(--color-border-default);
-				border-radius: var(--radius-md); background: var(--color-bg-button);
-				color: var(--color-text-primary); font-size: 1.4rem; cursor: pointer;
-			}
-			.chat-header { position: relative; padding-right: 3.25rem; }
 			.account-menu {
 				position: fixed; top: calc(env(safe-area-inset-top, 0px) + 3.75rem);
 				left: calc(env(safe-area-inset-left, 0px) + 0.5rem); right: auto;
@@ -596,14 +589,6 @@ function setupMobileGame() {
 		document.body.classList.remove("chat-open");
 		if (chatContainer && !usesIntegratedChat) {
 			chatContainer.dataset.mobileClosed = "true";
-			const closeButton = gameDocument.createElement("button");
-			closeButton.type = "button";
-			closeButton.className = "mobile-chat-close";
-			closeButton.setAttribute("aria-label", "Close chat");
-			closeButton.textContent = "×";
-			closeButton.addEventListener("click", () => setChatOpen(false));
-			gameDocument.querySelector(".chat-header")?.append(closeButton);
-
 		}
 
 		infoObserver?.disconnect();

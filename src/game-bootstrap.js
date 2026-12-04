@@ -109,8 +109,6 @@ export async function initGamePage() {
 	const friendsList = document.getElementById("friends-list");
 	const playersModeToggle = document.getElementById("players-mode-toggle");
 	const friendsModeToggle = document.getElementById("friends-mode-toggle");
-	const playersCount = document.getElementById("players-count");
-	const friendsCount = document.getElementById("friends-count");
 	let currentPlayersMode = "game";
 	let currentFriendsMode = "friends";
 	let currentMapId = null;
@@ -130,10 +128,18 @@ export async function initGamePage() {
 		});
 	}
 
-	function setCount(element, value) {
-		if (element) {
-			element.textContent = String(value);
-		}
+	// A titled count header shown at the top of a list, before its entries.
+	function makeCountHeader(title, value) {
+		const header = document.createElement("div");
+		header.className = "players-list-count";
+		const label = document.createElement("span");
+		label.className = "players-list-count-title";
+		label.textContent = title;
+		const number = document.createElement("span");
+		number.className = "players-list-count-value";
+		number.textContent = String(value);
+		header.append(label, number);
+		return header;
 	}
 
 	function playerName(p) {
@@ -192,12 +198,11 @@ export async function initGamePage() {
 		return dot;
 	}
 
-	function emptyRow(container, label) {
-		container.replaceChildren();
+	function emptyRowElement(label) {
 		const empty = document.createElement("div");
 		empty.className = "players-list-empty";
 		empty.textContent = label;
-		container.append(empty);
+		return empty;
 	}
 
 	function runFriendAction(action) {
@@ -309,14 +314,18 @@ export async function initGamePage() {
 		}
 
 		const selfId = currentAccountId();
-		setCount(playersCount, players.length);
+		const countTitle = currentPlayersMode === "map"
+			? "Players on this map"
+			: "Players in this game";
+
+		playersList.replaceChildren();
+		playersList.append(makeCountHeader(countTitle, players.length));
 
 		if (!players.length) {
-			emptyRow(playersList, "No players");
+			playersList.append(emptyRowElement("No players"));
 			return;
 		}
 
-		playersList.replaceChildren();
 		for (const player of sortSelfFirst(players, selfId)) {
 			playersList.append(buildPlayerRow(player, selfId));
 		}
@@ -331,20 +340,44 @@ export async function initGamePage() {
 
 		const selfId = currentAccountId();
 		const sorted = sortSelfFirst(sortOnlineFirst(list), selfId);
-		const emptyLabel = currentFriendsMode === "outgoing"
-			? "No outgoing requests"
-			: currentFriendsMode === "incoming"
-				? "No incoming requests"
-				: "No friends";
 
-		setCount(friendsCount, sorted.length);
+		friendsList.replaceChildren();
 
-		if (!sorted.length) {
-			emptyRow(friendsList, emptyLabel);
+		// Accepted friends are split into online and offline sections, each
+		// with its own titled count.
+		if (currentFriendsMode === "friends") {
+			if (!sorted.length) {
+				friendsList.append(emptyRowElement("No friends"));
+				return;
+			}
+			const online = sorted.filter((f) => f.online);
+			const offline = sorted.filter((f) => !f.online);
+			friendsList.append(makeCountHeader("Friends online", online.length));
+			for (const friend of online) {
+				friendsList.append(buildFriendRow(friend));
+			}
+			friendsList.append(makeCountHeader("Friends offline", offline.length));
+			for (const friend of offline) {
+				friendsList.append(buildFriendRow(friend));
+			}
 			return;
 		}
 
-		friendsList.replaceChildren();
+		const countTitle = currentFriendsMode === "outgoing"
+			? "Outgoing friend requests"
+			: "Incoming friend requests";
+
+		friendsList.append(makeCountHeader(countTitle, sorted.length));
+
+		if (!sorted.length) {
+			friendsList.append(emptyRowElement(
+				currentFriendsMode === "outgoing"
+					? "No outgoing requests"
+					: "No incoming requests"
+			));
+			return;
+		}
+
 		for (const friend of sorted) {
 			friendsList.append(buildFriendRow(friend));
 		}
