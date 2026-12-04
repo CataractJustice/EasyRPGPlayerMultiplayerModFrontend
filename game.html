@@ -109,12 +109,8 @@
 				<div class="chat-header-content">
 					<div class="connection-info">
 						<div class="connection-info-entry">
-							<span class="connection-info-label">Connection</span>
-							<span id="connection-status" class="connection-info-value">Not connected</span>
-						</div>
-						<div class="connection-info-entry">
-							<span class="connection-info-label">Location</span>
-							<span id="map-id" class="connection-info-value">none</span>
+							<span id="connection-status" class="connection-indicator" role="status" aria-label="Not connected"></span>
+							<span id="map-id" class="connection-info-value">Not connected</span>
 						</div>
 						<div class="connection-info-entry connection-info-entry--players">
 							<button
@@ -129,7 +125,6 @@
 							<span id="player-count" class="connection-info-value">—</span>
 						</div>
 						<div class="connection-info-entry">
-							<span class="connection-info-label">Username</span>
 							<span id="user-info-name" class="connection-info-value user-info-name">—</span>
 							<span id="user-info-badge" class="user-info-badge"></span>
 						</div>
@@ -137,6 +132,18 @@
 					<div id="chat-header-actions" class="chat-header-actions" role="group" aria-label="Game actions"></div>
 				</div>
 			</div>
+
+			<div class="chat-tabs" role="tablist">
+				<button type="button" class="chat-tab active" data-tab="chat">Chat</button>
+				<button type="button" class="chat-tab" data-tab="players">Players</button>
+				<button type="button" class="chat-tab" data-tab="friends">Friends</button>
+			</div>
+			<div id="players-mode-toggle" class="players-mode-toggle" hidden>
+				<button type="button" class="players-mode active" data-mode="game">Game</button>
+				<button type="button" class="players-mode" data-mode="map">Map</button>
+			</div>
+			<div id="players-list" class="players-list" hidden></div>
+			<div id="friends-list" class="friends-list" hidden></div>
 
 			<div
 				id="chat-messages"

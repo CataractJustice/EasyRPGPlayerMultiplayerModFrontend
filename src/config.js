@@ -15,6 +15,8 @@ export const PLAYER_COUNT_REFRESH_MS = 10_000;
 
 export const MAP_PLAYER_COUNT_REFRESH_MS = 500;
 
+export const PLAYER_LIST_REFRESH_MS = 5_000;
+
 export const SPRITES_PER_PAGE = 16;
 
 /**

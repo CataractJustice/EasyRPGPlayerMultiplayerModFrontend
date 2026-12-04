@@ -179,12 +179,48 @@ EasyRPGMultiplayer.getUsernameById(accountId)
 EasyRPGMultiplayer.setConnection(id)
   Updates the "Connection" display in the chat header.
 
+EasyRPGMultiplayer.setMapIdStatus(id)
+  Updates the "Location" display in the chat header and the map id used by the
+  Players tab when its scope is set to "Map". Called by the player whenever the
+  current map changes.
+
 EasyRPGMultiplayer.receiveMessage(data)
   Appends a message to the chat log.
   Expected shape: { author: string, message: string, mapId: number }
 
 EasyRPGMultiplayer.clearMessages()
   Removes all messages from the chat log.
+
+
+--------------------------------------------------------------------------------
+  PLAYER LIST & FRIENDS
+--------------------------------------------------------------------------------
+
+The chat panel has three tabs: Chat, Players and Friends.
+
+Players tab
+  Shows the players currently connected. A Game/Map toggle switches between:
+    - Game: every player connected to the current game.
+    - Map:  only the players in the player's current map.
+  The list is fetched from the server REST API and refreshed periodically while
+  the tab is open.
+
+  REST endpoints (served by hisui-gaming-server):
+    GET /api/players
+      Player counts. ?game=<id> narrows to one game.
+    GET /api/players/list?game=<id>&scope=game
+      { scope, game, mapId, players: [{ id, name }] } for the whole game.
+    GET /api/players/list?game=<id>&scope=map&mapId=<mapId>
+      { scope, game, mapId, players: [{ id, name }] } for one map.
+    GET /api/friends
+      { friends: [] } — no friends system on the server yet; always empty.
+
+  Player module (wasm) API, available as window.easyrpgPlayer:
+    getMapPlayerCount()
+      Number of players in the current map (including the local player).
+    getMapPlayerList()
+      JSON string array of { id, name } for the other players in the current
+      map. Used by the in-game (integrated) chat to display the list.
 
 
 --------------------------------------------------------------------------------
