@@ -1,7 +1,7 @@
 import { getGameName } from "./url.js";
 import { PlayerCountController } from "./player-count.js";
 import { ChatController } from "./chat.js";
-import { AuthController } from "./auth.js";
+import { AuthController } from "./auth/index.js";
 import { SaveDialogController } from "./save-dialog.js";
 import { SpritePickerController } from "./sprites.js";
 import { createMultiplayerApi, forwardChatMessage, forwardName } from "./multiplayer-api.js";
