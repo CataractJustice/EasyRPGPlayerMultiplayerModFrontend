@@ -118,11 +118,12 @@
 }
 
 .connection-info {
-	margin: var(--space-md) var(--space-xl) 0;
-	font-size: var(--font-size-md);
+	margin: var(--space-sm) var(--space-lg) 0;
+	font-size: var(--font-size-sm);
 	color: var(--color-text-muted);
 	display: flex;
 	flex-flow: column;
+	gap: var(--space-xs);
 }
 
 #connection-status,
@@ -140,80 +141,91 @@
 	gap: var(--space-sm);
 }
 
-.connection-info-entry 
-{
+.connection-info-entry {
 	display: flex;
-	flex-flow: row;
+	align-items: center;
+	gap: var(--space-sm);
+	flex-wrap: wrap;
 }
 
 .connection-info-entry[hidden] {
 	display: none;
 }
 
-.player-count-toggle {
-	padding: 0 var(--space-md);
-	height: 20px;
+.connection-info-label {
+	flex-shrink: 0;
+	white-space: nowrap;
+	color: var(--color-text-muted);
+}
 
-	background: var(--color-bg-button);
-	color: var(--color-text-primary);
-	border: 1px solid var(--color-border-default);
+.connection-info-value {
+	color: var(--color-text-info);
+	overflow-wrap: anywhere;
+}
+
+.player-count-toggle {
+	padding: 0;
+	height: auto;
+	min-width: 36px;
+	text-align: center;
+
+	background: transparent;
+	color: var(--color-text-info);
+	border: none;
 	border-radius: var(--radius-sm);
 
-	font-size: var(--font-size-xs);
+	font-size: var(--font-size-sm);
 	font-weight: 700;
 	letter-spacing: 0.03em;
 
 	cursor: pointer;
+	flex-shrink: 0;
+	transition: color var(--theme-transition);
 }
 
 .player-count-toggle:hover {
-	background: var(--color-bg-button-hover);
+	color: var(--color-accent-info);
 }
 
 .player-count-toggle:active {
-	background: var(--color-bg-button-active);
+	color: var(--color-text-primary);
+}
+
+.player-count-toggle:focus-visible {
+	outline: none;
+	color: var(--color-accent-info);
 }
 
 /* User info indicator */
 
-.user-info {
-	display: flex;
-	align-items: center;
-	gap: var(--space-md);
-
-	margin: var(--space-xs);
-}
-
 .user-info-name {
-	font-size: var(--font-size-md);
+	font-size: var(--font-size-sm);
 	color: var(--color-text-primary);
 	overflow: hidden;
 	text-overflow: ellipsis;
 	white-space: nowrap;
-	max-width: 160px;
+	max-width: 140px;
 }
 
 .user-info-badge {
 	display: inline-block;
-	padding: 1px var(--space-md);
-	border-radius: var(--radius-sm);
+	padding: 0 var(--space-xs);
 	font-size: var(--font-size-xs);
 	font-weight: 700;
 	letter-spacing: 0.03em;
 	text-transform: uppercase;
 	flex-shrink: 0;
+	color: var(--color-text-info);
+	background: transparent;
+	border: none;
 }
 
 .user-info-badge--guest {
-	background: var(--color-badge-guest-bg);
 	color: var(--color-badge-guest-text);
-	border: 1px solid var(--color-badge-guest-border);
 }
 
 .user-info-badge--auth {
-	background: var(--color-badge-auth-bg);
 	color: var(--color-badge-auth-text);
-	border: 1px solid var(--color-badge-auth-border);
 }
 
 /* Inline username prompt */
