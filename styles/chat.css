@@ -580,7 +580,7 @@
 	padding: var(--space-xs) var(--space-sm);
 }
 
-.chat-tab, .players-mode {
+.chat-tab, .players-mode, .friends-mode {
 	background: transparent;
 	border: 1px solid var(--color-border-subtle);
 	color: var(--color-text-muted);
@@ -590,7 +590,7 @@
 	font-size: var(--font-size-sm);
 }
 
-.chat-tab.active, .players-mode.active {
+.chat-tab.active, .players-mode.active, .friends-mode.active {
 	color: var(--color-text-info);
 	border-color: var(--color-border-accent);
 }
@@ -645,4 +645,72 @@
 .player-entry-name {
 	flex: 1;
 	min-width: 0;
+}
+
+.player-online-dot {
+	display: inline-block;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	flex-shrink: 0;
+}
+
+.player-online-dot--on {
+	background: #22c55e;
+}
+
+.player-online-dot--off {
+	background: var(--color-text-dim);
+}
+
+.player-badge {
+	flex-shrink: 0;
+	padding: 0 var(--space-xs);
+	font-size: var(--font-size-xs);
+	font-weight: 700;
+	letter-spacing: 0.03em;
+	text-transform: uppercase;
+}
+
+.player-badge--guest {
+	color: var(--color-badge-guest-text);
+}
+
+.player-badge--auth {
+	color: var(--color-badge-auth-text);
+}
+
+.player-you {
+	flex-shrink: 0;
+	font-size: var(--font-size-xs);
+	color: var(--color-text-muted);
+}
+
+.player-actions {
+	display: flex;
+	gap: var(--space-xs);
+	flex-shrink: 0;
+}
+
+.player-action {
+	padding: 1px var(--space-xs);
+	font-size: var(--font-size-xs);
+	border: 1px solid var(--color-border-subtle);
+	border-radius: var(--radius-sm);
+	background: var(--color-bg-button);
+	color: var(--color-text-primary);
+	cursor: pointer;
+}
+
+.player-action:hover {
+	background: var(--color-bg-button-hover);
+}
+
+.player-action--accept {
+	border-color: var(--color-border-accent);
+	color: var(--color-text-info);
+}
+
+.player-action--cancel {
+	color: var(--color-text-danger);
 }

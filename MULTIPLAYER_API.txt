@@ -209,11 +209,21 @@ Players tab
     GET /api/players
       Player counts. ?game=<id> narrows to one game.
     GET /api/players/list?game=<id>&scope=game
-      { scope, game, mapId, players: [{ id, name }] } for the whole game.
+      { scope, game, mapId, players: [{ id, name, accountType }] } for the game.
     GET /api/players/list?game=<id>&scope=map&mapId=<mapId>
-      { scope, game, mapId, players: [{ id, name }] } for one map.
-    GET /api/friends
-      { friends: [] } — no friends system on the server yet; always empty.
+      { scope, game, mapId, players: [{ id, name, accountType }] } for one map.
+      accountType is "registered", "guest" or "anonymous" (a connection
+      without a persistent account, id "conn-<n>").
+
+  Friends (require an authenticated session; guests are authenticated too):
+    GET  /api/friends
+      { friends, outgoing, incoming } — each a list of
+      { id, name, accountType, online }. Accepted friends are in "friends",
+      pending requests the user sent are in "outgoing", pending requests
+      received are in "incoming". Online entries are sorted first.
+    POST /api/friends/request   { accountId }        send a friend request
+    POST /api/friends/respond   { accountId, accept } accept/decline incoming
+    POST /api/friends/remove    { accountId }        remove friend / cancel
 
   Player module (wasm) API, available as window.easyrpgPlayer:
     getMapPlayerCount()
@@ -221,6 +231,14 @@ Players tab
     getMapPlayerList()
       JSON string array of { id, name } for the other players in the current
       map. Used by the in-game (integrated) chat to display the list.
+
+  Guests
+    Guest accounts are full accounts: every feature (chat, friends, playtime,
+    saves) works for them exactly like for registered users. The only
+    difference is the authentication method. A guest can convert their account
+    to a registered one at any time (Account menu -> Register Account); the
+    conversion keeps the same account id, so all data (friends, playtime,
+    saves) is preserved.
 
 
 --------------------------------------------------------------------------------
