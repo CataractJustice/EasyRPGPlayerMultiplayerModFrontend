@@ -11,7 +11,7 @@ import { PLAYER_LIST_REFRESH_MS } from "./config.js";
 import { AuthController } from "./auth/index.js";
 import { SaveDialogController } from "./save-dialog.js";
 import { SpritePickerController } from "./sprites.js";
-import { createMultiplayerApi, forwardChatMessage, forwardName } from "./multiplayer-api.js";
+import { createMultiplayerApi, forwardChatMessage, forwardName, forwardStartTrackingPlayer, forwardStopTrackingPlayer } from "./multiplayer-api.js";
 import { setupIntegratedChat } from "./integrated-chat.js";
 import { setSystemImageStyles } from "./system-theme.js";
 
@@ -104,15 +104,18 @@ export async function initGamePage() {
 		forwardChatMessage(playerFrame, message, auth.username, isGlobal);
 	});
 
-	const chatMessages = document.getElementById("chat-messages");
-	const playersList = document.getElementById("players-list");
-	const friendsList = document.getElementById("friends-list");
-	const playersModeToggle = document.getElementById("players-mode-toggle");
-	const friendsModeToggle = document.getElementById("friends-mode-toggle");
-	let currentPlayersMode = "game";
-	let currentFriendsMode = "friends";
-	let currentMapId = null;
-	let friendsData = { friends: [], outgoing: [], incoming: [] };
+const chatMessages = document.getElementById("chat-messages");
+const playersList = document.getElementById("players-list");
+const friendsList = document.getElementById("friends-list");
+const playersModeToggle = document.getElementById("players-mode-toggle");
+const friendsModeToggle = document.getElementById("friends-mode-toggle");
+let currentPlayersMode = "game";
+let currentFriendsMode = "friends";
+let currentMapId = null;
+let friendsData = { friends: [], outgoing: [], incoming: [] };
+
+// Track which players are currently being tracked
+const trackedPlayers = new Set();
 
 	const currentAccountId = () => window.EasyRPGMultiplayer?.getAccountId?.() ?? null;
 
@@ -184,6 +187,17 @@ export async function initGamePage() {
 		return button;
 	}
 
+	function makeTrackingButton(playerId, onToggle) {
+		const isTracked = trackedPlayers.has(playerId);
+		const button = document.createElement("button");
+		button.type = "button";
+		button.className = `player-action player-action--track ${isTracked ? "player-action--tracked" : ""}`;
+		button.textContent = isTracked ? "Tracking" : "Track";
+		button.setAttribute("aria-pressed", String(isTracked));
+		button.addEventListener("click", () => onToggle(playerId, button));
+		return button;
+	}
+
 	function makeBadge(accountType) {
 		const badge = document.createElement("span");
 		badge.className = `player-badge ${accountType === "registered" ? "player-badge--auth" : "player-badge--guest"}`;
@@ -245,8 +259,28 @@ export async function initGamePage() {
 		const state = canFriend ? friendState(player.id) : "none";
 		const actions = document.createElement("span");
 		actions.className = "player-actions";
+
+		// Tracking button (for all other players)
+		const playerId = String(player.id);
+		actions.append(makeTrackingButton(playerId, (id, button) => {
+			const isNowTracked = !trackedPlayers.has(id);
+			if (isNowTracked) {
+				trackedPlayers.add(id);
+				forwardStartTrackingPlayer(playerFrame, id);
+				button.textContent = "Tracking";
+				button.classList.add("player-action--tracked");
+				button.setAttribute("aria-pressed", "true");
+			} else {
+				trackedPlayers.delete(id);
+				forwardStopTrackingPlayer(playerFrame, id);
+				button.textContent = "Track";
+				button.classList.remove("player-action--tracked");
+				button.setAttribute("aria-pressed", "false");
+			}
+		}));
+
 		if (!canFriend) {
-			// no actions
+			// no friend actions
 		} else if (state === "none") {
 			actions.append(makeButton("Add friend", "player-action--add", () =>
 				runFriendAction(() => sendFriendRequest(player.id))
@@ -283,8 +317,31 @@ export async function initGamePage() {
 		name.textContent = playerName(friend);
 		row.append(name, makeBadge(friend.accountType));
 
+		const isSelf = currentAccountId() != null && String(friend.id) === String(currentAccountId());
 		const actions = document.createElement("span");
 		actions.className = "player-actions";
+
+		// Tracking button (for all other players)
+		if (!isSelf) {
+			const friendId = String(friend.id);
+			actions.append(makeTrackingButton(friendId, (id, button) => {
+				const isNowTracked = !trackedPlayers.has(id);
+				if (isNowTracked) {
+					trackedPlayers.add(id);
+					forwardStartTrackingPlayer(playerFrame, id);
+					button.textContent = "Tracking";
+					button.classList.add("player-action--tracked");
+					button.setAttribute("aria-pressed", "true");
+				} else {
+					trackedPlayers.delete(id);
+					forwardStopTrackingPlayer(playerFrame, id);
+					button.textContent = "Track";
+					button.classList.remove("player-action--tracked");
+					button.setAttribute("aria-pressed", "false");
+				}
+			}));
+		}
+
 		if (currentFriendsMode === "incoming") {
 			actions.append(makeButton("Accept", "player-action--accept", () =>
 				runFriendAction(() => respondFriendRequest(friend.id, true))

@@ -128,3 +128,29 @@ export function forwardName(playerFrame, username) {
 	}
 	playerFrame.contentWindow?.easyrpgPlayer?.sendName?.(username);
 }
+
+/**
+ * Convenience function to start tracking a player in the player iframe.
+ *
+ * @param {HTMLIFrameElement} playerFrame - The player iframe element
+ * @param {string} userId - The user ID to track (64-bit integer as string)
+ */
+export function forwardStartTrackingPlayer(playerFrame, userId) {
+	if (typeof userId !== "string" || userId.length === 0) {
+		return;
+	}
+	playerFrame.contentWindow?.easyrpgPlayer?.startTrackingPlayer?.(userId);
+}
+
+/**
+ * Convenience function to stop tracking a player in the player iframe.
+ *
+ * @param {HTMLIFrameElement} playerFrame - The player iframe element
+ * @param {string} userId - The user ID to stop tracking (64-bit integer as string)
+ */
+export function forwardStopTrackingPlayer(playerFrame, userId) {
+	if (typeof userId !== "string" || userId.length === 0) {
+		return;
+	}
+	playerFrame.contentWindow?.easyrpgPlayer?.stopTrackingPlayer?.(userId);
+}
