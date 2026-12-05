@@ -37,7 +37,7 @@
 #player-wrapper {
 	position: relative;
 	box-sizing: content-box;
-	display: block;
+	display: flex;
 	width: fit-content;
 	border: 0 solid transparent;
 }

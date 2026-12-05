@@ -62,6 +62,7 @@
 
 	<main class="workspace rgp-window" id="game-main">
 
+		<div id="player-wrapper" class="rpg-ui-system-window" data-system-border="outside">
 		<section class="player-container">
 			<div id="game-player-actions" class="game-player-actions">
 				<span class="game-player-action-placeholder" aria-hidden="true"></span>
@@ -93,7 +94,6 @@
 				</button>
 			</div>
 			<span id="game-screenshot-status" class="game-screenshot-status" role="status" aria-live="polite"></span>
-			<div id="player-wrapper" class="rpg-ui-system-window" data-system-border="outside">
 				<iframe
 					id="Player"
 					title="EasyRPG Player"
@@ -101,7 +101,6 @@
 					class="rgp-window"
 					allowfullscreen>
 				</iframe>
-			</div>
 		</section>
 
 		<aside class="chat-container">
@@ -201,6 +200,7 @@
 			</form>
 
 		</aside>
+		</div>
 
 	</main>
 

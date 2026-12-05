@@ -15,10 +15,7 @@
 	padding: 0;
 
 	background: var(--color-bg-panel);
-	border: 1px solid var(--color-border-default);
-	border-radius: var(--radius-xl);
 	overflow: hidden;
-	box-shadow: var(--shadow-card);
 }
 
 /* Chat header */
@@ -732,4 +729,23 @@
 
 .player-action--cancel {
 	color: var(--color-text-danger);
+}
+
+.player-action--track {
+	border-color: var(--color-border-accent);
+	color: var(--color-accent-info);
+}
+
+.player-action--track:hover {
+	background: var(--color-bg-button-hover);
+}
+
+.player-action--track.player-action--tracked {
+	background: var(--color-accent-info);
+	color: var(--palette-bg-light);
+	border-color: var(--color-accent-info);
+}
+
+.player-action--track.player-action--tracked:hover {
+	background: var(--color-text-info);
 }
