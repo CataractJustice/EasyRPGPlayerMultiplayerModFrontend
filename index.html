@@ -12,13 +12,17 @@
 	<link rel="stylesheet" href="/styles/variables.css">
 	<link rel="stylesheet" href="/styles/base.css">
 	<link rel="stylesheet" href="/styles/picker.css">
+	<script type="module" src="/src/i18n.js"></script>
 	<script type="module" src="/src/picker.js"></script>
 </head>
 <body>
 
 	<header class="header">
-		<a href="/" class="header-logo">EasyRPG Multiplayer</a>
+		<a href="/" class="header-logo" data-i18n="app.name">EasyRPG Multiplayer</a>
 		<div class="header-actions">
+			<button class="btn" id="language-toggle" type="button" aria-label="Select language">
+				<span class="language-icon" aria-hidden="true">🌐</span>
+			</button>
 			<button class="btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light theme">
 				<span class="theme-icon theme-icon--light" aria-hidden="true">☀</span>
 				<span class="theme-icon theme-icon--dark" aria-hidden="true">☾</span>
@@ -26,16 +30,18 @@
 		</div>
 	</header>
 
-	<nav id="side-menu" aria-label="Main navigation">
-		<a href="/">Games</a>
+	<nav id="side-menu" aria-label="Main navigation" data-i18n-aria-label="nav.games">
+		<a href="/" data-i18n="nav.games">Games</a>
 	</nav>
 
+	<div id="language-menu" class="language-menu" hidden role="menu" aria-label="Languages"></div>
+
 	<main class="picker-main" id="picker-main">
-		<h2 class="picker-title">Choose a game</h2>
+		<h2 class="picker-title" data-i18n="picker.title">Choose a game</h2>
 
 		<div class="picker-summary" id="picker-summary">
 			<div class="picker-summary-item">
-				<span class="picker-summary-label">Total players:</span>
+				<span class="picker-summary-label" data-i18n="picker.totalPlayers">Total players:</span>
 				<span class="picker-summary-value" id="total-players">—</span>
 			</div>
 		</div>
@@ -48,8 +54,8 @@
 	</main>
 
 	<footer class="footer">
-		<span>EasyRPG Multiplayer</span>
-		<span>Powered by EasyRPG</span>
+		<span data-i18n="app.name">EasyRPG Multiplayer</span>
+		<span data-i18n="app.poweredBy">Powered by EasyRPG</span>
 	</footer>
 
 </body>

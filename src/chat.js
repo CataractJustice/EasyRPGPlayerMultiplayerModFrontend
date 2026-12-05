@@ -1,6 +1,7 @@
 import { getMapLocationByGameIdAndMapId } from './map-names.js';
 import { getGameName } from "./url.js";
 import { createSmoothScroller } from "./smooth-scroll.js";
+import { t } from "./i18n.js";
 
 // Pixels the message log scrolls per Up/Down key press in the chat input
 const ARROW_SCROLL_STEP = 40;
@@ -59,7 +60,7 @@ export class ChatController {
 
 	setConnection(connected) {
 		this.#elements.connectionStatus.classList.toggle("connected", connected);
-		this.#elements.connectionStatus.setAttribute("aria-label", connected ? "Connected" : "Disconnected");
+		this.#elements.connectionStatus.setAttribute("aria-label", connected ? t("chat.status.connected") : t("chat.status.disconnected"));
 		this.#elements.chatInput.disabled = !connected;
 		this.#elements.chatForm.querySelector("button[type='submit']").disabled = !connected;
 
@@ -75,7 +76,7 @@ export class ChatController {
 		}
 
 		const requestId = ++this.#mapRequestId;
-		status.textContent = id ?? "none";
+		status.textContent = id ?? t("game.map.none");
 
 		const location = await getMapLocationByGameIdAndMapId(getGameName(), id);
 
@@ -84,7 +85,7 @@ export class ChatController {
 			return;
 		}
 
-		status.textContent = location?.name ?? (id ?? "none");
+		status.textContent = location?.name ?? (id ?? t("game.map.none"));
 	}
 
 	toggleScope() {
@@ -137,12 +138,12 @@ export class ChatController {
 
 		const scopeElement = document.createElement("span");
 		scopeElement.className = "message-scope";
-		scopeElement.textContent = isGlobal ? "[G]" : "[L]";
-		scopeElement.title = isGlobal ? "Global" : "Local";
+		scopeElement.textContent = isGlobal ? t("chat.scope.global") : t("chat.scope.local");
+		scopeElement.title = isGlobal ? t("chat.scope.title.global") : t("chat.scope.title.local");
 
 		const authorElement = document.createElement("span");
 		authorElement.className = "message-author";
-		authorElement.textContent = data.author || "Unknown";
+		authorElement.textContent = data.author || t("chat.author.unknown");
 
 		metaElement.append(scopeElement, authorElement);
 
@@ -159,7 +160,7 @@ export class ChatController {
 				mapElement.href = location.wiki;
 				mapElement.target = "_blank";
 				mapElement.rel = "noopener noreferrer";
-				mapElement.title = `View ${location.name} on the wiki`;
+				mapElement.title = t("chat.map.wiki.title", { name: location.name });
 			}
 
 			metaElement.append(mapElement);
@@ -280,14 +281,14 @@ export class ChatController {
 		if (!toggle) return;
 
 		if (this.#isGlobal) {
-			toggle.textContent = "[G]";
-			toggle.title = "Global chat (click to switch to local, or start a message with ! to send it to global)";
+			toggle.textContent = t("chat.scope.global");
+			toggle.title = t("chat.scope.title.global");
 			toggle.setAttribute("aria-pressed", "true");
 			toggle.classList.add("chat-scope-toggle--global");
 			toggle.classList.remove("chat-scope-toggle--local");
 		} else {
-			toggle.textContent = "[L]";
-			toggle.title = "Local chat (click to switch to global, or start a message with ! to send it to global)";
+			toggle.textContent = t("chat.scope.local");
+			toggle.title = t("chat.scope.title.local");
 			toggle.setAttribute("aria-pressed", "false");
 			toggle.classList.add("chat-scope-toggle--local");
 			toggle.classList.remove("chat-scope-toggle--global");

@@ -8,6 +8,7 @@
 	<title>EasyRPG Multiplayer</title>
 	<link rel="stylesheet" href="/styles/variables.css">
 	<link rel="stylesheet" href="/styles/mobile-game.css">
+	<script type="module" src="/src/i18n.js"></script>
 	<script type="module" src="/src/mobile-game.js"></script>
 </head>
 <body>
@@ -16,13 +17,13 @@
 		<p id="mobile-error" role="alert" hidden></p>
 
 		<nav id="mobile-toolbar" aria-label="Game controls">
-			<button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+			<button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-i18n="mobile.menu">
 				Menu
 			</button>
-			<button id="mobile-chat-toggle" type="button" aria-expanded="false">
+			<button id="mobile-chat-toggle" type="button" aria-expanded="false" data-i18n="mobile.chat">
 				Chat
 			</button>
-			<button id="mobile-screenshot-button" type="button" aria-label="Download game screenshot" title="Download game screenshot" disabled>
+			<button id="mobile-screenshot-button" type="button" aria-label="Download game screenshot" title="Download game screenshot" disabled data-i18n-aria-label="game.screenshot.download" data-i18n-title="game.screenshot.download">
 				<svg viewBox="0 0 24 24" aria-hidden="true">
 					<path d="M4 7h3l1.5-2h7L17 7h3v12H4z" />
 					<circle cx="12" cy="13" r="3.5" />
@@ -33,7 +34,7 @@
 					<path d="M13.5 13.5H10m3.5 0V10m0 3.5l-4-4m.5-8h3.5m0 0V5m0-3.5l-4 4M5 1.5H1.5m0 0V5m0-3.5l4 4m-4 4.5v3.5m0 0H5m-3.5 0l4-4" />
 				</svg>
 				<svg class="icon-fullscreen-exit" viewBox="0 0 15 15" aria-hidden="true">
-					<path d="M9.5 9.5H13m-3.5 0V13m0-3.5l4 4M13 5.5H9.5m0 0V2m0 3.5l4-4M2 5.5h3.5m0 0V2m0 3.5l-4-4M5.5 13V9.5m0 0H2m3.5 0l-4 4" />
+					<path d="M9.5 9.5H13m-3.5 0V13m0-3.5l4 4M13 5.5H9.5m0 0V2m0 3.5l4-4M2 5.5h3.5m0 0V2m0 3.5l-4-4M5.5 13V9.5m0 0H2m3.5 0l4-4" />
 				</svg>
 			</button>
 		</nav>
@@ -41,61 +42,63 @@
 
 		<section id="mobile-menu" role="dialog" aria-modal="false" aria-labelledby="mobile-menu-title" hidden>
 			<header class="mobile-menu-header">
-				<h1 id="mobile-menu-title">Game menu</h1>
-				<button id="mobile-menu-close" type="button" aria-label="Close menu">&times;</button>
+				<h1 id="mobile-menu-title" data-i18n="mobile.gameMenu">Game menu</h1>
+				<button id="mobile-menu-close" type="button" aria-label="Close menu" data-i18n-aria-label="mobile.closeMenu">&times;</button>
 			</header>
 
 			<div class="mobile-menu-actions">
-				<a href="/">Games</a>
-				<button id="mobile-theme-toggle" type="button">Switch theme</button>
-				<button id="mobile-account-toggle" type="button">Account</button>
-				<button id="mobile-savefiles" type="button">Manage savefiles</button>
-				<button id="mobile-sprite-picker" type="button">Change sprite</button>
-				<a id="desktop-version-link" href="/game.html">Desktop version</a>
+				<a href="/" data-i18n="nav.games">Games</a>
+				<button id="mobile-theme-toggle" type="button" data-i18n="mobile.switchTheme">Switch theme</button>
+				<button id="mobile-account-toggle" type="button" data-i18n="mobile.account">Account</button>
+				<button id="mobile-language-toggle" type="button" data-i18n="language.select">Language</button>
+				<button id="mobile-savefiles" type="button" data-i18n="mobile.manageSavefiles">Manage savefiles</button>
+				<button id="mobile-sprite-picker" type="button" data-i18n="mobile.changeSprite">Change sprite</button>
+				<a id="desktop-version-link" href="/game.html" data-i18n="game.desktopVersion">Desktop version</a>
 			</div>
+			<div id="mobile-language-menu" class="language-menu" hidden role="menu" aria-label="Languages"></div>
 			<fieldset id="mobile-touch-control-settings">
-				<legend>Touch controls</legend>
+				<legend data-i18n="mobile.touchControls">Touch controls</legend>
 				<div class="mobile-touch-control-options">
-					<label>Directions size
+					<label data-i18n="mobile.directionsSize">Directions size
 						<select data-touch-control-setting="dpad-size">
-							<option value="small">Small</option>
-							<option value="medium" selected>Default</option>
-							<option value="large">Large</option>
+							<option value="small" data-i18n="mobile.size.small">Small</option>
+							<option value="medium" selected data-i18n="mobile.size.default">Default</option>
+							<option value="large" data-i18n="mobile.size.large">Large</option>
 						</select>
 					</label>
-					<label>Action buttons size
+					<label data-i18n="mobile.actionButtonsSize">Action buttons size
 						<select data-touch-control-setting="actions-size">
-							<option value="small">Small</option>
-							<option value="medium" selected>Default</option>
-							<option value="large">Large</option>
+							<option value="small" data-i18n="mobile.size.small">Small</option>
+							<option value="medium" selected data-i18n="mobile.size.default">Default</option>
+							<option value="large" data-i18n="mobile.size.large">Large</option>
 						</select>
 					</label>
-					<label>Directions vertical position
+					<label data-i18n="mobile.directionsPosition">Directions vertical position
 						<select data-touch-control-setting="dpad-alignment">
-							<option value="auto" selected>Automatic</option>
-							<option value="center">Center</option>
-							<option value="bottom">Bottom</option>
+							<option value="auto" selected data-i18n="mobile.position.auto">Automatic</option>
+							<option value="center" data-i18n="mobile.position.center">Center</option>
+							<option value="bottom" data-i18n="mobile.position.bottom">Bottom</option>
 						</select>
 					</label>
-					<label>Action buttons vertical position
+					<label data-i18n="mobile.actionsPosition">Action buttons vertical position
 						<select data-touch-control-setting="actions-alignment">
-							<option value="center" selected>Center</option>
-							<option value="bottom">Bottom</option>
+							<option value="center" selected data-i18n="mobile.position.center">Center</option>
+							<option value="bottom" data-i18n="mobile.position.bottom">Bottom</option>
 						</select>
 					</label>
 					<label class="mobile-touch-opacity-setting">
-						<span>D-pad opacity <output data-touch-control-output="dpad-opacity">100%</output></span>
+						<span data-i18n="mobile.dpadOpacity">D-pad opacity <output data-touch-control-output="dpad-opacity">100%</output></span>
 						<input type="range" min="5" max="100" step="5" value="100" data-touch-control-setting="dpad-opacity">
 					</label>
 					<label class="mobile-touch-opacity-setting">
-						<span>Action pad opacity <output data-touch-control-output="apad-opacity">100%</output></span>
+						<span data-i18n="mobile.apadOpacity">Action pad opacity <output data-touch-control-output="apad-opacity">100%</output></span>
 						<input type="range" min="5" max="100" step="5" value="100" data-touch-control-setting="apad-opacity">
 					</label>
 				</div>
 			</fieldset>
 			<fieldset id="mobile-extra-control-settings">
-				<legend>Extra touch buttons</legend>
-				<p>Select buttons to add beside A and B.</p>
+				<legend data-i18n="mobile.extraTouchButtons">Extra touch buttons</legend>
+				<p data-i18n="mobile.extraButtonsDesc">Select buttons to add beside A and B.</p>
 				<div class="mobile-extra-control-options">
 					<label><input type="checkbox" data-extra-control-setting="Digit0"> 0</label>
 					<label><input type="checkbox" data-extra-control-setting="Digit1"> 1</label>
@@ -110,13 +113,13 @@
 					<label><input type="checkbox" data-extra-control-setting="ShiftLeft"> Shift</label>
 				</div>
 			</fieldset>
-			<p class="mobile-brand">EasyRPG Multiplayer · Powered by EasyRPG</p>
+			<p class="mobile-brand" data-i18n="mobile.brand">EasyRPG Multiplayer · Powered by EasyRPG</p>
 
 			<section class="mobile-game-info" aria-labelledby="mobile-game-info-title">
-				<h2 id="mobile-game-info-title">Game information</h2>
+				<h2 id="mobile-game-info-title" data-i18n="mobile.gameInformation">Game information</h2>
 				<dl>
-					<div><dt>Connection</dt><dd id="mobile-connection-status" class="connection-indicator" role="status" aria-label="Not connected"></dd></div>
-					<div><dt>Location</dt><dd id="mobile-map-id">none</dd></div>
+					<div><dt data-i18n="mobile.connection">Connection</dt><dd id="mobile-connection-status" class="connection-indicator" role="status" aria-label="Not connected"></dd></div>
+					<div><dt data-i18n="mobile.location">Location</dt><dd id="mobile-map-id">none</dd></div>
 				</dl>
 			</section>
 		</section>

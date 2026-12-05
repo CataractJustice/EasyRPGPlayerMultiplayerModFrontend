@@ -1,3 +1,5 @@
+import { t } from "./i18n.js";
+
 export function setupAuthDialogs(auth) {
 	// Register dialog
 	const registerDialog = document.getElementById("register-dialog");
@@ -29,15 +31,15 @@ export function setupAuthDialogs(auth) {
 		const guestUuid = document.getElementById("register-guest-uuid").value.trim();
 		
 		if (password !== confirm) {
-			registerError.textContent = "Passwords do not match.";
+			registerError.textContent = t("auth.passwordsDontMatch");
 			return;
 		}
 		if (!/^[A-Za-z0-9_-]+$/.test(username)) {
-			registerError.textContent = "Username may only contain letters, numbers, dashes (-) and underscores (_).";
+			registerError.textContent = t("auth.usernameRules");
 			return;
 		}
 		if (password.length < 8) {
-			registerError.textContent = "Password must be at least 8 characters.";
+			registerError.textContent = t("auth.passwordMinLength");
 			return;
 		}
 		
@@ -46,7 +48,7 @@ export function setupAuthDialogs(auth) {
 			registerDialog.close();
 			window.reloadPage?.();
 		} else {
-			registerError.textContent = result.error || "Registration failed.";
+			registerError.textContent = result.error || t("auth.registrationFailed");
 		}
 	});
 
@@ -72,7 +74,7 @@ export function setupAuthDialogs(auth) {
 			loginDialog.close();
 			window.reloadPage?.();
 		} else {
-			loginError.textContent = result.error || "Login failed.";
+			loginError.textContent = result.error || t("auth.loginFailed");
 		}
 	});
 
@@ -109,7 +111,7 @@ export function setupAuthDialogs(auth) {
 			loadGuestDialog.close();
 			window.reloadPage?.();
 		} else {
-			loadGuestError.textContent = result.error || "Failed to load guest account.";
+			loadGuestError.textContent = result.error || t("auth.loadGuestFailed");
 		}
 	});
 

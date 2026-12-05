@@ -1,4 +1,5 @@
 import { uploadSaveFile, downloadSaveFile } from "./save-storage.js";
+import { t } from "./i18n.js";
 
 /**
  * Controller for the save file upload/download dialog.
@@ -65,19 +66,19 @@ export class SaveDialogController {
 
 		const button = this.#elements.uploadForm.querySelector("[type='submit']");
 		button.disabled = true;
-		this.#setStatus("Uploading save file...");
+		this.#setStatus(t("save.status.uploading"));
 
 		try {
 			const success = await uploadSaveFile(this.#gameId, file, slot);
 
 			if (success) {
-				this.#setStatus("Save file uploaded successfully.");
+				this.#setStatus(t("save.status.uploaded"));
 				this.#elements.uploadForm.reset();
 			} else {
-				this.#setStatus("Failed to upload save file.");
+				this.#setStatus(t("save.status.uploadFailed"));
 			}
 		} catch (error) {
-			this.#setStatus("An error occurred while uploading the save file.");
+			this.#setStatus(t("save.status.uploadError"));
 			console.error(error);
 		} finally {
 			button.disabled = false;
@@ -93,18 +94,18 @@ export class SaveDialogController {
 
 		const button = this.#elements.downloadForm.querySelector("[type='submit']");
 		button.disabled = true;
-		this.#setStatus("Preparing save file download...");
+		this.#setStatus(t("save.status.preparing"));
 
 		try {
 			const success = await downloadSaveFile(this.#gameId, slot);
 
 			if (success) {
-				this.#setStatus("Save file download started.");
+				this.#setStatus(t("save.status.downloaded"));
 			} else {
-				this.#setStatus("Failed to download save file.");
+				this.#setStatus(t("save.status.downloadFailed"));
 			}
 		} catch (error) {
-			this.#setStatus("An error occurred while downloading the save file.");
+			this.#setStatus(t("save.status.downloadError"));
 			console.error(error);
 		} finally {
 			button.disabled = false;

@@ -1,4 +1,6 @@
 import { getApiBaseUrl } from "./config.js";
+import { initI18n, t } from "./i18n.js";
+import { setupLanguageSelector } from "./language-selector.js";
 
 /**
  * Format a number of seconds as a compact human readable duration.
@@ -12,12 +14,12 @@ export function formatPlaytime(totalSeconds) {
 	const minutes = Math.floor((seconds % 3600) / 60);
 
 	if (hours > 0) {
-		return `${hours}h ${minutes}m`;
+		return t("account.playtime.hours", { hours, minutes });
 	}
 	if (minutes > 0) {
-		return `${minutes}m`;
+		return t("account.playtime.minutes", { minutes });
 	}
-	return `${seconds}s`;
+	return t("account.playtime.seconds", { seconds });
 }
 
 /**
@@ -78,6 +80,9 @@ function renderRows(rows) {
  * profile of another player at /account/<id>.
  */
 export async function initAccountPage() {
+	initI18n();
+	setupLanguageSelector();
+
 	const title = document.getElementById("profile-title");
 	const errorEl = document.getElementById("profile-error");
 	const targetId = getTargetAccountId();
@@ -90,17 +95,17 @@ export async function initAccountPage() {
 			);
 
 			if (!ok) {
-				title.textContent = "Account";
-				errorEl.textContent = data.error || "Account not found.";
+				title.textContent = t("account.title");
+				errorEl.textContent = data.error || t("account.notFound");
 				renderRows([]);
 				return;
 			}
 
-			title.textContent = data.username || "Player";
+			title.textContent = data.username || t("account.player");
 			renderRows([
-				{ label: "Username", value: data.username },
-				{ label: "Account type", value: data.accountType },
-				{ label: "Total playtime", value: formatPlaytime(data.playtimeTotal) }
+				{ label: t("account.label.username"), value: data.username },
+				{ label: t("account.label.accountType"), value: data.accountType === "registered" ? t("player.type.registered") : t("player.type.guest") },
+				{ label: t("account.label.totalPlaytime"), value: formatPlaytime(data.playtimeTotal) }
 			]);
 			return;
 		}
@@ -111,29 +116,29 @@ export async function initAccountPage() {
 		});
 
 		if (!ok || !data.authenticated) {
-			title.textContent = "Account";
-			errorEl.textContent = "You are not signed in.";
+			title.textContent = t("account.title");
+			errorEl.textContent = t("account.notSignedIn");
 			renderRows([]);
 			return;
 		}
 
-		title.textContent = data.username || "Your account";
+		title.textContent = data.username || t("account.yourAccount");
 
 		const rows = [
-			{ label: "Username", value: data.username },
-			{ label: "Account type", value: data.accountType },
-			{ label: "Account ID", value: data.accountId },
-			{ label: "Total playtime", value: formatPlaytime(data.playtimeTotal) }
+			{ label: t("account.label.username"), value: data.username },
+			{ label: t("account.label.accountType"), value: data.accountType === "registered" ? t("player.type.registered") : t("player.type.guest") },
+			{ label: t("account.label.accountId"), value: data.accountId },
+			{ label: t("account.label.totalPlaytime"), value: formatPlaytime(data.playtimeTotal) }
 		];
 
 		// The guest UUID is private and only ever shown to its owner.
 		if (data.accountType === "guest" && data.guestUuid) {
-			rows.push({ label: "Guest UUID (private)", value: data.guestUuid });
+			rows.push({ label: t("account.label.guestUuidPrivate"), value: data.guestUuid });
 		}
 
 		renderRows(rows);
 	} catch (error) {
 		console.error("Failed to load account page:", error);
-		errorEl.textContent = "Failed to load account info.";
+		errorEl.textContent = t("account.loadFailed");
 	}
 }

@@ -10,6 +10,8 @@
 
 const STORAGE_KEY = "site-theme";
 
+import { t, onLanguageChange } from "./i18n.js";
+
 export function initTheme() {
 	const saved = localStorage.getItem(STORAGE_KEY);
 	const prefersLight = saved === "light";
@@ -23,15 +25,21 @@ export function initTheme() {
 		return;
 	}
 
-	button.setAttribute("aria-pressed", String(prefersLight));
-	button.setAttribute("aria-label", prefersLight ? "Switch to dark theme" : "Switch to light theme");
+	const updateLabel = () => {
+		const isLight = document.documentElement.classList.contains("light");
+		button.setAttribute("aria-pressed", String(isLight));
+		button.setAttribute("aria-label", t(isLight ? "theme.switchToDark" : "theme.switchToLight"));
+	};
+
+	updateLabel();
 
 	button.addEventListener("click", () => {
 		const root = document.documentElement;
 		const isLight = root.classList.toggle("light");
 
 		localStorage.setItem(STORAGE_KEY, isLight ? "light" : "dark");
-		button.setAttribute("aria-pressed", String(isLight));
-		button.setAttribute("aria-label", isLight ? "Switch to dark theme" : "Switch to light theme");
+		updateLabel();
 	});
+
+	onLanguageChange(updateLabel);
 }
