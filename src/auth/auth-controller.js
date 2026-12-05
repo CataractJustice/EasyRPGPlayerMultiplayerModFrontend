@@ -1,5 +1,6 @@
 import { authService } from "./auth-service.js";
 import { authSession } from "./auth-session.js";
+import { t } from "../i18n.js";
 
 export class AuthController {
 	#elements = {};
@@ -98,7 +99,7 @@ export class AuthController {
 			this.#notify(authSession.buildAuthResult(false));
 		} else {
 			this.#showPrompt();
-			this.#elements.usernameError.textContent = "Failed to create guest account. Please try again.";
+			this.#elements.usernameError.textContent = t("auth.guestFailedCreate");
 		}
 	}
 
@@ -164,19 +165,19 @@ export class AuthController {
 		const username = this.#elements.usernameInput.value.trim();
 
 		if (!username) {
-			this.#elements.usernameError.textContent = "Please enter a username.";
+			this.#elements.usernameError.textContent = t("auth.usernameRequired");
 			return;
 		}
 
 		if (!/^[A-Za-z0-9_-]+$/.test(username)) {
 			this.#elements.usernameError.textContent =
-				"Username may only contain letters, numbers, dashes (-) and underscores (_).";
+				t("auth.usernameRules");
 			return;
 		}
 
 		const result = await authSession.updateGuestUsername(username);
 		if (!result.success) {
-			this.#elements.usernameError.textContent = result.error || "Failed to set username.";
+			this.#elements.usernameError.textContent = result.error || t("auth.usernameSetFailed");
 			return;
 		}
 

@@ -1,5 +1,6 @@
 import { loadXYZ } from "./xyz-loader.js";
 import { SPRITES_PER_PAGE } from "./config.js";
+import { t } from "./i18n.js";
 
 /**
  * Loads a character sprite and creates an animated canvas.
@@ -329,7 +330,7 @@ export class SpritePickerController {
             this.#cleanup();
 
             const message = document.createElement("p");
-            message.textContent = "Unable to load character sprites.";
+            message.textContent = t("sprite.error.load");
             this.#elements.grid.appendChild(message);
 
             console.error(error);
@@ -435,8 +436,8 @@ export class SpritePickerController {
 
         empty.textContent =
             this.#category === "favorites"
-                ? "No favorite sprites yet."
-                : "No character sprites available.";
+                ? t("sprite.empty.favorites")
+                : t("sprite.empty.all");
 
         this.#elements.grid.appendChild(empty);
         return;
@@ -466,8 +467,8 @@ export class SpritePickerController {
 
         const label = document.createElement("span");
 
-        label.className = "sprite-label";
-        label.textContent = `${sheet} #${index}`;
+		label.className = "sprite-label";
+		label.textContent = t("sprite.label", { sheet, index });
 
         const star = document.createElement("button");
 
@@ -479,10 +480,10 @@ export class SpritePickerController {
 
         star.classList.toggle("favorited", favorite);
 
-        star.setAttribute(
-            "aria-label",
-            favorite ? "Remove from favorites" : "Add to favorites"
-        );
+		star.setAttribute(
+			"aria-label",
+			favorite ? t("sprite.favorite.remove") : t("sprite.favorite.add")
+		);
 
         star.setAttribute("aria-pressed", String(favorite));
 
@@ -574,7 +575,7 @@ export class SpritePickerController {
             if (renderId === this.#renderId && item.isConnected) {
                 const errorLabel = document.createElement("small");
 
-                errorLabel.textContent = "Preview unavailable";
+                errorLabel.textContent = t("sprite.previewUnavailable");
 
                 selectButton.appendChild(errorLabel);
             }
@@ -675,8 +676,8 @@ export class SpritePickerController {
     star.setAttribute(
         "aria-label",
         isFavorite
-            ? "Remove from favorites"
-            : "Add to favorites"
+            ? t("sprite.favorite.remove")
+            : t("sprite.favorite.add")
     );
 
     star.setAttribute("aria-pressed", String(isFavorite));
@@ -706,7 +707,7 @@ export class SpritePickerController {
         // Show empty message if necessary.
         if (!this.#elements.grid.querySelector(".sprite-item")) {
             const empty = document.createElement("p");
-            empty.textContent = "No favorite sprites yet.";
+            empty.textContent = t("sprite.empty.favorites");
             this.#elements.grid.appendChild(empty);
         }
     }

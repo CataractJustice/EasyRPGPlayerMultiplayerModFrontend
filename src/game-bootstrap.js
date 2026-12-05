@@ -26,6 +26,8 @@ import { setupAccountMenu, updateAccountMenu } from "./account-menu.js";
 import { setupAuthDialogs } from "./account-dialogs.js";
 import { updateAccountInfoDialog } from "./account-info.js";
 import { setupBeforeUnloadGuard, reloadPage, startPlaytimeTracker } from "./game-lifecycle.js";
+import { initI18n, t, applyTranslations } from "./i18n.js";
+import { setupLanguageSelector } from "./language-selector.js";
 
 export function isIntegratedChatMode() {
 	const params = new URLSearchParams(window.location.search);
@@ -61,6 +63,9 @@ function initIntegratedChat(playerFrame, chat) {
 }
 
 export async function initGamePage() {
+	await initI18n();
+	setupLanguageSelector();
+
 	const gameId = getGameName();
 
 	if (!gameId) {
@@ -76,7 +81,7 @@ export async function initGamePage() {
 		const screenshotStatus = document.getElementById("game-screenshot-status");
 		const chatHeader = document.querySelector(".chat-header");
 		if (!playerActions || !chatHeaderActions || !screenshotStatus || !chatHeader) {
-			throw new Error("The game action controls could not be moved into the chat header.");
+			throw new Error(t("error.gameControlsMoved"));
 		}
 		chatHeaderActions.append(playerActions);
 		chatHeader.append(screenshotStatus);
@@ -146,11 +151,11 @@ const trackedPlayers = new Set();
 	}
 
 	function playerName(p) {
-		return p?.name || p?.id || "Unknown";
+		return p?.name || p?.id || t("player.unknown");
 	}
 
 	function accountTypeLabel(accountType) {
-		return accountType === "registered" ? "Registered" : "Guest";
+		return accountType === "registered" ? t("player.type.registered") : t("player.type.guest");
 	}
 
 	function friendState(accountId) {
@@ -192,7 +197,7 @@ const trackedPlayers = new Set();
 		const button = document.createElement("button");
 		button.type = "button";
 		button.className = `player-action player-action--track ${isTracked ? "player-action--tracked" : ""}`;
-		button.textContent = isTracked ? "Tracking" : "Track";
+		button.textContent = isTracked ? t("player.tracking") : t("player.track");
 		button.setAttribute("aria-pressed", String(isTracked));
 		button.addEventListener("click", () => onToggle(playerId, button));
 		return button;
@@ -208,7 +213,7 @@ const trackedPlayers = new Set();
 	function makeOnlineDot(online) {
 		const dot = document.createElement("span");
 		dot.className = `player-online-dot ${online ? "player-online-dot--on" : "player-online-dot--off"}`;
-		dot.title = online ? "Online" : "Offline";
+		dot.title = online ? t("player.online") : t("player.offline");
 		return dot;
 	}
 
@@ -248,7 +253,7 @@ const trackedPlayers = new Set();
 		if (isSelf) {
 			const you = document.createElement("span");
 			you.className = "player-you";
-			you.textContent = "You";
+			you.textContent = t("player.you");
 			row.append(you);
 			return row;
 		}
@@ -267,13 +272,13 @@ const trackedPlayers = new Set();
 			if (isNowTracked) {
 				trackedPlayers.add(id);
 				forwardStartTrackingPlayer(playerFrame, id);
-				button.textContent = "Tracking";
+				button.textContent = t("player.tracking");
 				button.classList.add("player-action--tracked");
 				button.setAttribute("aria-pressed", "true");
 			} else {
 				trackedPlayers.delete(id);
 				forwardStopTrackingPlayer(playerFrame, id);
-				button.textContent = "Track";
+				button.textContent = t("player.track");
 				button.classList.remove("player-action--tracked");
 				button.setAttribute("aria-pressed", "false");
 			}
@@ -282,22 +287,22 @@ const trackedPlayers = new Set();
 		if (!canFriend) {
 			// no friend actions
 		} else if (state === "none") {
-			actions.append(makeButton("Add friend", "player-action--add", () =>
+			actions.append(makeButton(t("player.addFriend"), "player-action--add", () =>
 				runFriendAction(() => sendFriendRequest(player.id))
 			));
 		} else if (state === "outgoing") {
-			actions.append(makeButton("Cancel", "player-action--cancel", () =>
+			actions.append(makeButton(t("player.cancel"), "player-action--cancel", () =>
 				runFriendAction(() => removeFriend(player.id))
 			));
 		} else if (state === "incoming") {
-			actions.append(makeButton("Accept", "player-action--accept", () =>
+			actions.append(makeButton(t("player.accept"), "player-action--accept", () =>
 				runFriendAction(() => respondFriendRequest(player.id, true))
 			));
-			actions.append(makeButton("Decline", "player-action--cancel", () =>
+			actions.append(makeButton(t("player.decline"), "player-action--cancel", () =>
 				runFriendAction(() => respondFriendRequest(player.id, false))
 			));
 		} else {
-			actions.append(makeButton("Unfriend", "player-action--cancel", () =>
+			actions.append(makeButton(t("player.unfriend"), "player-action--cancel", () =>
 				runFriendAction(() => removeFriend(player.id))
 			));
 		}
@@ -329,13 +334,13 @@ const trackedPlayers = new Set();
 				if (isNowTracked) {
 					trackedPlayers.add(id);
 					forwardStartTrackingPlayer(playerFrame, id);
-					button.textContent = "Tracking";
+					button.textContent = t("player.tracking");
 					button.classList.add("player-action--tracked");
 					button.setAttribute("aria-pressed", "true");
 				} else {
 					trackedPlayers.delete(id);
 					forwardStopTrackingPlayer(playerFrame, id);
-					button.textContent = "Track";
+					button.textContent = t("player.track");
 					button.classList.remove("player-action--tracked");
 					button.setAttribute("aria-pressed", "false");
 				}
@@ -343,18 +348,18 @@ const trackedPlayers = new Set();
 		}
 
 		if (currentFriendsMode === "incoming") {
-			actions.append(makeButton("Accept", "player-action--accept", () =>
+			actions.append(makeButton(t("player.accept"), "player-action--accept", () =>
 				runFriendAction(() => respondFriendRequest(friend.id, true))
 			));
-			actions.append(makeButton("Decline", "player-action--cancel", () =>
+			actions.append(makeButton(t("player.decline"), "player-action--cancel", () =>
 				runFriendAction(() => respondFriendRequest(friend.id, false))
 			));
 		} else if (currentFriendsMode === "outgoing") {
-			actions.append(makeButton("Cancel", "player-action--cancel", () =>
+			actions.append(makeButton(t("player.cancel"), "player-action--cancel", () =>
 				runFriendAction(() => removeFriend(friend.id))
 			));
 		} else {
-			actions.append(makeButton("Unfriend", "player-action--cancel", () =>
+			actions.append(makeButton(t("player.unfriend"), "player-action--cancel", () =>
 				runFriendAction(() => removeFriend(friend.id))
 			));
 		}
@@ -372,14 +377,14 @@ const trackedPlayers = new Set();
 
 		const selfId = currentAccountId();
 		const countTitle = currentPlayersMode === "map"
-			? "Players on this map"
-			: "Players in this game";
+			? t("players.title.map")
+			: t("players.title.game");
 
 		playersList.replaceChildren();
 		playersList.append(makeCountHeader(countTitle, players.length));
 
 		if (!players.length) {
-			playersList.append(emptyRowElement("No players"));
+			playersList.append(emptyRowElement(t("players.empty")));
 			return;
 		}
 
@@ -404,16 +409,16 @@ const trackedPlayers = new Set();
 		// with its own titled count.
 		if (currentFriendsMode === "friends") {
 			if (!sorted.length) {
-				friendsList.append(emptyRowElement("No friends"));
+				friendsList.append(emptyRowElement(t("friends.empty")));
 				return;
 			}
 			const online = sorted.filter((f) => f.online);
 			const offline = sorted.filter((f) => !f.online);
-			friendsList.append(makeCountHeader("Friends online", online.length));
+			friendsList.append(makeCountHeader(t("friends.title.online"), online.length));
 			for (const friend of online) {
 				friendsList.append(buildFriendRow(friend));
 			}
-			friendsList.append(makeCountHeader("Friends offline", offline.length));
+			friendsList.append(makeCountHeader(t("friends.title.offline"), offline.length));
 			for (const friend of offline) {
 				friendsList.append(buildFriendRow(friend));
 			}
@@ -421,17 +426,17 @@ const trackedPlayers = new Set();
 		}
 
 		const countTitle = currentFriendsMode === "outgoing"
-			? "Outgoing friend requests"
-			: "Incoming friend requests";
+			? t("friends.title.outgoing")
+			: t("friends.title.incoming");
 
 		friendsList.append(makeCountHeader(countTitle, sorted.length));
 
 		if (!sorted.length) {
 			friendsList.append(emptyRowElement(
 				currentFriendsMode === "outgoing"
-					? "No outgoing requests"
-					: "No incoming requests"
-			));
+					? t("friends.empty.outgoing")
+					: t("friends.empty.incoming"
+			)));
 			return;
 		}
 

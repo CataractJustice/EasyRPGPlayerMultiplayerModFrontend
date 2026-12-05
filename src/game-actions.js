@@ -1,7 +1,7 @@
 export async function downloadGameScreenshot(playerFrame, gameId) {
 	const canvas = playerFrame?.contentDocument?.getElementById("canvas");
 	if (!canvas || typeof canvas.toBlob !== "function" || !canvas.width || !canvas.height) {
-		throw new Error("The game canvas is not ready for a screenshot.");
+		throw new Error(t("error.gameCanvasNotReady"));
 	}
 
 	const blob = await new Promise((resolve, reject) => {
@@ -10,7 +10,7 @@ export async function downloadGameScreenshot(playerFrame, gameId) {
 				if (result) {
 					resolve(result);
 				} else {
-					reject(new Error("The game screenshot could not be created."));
+					reject(new Error(t("error.screenshotNotCreated")));
 				}
 			}, "image/png");
 		} catch (error) {
@@ -57,7 +57,7 @@ export function setupScreenshotButton(screenshotButton, screenshotStatus, downlo
 			screenshotStatus.textContent = "";
 			try {
 				await downloadScreenshot();
-				screenshotStatus.textContent = "Screenshot downloaded.";
+				screenshotStatus.textContent = t("save.status.screenshotDownloaded");
 				screenshotStatusTimeout = window.setTimeout(() => {
 					screenshotStatus.textContent = "";
 				}, 2500);

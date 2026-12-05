@@ -455,3 +455,48 @@ main {
 [hidden] {
   display: none !important;
 }
+
+/* Language selector menu (mirrors the account menu) */
+
+.language-menu {
+	position: absolute;
+	top: calc(var(--header-height) + var(--space-sm));
+	right: var(--space-3xl);
+	min-width: 12rem;
+	background: var(--color-bg-panel);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	box-shadow: var(--shadow-card);
+	z-index: 1002;
+	display: none;
+	flex-direction: column;
+	padding: var(--space-sm);
+}
+
+.language-menu--open {
+	display: flex;
+}
+
+.language-menu-item {
+	width: 100%;
+	padding: var(--space-sm) var(--space-md);
+	background: none;
+	border: none;
+	border-radius: var(--radius-sm);
+	color: var(--color-text-primary);
+	font-size: var(--font-size-md);
+	font-family: inherit;
+	cursor: pointer;
+	text-align: left;
+	transition: background-color 0.15s ease;
+}
+
+.language-menu-item:hover {
+	background: var(--color-bg-panel-hover);
+	color: var(--color-text-info);
+}
+
+.language-menu-item--active {
+	font-weight: 600;
+	background: var(--color-bg-button);
+}

@@ -1,4 +1,6 @@
 import { loadItem, saveItem } from "./storage.js";
+import { initI18n, t, onLanguageChange } from "./i18n.js";
+import { setupLanguageSelector } from "./language-selector.js";
 
 const gameFrame = document.getElementById("game-page");
 const stage = document.getElementById("mobile-stage");
@@ -23,16 +25,28 @@ const gameId = params.get("game") || (routeGame.includes(".") ? "" : routeGame);
 const usesIntegratedChat = params.has("integrated-chat");
 const testPlayEnabled = params.has("test-play");
 
-if (!gameId) {
-	mobileError.textContent = "The game could not be determined. Open the mobile page from a game's page.";
-	mobileError.hidden = false;
-} else {
-	document.title = `${gameId} – EasyRPG Multiplayer`;
-	params.set("game", gameId);
-	document.getElementById("desktop-version-link").href = `/game.html?${params}`;
-	gameFrame.src = `/game.html?${params}`;
-	setupMobileGame();
-}
+initI18n().then(() => {
+	if (!gameId) {
+		mobileError.textContent = t("mobile.error.noGame");
+		mobileError.hidden = false;
+	} else {
+		document.title = `${gameId} – ${t("app.name")}`;
+		params.set("game", gameId);
+		document.getElementById("desktop-version-link").href = `/game.html?${params}`;
+		gameFrame.src = `/game.html?${params}`;
+		setupMobileGame();
+	}
+
+	setupLanguageSelector();
+
+	onLanguageChange(() => {
+		document.title = `${gameId} – ${t("app.name")}`;
+		if (!mobileError.hidden) {
+			mobileError.textContent = t("mobile.error.noGame");
+		}
+		updateFullscreenState();
+	});
+});
 
 function setupMobileGame() {
 	const readyButtons = [
@@ -320,7 +334,7 @@ function setupMobileGame() {
 		}
 		chatContainer.dataset.mobileClosed = String(!open);
 		chatToggle.setAttribute("aria-expanded", String(open));
-		chatToggle.setAttribute("aria-label", open ? "Close web chat" : "Open web chat");
+		chatToggle.setAttribute("aria-label", open ? t("mobile.closeWebChat") : t("mobile.openWebChat"));
 		document.body.classList.toggle("chat-open", open);
 		syncChatButtonState();
 	}
@@ -358,10 +372,10 @@ function setupMobileGame() {
 		try {
 			const takeScreenshot = gamePageWindow?.EasyRPGMultiplayer?.downloadScreenshot;
 			if (typeof takeScreenshot !== "function") {
-				throw new Error("The game screenshot is not ready.");
+				throw new Error(t("mobile.screenshotNotReady"));
 			}
 			await takeScreenshot();
-			screenshotStatus.textContent = "Screenshot downloaded.";
+			screenshotStatus.textContent = t("save.status.screenshotDownloaded");
 			screenshotStatus.hidden = false;
 			screenshotStatusTimeout = window.setTimeout(() => {
 				screenshotStatus.textContent = "";
@@ -644,7 +658,7 @@ function setupMobileGame() {
 	function updateFullscreenState() {
 		const active = document.fullscreenElement === stage;
 		stage.classList.toggle("is-fullscreen", active);
-		const label = active ? "Exit fullscreen" : "Enter fullscreen";
+		const label = active ? t("game.fullscreen.exit") : t("game.fullscreen.enter");
 		fullscreenToggle.setAttribute("aria-label", label);
 		fullscreenToggle.title = label;
 	}

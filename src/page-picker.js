@@ -1,6 +1,8 @@
 import { fetchGameList } from "./api-games.js";
 import { fetchPlayerCounts } from "./api-players.js";
 import { PLAYER_COUNT_REFRESH_MS } from "./config.js";
+import { initI18n, t } from "./i18n.js";
+import { setupLanguageSelector } from "./language-selector.js";
 
 /**
  * Entry point for the game selection page.
@@ -8,6 +10,9 @@ import { PLAYER_COUNT_REFRESH_MS } from "./config.js";
  * Renders the game cards and refreshes player counts.
  */
 export function initPickerPage() {
+	initI18n();
+	setupLanguageSelector();
+
 	const pickerMain = document.getElementById("picker-main");
 	const pickerList = document.getElementById("picker-list");
 	const totalPlayersElement = document.getElementById("total-players");
@@ -30,10 +35,10 @@ export function initPickerPage() {
 	}
 
 	function formatPlayerCount(count) {
-		if (typeof count !== "number") return "Players: —";
-		if (count === 0) return "No players online";
-		if (count === 1) return "1 player online";
-		return `${count} players online`;
+		if (typeof count !== "number") return t("picker.players");
+		if (count === 0) return t("picker.noPlayersOnline");
+		if (count === 1) return t("picker.onePlayerOnline");
+		return t("picker.playersOnline", { count });
 	}
 
 	function renderGameCard(game) {
@@ -71,7 +76,7 @@ export function initPickerPage() {
 		pickerList.replaceChildren();
 
 		if (games.length === 0) {
-			showError("No games configured. Add games to /games/ and create /games/games.json.");
+			showError(t("picker.noGames"));
 			return;
 		}
 
@@ -98,7 +103,7 @@ export function initPickerPage() {
 			]);
 			render(counts, games);
 		} catch (err) {
-			showError("Could not load player counts: " + err.message);
+			showError(t("picker.loadFailed", { message: err.message }));
 		}
 	}
 

@@ -31,13 +31,17 @@
 			return protocol + "//" + host;
 		};
 	</script>
+	<script type="module" src="/src/i18n.js"></script>
 	<script type="module" src="/src/game.js"></script>
 </head>
 <body>
 
 	<header class="header">
-		<a href="/" class="header-logo">EasyRPG Multiplayer</a>
+		<a href="/" class="header-logo" data-i18n="app.name">EasyRPG Multiplayer</a>
 		<div class="header-actions">
+			<button class="btn" id="language-toggle" type="button" aria-label="Select language">
+				<span class="language-icon" aria-hidden="true">🌐</span>
+			</button>
 			<button class="btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light theme">
 				<span class="theme-icon theme-icon--light" aria-hidden="true">☀</span>
 				<span class="theme-icon theme-icon--dark" aria-hidden="true">☾</span>
@@ -48,16 +52,18 @@
 		</div>
 	</header>
 
-	<nav id="side-menu" aria-label="Main navigation">
-		<a href="/">Games</a>
+	<nav id="side-menu" aria-label="Main navigation" data-i18n-aria-label="nav.games">
+		<a href="/" data-i18n="nav.games">Games</a>
 	</nav>
 
+	<div id="language-menu" class="language-menu" hidden role="menu" aria-label="Languages"></div>
+
 	<div id="account-menu" class="account-menu" hidden role="menu" aria-label="Account options">
-		<button type="button" class="account-menu-item" id="account-info-btn" role="menuitem">Account Info</button>
-		<button type="button" class="account-menu-item" id="register-btn" role="menuitem">Register Account</button>
-		<button type="button" class="account-menu-item" id="login-btn" role="menuitem">Log In</button>
-		<button type="button" class="account-menu-item" id="load-guest-btn" role="menuitem">Load Guest Account</button>
-		<button type="button" class="account-menu-item account-menu-item--danger" id="logout-btn" role="menuitem">Log Out</button>
+		<button type="button" class="account-menu-item" id="account-info-btn" role="menuitem" data-i18n="account.accountInfo">Account Info</button>
+		<button type="button" class="account-menu-item" id="register-btn" role="menuitem" data-i18n="account.registerAccount">Register Account</button>
+		<button type="button" class="account-menu-item" id="login-btn" role="menuitem" data-i18n="account.login">Log In</button>
+		<button type="button" class="account-menu-item" id="load-guest-btn" role="menuitem" data-i18n="account.loadGuestAccount">Load Guest Account</button>
+		<button type="button" class="account-menu-item account-menu-item--danger" id="logout-btn" role="menuitem" data-i18n="account.logout">Log Out</button>
 	</div>
 
 	<main class="workspace rgp-window" id="game-main">
@@ -72,6 +78,8 @@
 					type="button"
 					aria-label="Download game screenshot"
 					title="Download game screenshot"
+					data-i18n-aria-label="game.screenshot.download"
+					data-i18n-title="game.screenshot.download"
 					disabled>
 					<svg viewBox="0 0 24 24" aria-hidden="true">
 						<path d="M4 7h3l1.5-2h7L17 7h3v12H4z" />
@@ -108,8 +116,8 @@
 				<div class="chat-header-content">
 					<div class="connection-info">
 						<div class="connection-info-entry">
-							<span id="connection-status" class="connection-indicator" role="status" aria-label="Not connected"></span>
-							<span id="map-id" class="connection-info-value">Not connected</span>
+							<span id="connection-status" class="connection-indicator" role="status" aria-label="Not connected" data-i18n-aria-label="game.connection.notConnected"></span>
+							<span id="map-id" class="connection-info-value" data-i18n="game.connection.notConnected">Not connected</span>
 						</div>
 					</div>
 					<div id="chat-header-actions" class="chat-header-actions" role="group" aria-label="Game actions"></div>
@@ -117,18 +125,18 @@
 			</div>
 
 			<div class="chat-tabs" role="tablist">
-				<button type="button" class="chat-tab active" data-tab="chat">Chat</button>
-				<button type="button" class="chat-tab" data-tab="players">Players</button>
-				<button type="button" class="chat-tab" data-tab="friends">Friends</button>
+				<button type="button" class="chat-tab active" data-tab="chat" data-i18n="game.chat.tab.chat">Chat</button>
+				<button type="button" class="chat-tab" data-tab="players" data-i18n="game.chat.tab.players">Players</button>
+				<button type="button" class="chat-tab" data-tab="friends" data-i18n="game.chat.tab.friends">Friends</button>
 			</div>
 			<div id="players-mode-toggle" class="players-mode-toggle" hidden>
-				<button type="button" class="players-mode active" data-mode="game">Game</button>
-				<button type="button" class="players-mode" data-mode="map">Map</button>
+				<button type="button" class="players-mode active" data-mode="game" data-i18n="game.players.mode.game">Game</button>
+				<button type="button" class="players-mode" data-mode="map" data-i18n="game.players.mode.map">Map</button>
 			</div>
 			<div id="friends-mode-toggle" class="players-mode-toggle" hidden>
-				<button type="button" class="friends-mode active" data-friends-mode="friends">Friends</button>
-				<button type="button" class="friends-mode" data-friends-mode="outgoing">Outgoing</button>
-				<button type="button" class="friends-mode" data-friends-mode="incoming">Incoming</button>
+				<button type="button" class="friends-mode active" data-friends-mode="friends" data-i18n="game.friends.mode.friends">Friends</button>
+				<button type="button" class="friends-mode" data-friends-mode="outgoing" data-i18n="game.friends.mode.outgoing">Outgoing</button>
+				<button type="button" class="friends-mode" data-friends-mode="incoming" data-i18n="game.friends.mode.incoming">Incoming</button>
 			</div>
 			<div id="players-list" class="players-list" hidden></div>
 			<div id="friends-list" class="friends-list" hidden></div>
@@ -145,7 +153,7 @@
 
 				<form id="username-form" class="username-prompt-form" novalidate>
 
-					<label for="username-input" class="visually-hidden">
+					<label for="username-input" class="visually-hidden" data-i18n="game.username.label">
 						Username
 					</label>
 
@@ -156,15 +164,16 @@
 						placeholder="Choose a username..."
 						autocomplete="off"
 						maxlength="32"
-						required>
+						required
+						data-i18n-placeholder="game.username.placeholder">
 
-					<button type="submit" id="username-submit" class="username-prompt-submit">
+					<button type="submit" id="username-submit" class="username-prompt-submit" data-i18n="game.username.join">
 						Join
 					</button>
 
 				</form>
 
-				<p class="username-hint">Allowed: A-Z, a-z, 0-9, dash (-) and underscore (_)</p>
+				<p class="username-hint" data-i18n="game.username.hint">Allowed: A-Z, a-z, 0-9, dash (-) and underscore (_)</p>
 
 				<p id="username-error" class="username-prompt-error" role="alert" aria-live="assertive"></p>
 
@@ -177,11 +186,12 @@
 					id="chat-scope-toggle"
 					class="chat-scope-toggle"
 					aria-pressed="false"
-					title="Toggle between local and global chat">
+					title="Toggle between local and global chat"
+					data-i18n-title="game.chat.scope.toggle.title">
 					[L]
 				</button>
 
-				<label for="chat-input" class="visually-hidden">
+				<label for="chat-input" class="visually-hidden" data-i18n="game.chat.input.label">
 					Enter a message
 				</label>
 
@@ -191,9 +201,10 @@
 					placeholder="Enter message..."
 					autocomplete="off"
 					maxlength="500"
-					required>
+					required
+					data-i18n-placeholder="game.chat.input.placeholder">
 
-				<button type="submit">
+				<button type="submit" data-i18n="game.chat.send">
 					Send
 				</button>
 
@@ -205,12 +216,12 @@
 	</main>
 
 	<footer class="footer">
-		<span>EasyRPG Multiplayer</span>
-		<span>Powered by EasyRPG</span>
+		<span data-i18n="app.name">EasyRPG Multiplayer</span>
+		<span data-i18n="app.poweredBy">Powered by EasyRPG</span>
 		<div>
-		<button onclick="openSaveFileManager(gameId)">Manage savefiles</button>
-		<button onclick="openSpritePicker()">Change sprite</button>
-		<a id="mobile-version-link" href="/mobile-game.html">Mobile version</a>
+		<button onclick="openSaveFileManager(gameId)" data-i18n="game.savefiles.manage">Manage savefiles</button>
+		<button onclick="openSpritePicker()" data-i18n="game.sprite.change">Change sprite</button>
+		<a id="mobile-version-link" href="/mobile-game.html" data-i18n="game.mobileVersion">Mobile version</a>
 		</div>
 	</footer>
 
@@ -222,12 +233,13 @@
 	<div class="save-dialog__content">
 
 		<header class="save-dialog__header">
-			<h2 id="saveFileDialogTitle">Save File Manager</h2>
+			<h2 id="saveFileDialogTitle" data-i18n="save.title">Save File Manager</h2>
 
 			<button
 				type="button"
 				class="save-dialog__close"
 				aria-label="Close"
+				data-i18n-aria-label="account.close"
 				onclick="closeSaveFileManager()"
 			>
 				&times;
@@ -236,9 +248,9 @@
 
 		<form id="uploadSaveForm" class="save-form">
 
-			<h3>Upload save file</h3>
+			<h3 data-i18n="save.upload.title">Upload save file</h3>
 
-			<label for="uploadSaveSlot">Save slot</label>
+			<label for="uploadSaveSlot" data-i18n="save.slot.label">Save slot</label>
 
 			<select
 				id="uploadSaveSlot"
@@ -246,20 +258,20 @@
 				class="save-slot-select"
 				required
 			>
-				<option value="">Select a save slot</option>
-				<option value="1">Slot 1</option>
-				<option value="2">Slot 2</option>
-				<option value="3">Slot 3</option>
-				<option value="4">Slot 4</option>
-				<option value="5">Slot 5</option>
-				<option value="6">Slot 6</option>
-				<option value="7">Slot 7</option>
-				<option value="8">Slot 8</option>
-				<option value="9">Slot 9</option>
-				<option value="10">Slot 10</option>
+				<option value="" data-i18n="save.slot.placeholder">Select a save slot</option>
+				<option value="1" data-i18n="save.slot.1">Slot 1</option>
+				<option value="2" data-i18n="save.slot.2">Slot 2</option>
+				<option value="3" data-i18n="save.slot.3">Slot 3</option>
+				<option value="4" data-i18n="save.slot.4">Slot 4</option>
+				<option value="5" data-i18n="save.slot.5">Slot 5</option>
+				<option value="6" data-i18n="save.slot.6">Slot 6</option>
+				<option value="7" data-i18n="save.slot.7">Slot 7</option>
+				<option value="8" data-i18n="save.slot.8">Slot 8</option>
+				<option value="9" data-i18n="save.slot.9">Slot 9</option>
+				<option value="10" data-i18n="save.slot.10">Slot 10</option>
 			</select>
 
-			<label for="uploadSaveFile">Save file (.lsd)</label>
+			<label for="uploadSaveFile" data-i18n="save.file.label">Save file (.lsd)</label>
 
 			<input
 				type="file"
@@ -273,6 +285,7 @@
 			<button
 				type="submit"
 				class="save-button"
+				data-i18n="save.upload.button"
 			>
 				Upload save
 			</button>
@@ -283,9 +296,9 @@
 
 		<form id="downloadSaveForm" class="save-form">
 
-			<h3>Download save file</h3>
+			<h3 data-i18n="save.download.title">Download save file</h3>
 
-			<label for="downloadSaveSlot">Save slot</label>
+			<label for="downloadSaveSlot" data-i18n="save.slot.label">Save slot</label>
 
 			<select
 				id="downloadSaveSlot"
@@ -293,22 +306,23 @@
 				class="save-slot-select"
 				required
 			>
-				<option value="">Select a save slot</option>
-				<option value="1">Slot 1</option>
-				<option value="2">Slot 2</option>
-				<option value="3">Slot 3</option>
-				<option value="4">Slot 4</option>
-				<option value="5">Slot 5</option>
-				<option value="6">Slot 6</option>
-				<option value="7">Slot 7</option>
-				<option value="8">Slot 8</option>
-				<option value="9">Slot 9</option>
-				<option value="10">Slot 10</option>
+				<option value="" data-i18n="save.slot.placeholder">Select a save slot</option>
+				<option value="1" data-i18n="save.slot.1">Slot 1</option>
+				<option value="2" data-i18n="save.slot.2">Slot 2</option>
+				<option value="3" data-i18n="save.slot.3">Slot 3</option>
+				<option value="4" data-i18n="save.slot.4">Slot 4</option>
+				<option value="5" data-i18n="save.slot.5">Slot 5</option>
+				<option value="6" data-i18n="save.slot.6">Slot 6</option>
+				<option value="7" data-i18n="save.slot.7">Slot 7</option>
+				<option value="8" data-i18n="save.slot.8">Slot 8</option>
+				<option value="9" data-i18n="save.slot.9">Slot 9</option>
+				<option value="10" data-i18n="save.slot.10">Slot 10</option>
 			</select>
 
 			<button
 				type="submit"
 				class="save-button"
+				data-i18n="save.download.button"
 			>
 				Download save
 			</button>
@@ -331,18 +345,19 @@
          aria-modal="true" aria-labelledby="sprite-title">
 
         <div class="sprite-header">
-            <h2 id="sprite-title">Choose Your Character</h2>
+            <h2 id="sprite-title" data-i18n="sprite.title">Choose Your Character</h2>
             <button id="sprite-close" type="button"
-                    aria-label="Close">&times;</button>
+                    aria-label="Close"
+                    data-i18n-aria-label="account.close">&times;</button>
         </div>
 
         <div class="sprite-categories">
             <button id="sprite-category-all"
-                    class="active" type="button">
+                    class="active" type="button" data-i18n="sprite.category.all">
                 All Sprites
             </button>
 
-            <button id="sprite-category-favorites" type="button">
+            <button id="sprite-category-favorites" type="button" data-i18n="sprite.category.favorites">
                 ★ Favorites
             </button>
         </div>
@@ -351,12 +366,12 @@
 
         <div class="sprite-footer">
             <div class="sprite-footer-left">
-                <button id="sprite-remove" type="button">
+                <button id="sprite-remove" type="button" data-i18n="sprite.remove">
                     Remove Selection
                 </button>
 
                 <label class="toggle-button">
-                    <span>Animate</span>
+                    <span data-i18n="sprite.animate">Animate</span>
                     <input type="checkbox"
                            id="sprite-animation-toggle" checked>
                     <span class="toggle-switch"></span>
@@ -364,12 +379,12 @@
             </div>
 
         <div class="sprite-pagination">
-            <button id="sprite-prev" type="button">Previous</button>
+            <button id="sprite-prev" type="button" data-i18n="sprite.prev">Previous</button>
             <span id="sprite-page">
                 <input type="text" id="sprite-page-input" value="1" maxlength="4">
                 <span id="sprite-page-total"> / 1</span>
             </span>
-            <button id="sprite-next" type="button">Next</button>
+            <button id="sprite-next" type="button" data-i18n="sprite.next">Next</button>
         </div>
         </div>
     </div>
@@ -382,43 +397,43 @@
 <dialog id="account-info-dialog" class="account-dialog" aria-labelledby="account-info-title">
 	<div class="account-dialog__content">
 		<header class="account-dialog__header">
-			<h2 id="account-info-title">Account Information</h2>
-			<button type="button" class="account-dialog__close" aria-label="Close" onclick="closeAccountInfoDialog()">&times;</button>
+			<h2 id="account-info-title" data-i18n="accountInfo.title">Account Information</h2>
+			<button type="button" class="account-dialog__close" aria-label="Close" data-i18n-aria-label="account.close" onclick="closeAccountInfoDialog()">&times;</button>
 		</header>
 		<div class="account-info-grid">
 			<div class="account-info-row">
-				<span class="account-info-label">Account Type:</span>
+				<span class="account-info-label" data-i18n="accountInfo.label.type">Account Type:</span>
 				<span id="account-info-type" class="account-info-value">—</span>
 			</div>
 			<div class="account-info-row">
-				<span class="account-info-label">Account ID:</span>
+				<span class="account-info-label" data-i18n="accountInfo.label.id">Account ID:</span>
 				<span id="account-info-id" class="account-info-value">—</span>
 			</div>
 			<div class="account-info-row">
-				<span class="account-info-label">Username:</span>
+				<span class="account-info-label" data-i18n="accountInfo.label.username">Username:</span>
 				<span id="account-info-username" class="account-info-value">—</span>
 			</div>
 			<div class="account-info-row">
-				<span class="account-info-label">Total playtime:</span>
+				<span class="account-info-label" data-i18n="accountInfo.label.playtime">Total playtime:</span>
 				<span id="account-info-playtime" class="account-info-value">—</span>
 			</div>
 			<div class="account-info-row" id="account-info-guest-row" hidden>
-				<span class="account-info-label">Guest UUID:</span>
+				<span class="account-info-label" data-i18n="accountInfo.label.guestUuid">Guest UUID:</span>
 				<div class="account-info-guest-field">
 					<span id="account-info-guest-uuid" class="account-info-value account-info-guest-value">—</span>
-					<button type="button" id="account-info-guest-uuid-toggle" class="account-info-guest-toggle" aria-pressed="false" aria-label="Show guest UUID">
+					<button type="button" id="account-info-guest-uuid-toggle" class="account-info-guest-toggle" aria-pressed="false" aria-label="Show guest">
 						Show
 					</button>
 				</div>
 			</div>
 			<div class="account-info-row" id="account-info-expires-row" hidden>
-				<span class="account-info-label">Expires:</span>
+				<span class="account-info-label" data-i18n="accountInfo.label.expires">Expires:</span>
 				<span id="account-info-expires" class="account-info-value">—</span>
 			</div>
 		</div>
 		<div class="account-dialog__actions">
-			<a id="account-info-profile-link" class="btn btn--secondary" href="/account">View full profile</a>
-			<button type="button" class="btn btn--secondary" onclick="closeAccountInfoDialog()">Close</button>
+			<a id="account-info-profile-link" class="btn btn--secondary" href="/account" data-i18n="account.viewFullProfile">View full profile</a>
+			<button type="button" class="btn btn--secondary" onclick="closeAccountInfoDialog()" data-i18n="account.close">Close</button>
 		</div>
 	</div>
 </dialog>
@@ -427,34 +442,34 @@
 <dialog id="register-dialog" class="account-dialog" aria-labelledby="register-title">
 	<div class="account-dialog__content">
 		<header class="account-dialog__header">
-			<h2 id="register-title">Register Account</h2>
-			<button type="button" class="account-dialog__close" aria-label="Close" onclick="closeRegisterDialog()">&times;</button>
+			<h2 id="register-title" data-i18n="register.title">Register Account</h2>
+			<button type="button" class="account-dialog__close" aria-label="Close" data-i18n-aria-label="account.close" onclick="closeRegisterDialog()">&times;</button>
 		</header>
-		<p class="register-description">Create a registered account to keep your progress permanently. Optionally paste a guest UUID below to convert that guest account instead of creating a new one.</p>
-		<p class="account-dialog__notice" role="note">Submitting will reload the page. Any unsaved game progress will be lost.</p>
+		<p class="register-description" data-i18n="register.description">Create a registered account to keep your progress permanently. Optionally paste a guest UUID below to convert that guest account instead of creating a new one.</p>
+		<p class="account-dialog__notice" role="note" data-i18n="register.notice">Submitting will reload the page. Any unsaved game progress will be lost.</p>
 		<form id="register-form" class="account-form" novalidate>
 			<div class="form-group">
-				<label for="register-username">Username</label>
-				<input type="text" id="register-username" class="form-input" placeholder="Choose a username" autocomplete="username" maxlength="32" required>
-				<p class="form-hint">Allowed: A-Z, a-z, 0-9, dash (-) and underscore (_)</p>
+				<label for="register-username" data-i18n="register.label.username">Username</label>
+				<input type="text" id="register-username" class="form-input" placeholder="Choose a username" autocomplete="username" maxlength="32" required data-i18n-placeholder="register.placeholder.username">
+				<p class="form-hint" data-i18n="register.hint.username">Allowed: A-Z, a-z, 0-9, dash (-) and underscore (_)</p>
 			</div>
 			<div class="form-group">
-				<label for="register-password">Password</label>
-				<input type="password" id="register-password" class="form-input" placeholder="Create a password" autocomplete="new-password" minlength="8" required>
+				<label for="register-password" data-i18n="register.label.password">Password</label>
+				<input type="password" id="register-password" class="form-input" placeholder="Create a password" autocomplete="new-password" minlength="8" required data-i18n-placeholder="register.placeholder.password">
 			</div>
 			<div class="form-group">
-				<label for="register-password-confirm">Confirm Password</label>
-				<input type="password" id="register-password-confirm" class="form-input" placeholder="Confirm password" autocomplete="new-password" minlength="8" required>
+				<label for="register-password-confirm" data-i18n="register.label.confirm">Confirm Password</label>
+				<input type="password" id="register-password-confirm" class="form-input" placeholder="Confirm password" autocomplete="new-password" minlength="8" required data-i18n-placeholder="register.placeholder.confirm">
 			</div>
 			<div class="form-group">
-				<label for="register-guest-uuid">Guest UUID (optional)</label>
-				<input type="text" id="register-guest-uuid" class="form-input" placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" autocomplete="off" maxlength="36">
-				<p class="form-hint">Leave empty to create a brand-new account, or paste a guest UUID to convert that guest.</p>
+				<label for="register-guest-uuid" data-i18n="register.label.guestUuid">Guest UUID (optional)</label>
+				<input type="text" id="register-guest-uuid" class="form-input" placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" autocomplete="off" maxlength="36" data-i18n-placeholder="register.placeholder.guestUuid">
+				<p class="form-hint" data-i18n="register.hint.guestUuid">Leave empty to create a brand-new account, or paste a guest UUID to convert that guest.</p>
 			</div>
 			<p id="register-error" class="form-error" role="alert" aria-live="assertive"></p>
 			<div class="form-actions">
-				<button type="button" class="btn btn--secondary" onclick="closeRegisterDialog()">Cancel</button>
-				<button type="submit" class="btn btn--primary">Register</button>
+				<button type="button" class="btn btn--secondary" onclick="closeRegisterDialog()" data-i18n="register.cancel">Cancel</button>
+				<button type="submit" class="btn btn--primary" data-i18n="register.submit">Register</button>
 			</div>
 		</form>
 	</div>
@@ -464,26 +479,26 @@
 <dialog id="login-dialog" class="account-dialog" aria-labelledby="login-title">
 	<div class="account-dialog__content">
 		<header class="account-dialog__header">
-			<h2 id="login-title">Log In</h2>
-			<button type="button" class="account-dialog__close" aria-label="Close" onclick="closeLoginDialog()">&times;</button>
+			<h2 id="login-title" data-i18n="login.title">Log In</h2>
+			<button type="button" class="account-dialog__close" aria-label="Close" data-i18n-aria-label="account.close" onclick="closeLoginDialog()">&times;</button>
 		</header>
-		<p class="account-dialog__notice" role="note">Submitting will reload the page. Any unsaved game progress will be lost.</p>
+		<p class="account-dialog__notice" role="note" data-i18n="login.notice">Submitting will reload the page. Any unsaved game progress will be lost.</p>
 		<form id="login-form" class="account-form" novalidate>
 			<div class="form-group">
-				<label for="login-username">Username</label>
-				<input type="text" id="login-username" class="form-input" placeholder="Username" autocomplete="username" required>
+				<label for="login-username" data-i18n="login.label.username">Username</label>
+				<input type="text" id="login-username" class="form-input" placeholder="Username" autocomplete="username" required data-i18n-placeholder="login.placeholder.username">
 			</div>
 			<div class="form-group">
-				<label for="login-password">Password</label>
-				<input type="password" id="login-password" class="form-input" placeholder="Password" autocomplete="current-password" required>
+				<label for="login-password" data-i18n="login.label.password">Password</label>
+				<input type="password" id="login-password" class="form-input" placeholder="Password" autocomplete="current-password" required data-i18n-placeholder="login.placeholder.password">
 			</div>
 			<p id="login-error" class="form-error" role="alert" aria-live="assertive"></p>
 			<div class="form-actions">
-				<button type="button" class="btn btn--secondary" onclick="closeLoginDialog()">Cancel</button>
-				<button type="submit" class="btn btn--primary">Log In</button>
+				<button type="button" class="btn btn--secondary" onclick="closeLoginDialog()" data-i18n="login.cancel">Cancel</button>
+				<button type="submit" class="btn btn--primary" data-i18n="login.submit">Log In</button>
 			</div>
 		</form>
-		<p class="login-guest-link">Don't have an account? <a href="#" id="login-to-load">Load guest account</a> or <a href="#" id="login-to-register">register</a></p>
+		<p class="login-guest-link">Don't have an account? <a href="#" id="login-to-load" data-i18n="login.loadGuest">Load guest account</a> or <a href="#" id="login-to-register" data-i18n="login.register">register</a></p>
 	</div>
 </dialog>
 
@@ -491,20 +506,20 @@
 <dialog id="load-guest-dialog" class="account-dialog" aria-labelledby="load-guest-title">
 	<div class="account-dialog__content">
 		<header class="account-dialog__header">
-			<h2 id="load-guest-title">Load Guest Account</h2>
-			<button type="button" class="account-dialog__close" aria-label="Close" onclick="closeLoadGuestDialog()">&times;</button>
+			<h2 id="load-guest-title" data-i18n="loadGuest.title">Load Guest Account</h2>
+			<button type="button" class="account-dialog__close" aria-label="Close" data-i18n-aria-label="account.close" onclick="closeLoadGuestDialog()">&times;</button>
 		</header>
-		<p class="recover-description">Paste a guest UUID to switch to that guest account. Your guest name is saved on the server, so it will be restored.</p>
-		<p class="account-dialog__notice" role="note">Submitting will reload the page. Any unsaved game progress will be lost.</p>
+		<p class="recover-description" data-i18n="loadGuest.description">Paste a guest UUID to switch to that guest account. Your guest name is saved on the server, so it will be restored.</p>
+		<p class="account-dialog__notice" role="note" data-i18n="loadGuest.notice">Submitting will reload the page. Any unsaved game progress will be lost.</p>
 		<form id="load-guest-form" class="account-form" novalidate>
 			<div class="form-group">
-				<label for="load-guest-uuid">Guest UUID</label>
-				<input type="text" id="load-guest-uuid" class="form-input" placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" autocomplete="off" maxlength="36" required>
+				<label for="load-guest-uuid" data-i18n="loadGuest.label.uuid">Guest UUID</label>
+				<input type="text" id="load-guest-uuid" class="form-input" placeholder="xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx" autocomplete="off" maxlength="36" required data-i18n-placeholder="loadGuest.placeholder.uuid">
 			</div>
 			<p id="load-guest-error" class="form-error" role="alert" aria-live="assertive"></p>
 			<div class="form-actions">
-				<button type="button" class="btn btn--secondary" onclick="closeLoadGuestDialog()">Cancel</button>
-				<button type="submit" class="btn btn--primary">Load</button>
+				<button type="button" class="btn btn--secondary" onclick="closeLoadGuestDialog()" data-i18n="loadGuest.cancel">Cancel</button>
+				<button type="submit" class="btn btn--primary" data-i18n="loadGuest.submit">Load</button>
 			</div>
 		</form>
 	</div>

@@ -1,5 +1,6 @@
 import { fetchPlayerCounts } from "./api-players.js";
 import { MAP_PLAYER_COUNT_REFRESH_MS, PLAYER_COUNT_REFRESH_MS } from "./config.js";
+import { t } from "./i18n.js";
 
 /**
  * Controller for the player count display in the chat info panel.
@@ -98,10 +99,10 @@ export class PlayerCountController {
 		}
 
 		const isMap = this.#scope === "map";
-		toggle.textContent = isMap ? "Map" : "Game";
+		toggle.textContent = isMap ? t("game.players.mode.map") : t("game.players.mode.game");
 		toggle.setAttribute("aria-pressed", String(isMap));
 		toggle.title = isMap
-			? "Showing current map players (click to show game total)"
-			: "Showing game players (click to show current map)";
+			? t("player.count.showingMap")
+			: t("player.count.showingGame");
 	}
 }

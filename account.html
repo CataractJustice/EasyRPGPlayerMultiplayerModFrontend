@@ -12,13 +12,17 @@
 	<link rel="stylesheet" href="/styles/base.css">
 	<link rel="stylesheet" href="/styles/account.css">
 	<link rel="stylesheet" href="/styles/profile.css">
+	<script type="module" src="/src/i18n.js"></script>
 	<script type="module" src="/src/account.js"></script>
 </head>
 <body>
 
 	<header class="header">
-		<a href="/" class="header-logo">EasyRPG Multiplayer</a>
+		<a href="/" class="header-logo" data-i18n="app.name">EasyRPG Multiplayer</a>
 		<div class="header-actions">
+			<button class="btn" id="language-toggle" type="button" aria-label="Select language">
+				<span class="language-icon" aria-hidden="true">🌐</span>
+			</button>
 			<button class="btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light theme">
 				<span class="theme-icon theme-icon--light" aria-hidden="true">☀</span>
 				<span class="theme-icon theme-icon--dark" aria-hidden="true">☾</span>
@@ -26,24 +30,26 @@
 		</div>
 	</header>
 
-	<nav id="side-menu" aria-label="Main navigation">
-		<a href="/">Games</a>
+	<nav id="side-menu" aria-label="Main navigation" data-i18n-aria-label="nav.games">
+		<a href="/" data-i18n="nav.games">Games</a>
 	</nav>
+
+	<div id="language-menu" class="language-menu" hidden role="menu" aria-label="Languages"></div>
 
 	<main class="profile-main">
 		<div class="profile-card">
-			<h1 class="profile-title" id="profile-title">Account</h1>
+			<h1 class="profile-title" id="profile-title" data-i18n="account.title">Account</h1>
 			<div class="profile-rows" id="profile-rows"></div>
 			<p id="profile-error" class="form-error" role="alert" aria-live="assertive"></p>
 			<div class="profile-actions">
-				<a href="/" class="btn btn--secondary">Back to games</a>
+				<a href="/" class="btn btn--secondary" data-i18n="nav.games">Back to games</a>
 			</div>
 		</div>
 	</main>
 
 	<footer class="footer">
-		<span>EasyRPG Multiplayer</span>
-		<span>Powered by EasyRPG</span>
+		<span data-i18n="app.name">EasyRPG Multiplayer</span>
+		<span data-i18n="app.poweredBy">Powered by EasyRPG</span>
 	</footer>
 
 </body>

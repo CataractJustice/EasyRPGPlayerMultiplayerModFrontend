@@ -1,5 +1,6 @@
 import { getApiBaseUrl } from "./config.js";
 import { formatPlaytime } from "./page-account.js";
+import { t } from "./i18n.js";
 
 function maskGuestUuid(uuid) {
 	if (!uuid) return "****-****-****-****-****";
@@ -20,12 +21,12 @@ function setupGuestUuidField(valueEl, toggleEl) {
 		if (visible) {
 			valueEl.textContent = uuid;
 			valueEl.classList.add("account-info-guest-value--visible");
-			toggleEl.textContent = "Hide";
+			toggleEl.textContent = t("accountInfo.hide");
 			toggleEl.setAttribute("aria-pressed", "true");
 		} else {
 			valueEl.textContent = maskGuestUuid(uuid);
 			valueEl.classList.remove("account-info-guest-value--visible");
-			toggleEl.textContent = "Show";
+			toggleEl.textContent = t("accountInfo.show");
 			toggleEl.setAttribute("aria-pressed", "false");
 		}
 	});
@@ -36,18 +37,18 @@ function setupGuestUuidField(valueEl, toggleEl) {
 		if (!uuid) return;
 		navigator.clipboard.writeText(uuid).then(() => {
 			const original = toggleEl.textContent;
-			toggleEl.textContent = "Copied!";
+			toggleEl.textContent = t("accountInfo.copied");
 			setTimeout(() => {
-				toggleEl.textContent = visible ? "Hide" : "Show";
+				toggleEl.textContent = visible ? t("accountInfo.hide") : t("accountInfo.show");
 			}, 2000);
 		}).catch(() => {});
 	});
 }
 
 export function updateAccountInfoDialog(auth) {
-	document.getElementById("account-info-type").textContent = auth.accountType || "—";
-	document.getElementById("account-info-id").textContent = auth.accountId || "—";
-	document.getElementById("account-info-username").textContent = auth.username || "—";
+	document.getElementById("account-info-type").textContent = auth.accountType || t("accountInfo.unknown");
+	document.getElementById("account-info-id").textContent = auth.accountId || t("accountInfo.unknown");
+	document.getElementById("account-info-username").textContent = auth.username || t("accountInfo.unknown");
 
 	const profileLink = document.getElementById("account-info-profile-link");
 	if (profileLink) {
@@ -70,7 +71,7 @@ export function updateAccountInfoDialog(auth) {
 		guestUuidEl.dataset.uuid = auth.guestUuid;
 		guestUuidEl.textContent = maskGuestUuid(auth.guestUuid);
 		guestUuidEl.classList.remove("account-info-guest-value--visible");
-		guestToggle.textContent = "Show";
+		guestToggle.textContent = t("accountInfo.show");
 		guestToggle.setAttribute("aria-pressed", "false");
 
 		setupGuestUuidField(guestUuidEl, guestToggle);
@@ -94,7 +95,7 @@ async function loadAccountPlaytime(auth) {
 		return;
 	}
 	if (!auth.accountId) {
-		el.textContent = "—";
+		el.textContent = t("accountInfo.unknown");
 		return;
 	}
 
@@ -103,12 +104,12 @@ async function loadAccountPlaytime(auth) {
 			`${getApiBaseUrl()}/api/users/${encodeURIComponent(auth.accountId)}`
 		);
 		if (!response.ok) {
-			el.textContent = "—";
+			el.textContent = t("accountInfo.unknown");
 			return;
 		}
 		const data = await response.json();
 		el.textContent = formatPlaytime(data.playtimeTotal);
 	} catch (_) {
-		el.textContent = "—";
+		el.textContent = t("accountInfo.unknown");
 	}
 }
