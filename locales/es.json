@@ -57,6 +57,9 @@
 	"chat.scope.title.local": "Chat local (haz clic para cambiar a global, o inicia un mensaje con ! para enviarlo al global)",
 	"chat.author.unknown": "Desconocido",
 	"chat.map.wiki.title": "Ver {name} en la wiki",
+	"chat.capture.show": "Mostrar captura",
+	"chat.capture.loading": "Cargando...",
+	"chat.capture.alt": "Captura de fotograma",
 
 	"players.title.map": "Jugadores en este mapa",
 	"players.title.game": "Jugadores en este juego",

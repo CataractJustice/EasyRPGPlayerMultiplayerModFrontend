@@ -57,6 +57,9 @@
 	"chat.scope.title.local": "Локальный чат (нажмите, чтобы переключиться на глобальный, или начните сообщение с !, чтобы отправить в глобальный)",
 	"chat.author.unknown": "Неизвестный",
 	"chat.map.wiki.title": "Открыть {name} на вики",
+	"chat.capture.show": "Показать скриншот",
+	"chat.capture.loading": "Загрузка...",
+	"chat.capture.alt": "Захваченный кадр",
 
 	"players.title.map": "Игроки на этой карте",
 	"players.title.game": "Игроки в этой игре",

@@ -211,60 +211,118 @@ export class ChatController {
 	}
 
 	/**
-	 * Render a frame capture from binary data
+	 * Render a frame capture from binary data.
+	 *
+	 * The capture is shown as a spoiler: a wide button that only fetches and
+	 * renders the screenshot once it is clicked. This keeps the chat responsive
+	 * and avoids downloading/rendering captures the user does not want to see.
+	 *
 	 * @param {string} captureId - 14-character capture ID
 	 * @param {string} gameId - Game ID
-	 * @param {HTMLElement} container - Element to append the rendered image to
+	 * @param {HTMLElement} container - Element to append the spoiler to
 	 */
 	async #renderCapture(captureId, gameId, container) {
-		try {
-			const response = await fetch(`/captures/${encodeURIComponent(gameId)}/${encodeURIComponent(captureId)}`);
-			if (!response.ok) {
-				throw new Error(`Failed to load capture: ${response.status}`);
-			}
-			const arrayBuffer = await response.arrayBuffer();
-			const binaryData = new Uint8Array(arrayBuffer);
-			console.log(`[Chat] Fetched capture ${captureId}, size: ${binaryData.length} bytes`);
+		container.replaceChildren();
 
-			// Try to render using the Emscripten player if available
-			const playerFrame = document.getElementById("Player");
-			const player = playerFrame.contentWindow.easyrpgPlayer;
-			console.log(playerFrame, player);
-			
-			if (player) {
-				console.log("[Chat] Calling player.renderFrameBufferFromBinary");
-				const uint8array = new (player.Uint8Array)();
-				for (let i = 0; i < binaryData.length; i++) {
-					uint8array.push_back(binaryData[i]);
-				}
-				const pngBase64 = await player.renderFrameBufferFromBinary(uint8array);
-				console.log("B");
-				console.log("[Chat] renderFrameBufferFromBinary result:", pngBase64 ? `${pngBase64.length} chars` : "empty/null");
+		const button = document.createElement("button");
+		button.type = "button";
+		button.className = "message-spoiler";
+		button.textContent = t("chat.capture.show");
+		button.setAttribute("aria-expanded", "false");
+
+		const content = document.createElement("div");
+		content.className = "message-spoiler-content";
+		content.hidden = true;
+
+		container.append(button, content);
+
+		button.addEventListener("click", async () => {
+			button.disabled = true;
+			button.textContent = t("chat.capture.loading");
+			try {
+				const pngBase64 = await this.#loadCapturePng(captureId, gameId);
 				if (pngBase64) {
-					// Clear container first
-					container.replaceChildren();
 					const img = document.createElement("img");
 					img.src = "data:image/png;base64," + pngBase64;
-					img.alt = "Frame capture";
+					img.alt = t("chat.capture.alt");
 					img.style.maxWidth = "100%";
 					img.style.height = "auto";
 					img.style.border = "1px solid #444";
 					img.style.borderRadius = "4px";
 					img.style.margin = "4px 0";
 					img.style.display = "block";
-					container.appendChild(img);
+					content.replaceChildren(img);
+					content.hidden = false;
+					button.remove();
 					return;
 				}
-			} else {
-				console.warn("[Chat] player.renderFrameBufferFromBinary not available");
+				// Rendering failed - reveal the capture reference as a fallback.
+				content.textContent = `[${captureId}]`;
+				content.hidden = false;
+			} catch (error) {
+				console.error("Failed to render capture:", error);
+				content.textContent = `[${captureId}]`;
+				content.hidden = false;
+			} finally {
+				button.disabled = false;
+				button.textContent = t("chat.capture.show");
 			}
+		});
+	}
 
-			// Fallback: just show the capture ID
-			container.textContent = `[${captureId}]`;
-		} catch (error) {
-			console.error("Failed to render capture:", error);
-			container.textContent = `[${captureId}]`;
+	/**
+	 * Fetch a capture's binary data and render it to a base64 PNG string.
+	 * Returns null when the player API is unavailable or rendering fails.
+	 *
+	 * @param {string} captureId - 14-character capture ID
+	 * @param {string} gameId - Game ID
+	 * @returns {Promise<string|null>}
+	 */
+	async #loadCapturePng(captureId, gameId) {
+		const response = await fetch(`/captures/${encodeURIComponent(gameId)}/${encodeURIComponent(captureId)}`);
+		if (!response.ok) {
+			throw new Error(`Failed to load capture: ${response.status}`);
 		}
+		const arrayBuffer = await response.arrayBuffer();
+		const binaryData = new Uint8Array(arrayBuffer);
+		console.log(`[Chat] Fetched capture ${captureId}, size: ${binaryData.length} bytes`);
+
+		// Render using the Emscripten player if available.
+		const playerFrame = document.getElementById("Player");
+		const player = playerFrame?.contentWindow?.easyrpgPlayer;
+		if (!player) {
+			console.warn("[Chat] player.renderFrameBufferFromBinary not available");
+			return null;
+		}
+
+		const uint8array = new (player.Uint8Array)();
+		for (let i = 0; i < binaryData.length; i++) {
+			uint8array.push_back(binaryData[i]);
+		}
+
+		// The Emscripten player loads game assets (charsets, chipsets,
+		// panoramas, ...) asynchronously. A capture from a location this
+		// client has not visited yet references resources that are not
+		// downloaded yet, which would render as missing graphics. Wait
+		// until every referenced resource is available locally.
+		if (typeof player.ensureFrameBufferResources === "function") {
+			let pending = 1;
+			let attempts = 0;
+			while (pending > 0 && attempts < 600) {
+				pending = player.ensureFrameBufferResources(uint8array);
+				if (pending > 0) {
+					await new Promise((resolve) => setTimeout(resolve, 100));
+				}
+				attempts++;
+			}
+			if (pending > 0) {
+				console.warn(`[Chat] Gave up waiting for ${pending} capture resources`);
+			}
+		}
+
+		const pngBase64 = await player.renderFrameBufferFromBinary(uint8array);
+		console.log("[Chat] renderFrameBufferFromBinary result:", pngBase64 ? `${pngBase64.length} chars` : "empty/null");
+		return pngBase64 || null;
 	}
 
 	clearMessages() {
