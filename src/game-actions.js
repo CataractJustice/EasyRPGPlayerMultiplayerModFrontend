@@ -106,17 +106,23 @@ export function setupFullscreenButton(fullscreenButton, getFullscreenApi) {
 
 export async function testFrameCapture(playerFrame) {
 	const player = playerFrame?.contentWindow?.easyrpgPlayer;
-	if (!player || !player.api) {
+	if (!player) {
 		throw new Error("Player API not ready");
 	}
 
-	// Get PNG data as base64 string from C++
-	const pngBase64 = await player.api.testFrameCapture();
-	if (!pngBase64 || pngBase64.length === 0) {
+	// Get raw frame buffer as Uint8Array from C++ via Module
+	const rawBuffer = await player.createFrameBuffer();
+	if (!rawBuffer || rawBuffer.length === 0) {
 		throw new Error("Frame capture returned empty data");
 	}
 
-	// Create data URI directly from base64
+	// Also get rendered PNG for local display via player.api (existing method)
+	const pngBase64 = await player.api.testFrameCapture();
+	if (!pngBase64 || pngBase64.length === 0) {
+		throw new Error("Frame capture render returned empty data");
+	}
+
+	// Create data URI directly from base64 for local display
 	const dataUri = "data:image/png;base64," + pngBase64;
 
 	// Create image element and append to parent document
@@ -151,18 +157,92 @@ export async function testFrameCapture(playerFrame) {
 		parentDoc.body.appendChild(newContainer);
 	}
 
-	return dataUri;
+	return { dataUri, pngBase64, rawBuffer };
 }
 
-export function setupFrameCaptureTestButton(button, playerFrame) {
+export async function uploadFrameBuffer(rawBuffer, gameId) {
+	const parentDoc = window.parent.document || document;
+	
+	// Get auth token from parent if available (optional for guests)
+	const authToken = parentDoc.cookie?.match(/auth_token=([^;]+)/)?.[1] || 
+		sessionStorage.getItem('authToken') ||
+		localStorage.getItem('authToken');
+
+	console.log("Uploading raw frame buffer for game:", gameId, "auth:", !!authToken, "size:", rawBuffer.length);
+
+	// Ensure we have a Uint8Array
+	const binaryData = rawBuffer instanceof Uint8Array ? rawBuffer : new Uint8Array(rawBuffer);
+
+	const headers = {
+		'Content-Type': 'application/octet-stream',
+		'X-Game-Id': gameId
+	};
+
+	// Only add Authorization header if token exists
+	if (authToken) {
+		headers['Authorization'] = `Bearer ${authToken}`;
+	}
+
+	try {
+		const response = await fetch('/api/frame-buffer/upload?game=' + encodeURIComponent(gameId), {
+			method: 'POST',
+			headers: headers,
+			body: binaryData,
+			credentials: 'include'
+		});
+
+		console.log("Upload response status:", response.status);
+
+		const result = await response.json();
+		if (!response.ok) {
+			throw new Error(result.error || 'Upload failed');
+		}
+		console.log(`Raw frame buffer uploaded: ${result.filename} (${result.size} bytes)`);
+		return { success: true, ...result };
+	} catch (error) {
+		console.error("Failed to upload frame buffer:", error);
+		return { success: false, error: error.message };
+	}
+}
+
+export function setupFrameCaptureButton(button, playerFrame, gameId) {
 	if (button) {
 		button.disabled = false;
 		button.addEventListener("click", async () => {
 			button.disabled = true;
-			button.textContent = "Processing...";
 			try {
-				await testFrameCapture(playerFrame);
-				button.textContent = "Frame Capture Test";
+				console.log("Frame capture test button clicked, gameId:", gameId);
+				const { dataUri, pngBase64, rawBuffer } = await testFrameCapture(playerFrame);
+				
+				// Also upload to server if gameId is provided
+				if (gameId && rawBuffer) {
+					button.textContent = "Uploading...";
+					console.log("Calling uploadFrameBuffer with gameId:", gameId);
+					const uploadResult = await uploadFrameBuffer(rawBuffer, gameId);
+					if (uploadResult.success) {
+						console.log(`Raw frame buffer uploaded successfully: ${uploadResult.filename}`);
+						// Insert capture reference into chat input
+						const captureRef = `[${uploadResult.filename.replace('.bin', '')}]`;
+						const chatInput = document.getElementById("chat-input");
+						if (chatInput) {
+							chatInput.value = captureRef;
+							chatInput.focus();
+						}
+						button.textContent = "Uploaded!";
+						setTimeout(() => {
+							button.textContent = "Frame Capture Test";
+						}, 2000);
+					} else {
+						console.warn(`Frame buffer upload failed: ${uploadResult.error}`);
+						button.textContent = "Upload Failed";
+						setTimeout(() => {
+							button.textContent = "Frame Capture Test";
+						}, 3000);
+					}
+				} else {
+					console.log("No gameId or rawBuffer, skipping upload");
+					button.textContent = "Frame Capture Test";
+				}
 			} catch (error) {
 				console.error("Frame capture test failed:", error);
 				button.textContent = "Error: " + (error instanceof Error ? error.message : String(error));

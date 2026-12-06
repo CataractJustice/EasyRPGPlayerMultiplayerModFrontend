@@ -22,7 +22,8 @@ import {
 	setupScreenshotButton, 
 	setupFullscreenButton,
 	testFrameCapture,
-	setupFrameCaptureTestButton
+	setupFrameCaptureButton,
+	uploadFrameBuffer
 } from "./game-actions.js";
 import { setupAccountMenu, updateAccountMenu } from "./account-menu.js";
 import { setupAuthDialogs } from "./account-dialogs.js";
@@ -571,7 +572,7 @@ const trackedPlayers = new Set();
 	setupFullscreenButton(fullscreenButton, () => window.EasyRPGMultiplayer?.fullscreen);
 
 	const frameCaptureTestButton = document.getElementById("game-frame-capture-test-button");
-	setupFrameCaptureTestButton(frameCaptureTestButton, playerFrame);
+	setupFrameCaptureButton(frameCaptureTestButton, playerFrame, gameId);
 
 	const setConnection = window.EasyRPGMultiplayer.setConnection.bind(window.EasyRPGMultiplayer);
 	window.EasyRPGMultiplayer.setConnection = (connected) => {
