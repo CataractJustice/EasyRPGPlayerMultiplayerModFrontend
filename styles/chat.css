@@ -402,6 +402,55 @@
 	color: var(--color-text-primary);
 }
 
+/* Capture spoiler: a wide button that reveals the screenshot on click */
+
+.chat-message .message-spoiler {
+	width: 100%;
+
+	margin: 0;
+	padding: var(--space-sm) var(--space-md);
+
+	border: 1px solid var(--color-border-button);
+	border-radius: var(--radius-sm);
+
+	background: var(--color-bg-button);
+	color: var(--color-text-primary);
+
+	font-size: var(--font-size-md);
+	font-weight: 700;
+	text-align: center;
+	cursor: pointer;
+
+	transition: var(--theme-transition);
+}
+
+.chat-message .message-spoiler:hover {
+	background: var(--color-bg-button-hover);
+}
+
+.chat-message .message-spoiler:active {
+	background: var(--color-bg-button-active);
+}
+
+.chat-message .message-spoiler:disabled {
+	background: var(--color-bg-button-disabled);
+	color: var(--color-text-dim);
+	cursor: not-allowed;
+}
+
+.chat-message .message-spoiler:focus-visible {
+	outline: 2px solid var(--color-border-accent);
+	outline-offset: 1px;
+}
+
+.chat-message .message-spoiler-content {
+	display: block;
+}
+
+.chat-message .message-spoiler-content[hidden] {
+	display: none;
+}
+
 /* Location link (displayed above the message text) */
 
 .chat-message .message-map {
