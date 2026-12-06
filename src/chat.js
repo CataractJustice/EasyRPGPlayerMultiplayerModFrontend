@@ -6,6 +6,9 @@ import { t } from "./i18n.js";
 // Pixels the message log scrolls per Up/Down key press in the chat input
 const ARROW_SCROLL_STEP = 40;
 
+// Regex to match capture references: [14-char-alphanumeric]
+const CAPTURE_REF_REGEX = /^\[([A-Za-z0-9]{14})\]$/;
+
 /**
  * Chat UI controller.
  *
@@ -180,7 +183,20 @@ export class ChatController {
 
 		const textElement = document.createElement("span");
 		textElement.className = "message-text";
-		textElement.textContent = data.message;
+
+		// Check if message is a capture reference
+		const captureMatch = data.message.match(CAPTURE_REF_REGEX);
+		if (captureMatch) {
+			const captureId = captureMatch[1];
+			const gameId = getGameName();
+			if (gameId) {
+				await this.#renderCapture(captureId, gameId, textElement);
+			} else {
+				textElement.textContent = data.message;
+			}
+		} else {
+			textElement.textContent = data.message;
+		}
 
 		messageElement.append(metaElement, textElement);
 		// Follow new messages, unless scrolled up to read older ones
@@ -191,6 +207,63 @@ export class ChatController {
 		this.#refreshVisibility();
 		if (follow) {
 			this.#scroller.scrollToBottom();
+		}
+	}
+
+	/**
+	 * Render a frame capture from binary data
+	 * @param {string} captureId - 14-character capture ID
+	 * @param {string} gameId - Game ID
+	 * @param {HTMLElement} container - Element to append the rendered image to
+	 */
+	async #renderCapture(captureId, gameId, container) {
+		try {
+			const response = await fetch(`/captures/${encodeURIComponent(gameId)}/${encodeURIComponent(captureId)}`);
+			if (!response.ok) {
+				throw new Error(`Failed to load capture: ${response.status}`);
+			}
+			const arrayBuffer = await response.arrayBuffer();
+			const binaryData = new Uint8Array(arrayBuffer);
+			console.log(`[Chat] Fetched capture ${captureId}, size: ${binaryData.length} bytes`);
+
+			// Try to render using the Emscripten player if available
+			const playerFrame = document.getElementById("Player");
+			const player = playerFrame.contentWindow.easyrpgPlayer;
+			console.log(playerFrame, player);
+			
+			if (player) {
+				console.log("[Chat] Calling player.renderFrameBufferFromBinary");
+				const uint8array = new (player.Uint8Array)();
+				for (let i = 0; i < binaryData.length; i++) {
+					uint8array.push_back(binaryData[i]);
+				}
+				const pngBase64 = await player.renderFrameBufferFromBinary(uint8array);
+				console.log("B");
+				console.log("[Chat] renderFrameBufferFromBinary result:", pngBase64 ? `${pngBase64.length} chars` : "empty/null");
+				if (pngBase64) {
+					// Clear container first
+					container.replaceChildren();
+					const img = document.createElement("img");
+					img.src = "data:image/png;base64," + pngBase64;
+					img.alt = "Frame capture";
+					img.style.maxWidth = "100%";
+					img.style.height = "auto";
+					img.style.border = "1px solid #444";
+					img.style.borderRadius = "4px";
+					img.style.margin = "4px 0";
+					img.style.display = "block";
+					container.appendChild(img);
+					return;
+				}
+			} else {
+				console.warn("[Chat] player.renderFrameBufferFromBinary not available");
+			}
+
+			// Fallback: just show the capture ID
+			container.textContent = `[${captureId}]`;
+		} catch (error) {
+			console.error("Failed to render capture:", error);
+			container.textContent = `[${captureId}]`;
 		}
 	}
 
