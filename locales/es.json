@@ -22,6 +22,8 @@
 	"game.screenshot.download": "Descargar captura de pantalla",
 	"game.fullscreen.enter": "Pantalla completa",
 	"game.fullscreen.exit": "Salir de pantalla completa",
+	"game.frameCaptureTest.title": "Prueba de captura de fotograma",
+	"game.frameCaptureTest.ariaLabel": "Ejecutar prueba de captura de fotograma (serializar/deserializar/renderizar)",
 	"game.connection.notConnected": "No conectado",
 	"game.connection.connected": "Conectado",
 	"game.connection.disconnected": "Desconectado",
