@@ -103,3 +103,75 @@ export function setupFullscreenButton(fullscreenButton, getFullscreenApi) {
 		updateFullscreenButton();
 	}
 }
+
+export async function testFrameCapture(playerFrame) {
+	const player = playerFrame?.contentWindow?.easyrpgPlayer;
+	if (!player || !player.api) {
+		throw new Error("Player API not ready");
+	}
+
+	// Get PNG data as base64 string from C++
+	const pngBase64 = await player.api.testFrameCapture();
+	if (!pngBase64 || pngBase64.length === 0) {
+		throw new Error("Frame capture returned empty data");
+	}
+
+	// Create data URI directly from base64
+	const dataUri = "data:image/png;base64," + pngBase64;
+
+	// Create image element and append to parent document
+	const img = document.createElement("img");
+	img.src = dataUri;
+	img.alt = "Frame capture test result";
+	img.style.maxWidth = "100%";
+	img.style.height = "auto";
+	img.style.border = "2px solid #444";
+	img.style.margin = "10px";
+
+	// Add to parent document (the game page)
+	const parentDoc = window.parent.document || document;
+	const container = parentDoc.getElementById("frame-capture-test-results");
+	if (container) {
+		container.appendChild(img);
+	} else {
+		// Create a container if it doesn't exist
+		const newContainer = parentDoc.createElement("div");
+		newContainer.id = "frame-capture-test-results";
+		newContainer.style.position = "fixed";
+		newContainer.style.bottom = "10px";
+		newContainer.style.right = "10px";
+		newContainer.style.maxWidth = "500px";
+		newContainer.style.maxHeight = "300px";
+		newContainer.style.overflow = "auto";
+		newContainer.style.zIndex = "10000";
+		newContainer.style.background = "rgba(0,0,0,0.8)";
+		newContainer.style.padding = "10px";
+		newContainer.style.borderRadius = "8px";
+		newContainer.appendChild(img);
+		parentDoc.body.appendChild(newContainer);
+	}
+
+	return dataUri;
+}
+
+export function setupFrameCaptureTestButton(button, playerFrame) {
+	if (button) {
+		button.disabled = false;
+		button.addEventListener("click", async () => {
+			button.disabled = true;
+			button.textContent = "Processing...";
+			try {
+				await testFrameCapture(playerFrame);
+				button.textContent = "Frame Capture Test";
+			} catch (error) {
+				console.error("Frame capture test failed:", error);
+				button.textContent = "Error: " + (error instanceof Error ? error.message : String(error));
+				setTimeout(() => {
+					button.textContent = "Frame Capture Test";
+				}, 3000);
+			} finally {
+				button.disabled = false;
+			}
+		});
+	}
+}

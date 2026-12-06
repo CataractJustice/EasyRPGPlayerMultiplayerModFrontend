@@ -22,6 +22,8 @@
 	"game.screenshot.download": "Скачать скриншот игры",
 	"game.fullscreen.enter": "Полноэкранный режим",
 	"game.fullscreen.exit": "Выйти из полноэкранного режима",
+	"game.frameCaptureTest.title": "Тест захвата кадра",
+	"game.frameCaptureTest.ariaLabel": "Запуск теста захвата кадра (сериализация/десериализация/рендер)",
 	"game.connection.notConnected": "Не подключено",
 	"game.connection.connected": "Подключено",
 	"game.connection.disconnected": "Отключено",
