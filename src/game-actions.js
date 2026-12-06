@@ -104,7 +104,7 @@ export function setupFullscreenButton(fullscreenButton, getFullscreenApi) {
 	}
 }
 
-export async function testFrameCapture(playerFrame) {
+export async function createFrameCapture(playerFrame) {
 	const player = playerFrame?.contentWindow?.easyrpgPlayer;
 	if (!player) {
 		throw new Error("Player API not ready");
@@ -116,48 +116,7 @@ export async function testFrameCapture(playerFrame) {
 		throw new Error("Frame capture returned empty data");
 	}
 
-	// Also get rendered PNG for local display via player.api (existing method)
-	const pngBase64 = await player.api.testFrameCapture();
-	if (!pngBase64 || pngBase64.length === 0) {
-		throw new Error("Frame capture render returned empty data");
-	}
-
-	// Create data URI directly from base64 for local display
-	const dataUri = "data:image/png;base64," + pngBase64;
-
-	// Create image element and append to parent document
-	const img = document.createElement("img");
-	img.src = dataUri;
-	img.alt = "Frame capture test result";
-	img.style.maxWidth = "100%";
-	img.style.height = "auto";
-	img.style.border = "2px solid #444";
-	img.style.margin = "10px";
-
-	// Add to parent document (the game page)
-	const parentDoc = window.parent.document || document;
-	const container = parentDoc.getElementById("frame-capture-test-results");
-	if (container) {
-		container.appendChild(img);
-	} else {
-		// Create a container if it doesn't exist
-		const newContainer = parentDoc.createElement("div");
-		newContainer.id = "frame-capture-test-results";
-		newContainer.style.position = "fixed";
-		newContainer.style.bottom = "10px";
-		newContainer.style.right = "10px";
-		newContainer.style.maxWidth = "500px";
-		newContainer.style.maxHeight = "300px";
-		newContainer.style.overflow = "auto";
-		newContainer.style.zIndex = "10000";
-		newContainer.style.background = "rgba(0,0,0,0.8)";
-		newContainer.style.padding = "10px";
-		newContainer.style.borderRadius = "8px";
-		newContainer.appendChild(img);
-		parentDoc.body.appendChild(newContainer);
-	}
-
-	return { dataUri, pngBase64, rawBuffer };
+	return { rawBuffer };
 }
 
 export async function uploadFrameBuffer(rawBuffer, gameId) {
@@ -211,44 +170,28 @@ export function setupFrameCaptureButton(button, playerFrame, gameId) {
 		button.addEventListener("click", async () => {
 			button.disabled = true;
 			try {
-				console.log("Frame capture test button clicked, gameId:", gameId);
-				const { dataUri, pngBase64, rawBuffer } = await testFrameCapture(playerFrame);
-				
-				// Also upload to server if gameId is provided
+				const { rawBuffer } = await createFrameCapture(playerFrame);
+
+				// Upload the capture to the server if a game is set
 				if (gameId && rawBuffer) {
-					button.textContent = "Uploading...";
-					console.log("Calling uploadFrameBuffer with gameId:", gameId);
 					const uploadResult = await uploadFrameBuffer(rawBuffer, gameId);
 					if (uploadResult.success) {
-						console.log(`Raw frame buffer uploaded successfully: ${uploadResult.filename}`);
-						// Insert capture reference into chat input
+						// Insert the capture reference into the chat input
 						const captureRef = `[${uploadResult.filename.replace('.bin', '')}]`;
 						const chatInput = document.getElementById("chat-input");
 						if (chatInput) {
 							chatInput.value = captureRef;
 							chatInput.focus();
 						}
-						button.textContent = "Uploaded!";
-						setTimeout(() => {
-							button.textContent = "Frame Capture Test";
-						}, 2000);
 					} else {
 						console.warn(`Frame buffer upload failed: ${uploadResult.error}`);
-						button.textContent = "Upload Failed";
-						setTimeout(() => {
-							button.textContent = "Frame Capture Test";
-						}, 3000);
 					}
 				} else {
-					console.log("No gameId or rawBuffer, skipping upload");
-					button.textContent = "Frame Capture Test";
+					console.warn("No gameId or rawBuffer, skipping upload");
 				}
 			} catch (error) {
-				console.error("Frame capture test failed:", error);
+				console.error("Frame capture failed:", error);
 				button.textContent = "Error: " + (error instanceof Error ? error.message : String(error));
-				setTimeout(() => {
-					button.textContent = "Frame Capture Test";
-				}, 3000);
 			} finally {
 				button.disabled = false;
 			}
