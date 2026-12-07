@@ -451,6 +451,65 @@
 	display: none;
 }
 
+/* Capture image overlay actions (save to screenshots / download) */
+
+.chat-message .message-capture {
+	position: relative;
+	display: inline-block;
+	max-width: 100%;
+}
+
+.chat-message .message-capture-actions {
+	position: absolute;
+	top: var(--space-sm);
+	right: var(--space-sm);
+	display: flex;
+	gap: var(--space-sm);
+	opacity: 0;
+	transition: opacity 0.15s;
+}
+
+.chat-message .message-capture:hover .message-capture-actions,
+.chat-message .message-capture:focus-within .message-capture-actions {
+	opacity: 1;
+}
+
+.chat-message .message-capture-action {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	background: var(--color-backdrop);
+	color: var(--color-text-primary);
+	font-size: var(--font-size-xl);
+	line-height: 1;
+	cursor: pointer;
+}
+
+.chat-message .message-capture-action:hover {
+	background: var(--color-bg-button-hover);
+}
+
+.chat-message .message-capture-action.is-saved {
+	color: var(--color-text-info);
+	border-color: var(--color-text-info);
+}
+
+.chat-message .message-capture-action:focus-visible {
+	outline: 2px solid var(--color-border-accent);
+	outline-offset: 1px;
+}
+
+@media (hover: none) {
+	.chat-message .message-capture-actions {
+		opacity: 1;
+	}
+}
+
 /* Location link (displayed above the message text) */
 
 .chat-message .message-map {

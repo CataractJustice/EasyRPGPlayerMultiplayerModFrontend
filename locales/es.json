@@ -61,6 +61,8 @@
 	"chat.capture.show": "Mostrar captura",
 	"chat.capture.loading": "Cargando...",
 	"chat.capture.alt": "Captura de fotograma",
+	"chat.capture.save": "Guardar en capturas",
+	"chat.capture.download": "Descargar captura",
 
 	"screenshots.title": "Capturas guardadas",
 	"screenshots.prev": "Anterior",
