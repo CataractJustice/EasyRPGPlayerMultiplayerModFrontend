@@ -104,9 +104,15 @@ export async function initGamePage() {
 		chatScopeToggle: document.getElementById("chat-scope-toggle"),
 		showGlobalToggle: document.getElementById("show-global-toggle"),
 		connectionStatus: document.getElementById("connection-status"),
-		mapIdStatus: document.getElementById("map-id")
+		mapIdStatus: document.getElementById("map-id"),
+		emojiToggle: document.getElementById("chat-emoji-toggle"),
+		emojiPicker: document.getElementById("emoji-picker"),
+		emojiSearch: document.getElementById("emoji-search"),
 	}, (message, isGlobal) => {
 		forwardChatMessage(playerFrame, message, auth.username, isGlobal);
+	}, {
+		richInput: !integratedChatEnabled,
+		enableEmojis: !integratedChatEnabled,
 	});
 
 const chatMessages = document.getElementById("chat-messages");
@@ -462,6 +468,9 @@ const trackedPlayers = new Set();
 			const mode = tab.dataset.tab;
 			chatMessages.hidden = mode !== "chat";
 			document.getElementById("chat-form").hidden = mode !== "chat";
+			if (mode !== "chat") {
+				chat.closeEmojiPopups();
+			}
 			playersList.hidden = mode !== "players";
 			friendsList.hidden = mode !== "friends";
 			playersModeToggle.hidden = mode !== "players";

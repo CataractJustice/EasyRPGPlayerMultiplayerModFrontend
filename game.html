@@ -190,6 +190,24 @@
 
 			</div>
 
+			<div
+				id="emoji-search"
+				class="emoji-search"
+				role="listbox"
+				aria-label="Emoji search"
+				data-i18n-aria-label="chat.emoji.search.ariaLabel"
+				hidden>
+			</div>
+
+			<div
+				id="emoji-picker"
+				class="emoji-picker"
+				role="dialog"
+				aria-label="Emoji selector"
+				data-i18n-aria-label="chat.emoji.picker.ariaLabel"
+				hidden>
+			</div>
+
 			<form id="chat-form" class="chat-form" hidden>
 
 				<button
@@ -214,6 +232,25 @@
 					maxlength="500"
 					required
 					data-i18n-placeholder="game.chat.input.placeholder">
+
+				<button
+					type="button"
+					id="chat-emoji-toggle"
+					class="chat-emoji-toggle"
+					aria-expanded="false"
+					aria-controls="emoji-picker"
+					title="Insert emoji"
+					aria-label="Insert emoji"
+					data-i18n-title="game.chat.emoji.toggle.title"
+					data-i18n-aria-label="game.chat.emoji.toggle.ariaLabel"
+					disabled>
+					<svg viewBox="0 0 24 24" aria-hidden="true">
+						<circle cx="12" cy="12" r="9" />
+						<circle cx="9" cy="10" r="1" fill="currentColor" stroke="none" />
+						<circle cx="15" cy="10" r="1" fill="currentColor" stroke="none" />
+						<path d="M8.5 14.5a4.5 4.5 0 0 0 7 0" />
+					</svg>
+				</button>
 
 			</form>
 

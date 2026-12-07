@@ -4,6 +4,9 @@ import { createSmoothScroller } from "./smooth-scroll.js";
 import { renderCaptureToPng } from "./capture-render.js";
 import { saveCapture } from "./api-captures.js";
 import { t } from "./i18n.js";
+import { EmojiRegistry, appendMessageWithEmojis } from "./emojis.js";
+import { EmojiPickerController } from "./emoji-picker.js";
+import { upgradeChatInputElement } from "./chat-input.js";
 
 // Pixels the message log scrolls per Up/Down key press in the chat input
 const ARROW_SCROLL_STEP = 40;
@@ -28,6 +31,8 @@ export class ChatController {
 	#onSend = null;
 	#mapRequestId = 0;
 	#scroller = null;
+	#emojiRegistry = null;
+	#emojiPicker = null;
 
 	/** Optional observers, used to mirror the chat into the in-game (integrated) chat */
 	onMessageDisplayed = null;
@@ -44,11 +49,40 @@ export class ChatController {
 	 * @param {HTMLInputElement} elements.showGlobalToggle
 	 * @param {HTMLElement} elements.connectionStatus
 	 * @param {HTMLElement} elements.mapIdStatus
+	 * @param {HTMLButtonElement} [elements.emojiToggle]
+	 * @param {HTMLElement} [elements.emojiPicker]
+	 * @param {HTMLElement} [elements.emojiSearch]
 	 * @param {Function} onSend - Called with (message, isGlobal) when the user submits a message.
+	 * @param {Object} [options]
+	 * @param {boolean} [options.richInput=true]
+	 * @param {boolean} [options.enableEmojis=true]
+	 * @param {EmojiRegistry} [options.emojiRegistry]
 	 */
-	constructor(elements, onSend) {
-		this.#elements = elements;
+	constructor(elements, onSend, options = {}) {
+		this.#elements = { ...elements };
 		this.#onSend = onSend;
+		this.#emojiRegistry = options.emojiRegistry ?? new EmojiRegistry();
+		void this.#emojiRegistry.load();
+
+		if (options.richInput !== false && this.#elements.chatInput && !this.#elements.chatInput.isContentEditable) {
+			this.#elements.chatInput = upgradeChatInputElement(this.#elements.chatInput);
+		}
+
+		if (
+			options.enableEmojis !== false &&
+			(this.#elements.emojiToggle || this.#elements.emojiPicker || this.#elements.emojiSearch)
+		) {
+			this.#emojiPicker = new EmojiPickerController(
+				{
+					chatInput: this.#elements.chatInput,
+					emojiToggle: this.#elements.emojiToggle,
+					emojiPicker: this.#elements.emojiPicker,
+					emojiSearch: this.#elements.emojiSearch,
+				},
+				this.#emojiRegistry
+			);
+			this.#emojiPicker.setDisabled(!!this.#elements.chatInput?.disabled);
+		}
 
 		this.#scroller = createSmoothScroller(this.#elements.chatMessages);
 
@@ -71,6 +105,11 @@ export class ChatController {
 		if (this.#elements.chatScopeToggle) {
 			this.#elements.chatScopeToggle.disabled = !connected;
 		}
+		this.#emojiPicker?.setDisabled(!connected);
+	}
+
+	closeEmojiPopups() {
+		this.#emojiPicker?.closeAll();
 	}
 
 	async setMapId(id) {
@@ -196,7 +235,10 @@ export class ChatController {
 				textElement.textContent = data.message;
 			}
 		} else {
-			textElement.textContent = data.message;
+			if (this.#emojiRegistry && !this.#emojiRegistry.isLoaded) {
+				await this.#emojiRegistry.ready;
+			}
+			appendMessageWithEmojis(textElement, data.message, this.#emojiRegistry);
 		}
 
 		messageElement.append(metaElement, textElement);
@@ -386,6 +428,8 @@ export class ChatController {
 	#onSubmit(event) {
 		event.preventDefault();
 
+		this.#emojiPicker?.closeAll();
+
 		let message = this.#elements.chatInput.value.trim();
 		let isGlobal = this.#isGlobal;
 		// "!" at the start sends this one message to the global chat
@@ -394,6 +438,8 @@ export class ChatController {
 			message = message.slice(1).trim();
 		}
 		if (!message) return;
+
+		this.#emojiRegistry?.recordEmojisInMessage(message);
 
 		if (typeof this.#onSend === "function") {
 			this.#onSend(message, isGlobal);
@@ -406,6 +452,9 @@ export class ChatController {
 	}
 
 	#onInputKeyDown(event) {
+		if (this.#emojiPicker?.handleInputKeyDown(event)) {
+			return;
+		}
 		if (!this.arrowKeysScrollLog || event.shiftKey || event.ctrlKey || event.altKey || event.metaKey) {
 			return;
 		}
