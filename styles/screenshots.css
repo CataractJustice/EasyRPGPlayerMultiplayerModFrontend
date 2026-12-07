@@ -1,0 +1,214 @@
+.screenshots-modal {
+	position: fixed;
+	inset: 0;
+	z-index: 10000;
+	display: grid;
+	place-items: center;
+	padding: var(--space-3xl);
+	background: var(--color-backdrop);
+}
+
+html.light .screenshots-modal {
+	background: var(--color-backdrop-light);
+}
+
+.screenshots-modal[hidden] {
+	display: none;
+}
+
+.screenshots-dialog {
+	width: min(900px, 100%);
+	max-height: 90vh;
+	overflow-y: auto;
+	padding: var(--space-4xl);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-xl);
+	background: var(--color-bg-panel);
+	color: var(--color-text-primary);
+	box-shadow: var(--shadow-dialog);
+}
+
+.screenshots-header,
+.screenshots-footer,
+.screenshots-pagination {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-xl);
+}
+
+.screenshots-header {
+	margin-bottom: var(--space-4xl);
+}
+
+.screenshots-header h2 {
+	margin: 0;
+	font-size: var(--font-size-3xl);
+}
+
+/* 3x3 grid of saved screenshots */
+
+.screenshots-grid {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	grid-template-rows: repeat(3, 1fr);
+	gap: var(--space-xl);
+	min-height: 360px;
+}
+
+.screenshot-cell {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	aspect-ratio: 4 / 3;
+	min-width: 0;
+	padding: var(--space-sm);
+	background: var(--color-bg-input);
+	border: 2px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	overflow: hidden;
+	transition: border-color 0.15s, background 0.15s;
+}
+
+.screenshot-cell:has(.screenshot-cell-image) {
+	cursor: pointer;
+}
+
+.screenshot-cell:has(.screenshot-cell-image):hover {
+	background: var(--color-bg-panel-hover);
+	border-color: var(--color-border-accent);
+}
+
+.screenshot-cell-image {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	image-rendering: pixelated;
+}
+
+.screenshot-cell-placeholder {
+	color: var(--color-text-muted);
+	font-size: var(--font-size-sm);
+	text-align: center;
+	overflow-wrap: anywhere;
+}
+
+/* The link overlay makes the whole cell clickable when an image is present */
+.screenshot-cell-link {
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+}
+
+.screenshot-cell:not(:has(.screenshot-cell-image)) .screenshot-cell-link {
+	pointer-events: none;
+}
+
+/* Overlay action buttons (remove / add to chat) */
+
+.screenshot-cell-actions {
+	position: absolute;
+	top: var(--space-sm);
+	right: var(--space-sm);
+	z-index: 2;
+	display: flex;
+	gap: var(--space-sm);
+	opacity: 0;
+	transition: opacity 0.15s;
+}
+
+.screenshot-cell:hover .screenshot-cell-actions,
+.screenshot-cell:focus-within .screenshot-cell-actions {
+	opacity: 1;
+}
+
+.screenshot-cell-action {
+	width: 32px;
+	height: 32px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0;
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	background: var(--color-backdrop);
+	color: var(--color-text-primary);
+	font-size: var(--font-size-xl);
+	line-height: 1;
+	cursor: pointer;
+	transition: var(--theme-transition);
+}
+
+.screenshot-cell-action:hover {
+	background: var(--color-bg-button-hover);
+}
+
+.screenshot-cell-action--remove:hover {
+	color: var(--color-text-danger);
+	border-color: var(--color-text-danger);
+}
+
+.screenshot-cell-action:focus-visible {
+	outline: 2px solid var(--color-border-accent);
+	outline-offset: 1px;
+}
+
+.screenshots-empty {
+	grid-column: 1 / -1;
+	margin: 0;
+	color: var(--color-text-muted);
+	text-align: center;
+}
+
+.screenshots-footer {
+	margin-top: var(--space-4xl);
+	flex-wrap: wrap;
+}
+
+.screenshots-pagination {
+	display: flex;
+	align-items: center;
+	gap: var(--space-xl);
+	flex-wrap: wrap;
+	justify-content: center;
+	width: 100%;
+}
+
+.screenshots-pagination button {
+	padding: 9px var(--space-xl);
+	color: var(--color-text-primary);
+	background: var(--color-bg-button);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	cursor: pointer;
+}
+
+.screenshots-pagination button:hover:not(:disabled) {
+	background: var(--color-bg-button-hover);
+}
+
+.screenshots-pagination button:disabled {
+	opacity: 0.4;
+	cursor: not-allowed;
+}
+
+#screenshots-page {
+	font-size: var(--font-size-lg);
+	color: var(--color-text-primary);
+}
+
+.screenshots-modal button:focus-visible {
+	outline: 2px solid var(--color-border-accent);
+	outline-offset: 2px;
+}
+
+@media (max-width: 550px) {
+	.screenshots-dialog {
+		padding: var(--space-xl);
+	}
+
+	.screenshots-grid {
+		min-height: 0;
+	}
+}

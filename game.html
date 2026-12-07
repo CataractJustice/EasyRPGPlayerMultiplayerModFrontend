@@ -13,6 +13,7 @@
 	<link rel="stylesheet" href="/styles/chat.css">
 	<link rel="stylesheet" href="/styles/save-dialog.css">
 	<link rel="stylesheet" href="/styles/sprite-picker.css">
+	<link rel="stylesheet" href="/styles/screenshots.css">
 	<link rel="stylesheet" href="/styles/system.css">
 	<link rel="stylesheet" href="/styles/toggle-button.css">
 	<link rel="stylesheet" href="/styles/account.css">
@@ -230,6 +231,7 @@
 		<span data-i18n="app.poweredBy">Powered by EasyRPG</span>
 		<div>
 		<button onclick="openSaveFileManager(gameId)" data-i18n="game.savefiles.manage">Manage savefiles</button>
+		<button onclick="openSavedScreenshots(gameId)" data-i18n="game.screenshots.manage">Saved screenshots</button>
 		<button onclick="openSpritePicker()" data-i18n="game.sprite.change">Change sprite</button>
 		<a id="mobile-version-link" href="/mobile-game.html" data-i18n="game.mobileVersion">Mobile version</a>
 		</div>
@@ -396,6 +398,32 @@
             </span>
             <button id="sprite-next" type="button" data-i18n="sprite.next">Next</button>
         </div>
+        </div>
+    </div>
+</div>
+
+<!--SAVED SCREENSHOTS WINDOW-->
+<div id="screenshots-modal" class="screenshots-modal" hidden>
+    <div class="screenshots-dialog" role="dialog"
+         aria-modal="true" aria-labelledby="screenshots-title">
+
+        <div class="screenshots-header">
+            <h2 id="screenshots-title" data-i18n="screenshots.title">Saved Screenshots</h2>
+            <button id="screenshots-close" type="button"
+                    aria-label="Close"
+                    data-i18n-aria-label="account.close">&times;</button>
+        </div>
+
+        <div id="screenshots-grid" class="screenshots-grid"></div>
+
+        <div class="screenshots-footer">
+            <div class="screenshots-pagination">
+                <button id="screenshots-prev" type="button" data-i18n="screenshots.prev">Previous</button>
+                <span id="screenshots-page">
+                    <span id="screenshots-page-current">1</span><span id="screenshots-page-total"> / 1</span>
+                </span>
+                <button id="screenshots-next" type="button" data-i18n="screenshots.next">Next</button>
+            </div>
         </div>
     </div>
 </div>

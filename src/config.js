@@ -19,6 +19,8 @@ export const PLAYER_LIST_REFRESH_MS = 15_000;
 
 export const SPRITES_PER_PAGE = 16;
 
+export const SCREENSHOTS_PER_PAGE = 9;
+
 /**
  * Return the WebSocket URL used by the EasyRPG multiplayer client.
  *

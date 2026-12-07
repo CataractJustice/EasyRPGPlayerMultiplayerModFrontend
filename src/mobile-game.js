@@ -57,6 +57,7 @@ function setupMobileGame() {
 		document.getElementById("mobile-account-toggle"),
 		document.getElementById("mobile-savefiles"),
 		document.getElementById("mobile-sprite-picker"),
+		document.getElementById("mobile-screenshots"),
 	];
 	readyButtons.forEach((button) => {
 		button.disabled = true;
@@ -72,7 +73,7 @@ function setupMobileGame() {
 	const pressedKeyCounts = new Map();
 	let gamePageWindow;
 	let infoObserver;
-	let accountOverlayObserver;
+	let gameOverlayObserver;
 	let wakeLock;
 	let screenshotStatusTimeout;
 	const connectedGamepads = new Set();
@@ -275,6 +276,33 @@ function setupMobileGame() {
 		button.hidden = !testPlayEnabled;
 	});
 
+	// Fullscreen must expand the whole mobile stage, not the game frame inside
+	// the iframe, otherwise the touch controls and toolbar stay hidden.
+	const fullscreen = {
+		enabled: document.fullscreenEnabled && typeof stage.requestFullscreen === "function",
+		isActive: () => document.fullscreenElement === stage,
+		toggle() {
+			if (document.fullscreenElement) {
+				return document.exitFullscreen();
+			}
+			return stage.requestFullscreen();
+		},
+	};
+
+	// The game page builds its own fullscreen API asynchronously, after the
+	// iframe load event. Share the stage based API once it is available so the
+	// game page's fullscreen button also expands the whole mobile stage.
+	function shareFullscreenApi(attempt = 0) {
+		const gameApi = gamePageWindow?.EasyRPGMultiplayer;
+		if (!gameApi) {
+			if (attempt < 600) {
+				window.setTimeout(() => shareFullscreenApi(attempt + 1), 100);
+			}
+			return;
+		}
+		gameApi.fullscreen = fullscreen;
+	}
+
 	function setMenuOpen(open, restoreFocus = true) {
 		menu.hidden = !open;
 		menuToggle.setAttribute("aria-expanded", String(open));
@@ -301,17 +329,26 @@ function setupMobileGame() {
 		return gamePageWindow?.document ?? null;
 	}
 
-	function syncAccountOverlay() {
+	// Windows opened inside the game page (account menu and dialogs, save
+	// manager, sprite picker, saved screenshots) must cover the mobile touch
+	// controls and toolbar, which live in this document above the iframe.
+	function syncGameOverlay() {
 		const gameDocument = getGameDocument();
 		if (!gameDocument) {
+			document.body.classList.remove("game-overlay-open");
 			return;
 		}
-		const menuOpen = gameDocument
+		const accountMenuOpen = gameDocument
 			.getElementById("account-menu")
 			?.classList.contains("account-menu--open") ?? false;
-		const dialogOpen = [...gameDocument.querySelectorAll(".account-dialog")]
-			.some((dialog) => dialog.open);
-		document.body.classList.toggle("account-overlay-open", menuOpen || dialogOpen);
+		const dialogOpen = gameDocument.querySelector("dialog[open]") !== null;
+		const modalOpen = [
+			...gameDocument.querySelectorAll("#sprite-modal, #screenshots-modal"),
+		].some((modal) => !modal.hidden);
+		document.body.classList.toggle(
+			"game-overlay-open",
+			accountMenuOpen || dialogOpen || modalOpen,
+		);
 	}
 
 	function closeAccountMenu() {
@@ -417,6 +454,14 @@ function setupMobileGame() {
 			throw new Error("The sprite picker is not ready.");
 		}
 		gamePageWindow.openSpritePicker();
+		setMenuOpen(false, false);
+	});
+
+	document.getElementById("mobile-screenshots").addEventListener("click", () => {
+		if (typeof gamePageWindow?.openSavedScreenshots !== "function") {
+			throw new Error("The saved screenshots menu is not ready.");
+		}
+		gamePageWindow.openSavedScreenshots(gameId);
 		setMenuOpen(false, false);
 	});
 
@@ -534,11 +579,11 @@ function setupMobileGame() {
 			chatHeaderActions.hidden = true;
 		}
 
-		accountOverlayObserver?.disconnect();
-		accountOverlayObserver = new gamePageWindow.MutationObserver(syncAccountOverlay);
+		gameOverlayObserver?.disconnect();
+		gameOverlayObserver = new gamePageWindow.MutationObserver(syncGameOverlay);
 		const accountMenu = gameDocument.getElementById("account-menu");
 		if (accountMenu) {
-			accountOverlayObserver.observe(accountMenu, {
+			gameOverlayObserver.observe(accountMenu, {
 				attributes: true,
 				attributeFilter: ["class", "hidden"],
 			});
@@ -582,13 +627,21 @@ function setupMobileGame() {
 		playerFrame?.addEventListener("load", listenForOutsidePlayerTap);
 		listenForOutsidePlayerTap();
 		document.addEventListener("pointerdown", closeAccountMenu);
-		for (const dialog of gameDocument.querySelectorAll(".account-dialog")) {
-			accountOverlayObserver.observe(dialog, {
+		for (const dialog of gameDocument.querySelectorAll("dialog")) {
+			gameOverlayObserver.observe(dialog, {
 				attributes: true,
 				attributeFilter: ["open"],
 			});
 		}
-		syncAccountOverlay();
+		for (const modal of gameDocument.querySelectorAll(
+			"#sprite-modal, #screenshots-modal",
+		)) {
+			gameOverlayObserver.observe(modal, {
+				attributes: true,
+				attributeFilter: ["hidden"],
+			});
+		}
+		syncGameOverlay();
 
 		const chatContainer = gameDocument.querySelector(".chat-container");
 		chatToggle.disabled = false;
@@ -620,19 +673,7 @@ function setupMobileGame() {
 			window.requestAnimationFrame(syncChatButtonState);
 		});
 
-		const fullscreen = {
-			enabled: document.fullscreenEnabled && typeof stage.requestFullscreen === "function",
-			isActive: () => document.fullscreenElement === stage,
-			toggle() {
-				if (document.fullscreenElement) {
-					return document.exitFullscreen();
-				}
-				return stage.requestFullscreen();
-			},
-		};
-		if (gamePageWindow.EasyRPGMultiplayer) {
-			gamePageWindow.EasyRPGMultiplayer.fullscreen = fullscreen;
-		}
+		shareFullscreenApi();
 		readyButtons.forEach((button) => {
 			button.disabled = false;
 		});
@@ -646,11 +687,10 @@ function setupMobileGame() {
 	gameFrame.addEventListener("load", installMobileLayout);
 
 	fullscreenToggle.addEventListener("click", () => {
-		const api = gamePageWindow?.EasyRPGMultiplayer?.fullscreen;
-		if (!api?.enabled) {
+		if (!fullscreen.enabled) {
 			return;
 		}
-		Promise.resolve(api.toggle()).catch((error) => {
+		Promise.resolve(fullscreen.toggle()).catch((error) => {
 			console.error("Could not toggle fullscreen", error);
 		});
 	});

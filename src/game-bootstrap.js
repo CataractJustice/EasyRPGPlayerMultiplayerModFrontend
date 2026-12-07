@@ -11,6 +11,7 @@ import { PLAYER_LIST_REFRESH_MS } from "./config.js";
 import { AuthController } from "./auth/index.js";
 import { SaveDialogController } from "./save-dialog.js";
 import { SpritePickerController } from "./sprites.js";
+import { ScreenshotsController } from "./screenshots.js";
 import { createMultiplayerApi, forwardChatMessage, forwardName, forwardStartTrackingPlayer, forwardStopTrackingPlayer } from "./multiplayer-api.js";
 import { setupIntegratedChat } from "./integrated-chat.js";
 import { setSystemImageStyles } from "./system-theme.js";
@@ -539,9 +540,20 @@ const trackedPlayers = new Set();
 		remove: document.getElementById("sprite-remove")
 	}, () => playerFrame);
 
+	const screenshots = new ScreenshotsController({
+		modal: document.getElementById("screenshots-modal"),
+		grid: document.getElementById("screenshots-grid"),
+		page: document.getElementById("screenshots-page"),
+		prev: document.getElementById("screenshots-prev"),
+		next: document.getElementById("screenshots-next"),
+		close: document.getElementById("screenshots-close")
+	}, () => playerFrame);
+
 	window.openSaveFileManager = (id) => saveDialog.open(id ?? gameId);
 	window.closeSaveFileManager = () => saveDialog.close();
 	window.openSpritePicker = () => spritePicker.open(gameId, gameIndexReady);
+	window.openSavedScreenshots = (id) => screenshots.open(id ?? gameId);
+	window.closeSavedScreenshots = () => screenshots.close();
 
 	window.EasyRPGMultiplayer = createMultiplayerApi(chat, auth, {
 		onSendMessage: (message, username, isGlobal) => {
