@@ -538,7 +538,7 @@ const trackedPlayers = new Set();
 		next: document.getElementById("sprite-next"),
 		close: document.getElementById("sprite-close"),
 		remove: document.getElementById("sprite-remove")
-	}, () => playerFrame);
+	}, () => playerFrame, () => auth.accountId);
 
 	const screenshots = new ScreenshotsController({
 		modal: document.getElementById("screenshots-modal"),
