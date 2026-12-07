@@ -1,6 +1,11 @@
 import { loadXYZ } from "./xyz-loader.js";
 import { SPRITES_PER_PAGE } from "./config.js";
 import { t } from "./i18n.js";
+import {
+	getSpriteFavorites,
+	saveSpriteFavorite,
+	removeSpriteFavorite
+} from "./api-sprite-favorites.js";
 
 /**
  * Loads a character sprite and creates an animated canvas.
@@ -200,6 +205,7 @@ export class SpritePickerController {
     #animationToggle = null;
     #category = "all";
     #favorites = new Set();
+    #getAccountId = null;
 
     /**
      * @param {Object} elements - DOM element references.
@@ -211,10 +217,13 @@ export class SpritePickerController {
      * @param {HTMLButtonElement} elements.close
      * @param {HTMLButtonElement} elements.remove
      * @param {Function} getPlayerFrame - Returns the player iframe element.
+     * @param {Function} [getAccountId] - Returns the current account id string,
+     *   or null when there is no persistent account.
      */
-    constructor(elements, getPlayerFrame) {
+    constructor(elements, getPlayerFrame, getAccountId = null) {
         this.#elements = elements;
         this.#getPlayerFrame = getPlayerFrame;
+        this.#getAccountId = getAccountId;
 
         this.#elements.prev.addEventListener("click", () => this.#prevPage());
         this.#elements.next.addEventListener("click", () => this.#nextPage());
@@ -295,7 +304,7 @@ export class SpritePickerController {
     async open(gameId, gameIndexPromise) {
         this.#gameId = gameId;
 
-        this.#loadFavorites();
+        await this.#loadFavoritesFromServer();
 
         this.#elements.modal.hidden = false;
 
@@ -622,96 +631,146 @@ export class SpritePickerController {
         return `sprite-favorites:${this.#gameId}`;
     }
 
-    #loadFavorites() {
+    async #loadFavoritesFromServer() {
+        const accountId = this.#getAccountId?.();
+
+        if (accountId) {
+            try {
+                const serverFavorites = await getSpriteFavorites(this.#gameId);
+                this.#favorites = new Set(
+                    serverFavorites.map(
+                        (sprite) => `${sprite.sheet}:${sprite.spriteIndex}`
+                    )
+                );
+                this.#persistLocal();
+                return;
+            } catch (error) {
+                console.warn("Could not load sprite favorites from server", error);
+            }
+        }
+
+        this.#loadFavoritesLocal();
+    }
+
+    #loadFavoritesLocal() {
         try {
             const saved = JSON.parse(
                 localStorage.getItem(this.#getFavoritesKey()) || "[]"
             );
 
             this.#favorites = new Set(
-                saved.map(sprite => `${sprite.sheet}:${sprite.index}`)
+                saved.map((sprite) => `${sprite.sheet}:${sprite.index}`)
             );
         } catch {
             this.#favorites = new Set();
         }
     }
 
-    #saveFavorites() {
-        localStorage.setItem(
-            this.#getFavoritesKey(),
-            JSON.stringify(
-                [...this.#favorites].map(key => {
-                    const separator = key.lastIndexOf(":");
+    #persistLocal() {
+        try {
+            localStorage.setItem(
+                this.#getFavoritesKey(),
+                JSON.stringify(
+                    [...this.#favorites].map((key) => {
+                        const separator = key.lastIndexOf(":");
 
-                    return {
-                        sheet: key.substring(0, separator),
-                        index: Number(key.substring(separator + 1))
-                    };
-                })
-            )
-        );
+                        return {
+                            sheet: key.substring(0, separator),
+                            index: Number(key.substring(separator + 1))
+                        };
+                    })
+                )
+            );
+        } catch (_) {
+            // localStorage unavailable; favorites live in memory only this session.
+        }
     }
 
     #isFavorite(sheet, index) {
         return this.#favorites.has(`${sheet}:${index}`);
     }
 
-    #toggleFavorite(sheet, index, star) {
-    const key = `${sheet}:${index}`;
+    #updateFavoriteStar(star, isFavorite) {
+        star.textContent = isFavorite ? "★" : "☆";
+        star.classList.toggle("favorited", isFavorite);
 
-    if (this.#favorites.has(key)) {
-        this.#favorites.delete(key);
-    } else {
-        this.#favorites.add(key);
-    }
-
-    this.#saveFavorites();
-
-    const isFavorite = this.#favorites.has(key);
-
-    // Update only the clicked star.
-    star.textContent = isFavorite ? "★" : "☆";
-    star.classList.toggle("favorited", isFavorite);
-
-    star.setAttribute(
-        "aria-label",
-        isFavorite
-            ? t("sprite.favorite.remove")
-            : t("sprite.favorite.add")
-    );
-
-    star.setAttribute("aria-pressed", String(isFavorite));
-
-    // If we're viewing Favorites and the sprite was unfavorited,
-    // remove only that sprite from the grid.
-    if (this.#category === "favorites" && !isFavorite) {
-        const item = star.closest(".sprite-item");
-
-        const animation = this.#animations.find(
-            animation => item?.contains(animation.canvas)
+        star.setAttribute(
+            "aria-label",
+            isFavorite
+                ? t("sprite.favorite.remove")
+                : t("sprite.favorite.add")
         );
 
-        if (animation) {
-            animation.stop();
-            animation.canvas.remove();
+        star.setAttribute("aria-pressed", String(isFavorite));
+    }
 
-            this.#animations = this.#animations.filter(
-                current => current !== animation
-            );
+    async #toggleFavorite(sheet, index, star) {
+        const key = `${sheet}:${index}`;
+        const wasFavorite = this.#favorites.has(key);
+        let isFavorite = !wasFavorite;
+
+        if (isFavorite) {
+            this.#favorites.add(key);
+        } else {
+            this.#favorites.delete(key);
         }
 
-        item?.remove();
+        this.#persistLocal();
+        this.#updateFavoriteStar(star, isFavorite);
 
-        this.#updatePagination();
+        const accountId = this.#getAccountId?.();
+        if (accountId) {
+            try {
+                if (isFavorite) {
+                    await saveSpriteFavorite(this.#gameId, sheet, index);
+                } else {
+                    await removeSpriteFavorite(this.#gameId, sheet, index);
+                }
+            } catch (error) {
+                console.warn("Could not sync sprite favorite to server", error);
 
-        // Show empty message if necessary.
-        if (!this.#elements.grid.querySelector(".sprite-item")) {
-            const empty = document.createElement("p");
-            empty.textContent = t("sprite.empty.favorites");
-            this.#elements.grid.appendChild(empty);
+                // Revert so local state stays consistent with the server.
+                if (isFavorite) {
+                    this.#favorites.delete(key);
+                } else {
+                    this.#favorites.add(key);
+                }
+                isFavorite = wasFavorite;
+                this.#persistLocal();
+                this.#updateFavoriteStar(star, isFavorite);
+            }
+        }
+
+        // If we're viewing Favorites and the sprite was unfavorited,
+        // remove only that sprite from the grid.
+        if (this.#category === "favorites" && !isFavorite) {
+            const item = star.closest(".sprite-item");
+
+            const animation = this.#animations.find(
+                (animation) => item?.contains(animation.canvas)
+            );
+
+            if (animation) {
+                animation.stop();
+                animation.canvas.remove();
+
+                this.#animations = this.#animations.filter(
+                    (current) => current !== animation
+                );
+            }
+
+            item?.remove();
+
+            this.#updatePagination();
+
+            // Show empty message if necessary.
+            if (!this.#elements.grid.querySelector(".sprite-item")) {
+                const empty = document.createElement("p");
+                empty.textContent = t("sprite.empty.favorites");
+                this.#elements.grid.appendChild(empty);
+            }
         }
     }
-}
 
     #getVisibleItems() {
         if (this.#category === "favorites") {
