@@ -546,7 +546,11 @@ const trackedPlayers = new Set();
 		page: document.getElementById("screenshots-page"),
 		prev: document.getElementById("screenshots-prev"),
 		next: document.getElementById("screenshots-next"),
-		close: document.getElementById("screenshots-close")
+		close: document.getElementById("screenshots-close"),
+		confirmDialog: document.getElementById("screenshots-confirm"),
+		confirmImage: document.getElementById("screenshots-confirm-image"),
+		confirmOk: document.getElementById("screenshots-confirm-ok"),
+		confirmCancel: document.getElementById("screenshots-confirm-cancel")
 	}, () => playerFrame);
 
 	window.openSaveFileManager = (id) => saveDialog.open(id ?? gameId);

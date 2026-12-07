@@ -17,6 +17,7 @@ export class ScreenshotsController {
 	#renderId = 0;
 	#elements = {};
 	#getPlayerFrame = null;
+	#pendingDeleteId = null;
 
 	/**
 	 * @param {Object} elements - DOM element references.
@@ -36,6 +37,18 @@ export class ScreenshotsController {
 		this.#elements.next.addEventListener("click", () => this.#nextPage());
 		this.#elements.close.addEventListener("click", () => this.close());
 
+		this.#elements.confirmOk?.addEventListener("click", () => this.#confirmDelete());
+		this.#elements.confirmCancel?.addEventListener("click", () => this.#cancelDelete());
+		this.#elements.confirmDialog?.addEventListener("cancel", (event) => {
+			event.preventDefault();
+			this.#cancelDelete();
+		});
+		this.#elements.confirmDialog?.addEventListener("click", (event) => {
+			if (event.target === this.#elements.confirmDialog) {
+				this.#cancelDelete();
+			}
+		});
+
 		this.#elements.modal.addEventListener("click", (event) => {
 			if (event.target === this.#elements.modal) {
 				this.close();
@@ -43,7 +56,11 @@ export class ScreenshotsController {
 		});
 
 		document.addEventListener("keydown", (event) => {
-			if (event.key === "Escape" && !this.#elements.modal.hidden) {
+			if (
+				event.key === "Escape" &&
+				!this.#elements.modal.hidden &&
+				!this.#elements.confirmDialog?.open
+			) {
 				this.close();
 			}
 		});
@@ -73,6 +90,7 @@ export class ScreenshotsController {
 	}
 
 	close() {
+		this.#cancelDelete();
 		this.#elements.modal.hidden = true;
 		this.#cleanup();
 	}
@@ -160,7 +178,8 @@ export class ScreenshotsController {
 				removeButton.addEventListener("click", (event) => {
 					event.preventDefault();
 					event.stopPropagation();
-					this.#removeCapture(capture.captureId);
+					const image = cell.querySelector(".screenshot-cell-image")?.src ?? "";
+					this.#requestRemove(capture.captureId, event.shiftKey, image);
 				});
 
 				const chatButton = document.createElement("button");
@@ -231,6 +250,41 @@ export class ScreenshotsController {
 		const placeholder = cell.querySelector(".screenshot-cell-placeholder");
 		if (placeholder) {
 			placeholder.textContent = `[${capture.captureId}]`;
+		}
+	}
+
+	// Holding Shift on desktop skips the confirmation popup.
+	#requestRemove(captureId, skipConfirm, imageSrc = "") {
+		if (skipConfirm || !this.#elements.confirmDialog) {
+			this.#removeCapture(captureId);
+			return;
+		}
+		const image = this.#elements.confirmImage;
+		if (image) {
+			if (imageSrc) {
+				image.src = imageSrc;
+				image.hidden = false;
+			} else {
+				image.removeAttribute("src");
+				image.hidden = true;
+			}
+		}
+		this.#pendingDeleteId = captureId;
+		this.#elements.confirmDialog.showModal();
+	}
+
+	#confirmDelete() {
+		const captureId = this.#pendingDeleteId;
+		this.#cancelDelete();
+		if (captureId) {
+			this.#removeCapture(captureId);
+		}
+	}
+
+	#cancelDelete() {
+		this.#pendingDeleteId = null;
+		if (this.#elements.confirmDialog?.open) {
+			this.#elements.confirmDialog.close();
 		}
 	}
 

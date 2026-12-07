@@ -72,6 +72,10 @@
 	"screenshots.alt": "Сохранённый скриншот",
 	"screenshots.remove": "Удалить скриншот",
 	"screenshots.addToChat": "Добавить в чат",
+	"screenshots.delete.confirm.title": "Удалить скриншот?",
+	"screenshots.delete.confirm.message": "Этот скриншот будет удалён навсегда.",
+	"screenshots.delete.confirm.confirm": "Удалить",
+	"screenshots.delete.confirm.cancel": "Отмена",
 
 	"players.title.map": "Игроки на этой карте",
 	"players.title.game": "Игроки в этой игре",
