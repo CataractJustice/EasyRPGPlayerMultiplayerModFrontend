@@ -32,6 +32,36 @@ export async function getSavedCaptures(gameId) {
 }
 
 /**
+ * Save an existing capture reference for the current account.
+ *
+ * The binary must already exist on the server (e.g. a capture embedded in
+ * chat). Duplicate saves are ignored by the server.
+ *
+ * @param {string} captureId - 14-character capture identifier
+ * @param {string} gameId - Game id
+ * @returns {Promise<{success: boolean}>}
+ */
+export async function saveCapture(captureId, gameId) {
+	const base = getApiBaseUrl();
+	const query = `?game=${encodeURIComponent(gameId)}`;
+	const url = !base || base === "/"
+		? `/api/captures/${encodeURIComponent(captureId)}${query}`
+		: `${base.replace(/\/$/, "")}/api/captures/${encodeURIComponent(captureId)}${query}`;
+
+	const response = await fetch(url, {
+		method: "POST",
+		headers: { Accept: "application/json" },
+		credentials: "include"
+	});
+
+	if (!response.ok) {
+		throw new Error(`Server returned ${response.status}`);
+	}
+
+	return response.json();
+}
+
+/**
  * Remove a saved capture reference from the current account.
  *
  * Only removes the saved reference; the underlying binary is kept so existing

@@ -61,6 +61,8 @@
 	"chat.capture.show": "Показать скриншот",
 	"chat.capture.loading": "Загрузка...",
 	"chat.capture.alt": "Захваченный кадр",
+	"chat.capture.save": "Сохранить в скриншоты",
+	"chat.capture.download": "Скачать скриншот",
 
 	"screenshots.title": "Сохранённые скриншоты",
 	"screenshots.prev": "Назад",

@@ -61,6 +61,8 @@
 	"chat.capture.show": "Show screenshot",
 	"chat.capture.loading": "Loading...",
 	"chat.capture.alt": "Frame capture",
+	"chat.capture.save": "Save to screenshots",
+	"chat.capture.download": "Download screenshot",
 
 	"screenshots.title": "Saved Screenshots",
 	"screenshots.prev": "Previous",

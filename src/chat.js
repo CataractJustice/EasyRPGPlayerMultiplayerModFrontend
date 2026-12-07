@@ -2,6 +2,7 @@ import { getMapLocationByGameIdAndMapId } from './map-names.js';
 import { getGameName } from "./url.js";
 import { createSmoothScroller } from "./smooth-scroll.js";
 import { renderCaptureToPng } from "./capture-render.js";
+import { saveCapture } from "./api-captures.js";
 import { t } from "./i18n.js";
 
 // Pixels the message log scrolls per Up/Down key press in the chat input
@@ -252,7 +253,55 @@ export class ChatController {
 					img.style.borderRadius = "4px";
 					img.style.margin = "4px 0";
 					img.style.display = "block";
-					content.replaceChildren(img);
+
+					const wrapper = document.createElement("div");
+					wrapper.className = "message-capture";
+					wrapper.appendChild(img);
+
+					const actions = document.createElement("div");
+					actions.className = "message-capture-actions";
+
+					const saveButton = document.createElement("button");
+					saveButton.type = "button";
+					saveButton.className = "message-capture-action";
+					saveButton.textContent = "+";
+					saveButton.setAttribute("aria-label", t("chat.capture.save"));
+					saveButton.title = t("chat.capture.save");
+					saveButton.addEventListener("click", async () => {
+						saveButton.disabled = true;
+						try {
+							await saveCapture(captureId, gameId);
+							saveButton.textContent = "\u2713";
+							saveButton.classList.add("is-saved");
+						} catch (error) {
+							console.error("Failed to save capture:", error);
+							saveButton.textContent = "!";
+						} finally {
+							saveButton.disabled = false;
+						}
+					});
+
+					const downloadButton = document.createElement("button");
+					downloadButton.type = "button";
+					downloadButton.className = "message-capture-action";
+					downloadButton.textContent = "\u2193";
+					downloadButton.setAttribute("aria-label", t("chat.capture.download"));
+					downloadButton.title = t("chat.capture.download");
+					downloadButton.addEventListener("click", (event) => {
+						event.preventDefault();
+						event.stopPropagation();
+						const link = document.createElement("a");
+						link.href = img.src;
+						link.download = `capture-${captureId}.png`;
+						document.body.append(link);
+						link.click();
+						link.remove();
+					});
+
+					actions.append(saveButton, downloadButton);
+					wrapper.appendChild(actions);
+
+					content.replaceChildren(wrapper);
 					content.hidden = false;
 					button.remove();
 					return;
