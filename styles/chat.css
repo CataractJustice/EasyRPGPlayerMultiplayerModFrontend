@@ -99,13 +99,6 @@
 	opacity: 1;
 }
 
-.chat-header > .game-screenshot-status {
-	position: static;
-	max-width: 100%;
-	margin: 0 var(--space-xl) var(--space-xs);
-	background: rgb(0 0 0 / 22%);
-	text-align: right;
-}
 
 .chat-header h2 {
 	margin: var(--space-xl);
@@ -646,11 +639,7 @@
 }
 
 .chat-form button {
-	width: var(--button-width);
 	flex-shrink: 0;
-
-	margin: 0;
-	padding: 0;
 
 	border: none;
 	border-left: 1px solid var(--color-border-default);
@@ -658,14 +647,10 @@
 	background: var(--color-bg-button);
 	color: var(--color-text-primary);
 
-	cursor: pointer;
-}
+		cursor: pointer;
+	}
 
-.chat-form button[type="submit"] {
-	font-size: var(--font-size-lg);
-}
-
-.chat-form button:hover {
+	.chat-form button:hover {
 	background: var(--color-bg-button-hover);
 }
 

@@ -43,7 +43,6 @@
 	"game.chat.scope.toggle.title": "Переключить между локальным и глобальным чатом",
 	"game.chat.input.label": "Введите сообщение",
 	"game.chat.input.placeholder": "Введите сообщение...",
-	"game.chat.send": "Отправить",
 	"game.savefiles.manage": "Управление сохранениями",
 	"game.screenshots.manage": "Сохранённые скриншоты",
 	"game.sprite.change": "Сменить спрайт",

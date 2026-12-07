@@ -43,7 +43,6 @@
 	"game.chat.scope.toggle.title": "Toggle between local and global chat",
 	"game.chat.input.label": "Enter a message",
 	"game.chat.input.placeholder": "Enter message...",
-	"game.chat.send": "Send",
 	"game.savefiles.manage": "Manage savefiles",
 	"game.screenshots.manage": "Saved screenshots",
 	"game.sprite.change": "Change sprite",

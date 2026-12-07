@@ -25,7 +25,6 @@ export class AuthController {
 
 		this.#elements.usernameSubmit.disabled = true;
 		this.#elements.chatInput.disabled = true;
-		this.#elements.chatForm.querySelector("button[type='submit']").disabled = true;
 
 		this.#elements.usernameForm.addEventListener("submit", (event) => this.#onSubmit(event));
 	}
@@ -125,7 +124,6 @@ export class AuthController {
 
 	#enableChat() {
 		this.#elements.chatInput.disabled = false;
-		this.#elements.chatForm.querySelector("button[type='submit']").disabled = false;
 	}
 
 	#updateUserInfoName() {
@@ -237,7 +235,6 @@ export class AuthController {
 		this.#showPrompt();
 		this.#elements.usernameError.textContent = "";
 		this.#elements.chatInput.disabled = true;
-		this.#elements.chatForm.querySelector("button[type='submit']").disabled = true;
 		this.#updateUserInfoName();
 
 		this.#notify({ authenticated: false });

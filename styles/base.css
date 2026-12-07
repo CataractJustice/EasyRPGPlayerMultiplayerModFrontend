@@ -283,22 +283,7 @@ main {
 	display: block;
 }
 
-.game-screenshot-status {
-	position: absolute;
-	top: 3.25rem;
-	right: 0.5rem;
-	z-index: 3;
-	max-width: min(20rem, 80vw);
-	padding: 0.35rem 0.55rem;
-	border-radius: var(--radius-sm);
-	background: rgb(0 0 0 / 48%);
-	color: rgb(255 255 255 / 82%);
-	font-size: 0.8rem;
-}
 
-.game-screenshot-status:empty {
-	display: none;
-}
 
 #Player {
 	display: block;
