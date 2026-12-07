@@ -1,6 +1,7 @@
 import { getMapLocationByGameIdAndMapId } from './map-names.js';
 import { getGameName } from "./url.js";
 import { createSmoothScroller } from "./smooth-scroll.js";
+import { renderCaptureToPng } from "./capture-render.js";
 import { t } from "./i18n.js";
 
 // Pixels the message log scrolls per Up/Down key press in the chat input
@@ -279,50 +280,9 @@ export class ChatController {
 	 * @returns {Promise<string|null>}
 	 */
 	async #loadCapturePng(captureId, gameId) {
-		const response = await fetch(`/captures/${encodeURIComponent(gameId)}/${encodeURIComponent(captureId)}`);
-		if (!response.ok) {
-			throw new Error(`Failed to load capture: ${response.status}`);
-		}
-		const arrayBuffer = await response.arrayBuffer();
-		const binaryData = new Uint8Array(arrayBuffer);
-		console.log(`[Chat] Fetched capture ${captureId}, size: ${binaryData.length} bytes`);
-
-		// Render using the Emscripten player if available.
 		const playerFrame = document.getElementById("Player");
 		const player = playerFrame?.contentWindow?.easyrpgPlayer;
-		if (!player) {
-			console.warn("[Chat] player.renderFrameBufferFromBinary not available");
-			return null;
-		}
-
-		const uint8array = new (player.Uint8Array)();
-		for (let i = 0; i < binaryData.length; i++) {
-			uint8array.push_back(binaryData[i]);
-		}
-
-		// The Emscripten player loads game assets (charsets, chipsets,
-		// panoramas, ...) asynchronously. A capture from a location this
-		// client has not visited yet references resources that are not
-		// downloaded yet, which would render as missing graphics. Wait
-		// until every referenced resource is available locally.
-		if (typeof player.ensureFrameBufferResources === "function") {
-			let pending = 1;
-			let attempts = 0;
-			while (pending > 0 && attempts < 600) {
-				pending = player.ensureFrameBufferResources(uint8array);
-				if (pending > 0) {
-					await new Promise((resolve) => setTimeout(resolve, 100));
-				}
-				attempts++;
-			}
-			if (pending > 0) {
-				console.warn(`[Chat] Gave up waiting for ${pending} capture resources`);
-			}
-		}
-
-		const pngBase64 = await player.renderFrameBufferFromBinary(uint8array);
-		console.log("[Chat] renderFrameBufferFromBinary result:", pngBase64 ? `${pngBase64.length} chars` : "empty/null");
-		return pngBase64 || null;
+		return renderCaptureToPng(player, captureId, gameId);
 	}
 
 	clearMessages() {

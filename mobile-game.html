@@ -53,45 +53,46 @@
 				<button id="mobile-language-toggle" type="button" data-i18n="language.select">Language</button>
 				<button id="mobile-savefiles" type="button" data-i18n="mobile.manageSavefiles">Manage savefiles</button>
 				<button id="mobile-sprite-picker" type="button" data-i18n="mobile.changeSprite">Change sprite</button>
+				<button id="mobile-screenshots" type="button" data-i18n="mobile.savedScreenshots">Saved screenshots</button>
 				<a id="desktop-version-link" href="/game.html" data-i18n="game.desktopVersion">Desktop version</a>
 			</div>
 			<div id="mobile-language-menu" class="language-menu" hidden role="menu" aria-label="Languages"></div>
 			<fieldset id="mobile-touch-control-settings">
 				<legend data-i18n="mobile.touchControls">Touch controls</legend>
 				<div class="mobile-touch-control-options">
-					<label data-i18n="mobile.directionsSize">Directions size
+					<label><span data-i18n="mobile.directionsSize">Directions size</span>
 						<select data-touch-control-setting="dpad-size">
 							<option value="small" data-i18n="mobile.size.small">Small</option>
 							<option value="medium" selected data-i18n="mobile.size.default">Default</option>
 							<option value="large" data-i18n="mobile.size.large">Large</option>
 						</select>
 					</label>
-					<label data-i18n="mobile.actionButtonsSize">Action buttons size
+					<label><span data-i18n="mobile.actionButtonsSize">Action buttons size</span>
 						<select data-touch-control-setting="actions-size">
 							<option value="small" data-i18n="mobile.size.small">Small</option>
 							<option value="medium" selected data-i18n="mobile.size.default">Default</option>
 							<option value="large" data-i18n="mobile.size.large">Large</option>
 						</select>
 					</label>
-					<label data-i18n="mobile.directionsPosition">Directions vertical position
+					<label><span data-i18n="mobile.directionsPosition">Directions vertical position</span>
 						<select data-touch-control-setting="dpad-alignment">
 							<option value="auto" selected data-i18n="mobile.position.auto">Automatic</option>
 							<option value="center" data-i18n="mobile.position.center">Center</option>
 							<option value="bottom" data-i18n="mobile.position.bottom">Bottom</option>
 						</select>
 					</label>
-					<label data-i18n="mobile.actionsPosition">Action buttons vertical position
+					<label><span data-i18n="mobile.actionsPosition">Action buttons vertical position</span>
 						<select data-touch-control-setting="actions-alignment">
 							<option value="center" selected data-i18n="mobile.position.center">Center</option>
 							<option value="bottom" data-i18n="mobile.position.bottom">Bottom</option>
 						</select>
 					</label>
 					<label class="mobile-touch-opacity-setting">
-						<span data-i18n="mobile.dpadOpacity">D-pad opacity <output data-touch-control-output="dpad-opacity">100%</output></span>
+						<span><span data-i18n="mobile.dpadOpacity">D-pad opacity</span><output data-touch-control-output="dpad-opacity">100%</output></span>
 						<input type="range" min="5" max="100" step="5" value="100" data-touch-control-setting="dpad-opacity">
 					</label>
 					<label class="mobile-touch-opacity-setting">
-						<span data-i18n="mobile.apadOpacity">Action pad opacity <output data-touch-control-output="apad-opacity">100%</output></span>
+						<span><span data-i18n="mobile.apadOpacity">Action pad opacity</span><output data-touch-control-output="apad-opacity">100%</output></span>
 						<input type="range" min="5" max="100" step="5" value="100" data-touch-control-setting="apad-opacity">
 					</label>
 				</div>
@@ -111,6 +112,7 @@
 					<label><input type="checkbox" data-extra-control-setting="Digit8"> 8</label>
 					<label><input type="checkbox" data-extra-control-setting="Digit9"> 9</label>
 					<label><input type="checkbox" data-extra-control-setting="ShiftLeft"> Shift</label>
+					<label><input type="checkbox" data-extra-control-setting="Escape"> Esc</label>
 				</div>
 			</fieldset>
 			<p class="mobile-brand" data-i18n="mobile.brand">EasyRPG Multiplayer · Powered by EasyRPG</p>
@@ -145,6 +147,7 @@
 				<button type="button" data-key="Digit9" data-extra-control="Digit9" aria-label="9" hidden>9</button>
 				<button type="button" data-key="Digit0" data-extra-control="Digit0" aria-label="0" hidden>0</button>
 				<button type="button" data-key="ShiftLeft" data-extra-control="ShiftLeft" aria-label="Shift" hidden>SHIFT</button>
+				<button type="button" data-key="Escape" data-extra-control="Escape" aria-label="Escape" hidden>ESC</button>
 				<button type="button" data-key="KeyF" data-test-play aria-label="Fast forward at 3 times speed" hidden>F ×3</button>
 				<button type="button" data-key="KeyG" data-test-play aria-label="Fast forward at 10 times speed" hidden>G ×10</button>
 				<button type="button" data-key="ControlLeft" data-test-play aria-label="Walk through walls" hidden>CTRL</button>

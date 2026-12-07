@@ -493,6 +493,7 @@ a {
 }
 
 #touch-actions button[data-extra-control="ShiftLeft"],
+#touch-actions button[data-extra-control="Escape"],
 #touch-actions button[data-test-play] {
 	font-size: 0.75rem;
 }
@@ -509,8 +510,8 @@ body.chat-open #touch-controls {
 	display: none;
 }
 
-body.account-overlay-open #touch-controls {
-	display: none;
+body.game-overlay-open #game-page {
+	z-index: 50;
 }
 
 #mobile-stage:fullscreen {
