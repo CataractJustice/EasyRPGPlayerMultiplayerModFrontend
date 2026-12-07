@@ -72,6 +72,10 @@
 	"screenshots.alt": "Captura guardada",
 	"screenshots.remove": "Eliminar captura",
 	"screenshots.addToChat": "Añadir al chat",
+	"screenshots.delete.confirm.title": "¿Eliminar captura?",
+	"screenshots.delete.confirm.message": "Esta captura se eliminará permanentemente.",
+	"screenshots.delete.confirm.confirm": "Eliminar",
+	"screenshots.delete.confirm.cancel": "Cancelar",
 
 	"players.title.map": "Jugadores en este mapa",
 	"players.title.game": "Jugadores en este juego",

@@ -72,6 +72,10 @@
 	"screenshots.alt": "Saved screenshot",
 	"screenshots.remove": "Remove screenshot",
 	"screenshots.addToChat": "Add to chat",
+	"screenshots.delete.confirm.title": "Delete screenshot?",
+	"screenshots.delete.confirm.message": "This screenshot will be permanently deleted.",
+	"screenshots.delete.confirm.confirm": "Delete",
+	"screenshots.delete.confirm.cancel": "Cancel",
 
 	"players.title.map": "Players on this map",
 	"players.title.game": "Players in this game",

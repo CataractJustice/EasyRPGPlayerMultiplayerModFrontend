@@ -428,6 +428,19 @@
     </div>
 </div>
 
+<!--SCREENSHOT DELETE CONFIRMATION-->
+<dialog id="screenshots-confirm" class="screenshots-confirm" aria-labelledby="screenshots-confirm-title">
+	<div class="screenshots-confirm-wrapper">
+    	<h3 id="screenshots-confirm-title" data-i18n="screenshots.delete.confirm.title">Delete screenshot?</h3>
+    	<p data-i18n="screenshots.delete.confirm.message">This screenshot will be permanently deleted.</p>
+    	<img id="screenshots-confirm-image" class="screenshots-confirm-image" alt="" hidden>
+    	<div class="screenshots-confirm-actions">
+    	    <button id="screenshots-confirm-cancel" type="button" data-i18n="screenshots.delete.confirm.cancel">Cancel</button>
+    	    <button id="screenshots-confirm-ok" type="button" class="screenshots-confirm-ok" data-i18n="screenshots.delete.confirm.confirm">Delete</button>
+    	</div>
+	</div>
+</dialog>
+
 </body>
 </html>
 

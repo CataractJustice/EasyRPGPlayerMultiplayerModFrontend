@@ -203,6 +203,84 @@ html.light .screenshots-modal {
 	outline-offset: 2px;
 }
 
+/* Delete confirmation popup */
+
+.screenshots-confirm {
+	width: min(24rem, calc(100vw - 2rem));
+	padding: var(--space-2xl);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-lg);
+	background: var(--color-bg-panel);
+	color: var(--color-text-primary);
+	box-shadow: var(--shadow-dialog);
+}
+
+.screenshots-confirm-wrapper 
+{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+
+.screenshots-confirm::backdrop {
+	background: var(--color-backdrop);
+}
+
+.screenshots-confirm h3 {
+	margin: 0 0 var(--space-sm);
+	font-size: var(--font-size-xl);
+}
+
+.screenshots-confirm p {
+	margin: 0 0 var(--space-xl);
+	color: var(--color-text-muted);
+}
+
+.screenshots-confirm-image {
+	display: block;
+	max-height: 12rem;
+	margin: 0 0 var(--space-xl);
+	object-fit: contain;
+	image-rendering: pixelated;
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	background: var(--color-bg-input);
+}
+
+.screenshots-confirm-image[hidden] {
+	display: none;
+}
+
+.screenshots-confirm-actions {
+	display: flex;
+	justify-content: flex-end;
+	gap: var(--space-sm);
+}
+
+.screenshots-confirm-actions button {
+	min-height: 44px;
+	padding: 0 var(--space-lg);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	background: var(--color-bg-button);
+	color: var(--color-text-primary);
+	cursor: pointer;
+}
+
+.screenshots-confirm-actions button:hover {
+	background: var(--color-bg-button-hover);
+}
+
+.screenshots-confirm-actions .screenshots-confirm-ok {
+	color: var(--color-text-danger);
+	border-color: var(--color-text-danger);
+}
+
+.screenshots-confirm button:focus-visible {
+	outline: 2px solid var(--color-border-accent);
+	outline-offset: 2px;
+}
+
 @media (max-width: 550px) {
 	.screenshots-dialog {
 		padding: var(--space-xl);
