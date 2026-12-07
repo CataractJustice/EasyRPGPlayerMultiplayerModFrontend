@@ -80,13 +80,11 @@ export async function initGamePage() {
 	if (!integratedChatEnabled) {
 		const playerActions = document.getElementById("game-player-actions");
 		const chatHeaderActions = document.getElementById("chat-header-actions");
-		const screenshotStatus = document.getElementById("game-screenshot-status");
 		const chatHeader = document.querySelector(".chat-header");
-		if (!playerActions || !chatHeaderActions || !screenshotStatus || !chatHeader) {
+		if (!playerActions || !chatHeaderActions || !chatHeader) {
 			throw new Error(t("error.gameControlsMoved"));
 		}
 		chatHeaderActions.append(playerActions);
-		chatHeader.append(screenshotStatus);
 	}
 
 	window.gameId = gameId;
@@ -579,8 +577,7 @@ const trackedPlayers = new Set();
 	window.EasyRPGMultiplayer.fullscreen = fullscreenApi;
 
 	const screenshotButton = document.getElementById("game-screenshot-button");
-	const screenshotStatus = document.getElementById("game-screenshot-status");
-	setupScreenshotButton(screenshotButton, screenshotStatus, window.EasyRPGMultiplayer.downloadScreenshot);
+	setupScreenshotButton(screenshotButton, window.EasyRPGMultiplayer.downloadScreenshot);
 
 	const fullscreenButton = document.getElementById("game-fullscreen-button");
 	setupFullscreenButton(fullscreenButton, () => window.EasyRPGMultiplayer?.fullscreen);

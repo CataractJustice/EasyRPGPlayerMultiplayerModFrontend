@@ -47,23 +47,15 @@ export function createFullscreenApi(gameMain) {
 	};
 }
 
-export function setupScreenshotButton(screenshotButton, screenshotStatus, downloadScreenshot) {
-	let screenshotStatusTimeout;
-	if (screenshotButton && screenshotStatus) {
+export function setupScreenshotButton(screenshotButton, downloadScreenshot) {
+	if (screenshotButton) {
 		screenshotButton.disabled = false;
 		screenshotButton.addEventListener("click", async () => {
-			window.clearTimeout(screenshotStatusTimeout);
 			screenshotButton.disabled = true;
-			screenshotStatus.textContent = "";
 			try {
 				await downloadScreenshot();
-				screenshotStatus.textContent = t("save.status.screenshotDownloaded");
-				screenshotStatusTimeout = window.setTimeout(() => {
-					screenshotStatus.textContent = "";
-				}, 2500);
 			} catch (error) {
 				console.error("Could not download game screenshot:", error);
-				screenshotStatus.textContent = error instanceof Error ? error.message : String(error);
 			} finally {
 				screenshotButton.disabled = false;
 			}
