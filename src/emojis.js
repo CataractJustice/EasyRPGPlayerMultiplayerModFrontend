@@ -133,15 +133,20 @@ export function tokenizeEmojiText(text, lookupUrl) {
  */
 export function appendMessageWithEmojis(container, text, registry) {
 	container.replaceChildren();
+	container.classList.remove("message-text--emojis-only", "message-text--single-emoji");
+
 	const tokens = tokenizeEmojiText(text, (name) => registry?.getUrl(name) ?? null);
 	if (tokens.length === 0) {
 		container.textContent = text;
 		return;
 	}
 
+	let emojiCount = 0;
+	let hasNonWhitespaceText = false;
 	const fragment = document.createDocumentFragment();
 	for (const token of tokens) {
 		if (token.type === "emoji") {
+			emojiCount++;
 			const img = document.createElement("img");
 			img.className = "chat-emoji";
 			img.src = token.url;
@@ -151,9 +156,19 @@ export function appendMessageWithEmojis(container, text, registry) {
 			img.decoding = "async";
 			fragment.appendChild(img);
 		} else {
+			if (token.value.trim().length > 0) {
+				hasNonWhitespaceText = true;
+			}
 			fragment.appendChild(document.createTextNode(token.value));
 		}
 	}
+
+	if (emojiCount === 1 && !hasNonWhitespaceText) {
+		container.classList.add("message-text--single-emoji");
+	} else if (emojiCount > 1 && !hasNonWhitespaceText) {
+		container.classList.add("message-text--emojis-only");
+	}
+
 	container.appendChild(fragment);
 }
 

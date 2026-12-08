@@ -671,6 +671,18 @@
 	margin: 0 1px;
 }
 
+.message-text--emojis-only .chat-emoji {
+	width: 3.15em;
+	height: 3.15em;
+	vertical-align: middle;
+}
+
+.message-text--single-emoji .chat-emoji {
+	width: 6.0em;
+	height: 6.0em;
+	vertical-align: middle;
+}
+
 .chat-input-emoji {
 	width: 20px;
 	height: 20px;
