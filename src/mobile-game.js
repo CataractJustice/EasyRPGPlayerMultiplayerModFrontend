@@ -69,6 +69,13 @@ function setupMobileGame() {
 			control.dataset.key,
 		]),
 	);
+	const dpad = document.getElementById("touch-dpad");
+	const dpadControls = new Map(
+		[...dpad.querySelectorAll("[data-key]")].map((control) => [
+			control.dataset.key,
+			control,
+		]),
+	);
 	const pressedPointers = new Map();
 	const pressedKeyCounts = new Map();
 	let gamePageWindow;
@@ -130,6 +137,33 @@ function setupMobileGame() {
 		sendKey("keyup", pressed.key);
 	}
 
+	function getDpadControlAtPoint(clientX, clientY, currentControl) {
+		const rect = dpad.getBoundingClientRect();
+		if (
+			clientX < rect.left ||
+			clientX > rect.right ||
+			clientY < rect.top ||
+			clientY > rect.bottom
+		) {
+			return null;
+		}
+		const centerX = rect.left + rect.width / 2;
+		const centerY = rect.top + rect.height / 2;
+		const deltaX = clientX - centerX;
+		const deltaY = clientY - centerY;
+		if (Math.hypot(deltaX, deltaY) < Math.min(rect.width, rect.height) / 6) {
+			return currentControl;
+		}
+		const direction = Math.abs(deltaX) > Math.abs(deltaY)
+			? deltaX > 0
+				? "ArrowRight"
+				: "ArrowLeft"
+			: deltaY > 0
+				? "ArrowDown"
+				: "ArrowUp";
+		return dpadControls.get(direction);
+	}
+
 	function pressControl(pointerId, control) {
 		const key = keyByControl.get(control);
 		if (!key || pressedPointers.get(pointerId)?.control === control) {
@@ -167,9 +201,15 @@ function setupMobileGame() {
 			return;
 		}
 
-		const control = document
-			.elementFromPoint(event.clientX, event.clientY)
-			?.closest("[data-key]");
+		const pressed = pressedPointers.get(event.pointerId);
+		let control;
+		if (dpad.contains(pressed.control)) {
+			control = getDpadControlAtPoint(event.clientX, event.clientY, pressed.control);
+		} else {
+			control = document
+				.elementFromPoint(event.clientX, event.clientY)
+				?.closest("[data-key]");
+		}
 		if (control) {
 			pressControl(event.pointerId, control);
 		} else {
