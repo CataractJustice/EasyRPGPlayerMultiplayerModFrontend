@@ -684,6 +684,7 @@
 }
 
 .chat-input-emoji {
+	display: inline;
 	width: 20px;
 	height: 20px;
 	vertical-align: middle;

@@ -1,6 +1,15 @@
 const savedRanges = new WeakMap();
 
-const EMOJI_QUERY_REGEX = /(?:^|[\s\u00a0]):([^\s:\u00a0]+)$/;
+const CARET_ANCHOR = "\u200B";
+const EMOJI_QUERY_REGEX = /(?:^|[\s\u00a0\u200B]):([^\s:\u00a0\u200B]+)$/;
+
+function isEmojiImg(node) {
+	return node?.nodeType === Node.ELEMENT_NODE && node.tagName === "IMG";
+}
+
+function isCaretAnchorNode(node) {
+	return node?.nodeType === Node.TEXT_NODE && node.textContent === CARET_ANCHOR;
+}
 
 /**
  * Serialize a DOM node inside the rich chat input into plain text,
@@ -15,7 +24,7 @@ export function serializeChatInputNode(node) {
 	}
 
 	if (node.nodeType === Node.TEXT_NODE) {
-		return (node.textContent ?? "").replace(/\u00a0/g, " ");
+		return (node.textContent ?? "").replace(/\u00a0/g, " ").replace(/\u200B/g, "");
 	}
 
 	if (node.nodeType === Node.ELEMENT_NODE) {
@@ -62,6 +71,134 @@ function saveSelectionRange(editor) {
 	const current = getSelectionInside(editor);
 	if (current) {
 		savedRanges.set(editor, current.range.cloneRange());
+	}
+}
+
+function setCollapsedSelection(editor, node, offset) {
+	const doc = editor.ownerDocument;
+	const selection = doc?.getSelection?.();
+	const range = doc.createRange();
+	range.setStart(node, offset);
+	range.collapse(true);
+	if (selection) {
+		selection.removeAllRanges();
+		selection.addRange(range);
+	}
+	savedRanges.set(editor, range.cloneRange());
+	return range;
+}
+
+function countAnchorsBefore(text, offset) {
+	let count = 0;
+	const limit = Math.min(offset, text.length);
+	for (let i = 0; i < limit; i++) {
+		if (text[i] === CARET_ANCHOR) {
+			count++;
+		}
+	}
+	return count;
+}
+
+function syncEmojiCaretAnchors(editor) {
+	if (!editor.isContentEditable) {
+		return;
+	}
+
+	const doc = editor.ownerDocument;
+	const current = getSelectionInside(editor);
+	let startContainer = current?.range.startContainer ?? null;
+	let startOffset = current?.range.startOffset ?? 0;
+	let endContainer = current?.range.endContainer ?? null;
+	let endOffset = current?.range.endOffset ?? 0;
+	let selectionDirty = false;
+
+	for (const node of Array.from(editor.childNodes)) {
+		if (node.nodeType !== Node.TEXT_NODE) {
+			continue;
+		}
+		const text = node.textContent ?? "";
+		if (text.includes(CARET_ANCHOR) && text !== CARET_ANCHOR) {
+			if (startContainer === node) {
+				startOffset -= countAnchorsBefore(text, startOffset);
+				selectionDirty = true;
+			}
+			if (endContainer === node) {
+				endOffset -= countAnchorsBefore(text, endOffset);
+				selectionDirty = true;
+			}
+			node.textContent = text.replace(/\u200B/g, "");
+		}
+	}
+
+	for (const node of Array.from(editor.childNodes)) {
+		if (isCaretAnchorNode(node) && !isEmojiImg(node.previousSibling)) {
+			const idx = Array.prototype.indexOf.call(editor.childNodes, node);
+			if (startContainer === node) {
+				startContainer = editor;
+				startOffset = idx;
+				selectionDirty = true;
+			}
+			if (endContainer === node) {
+				endContainer = editor;
+				endOffset = idx;
+				selectionDirty = true;
+			}
+			node.remove();
+		}
+	}
+
+	for (const node of Array.from(editor.childNodes)) {
+		if (!isEmojiImg(node)) {
+			continue;
+		}
+		const next = node.nextSibling;
+		if (!next || next.nodeType !== Node.TEXT_NODE || next.textContent === "") {
+			let anchor = next;
+			if (anchor && anchor.nodeType === Node.TEXT_NODE) {
+				anchor.textContent = CARET_ANCHOR;
+			} else {
+				anchor = doc.createTextNode(CARET_ANCHOR);
+				node.after(anchor);
+			}
+			const afterImgIdx = Array.prototype.indexOf.call(editor.childNodes, node) + 1;
+			if (startContainer === editor && startOffset === afterImgIdx && endContainer === editor && endOffset === afterImgIdx) {
+				startContainer = anchor;
+				startOffset = 1;
+				endContainer = anchor;
+				endOffset = 1;
+				selectionDirty = true;
+			}
+		}
+	}
+
+	if (selectionDirty && current) {
+		const nextRange = doc.createRange();
+		nextRange.setStart(startContainer, startOffset);
+		nextRange.setEnd(endContainer, endOffset);
+		current.selection.removeAllRanges();
+		current.selection.addRange(nextRange);
+		savedRanges.set(editor, nextRange.cloneRange());
+	}
+
+	normalizeEmptyEditor(editor);
+}
+
+function normalizeAnchorSelection(editor) {
+	const current = getSelectionInside(editor);
+	if (!current || !current.range.collapsed) {
+		return;
+	}
+	const { startContainer, startOffset } = current.range;
+	if (isCaretAnchorNode(startContainer) && startOffset === 0) {
+		setCollapsedSelection(editor, startContainer, 1);
+		return;
+	}
+	if (startContainer === editor && startOffset > 0) {
+		const prev = editor.childNodes[startOffset - 1];
+		const next = editor.childNodes[startOffset];
+		if (isEmojiImg(prev) && isCaretAnchorNode(next)) {
+			setCollapsedSelection(editor, next, 1);
+		}
 	}
 }
 
@@ -112,7 +249,7 @@ function insertPlainTextAtRange(editor, text, maxLength, overrideRange = null) {
 	if (safeText) {
 		const textNode = editor.ownerDocument.createTextNode(safeText);
 		range.insertNode(textNode);
-		range.setStartAfter(textNode);
+		range.setStart(textNode, safeText.length);
 		range.collapse(true);
 	}
 
@@ -221,11 +358,12 @@ export function upgradeChatInputElement(inputEl, options = {}) {
 	}
 	syncDisabledState();
 
-	for (const eventName of ["keyup", "mouseup", "focus", "input"]) {
+	for (const eventName of ["keyup", "mouseup", "focus"]) {
 		editor.addEventListener(eventName, () => saveSelectionRange(editor));
 	}
 	doc.addEventListener("selectionchange", () => {
 		if (doc.activeElement === editor) {
+			normalizeAnchorSelection(editor);
 			saveSelectionRange(editor);
 		}
 	});
@@ -254,7 +392,8 @@ export function upgradeChatInputElement(inputEl, options = {}) {
 	});
 
 	editor.addEventListener("input", () => {
-		normalizeEmptyEditor(editor);
+		syncEmojiCaretAnchors(editor);
+		saveSelectionRange(editor);
 	});
 
 	editor.addEventListener("keydown", (event) => {
@@ -262,6 +401,73 @@ export function upgradeChatInputElement(inputEl, options = {}) {
 			event.preventDefault();
 			if (!event.shiftKey && !event.ctrlKey && !event.altKey && !event.metaKey) {
 				editor.closest("form")?.requestSubmit();
+			}
+			return;
+		}
+
+		if (event.isComposing || event.shiftKey || event.ctrlKey || event.altKey || event.metaKey) {
+			return;
+		}
+
+		if (event.key === "ArrowLeft") {
+			const current = getSelectionInside(editor);
+			if (!current || !current.range.collapsed) return;
+			const { startContainer, startOffset } = current.range;
+			let img = null;
+			if (isCaretAnchorNode(startContainer) && isEmojiImg(startContainer.previousSibling)) {
+				img = startContainer.previousSibling;
+			} else if (startContainer === editor && startOffset > 0 && isEmojiImg(editor.childNodes[startOffset - 1])) {
+				img = editor.childNodes[startOffset - 1];
+			}
+			if (img) {
+				event.preventDefault();
+				const prev = img.previousSibling;
+				if (prev && prev.nodeType === Node.TEXT_NODE) {
+					setCollapsedSelection(editor, prev, prev.textContent?.length ?? 0);
+				} else {
+					const idx = Array.prototype.indexOf.call(editor.childNodes, img);
+					setCollapsedSelection(editor, editor, idx);
+				}
+			}
+		} else if (event.key === "ArrowRight") {
+			const current = getSelectionInside(editor);
+			if (!current || !current.range.collapsed) return;
+			const { startContainer, startOffset } = current.range;
+			let img = null;
+			if (startContainer.nodeType === Node.TEXT_NODE && startOffset === (startContainer.textContent?.length ?? 0)) {
+				if (isEmojiImg(startContainer.nextSibling)) {
+					img = startContainer.nextSibling;
+				}
+			} else if (startContainer === editor && isEmojiImg(editor.childNodes[startOffset])) {
+				img = editor.childNodes[startOffset];
+			}
+			if (img) {
+				event.preventDefault();
+				const next = img.nextSibling;
+				if (next && next.nodeType === Node.TEXT_NODE) {
+					setCollapsedSelection(editor, next, isCaretAnchorNode(next) ? 1 : 0);
+				} else {
+					const idx = Array.prototype.indexOf.call(editor.childNodes, img) + 1;
+					setCollapsedSelection(editor, editor, idx);
+				}
+			}
+		} else if (event.key === "Backspace") {
+			const current = getSelectionInside(editor);
+			if (!current || !current.range.collapsed) return;
+			const { startContainer } = current.range;
+			if (isCaretAnchorNode(startContainer) && isEmojiImg(startContainer.previousSibling)) {
+				event.preventDefault();
+				const img = startContainer.previousSibling;
+				const prev = img.previousSibling;
+				const imgIdx = Array.prototype.indexOf.call(editor.childNodes, img);
+				img.remove();
+				startContainer.remove();
+				if (prev && prev.nodeType === Node.TEXT_NODE) {
+					setCollapsedSelection(editor, prev, prev.textContent?.length ?? 0);
+				} else {
+					setCollapsedSelection(editor, editor, imgIdx);
+				}
+				editor.dispatchEvent(new Event("input", { bubbles: true }));
 			}
 		}
 	});
@@ -444,15 +650,21 @@ export function insertEmojiIntoInput(inputEl, emojiName, emojiUrl, replaceMatch 
 		img.draggable = false;
 
 		targetRange.insertNode(img);
-		targetRange.setStartAfter(img);
-		targetRange.collapse(true);
 
-		if (selection) {
-			selection.removeAllRanges();
-			selection.addRange(targetRange);
+		let anchor = img.nextSibling;
+		if (!anchor || anchor.nodeType !== Node.TEXT_NODE || anchor.textContent === "") {
+			if (anchor && anchor.nodeType === Node.TEXT_NODE) {
+				anchor.textContent = CARET_ANCHOR;
+			} else {
+				anchor = doc.createTextNode(CARET_ANCHOR);
+				img.after(anchor);
+			}
 		}
-		savedRanges.set(inputEl, targetRange.cloneRange());
+
+		const nextCaretOffset = isCaretAnchorNode(anchor) ? 1 : 0;
 		inputEl.focus({ preventScroll: true });
+		setCollapsedSelection(inputEl, anchor, nextCaretOffset);
+		syncEmojiCaretAnchors(inputEl);
 		inputEl.dispatchEvent(new Event("input", { bubbles: true }));
 		return true;
 	}
