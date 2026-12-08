@@ -74,6 +74,7 @@ function setupMobileGame() {
 	let gamePageWindow;
 	let infoObserver;
 	let gameOverlayObserver;
+	let keyboardViewportCleanup;
 	let wakeLock;
 	let screenshotStatusTimeout;
 	const connectedGamepads = new Set();
@@ -568,6 +569,78 @@ function setupMobileGame() {
 				border-radius: var(--radius-md); background: var(--color-bg-button);
 				color: var(--color-text-primary); font-size: 1.4rem; cursor: pointer;
 			}
+			.chat-container.mobile-keyboard-chat-active.visually-hidden {
+				position: fixed; inset: 0; width: auto; height: auto; margin: 0;
+				overflow: visible; clip: auto; white-space: normal;
+				background: transparent; box-shadow: none; z-index: 35;
+			}
+			.chat-container.mobile-keyboard-chat-active.visually-hidden > :not(#chat-form):not(#username-prompt):not(#emoji-picker):not(#emoji-search) {
+				display: none !important;
+			}
+			.chat-container.mobile-keyboard-chat-active #chat-form:not([hidden]),
+			.chat-container.mobile-keyboard-chat-active #username-prompt:not([hidden]) {
+				position: fixed !important;
+				left: var(--mobile-vv-center-x, 50%) !important;
+				top: var(--mobile-vv-bottom, 100dvh) !important;
+				right: auto !important;
+				bottom: auto !important;
+				transform: translate(-50%, -100%) !important;
+				width: min(90vw, calc(var(--mobile-vv-width, 100vw) * 0.9)) !important;
+				z-index: 40 !important;
+				pointer-events: auto !important;
+				border: 1px solid var(--color-border-accent) !important;
+				border-radius: var(--radius-md) !important;
+				box-shadow: 0 8px 28px rgb(0 0 0 / 65%) !important;
+			}
+			.chat-container.mobile-keyboard-chat-active #chat-form:not([hidden]) {
+			}
+			.chat-container.mobile-keyboard-chat-active #chat-form .chat-scope-toggle {
+				width: 66px;
+				font-size: calc(var(--font-size-md) * 1.5);
+			}
+			.chat-container.mobile-keyboard-chat-active #chat-form .chat-input {
+				padding: 0 calc(var(--space-lg) * 1.5);
+				font-size: calc(var(--font-size-lg) * 1.5);
+			}
+			.chat-container.mobile-keyboard-chat-active #chat-form .chat-input-emoji {
+				width: 30px;
+				height: 30px;
+				margin: 0 1.5px;
+			}
+			.chat-container.mobile-keyboard-chat-active #chat-form .chat-emoji-toggle {
+				width: calc(var(--form-height) * 1.5);
+			}
+			.chat-container.mobile-keyboard-chat-active #chat-form .chat-emoji-toggle svg {
+				width: 27px;
+				height: 27px;
+			}
+			.chat-container.mobile-keyboard-chat-active #username-prompt .username-prompt-form {
+				height: calc(var(--form-height) * 1.5);
+			}
+			.chat-container.mobile-keyboard-chat-active #username-prompt .username-prompt-input {
+				padding: 0 calc(var(--space-lg) * 1.5);
+				font-size: calc(var(--font-size-lg) * 1.5);
+			}
+			.chat-container.mobile-keyboard-chat-active #username-prompt .username-prompt-submit {
+				padding: 0 calc(var(--space-lg) * 1.5);
+				font-size: calc(var(--font-size-md) * 1.5);
+			}
+			.chat-container.mobile-keyboard-chat-active #emoji-search:not([hidden]),
+			.chat-container.mobile-keyboard-chat-active #emoji-picker:not([hidden]) {
+				position: fixed !important;
+				left: var(--mobile-vv-center-x, 50%) !important;
+				top: calc(var(--mobile-vv-bottom, 100dvh) - (var(--form-height) * 1.5) - 4px) !important;
+				right: auto !important;
+				bottom: auto !important;
+				transform: translate(-50%, -100%) !important;
+				width: min(90vw, calc(var(--mobile-vv-width, 100vw) * 0.9)) !important;
+				max-height: max(80px, calc(var(--mobile-vv-height, 100dvh) - (var(--form-height) * 1.5) - 16px)) !important;
+				z-index: 41 !important;
+				pointer-events: auto !important;
+				border: 1px solid var(--color-border-default) !important;
+				border-radius: var(--radius-md) !important;
+				box-shadow: 0 -4px 20px rgb(0 0 0 / 50%) !important;
+			}
 		`;
 		gameDocument.head.append(mobileStyles);
 		const desktopPlayerActions = gameDocument.getElementById("game-player-actions");
@@ -672,6 +745,73 @@ function setupMobileGame() {
 		gameDocument.addEventListener("focusout", () => {
 			window.requestAnimationFrame(syncChatButtonState);
 		});
+
+		keyboardViewportCleanup?.();
+		const isChatInputElement = (el) => el?.matches?.("#chat-input, #username-input") ?? false;
+		const isWithinChatControls = (el) =>
+			el?.closest?.("#chat-form, #username-prompt, #emoji-picker, #emoji-search") !== null;
+		const shouldFloatForViewport = () => {
+			const vv = window.visualViewport;
+			const keyboardOpen = vv ? (window.innerHeight - vv.height > 100) : false;
+			return window.matchMedia("(pointer: coarse)").matches || keyboardOpen;
+		};
+		const updateViewportVars = () => {
+			const vv = window.visualViewport;
+			const width = vv?.width ?? window.innerWidth;
+			const height = vv?.height ?? window.innerHeight;
+			const offsetLeft = vv?.offsetLeft ?? 0;
+			const offsetTop = vv?.offsetTop ?? 0;
+			const rootStyle = gameDocument.documentElement.style;
+			rootStyle.setProperty("--mobile-vv-width", `${width}px`);
+			rootStyle.setProperty("--mobile-vv-height", `${height}px`);
+			rootStyle.setProperty("--mobile-vv-center-x", `${offsetLeft + width / 2}px`);
+			rootStyle.setProperty("--mobile-vv-bottom", `${offsetTop + height}px`);
+		};
+		const syncKeyboardChatState = () => {
+			const activeEl = gameDocument.activeElement;
+			const chatFocused =
+				isChatInputElement(activeEl) ||
+				(chatContainer?.classList.contains("mobile-keyboard-chat-active") && isWithinChatControls(activeEl));
+			const active = Boolean(chatContainer && chatFocused && shouldFloatForViewport());
+			if (active) {
+				updateViewportVars();
+			}
+			chatContainer?.classList.toggle("mobile-keyboard-chat-active", active);
+			document.body.classList.toggle("mobile-keyboard-chat-active", active);
+		};
+		const onFocusOutKeyboardChat = () => {
+			window.requestAnimationFrame(syncKeyboardChatState);
+		};
+		const chatForm = gameDocument.getElementById("chat-form");
+		const onChatFormSubmit = () => {
+			if (!shouldFloatForViewport()) {
+				return;
+			}
+			window.setTimeout(() => {
+				const chatInput = gameDocument.getElementById("chat-input");
+				if (gameDocument.activeElement === chatInput) {
+					chatInput?.blur();
+				}
+				syncKeyboardChatState();
+				syncChatButtonState();
+			});
+		};
+		chatForm?.addEventListener("submit", onChatFormSubmit);
+		gameDocument.addEventListener("focusin", syncKeyboardChatState);
+		gameDocument.addEventListener("focusout", onFocusOutKeyboardChat);
+		window.visualViewport?.addEventListener("resize", syncKeyboardChatState);
+		window.visualViewport?.addEventListener("scroll", syncKeyboardChatState);
+		window.addEventListener("resize", syncKeyboardChatState);
+		keyboardViewportCleanup = () => {
+			chatForm?.removeEventListener("submit", onChatFormSubmit);
+			gameDocument.removeEventListener("focusin", syncKeyboardChatState);
+			gameDocument.removeEventListener("focusout", onFocusOutKeyboardChat);
+			window.visualViewport?.removeEventListener("resize", syncKeyboardChatState);
+			window.visualViewport?.removeEventListener("scroll", syncKeyboardChatState);
+			window.removeEventListener("resize", syncKeyboardChatState);
+			document.body.classList.remove("mobile-keyboard-chat-active");
+		};
+		syncKeyboardChatState();
 
 		shareFullscreenApi();
 		readyButtons.forEach((button) => {

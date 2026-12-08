@@ -510,7 +510,8 @@ body.chat-open #touch-controls {
 	display: none;
 }
 
-body.game-overlay-open #game-page {
+body.game-overlay-open #game-page,
+body.mobile-keyboard-chat-active #game-page {
 	z-index: 50;
 }
 

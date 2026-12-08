@@ -81,8 +81,12 @@ function setCollapsedSelection(editor, node, offset) {
 	range.setStart(node, offset);
 	range.collapse(true);
 	if (selection) {
-		selection.removeAllRanges();
-		selection.addRange(range);
+		if (typeof selection.collapse === "function") {
+			selection.collapse(node, offset);
+		} else {
+			selection.removeAllRanges();
+			selection.addRange(range);
+		}
 	}
 	savedRanges.set(editor, range.cloneRange());
 	return range;
@@ -175,8 +179,16 @@ function syncEmojiCaretAnchors(editor) {
 		const nextRange = doc.createRange();
 		nextRange.setStart(startContainer, startOffset);
 		nextRange.setEnd(endContainer, endOffset);
-		current.selection.removeAllRanges();
-		current.selection.addRange(nextRange);
+		if (
+			startContainer === endContainer &&
+			startOffset === endOffset &&
+			typeof current.selection.collapse === "function"
+		) {
+			current.selection.collapse(startContainer, startOffset);
+		} else {
+			current.selection.removeAllRanges();
+			current.selection.addRange(nextRange);
+		}
 		savedRanges.set(editor, nextRange.cloneRange());
 	}
 
@@ -358,12 +370,14 @@ export function upgradeChatInputElement(inputEl, options = {}) {
 	}
 	syncDisabledState();
 
-	for (const eventName of ["keyup", "mouseup", "focus"]) {
-		editor.addEventListener(eventName, () => saveSelectionRange(editor));
+	for (const eventName of ["keyup", "mouseup", "pointerup", "focus"]) {
+		editor.addEventListener(eventName, () => {
+			normalizeAnchorSelection(editor);
+			saveSelectionRange(editor);
+		});
 	}
 	doc.addEventListener("selectionchange", () => {
 		if (doc.activeElement === editor) {
-			normalizeAnchorSelection(editor);
 			saveSelectionRange(editor);
 		}
 	});
