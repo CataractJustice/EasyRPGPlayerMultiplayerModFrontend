@@ -1,3 +1,5 @@
+import { loadItem, saveItem } from "./storage.js";
+
 /**
  * Centralized application configuration.
  *
@@ -11,6 +13,56 @@ export const STORAGE_KEY_ACCOUNT_ID = "easyrpg_account_id";
 export const STORAGE_KEY_ACCOUNT_TYPE = "easyrpg_account_type";
 export const STORAGE_KEY_AUTH_TOKEN = "easyrpg_auth_token";
 export const STORAGE_KEY_RECENT_EMOJIS = "easyrpg_recent_emojis";
+
+/**
+ * Player display scale (1x-4x). 1x = 320x240, default 2x = 640x480.
+ * The choice is persisted in localStorage.
+ */
+
+export const STORAGE_KEY_PLAYER_SCALE = "easyrpg_player_scale";
+
+export const PLAYER_BASE_WIDTH = 320;
+export const PLAYER_BASE_HEIGHT = 240;
+
+export const PLAYER_SCALE_MIN = 1;
+export const PLAYER_SCALE_MAX = 4;
+export const PLAYER_SCALE_DEFAULT = 2;
+
+/* Integrated chat mode keeps the player at a fixed 960px width. */
+export const INTEGRATED_CHAT_PLAYER_WIDTH = "960px";
+
+export function normalizePlayerScale(value) {
+	const scale = Number.parseInt(String(value), 10);
+
+	if (!Number.isFinite(scale) || scale < PLAYER_SCALE_MIN || scale > PLAYER_SCALE_MAX) {
+		return null;
+	}
+
+	return scale;
+}
+
+export function getPlayerScale() {
+	const raw = loadItem(STORAGE_KEY_PLAYER_SCALE);
+	const scale = raw !== null ? normalizePlayerScale(raw) : null;
+
+	return scale ?? PLAYER_SCALE_DEFAULT;
+}
+
+export function savePlayerScale(scale) {
+	if (!normalizePlayerScale(scale)) {
+		return false;
+	}
+
+	return saveItem(STORAGE_KEY_PLAYER_SCALE, String(scale));
+}
+
+export function playerWidthCss(scale) {
+	return `${PLAYER_BASE_WIDTH * scale}px`;
+}
+
+export function playerHeightCss(scale) {
+	return `${PLAYER_BASE_HEIGHT * scale}px`;
+}
 
 export const PLAYER_COUNT_REFRESH_MS = 15_000;
 

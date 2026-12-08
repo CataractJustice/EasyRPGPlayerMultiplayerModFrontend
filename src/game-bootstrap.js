@@ -1,6 +1,15 @@
 import { getGameName } from "./url.js";
 import { ChatController } from "./chat.js";
 import {
+	PLAYER_SCALE_MIN,
+	PLAYER_SCALE_MAX,
+	INTEGRATED_CHAT_PLAYER_WIDTH,
+	getPlayerScale,
+	savePlayerScale,
+	playerWidthCss,
+	playerHeightCss,
+} from "./config.js";
+import {
 	getPlayerList,
 	getFriends,
 	sendFriendRequest,
@@ -27,7 +36,7 @@ import { setupAccountMenu, updateAccountMenu } from "./account-menu.js";
 import { setupAuthDialogs } from "./account-dialogs.js";
 import { updateAccountInfoDialog } from "./account-info.js";
 import { setupBeforeUnloadGuard, reloadPage, startPlaytimeTracker } from "./game-lifecycle.js";
-import { initI18n, t, applyTranslations } from "./i18n.js";
+import { initI18n, t, applyTranslations, onLanguageChange } from "./i18n.js";
 import { setupLanguageSelector } from "./language-selector.js";
 
 export function isIntegratedChatMode() {
@@ -60,12 +69,28 @@ function initIntegratedChat(playerFrame, chat) {
 	window.EasyRPGMultiplayer.fullscreen = bridge.fullscreen;
 	whenPlayerReady(playerFrame, bridge.onPlayerReady);
 
-	document.documentElement.style.setProperty('--player-width', '960px');
+	applyPlayerScale(getPlayerScale());
+}
+
+/**
+ * Apply the player scale to the document's CSS variables.
+ * Integrated chat mode keeps the player width fixed at 960px; only the
+ * height follows the scale. Otherwise both width and height scale.
+ */
+function applyPlayerScale(scale) {
+	if (isIntegratedChatMode()) {
+		document.documentElement.style.setProperty("--player-width", INTEGRATED_CHAT_PLAYER_WIDTH);
+	} else {
+		document.documentElement.style.setProperty("--player-width", playerWidthCss(scale));
+	}
+	document.documentElement.style.setProperty("--player-height", playerHeightCss(scale));
 }
 
 export async function initGamePage() {
 	await initI18n();
 	setupLanguageSelector();
+
+	applyPlayerScale(getPlayerScale());
 
 	const gameId = getGameName();
 
@@ -589,6 +614,28 @@ const trackedPlayers = new Set();
 
 	const fullscreenButton = document.getElementById("game-fullscreen-button");
 	setupFullscreenButton(fullscreenButton, () => window.EasyRPGMultiplayer?.fullscreen);
+
+	const playerScaleToggle = document.getElementById("player-scale-toggle");
+	let playerScale = getPlayerScale();
+
+	if (playerScaleToggle) {
+		function updatePlayerScaleToggle() {
+			playerScaleToggle.textContent = `${playerScale}x`;
+			playerScaleToggle.setAttribute("aria-label", t("game.playerScale.ariaLabel", { scale: playerScale }));
+		}
+
+		updatePlayerScaleToggle();
+
+		playerScaleToggle.addEventListener("click", () => {
+			const nextScale = playerScale === PLAYER_SCALE_MAX ? PLAYER_SCALE_MIN : playerScale + 1;
+			playerScale = nextScale;
+			savePlayerScale(nextScale);
+			applyPlayerScale(nextScale);
+			updatePlayerScaleToggle();
+		});
+
+		onLanguageChange(updatePlayerScaleToggle);
+	}
 
 	const setConnection = window.EasyRPGMultiplayer.setConnection.bind(window.EasyRPGMultiplayer);
 	window.EasyRPGMultiplayer.setConnection = (connected) => {

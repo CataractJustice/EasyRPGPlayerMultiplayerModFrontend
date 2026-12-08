@@ -50,6 +50,7 @@
 	"game.sprite.change": "Change sprite",
 	"game.mobileVersion": "Mobile version",
 	"game.desktopVersion": "Desktop version",
+	"game.playerScale.ariaLabel": "Player scale: {scale}x",
 
 	"chat.status.connected": "Connected",
 	"chat.status.disconnected": "Disconnected",
