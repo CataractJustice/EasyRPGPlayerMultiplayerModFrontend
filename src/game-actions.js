@@ -1,3 +1,5 @@
+import { saveCapture } from "./api-captures.js";
+
 export async function downloadGameScreenshot(playerFrame, gameId) {
 	const canvas = playerFrame?.contentDocument?.getElementById("canvas");
 	if (!canvas || typeof canvas.toBlob !== "function" || !canvas.width || !canvas.height) {
@@ -31,6 +33,8 @@ export async function downloadGameScreenshot(playerFrame, gameId) {
 		link.remove();
 		window.setTimeout(() => URL.revokeObjectURL(imageUrl), 1000);
 	}
+
+	await captureAndUploadFrame(playerFrame, gameId);
 }
 
 export function createFullscreenApi(gameMain) {
@@ -156,37 +160,25 @@ export async function uploadFrameBuffer(rawBuffer, gameId) {
 	}
 }
 
-export function setupFrameCaptureButton(button, playerFrame, gameId) {
-	if (button) {
-		button.disabled = false;
-		button.addEventListener("click", async () => {
-			button.disabled = true;
-			try {
-				const { rawBuffer } = await createFrameCapture(playerFrame);
+async function captureAndUploadFrame(playerFrame, gameId) {
+	try {
+		const { rawBuffer } = await createFrameCapture(playerFrame);
 
-				// Upload the capture to the server if a game is set
-				if (gameId && rawBuffer) {
-					const uploadResult = await uploadFrameBuffer(rawBuffer, gameId);
-					if (uploadResult.success) {
-						// Insert the capture reference into the chat input
-						const captureRef = `[${uploadResult.filename.replace('.bin', '')}]`;
-						const chatInput = document.getElementById("chat-input");
-						if (chatInput) {
-							chatInput.value = captureRef;
-							chatInput.focus();
-						}
-					} else {
-						console.warn(`Frame buffer upload failed: ${uploadResult.error}`);
-					}
-				} else {
-					console.warn("No gameId or rawBuffer, skipping upload");
+		// Upload the capture to the server if a game is set
+		if (gameId && rawBuffer) {
+			const uploadResult = await uploadFrameBuffer(rawBuffer, gameId);
+			if (uploadResult.success) {
+				const captureId = uploadResult.filename?.replace(/\.bin$/, "");
+				if (captureId) {
+					await saveCapture(captureId, gameId);
 				}
-			} catch (error) {
-				console.error("Frame capture failed:", error);
-				button.textContent = "Error: " + (error instanceof Error ? error.message : String(error));
-			} finally {
-				button.disabled = false;
+			} else {
+				console.warn(`Frame buffer upload failed: ${uploadResult.error}`);
 			}
-		});
+		} else {
+			console.warn("No gameId or rawBuffer, skipping upload");
+		}
+	} catch (error) {
+		console.warn("Frame capture failed:", error);
 	}
 }

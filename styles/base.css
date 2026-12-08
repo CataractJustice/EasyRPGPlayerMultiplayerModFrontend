@@ -233,6 +233,7 @@ main {
 }
 
 .game-player-action {
+	margin: 0.1em;
 	display: grid;
 	place-items: center;
 	width: 36px;
