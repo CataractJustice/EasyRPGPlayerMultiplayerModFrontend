@@ -47,7 +47,6 @@
 				<span class="theme-icon theme-icon--light" aria-hidden="true">☀</span>
 				<span class="theme-icon theme-icon--dark" aria-hidden="true">☾</span>
 			</button>
-			<button class="btn" id="player-scale-toggle" type="button" aria-label="Player scale: 2x">2x</button>
 			<button class="btn" id="account-menu-toggle" type="button" aria-expanded="false" aria-label="Account menu">
 				<span class="account-icon" aria-hidden="true">👤</span>
 			</button>
@@ -254,6 +253,7 @@
 		<span data-i18n="app.poweredBy">Powered by EasyRPG</span>
 		<button id="footer-menu-toggle" type="button" aria-expanded="false" aria-label="Menu" class="footer-menu-toggle">⚙</button>
 		<div id="footer-menu" class="footer-menu" hidden role="menu">
+			<button id="player-scale-toggle" type="button" role="menuitem" aria-label="Player scale: 2x" data-i18n-aria-label="game.playerScale.ariaLabel">Player scale 2x</button>
 			<button onclick="openSaveFileManager(gameId)" data-i18n="game.savefiles.manage" role="menuitem">Manage savefiles</button>
 			<button onclick="openSavedScreenshots(gameId)" data-i18n="game.screenshots.manage" role="menuitem">Saved screenshots</button>
 			<button onclick="openSpritePicker()" data-i18n="game.sprite.change" role="menuitem">Change sprite</button>

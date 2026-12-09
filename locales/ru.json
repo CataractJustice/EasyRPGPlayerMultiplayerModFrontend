@@ -50,6 +50,7 @@
 	"game.sprite.change": "Сменить спрайт",
 	"game.mobileVersion": "Мобильная версия",
 	"game.desktopVersion": "Версия для ПК",
+	"game.playerScale.ariaLabel": "Размер плеера: {scale}x",
 
 	"chat.status.connected": "Подключено",
 	"chat.status.disconnected": "Отключено",

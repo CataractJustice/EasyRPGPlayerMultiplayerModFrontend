@@ -367,7 +367,6 @@ main {
 }
 
 .footer-menu-toggle {
-	margin-left: auto;
 	font-size: var(--font-size-lg);
 	line-height: 1;
 }

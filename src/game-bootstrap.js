@@ -620,8 +620,9 @@ const trackedPlayers = new Set();
 
 	if (playerScaleToggle) {
 		function updatePlayerScaleToggle() {
-			playerScaleToggle.textContent = `${playerScale}x`;
+			playerScaleToggle.textContent = t("game.playerScale.ariaLabel", { scale: playerScale });
 			playerScaleToggle.setAttribute("aria-label", t("game.playerScale.ariaLabel", { scale: playerScale }));
+			playerScaleToggle.setAttribute("title", t("game.playerScale.ariaLabel", { scale: playerScale }));
 		}
 
 		updatePlayerScaleToggle();
