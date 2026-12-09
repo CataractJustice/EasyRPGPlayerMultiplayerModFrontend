@@ -252,11 +252,12 @@
 	<footer class="footer">
 		<span data-i18n="app.name">EasyRPG Multiplayer</span>
 		<span data-i18n="app.poweredBy">Powered by EasyRPG</span>
-		<div>
-		<button onclick="openSaveFileManager(gameId)" data-i18n="game.savefiles.manage">Manage savefiles</button>
-		<button onclick="openSavedScreenshots(gameId)" data-i18n="game.screenshots.manage">Saved screenshots</button>
-		<button onclick="openSpritePicker()" data-i18n="game.sprite.change">Change sprite</button>
-		<a id="mobile-version-link" href="/mobile-game.html" data-i18n="game.mobileVersion">Mobile version</a>
+		<button id="footer-menu-toggle" type="button" aria-expanded="false" aria-label="Menu" class="footer-menu-toggle">⚙</button>
+		<div id="footer-menu" class="footer-menu" hidden role="menu">
+			<button onclick="openSaveFileManager(gameId)" data-i18n="game.savefiles.manage" role="menuitem">Manage savefiles</button>
+			<button onclick="openSavedScreenshots(gameId)" data-i18n="game.screenshots.manage" role="menuitem">Saved screenshots</button>
+			<button onclick="openSpritePicker()" data-i18n="game.sprite.change" role="menuitem">Change sprite</button>
+			<a id="mobile-version-link" href="/mobile-game.html" data-i18n="game.mobileVersion" role="menuitem">Mobile version</a>
 		</div>
 	</footer>
 
@@ -464,6 +465,29 @@
 	</div>
 </dialog>
 
+	<script>
+		(function () {
+			const toggle = document.getElementById("footer-menu-toggle");
+			const menu = document.getElementById("footer-menu");
+			if (!toggle || !menu) return;
+			toggle.addEventListener("click", (e) => {
+				e.stopPropagation();
+				const isOpen = !menu.hidden;
+				menu.hidden = isOpen;
+				toggle.setAttribute("aria-expanded", String(!isOpen));
+			});
+			document.addEventListener("click", (e) => {
+				if (!menu.contains(e.target) && e.target !== toggle) {
+					menu.hidden = true;
+					toggle.setAttribute("aria-expanded", "false");
+				}
+			});
+			menu.addEventListener("click", () => {
+				menu.hidden = true;
+				toggle.setAttribute("aria-expanded", "false");
+			});
+		})();
+	</script>
 </body>
 </html>
 

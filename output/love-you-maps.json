@@ -1,0 +1,3139 @@
+{
+  "1": {
+    "name": "Aitsuki's Home",
+    "wiki": "https://yume.wiki/loveyou/Aitsuki%27s_Home",
+    "mapIds": [
+      1,
+      11,
+      16,
+      17,
+      72,
+      73
+    ],
+    "metadata": {
+      "headercolor": "#C7AA91",
+      "headerfontcolor": "#C2597F",
+      "image": "AitsukisRoom.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Theatre|one_way_type=NoEntry}}, {{Connection|Hometown|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=foam|speed=70|label=Dream Entrance}}",
+      "Map ID": "0001, 0011, 0016, 0017, 0072, 0073",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Aitsuki's Home''' is the game's starting point, and where Aitsuki resides."
+  },
+  "2": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/loveyou/Nexus",
+    "mapIds": [
+      2
+    ],
+    "metadata": {
+      "headercolor": "#240808",
+      "headerfontcolor": "#B89874",
+      "image": "LoveYouNexusComplete.png",
+      "Connections": "{{Connection|Aitsuki's Home}}, {{Connection|Illusion World}}, {{Connection|Foam World}}, {{Connection|Copper World}}, {{Connection|Golden Resin World}}, {{Connection|Love Drains|unlock_type=Locked}}, {{Connection|Cannabis Plains|unlock_type=Locked}}, {{Connection|-30|unlock_type=Locked}}",
+      "BGM": "None",
+      "Map ID": "0002",
+      "VersionAdded": "}}"
+    },
+    "description": "The Nexus is the main hub of Aitsuki's dream world."
+  },
+  "3": {
+    "name": "Illusion World",
+    "wiki": "https://yume.wiki/loveyou/Illusion_World",
+    "mapIds": [
+      3,
+      37
+    ],
+    "metadata": {
+      "headercolor": "#75348A",
+      "headerfontcolor": "#EDA4D2",
+      "image": "LoveYouIllusionWorld.png",
+      "caption": "Connection to the Nexus.",
+      "Effects": "Camellia",
+      "Collectibles": "\"Glass\" Menu Theme",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Noir Walk}}, {{Connection|Greasy Town}}, {{Connection|Atlantic Temple|one_way_type=NoReturn}}, {{Connection|Coral Reef|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=illusion|speed=100}}",
+      "Map ID": "0003, 0037",
+      "VersionAdded": "}}"
+    },
+    "description": "Illusion World is an area accessible from the stars in the Nexus."
+  },
+  "4": {
+    "name": "Foam World",
+    "wiki": "https://yume.wiki/loveyou/Foam_World",
+    "mapIds": [
+      4,
+      5,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#C476A6",
+      "headerfontcolor": "#FFFFFF",
+      "image": "LoveYouFoamWorld.png",
+      "caption": "Connection to the Nexus.",
+      "Events": "Karma",
+      "Collectibles": "\"Soap\" Menu Theme, \"Shampoo\" Menu Theme, \"Psychedelic\" Wallpaper",
+      "NPCS": "Foam World Inhabitants, Hamigaki",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Coral Reef}}, {{Connection|Nostalgic House|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=foamworld|speed=100}}, {{BGM|title=foam|speed=100|label=House Interiors}}, {{BGM|title=aquabar|speed=130|label=Party House}}",
+      "Map ID": "0004, 0005, 0093",
+      "VersionAdded": "}}"
+    },
+    "description": "Foam World is an area accessible from the bubbles in the Nexus."
+  },
+  "5": {
+    "name": "Foam World",
+    "wiki": "https://yume.wiki/loveyou/Foam_World",
+    "mapIds": [
+      4,
+      5,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#C476A6",
+      "headerfontcolor": "#FFFFFF",
+      "image": "LoveYouFoamWorld.png",
+      "caption": "Connection to the Nexus.",
+      "Events": "Karma",
+      "Collectibles": "\"Soap\" Menu Theme, \"Shampoo\" Menu Theme, \"Psychedelic\" Wallpaper",
+      "NPCS": "Foam World Inhabitants, Hamigaki",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Coral Reef}}, {{Connection|Nostalgic House|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=foamworld|speed=100}}, {{BGM|title=foam|speed=100|label=House Interiors}}, {{BGM|title=aquabar|speed=130|label=Party House}}",
+      "Map ID": "0004, 0005, 0093",
+      "VersionAdded": "}}"
+    },
+    "description": "Foam World is an area accessible from the bubbles in the Nexus."
+  },
+  "6": {
+    "name": "Coral Reef",
+    "wiki": "https://yume.wiki/loveyou/Coral_Reef",
+    "mapIds": [
+      6,
+      7,
+      27,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#4394C9",
+      "headerfontcolor": "#25008A",
+      "image": "LoveYouCoralReef.png",
+      "caption": "Connection to Bioluminescent Ocean.",
+      "Collectibles": "\"Ocean Floor\" Wallpaper",
+      "Connections": "{{Connection|Foam World}}, {{Connection|Bioluminescent Ocean}}, {{Connection|Illusion World|one_way_type=NoReturn|isolation_type=Return}}, {{Connection|Hometown|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=aquatic|speed=100}}, {{BGM|title=illusion|speed=50|label=Ruined Passage}}",
+      "Map ID": "0006, 0007, 0027, 0091",
+      "VersionAdded": "}}"
+    },
+    "description": "Coral Reef is an area accessible from Foam World."
+  },
+  "7": {
+    "name": "Coral Reef",
+    "wiki": "https://yume.wiki/loveyou/Coral_Reef",
+    "mapIds": [
+      6,
+      7,
+      27,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#4394C9",
+      "headerfontcolor": "#25008A",
+      "image": "LoveYouCoralReef.png",
+      "caption": "Connection to Bioluminescent Ocean.",
+      "Collectibles": "\"Ocean Floor\" Wallpaper",
+      "Connections": "{{Connection|Foam World}}, {{Connection|Bioluminescent Ocean}}, {{Connection|Illusion World|one_way_type=NoReturn|isolation_type=Return}}, {{Connection|Hometown|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=aquatic|speed=100}}, {{BGM|title=illusion|speed=50|label=Ruined Passage}}",
+      "Map ID": "0006, 0007, 0027, 0091",
+      "VersionAdded": "}}"
+    },
+    "description": "Coral Reef is an area accessible from Foam World."
+  },
+  "8": {
+    "name": "Bioluminescent Ocean",
+    "wiki": "https://yume.wiki/loveyou/Bioluminescent_Ocean",
+    "mapIds": [
+      8,
+      36,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#FF8FF9",
+      "headerfontcolor": "#F5F582",
+      "image": "LoveYouBioluminescentOcean.png",
+      "caption": "Entrance from Coral Reef.",
+      "Effects": "Scene",
+      "NPCS": "Rave Master",
+      "Connections": "{{Connection|Coral Reef}}, {{Connection|Cannabis Plains}}, {{Connection|Paper Purgatory|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=aquabar|speed=100}}",
+      "Map ID": "0008, 0036, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "Bioluminescent Ocean is an area accessible through Coral Reef"
+  },
+  "9": {
+    "name": "Debug Room",
+    "wiki": "https://yume.wiki/loveyou/Debug_Room",
+    "mapIds": [
+      9
+    ],
+    "metadata": {
+      "headercolor": "#520429",
+      "headerfontcolor": "#FFFFFF",
+      "image": "DebugRoom2.png",
+      "Effects": "All",
+      "Events": "None",
+      "Wallpapers": "Glass Menu Theme, Intestines Menu Theme, Soap Menu Theme, Cursed Menu Theme, Nocturne Menu Theme",
+      "NPCS": "Foam World Inhabitants, Kodoko",
+      "Connections": "{{Connection|Aitsuki's Home}}, {{Connection|Foam World|one_way_type=NoReturn}}, {{Connection|Coral Reef|one_way_type=NoReturn}}, {{Connection|Orange Railroad Crossing|one_way_type=NoReturn}}",
+      "BGM": "None",
+      "Map ID": "0009",
+      "VersionAdded": "}}"
+    },
+    "description": "The Debug Room is a room whose purpose is to test various game mechanics, only accessible through either no-clip or Debug Mode. Accessing the Debug Room through no-clip is done by stepping on a specific tile on the Dream Entrance's curtains."
+  },
+  "10": {
+    "name": "Copper World",
+    "wiki": "https://yume.wiki/loveyou/Copper_World",
+    "mapIds": [
+      10,
+      21
+    ],
+    "metadata": {
+      "headercolor": "#5C3E14",
+      "headerfontcolor": "#E8AA4A",
+      "image": "LoveYouCopperWorld.png",
+      "caption": "Connection to the Nexus.",
+      "Effects": "Meat Cleaver",
+      "Events": "Dancing Copperman",
+      "NPCS": "Copperman",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Oxidized Passage}}",
+      "BGM": "{{BGM|title=copper world|speed=100}}",
+      "Map ID": "0010, 0021",
+      "VersionAdded": "}}"
+    },
+    "description": "Copper World is an area accessible from the copper gear in the Nexus."
+  },
+  "11": {
+    "name": "Aitsuki's Home",
+    "wiki": "https://yume.wiki/loveyou/Aitsuki%27s_Home",
+    "mapIds": [
+      1,
+      11,
+      16,
+      17,
+      72,
+      73
+    ],
+    "metadata": {
+      "headercolor": "#C7AA91",
+      "headerfontcolor": "#C2597F",
+      "image": "AitsukisRoom.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Theatre|one_way_type=NoEntry}}, {{Connection|Hometown|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=foam|speed=70|label=Dream Entrance}}",
+      "Map ID": "0001, 0011, 0016, 0017, 0072, 0073",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Aitsuki's Home''' is the game's starting point, and where Aitsuki resides."
+  },
+  "12": {
+    "name": "-30",
+    "wiki": "https://yume.wiki/loveyou/-30",
+    "mapIds": [
+      12,
+      23,
+      77
+    ],
+    "metadata": {
+      "headercolor": "#4D4340",
+      "headerfontcolor": "#B0AAF0",
+      "image": "LoveYou-30.png",
+      "caption": "Entrance to the Nexus.",
+      "Effects": "None",
+      "Events": "First Date",
+      "Collectibles": "\"-30 Sunset\" Wallpaper",
+      "NPCS": "Kodoko, Miyuki",
+      "Connections": "{{Connection|Convenience Store}}, {{Connection|Garage Alley}}, {{Connection|Bloody Forest}}, {{Connection|Nexus|unlock_type=Unlock}}, {{Connection|Love Drains}}, {{Connection|Copper Pipe Maze|one_way_type=NoEntry}}, {{Connection|Red Corridors|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=noise|speed=100}}, {{BGM|title=glitchy2|speed=70|label=First Date event}}",
+      "Map ID": "0012, 0023, 0077",
+      "VersionAdded": "}}"
+    },
+    "description": "-30 is an area accessible from Copper Pipe Maze."
+  },
+  "13": {
+    "name": "Bloody Forest",
+    "wiki": "https://yume.wiki/loveyou/Bloody_Forest",
+    "mapIds": [
+      13
+    ],
+    "metadata": {
+      "headercolor": "#F7F7F7",
+      "headerfontcolor": "#CF1F1F",
+      "image": "LoveYouBloodyForest.png",
+      "Connections": "{{Connection|Love Drains|one_way_type=NoReturn}}, {{Connection|Discomfort Bath|isolation_type=Return}}, {{Connection|-30}}",
+      "BGM": "{{BGM|title=noise|speed=100}}",
+      "Map ID": "0013",
+      "VersionAdded": "}}"
+    },
+    "description": "Bloody Forest is an area accessible from -30."
+  },
+  "14": {
+    "name": "Love Drains",
+    "wiki": "https://yume.wiki/loveyou/Love_Drains",
+    "mapIds": [
+      14,
+      15
+    ],
+    "metadata": {
+      "headercolor": "#590404",
+      "headerfontcolor": "#EB9B9B",
+      "image": "LoveYouLoveDrains.png",
+      "Effects": "Heart",
+      "NPCS": "Cherry, Foam World Inhabitant",
+      "Connections": "{{Connection|Love Complex}}, {{Connection|-30|isolation_type=Return}}, {{Connection|Nexus|unlock_type=Unlock}}, {{Connection|Bloody Forest|one_way_type=NoEntry}}, {{Connection|Copper Pipe Maze|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=lovelydrains|speed=100}}",
+      "Map ID": "0014, 0015",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Drains is an area accessible first accessible from Bloody Forest."
+  },
+  "15": {
+    "name": "Love Drains",
+    "wiki": "https://yume.wiki/loveyou/Love_Drains",
+    "mapIds": [
+      14,
+      15
+    ],
+    "metadata": {
+      "headercolor": "#590404",
+      "headerfontcolor": "#EB9B9B",
+      "image": "LoveYouLoveDrains.png",
+      "Effects": "Heart",
+      "NPCS": "Cherry, Foam World Inhabitant",
+      "Connections": "{{Connection|Love Complex}}, {{Connection|-30|isolation_type=Return}}, {{Connection|Nexus|unlock_type=Unlock}}, {{Connection|Bloody Forest|one_way_type=NoEntry}}, {{Connection|Copper Pipe Maze|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=lovelydrains|speed=100}}",
+      "Map ID": "0014, 0015",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Drains is an area accessible first accessible from Bloody Forest."
+  },
+  "16": {
+    "name": "Aitsuki's Home",
+    "wiki": "https://yume.wiki/loveyou/Aitsuki%27s_Home",
+    "mapIds": [
+      1,
+      11,
+      16,
+      17,
+      72,
+      73
+    ],
+    "metadata": {
+      "headercolor": "#C7AA91",
+      "headerfontcolor": "#C2597F",
+      "image": "AitsukisRoom.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Theatre|one_way_type=NoEntry}}, {{Connection|Hometown|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=foam|speed=70|label=Dream Entrance}}",
+      "Map ID": "0001, 0011, 0016, 0017, 0072, 0073",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Aitsuki's Home''' is the game's starting point, and where Aitsuki resides."
+  },
+  "17": {
+    "name": "Aitsuki's Home",
+    "wiki": "https://yume.wiki/loveyou/Aitsuki%27s_Home",
+    "mapIds": [
+      1,
+      11,
+      16,
+      17,
+      72,
+      73
+    ],
+    "metadata": {
+      "headercolor": "#C7AA91",
+      "headerfontcolor": "#C2597F",
+      "image": "AitsukisRoom.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Theatre|one_way_type=NoEntry}}, {{Connection|Hometown|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=foam|speed=70|label=Dream Entrance}}",
+      "Map ID": "0001, 0011, 0016, 0017, 0072, 0073",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Aitsuki's Home''' is the game's starting point, and where Aitsuki resides."
+  },
+  "18": {
+    "name": "Railroad Forest",
+    "wiki": "https://yume.wiki/loveyou/Railroad_Forest",
+    "mapIds": [
+      18
+    ],
+    "metadata": {
+      "headercolor": "#536036",
+      "headerfontcolor": "#F7B570",
+      "image": "LoveYouRailroadForest.png",
+      "caption": "Entrance from Golden Resin World.",
+      "Connections": "{{Connection|Orange Railroad Crossing}}, {{Connection|Golden Resin World}}",
+      "BGM": "{{BGM|title=forest|speed=100}}",
+      "Map ID": "0018",
+      "VersionAdded": "}}"
+    },
+    "description": "Railroad Forest is an area accessible from Golden Resin World."
+  },
+  "19": {
+    "name": "Copper Pipe Maze",
+    "wiki": "https://yume.wiki/loveyou/Copper_Pipe_Maze",
+    "mapIds": [
+      19
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#B86E09",
+      "image": "LoveYouCopperPipeMaze.png",
+      "caption": "Connection to the Oxidized Passage.",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Crimson Dunes}}, {{Connection|Copper Zoo}}, {{Connection|-30|one_way_type=NoReturn}}, {{Connection|Paper Purgatory}}, {{Connection|Oxidized Passage}}, {{Connection|Love Drains|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=copper world|speed=70}}",
+      "Map ID": "0019",
+      "VersionAdded": "}}"
+    },
+    "description": "Copper Pipe Maze is an area accessible from Oxidized Passage."
+  },
+  "20": {
+    "name": "Infected Veins",
+    "wiki": "https://yume.wiki/loveyou/Infected_Veins",
+    "mapIds": [
+      20,
+      42
+    ],
+    "metadata": {
+      "headercolor": "#0A0000",
+      "headerfontcolor": "#D10000",
+      "image": "LoveYouInfectedVeins.png",
+      "caption": "Entrance from Love Complex.",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Black Lake|one_way_type=NoReturn}}, {{Connection|Love Complex}}, {{Connection|Black Market|chaser_type=Catch}}, {{Connection|Rosehip Garden|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=dirty|speed=100}}",
+      "Map ID": "0020, 0042",
+      "VersionAdded": "}}"
+    },
+    "description": "Infected Veins is an area accessible from Love Complex."
+  },
+  "21": {
+    "name": "Copper World",
+    "wiki": "https://yume.wiki/loveyou/Copper_World",
+    "mapIds": [
+      10,
+      21
+    ],
+    "metadata": {
+      "headercolor": "#5C3E14",
+      "headerfontcolor": "#E8AA4A",
+      "image": "LoveYouCopperWorld.png",
+      "caption": "Connection to the Nexus.",
+      "Effects": "Meat Cleaver",
+      "Events": "Dancing Copperman",
+      "NPCS": "Copperman",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Oxidized Passage}}",
+      "BGM": "{{BGM|title=copper world|speed=100}}",
+      "Map ID": "0010, 0021",
+      "VersionAdded": "}}"
+    },
+    "description": "Copper World is an area accessible from the copper gear in the Nexus."
+  },
+  "22": {
+    "name": "Orange Railroad Crossing",
+    "wiki": "https://yume.wiki/loveyou/Orange_Railroad_Crossing",
+    "mapIds": [
+      22,
+      138,
+      139
+    ],
+    "metadata": {
+      "headercolor": "#431902",
+      "headerfontcolor": "#FF7E18",
+      "image": "LoveYouOrangeRailroadCrossing.png",
+      "caption": "Entrance from Railroad Forest.",
+      "NPCS": "Smoking Motorman, Kodoko",
+      "Connections": "{{Connection|Railroad Forest}}, {{Connection|Red Railroad Crossing|one_way_type=NoReturn}}, {{Connection|Palliative Ward|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=railroad killer|speed=50}}, {{BGM|title=buzz|speed=50|label=Smoking Motorman}}",
+      "Map ID": "0022, 0138, 0139",
+      "VersionAdded": "}}"
+    },
+    "description": "Orange Railroad Crossing is an area accessible from Railroad Forest."
+  },
+  "23": {
+    "name": "-30",
+    "wiki": "https://yume.wiki/loveyou/-30",
+    "mapIds": [
+      12,
+      23,
+      77
+    ],
+    "metadata": {
+      "headercolor": "#4D4340",
+      "headerfontcolor": "#B0AAF0",
+      "image": "LoveYou-30.png",
+      "caption": "Entrance to the Nexus.",
+      "Effects": "None",
+      "Events": "First Date",
+      "Collectibles": "\"-30 Sunset\" Wallpaper",
+      "NPCS": "Kodoko, Miyuki",
+      "Connections": "{{Connection|Convenience Store}}, {{Connection|Garage Alley}}, {{Connection|Bloody Forest}}, {{Connection|Nexus|unlock_type=Unlock}}, {{Connection|Love Drains}}, {{Connection|Copper Pipe Maze|one_way_type=NoEntry}}, {{Connection|Red Corridors|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=noise|speed=100}}, {{BGM|title=glitchy2|speed=70|label=First Date event}}",
+      "Map ID": "0012, 0023, 0077",
+      "VersionAdded": "}}"
+    },
+    "description": "-30 is an area accessible from Copper Pipe Maze."
+  },
+  "24": {
+    "name": "Noir Walk",
+    "wiki": "https://yume.wiki/loveyou/Noir_Walk",
+    "mapIds": [
+      24,
+      44,
+      45,
+      68,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BEBEBE",
+      "image": "LoveYouNoirWalk.png",
+      "caption": "Connection to Illusion World.",
+      "Effects": "Noir",
+      "Collectibles": "\"Nocturne\" Menu Theme",
+      "Connections": "{{Connection|Illusion World}}, {{Connection|Convenience Store}}",
+      "BGM": "{{BGM|title=JAZZ|speed=90}}, {{BGM|title=noise|speed=100}}, {{BGM|title=loveyou|speed=100|label=Noir Hotel}}, {{BGM|title=8bitloveyou|speed=100|label=Hotel Elevator}}",
+      "Map ID": "0024, 0044, 0045, 0068, 0118, 0119, 0120, 0121, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "Noir Walk is an area accessible from Illusion World."
+  },
+  "25": {
+    "name": "Crimson Dunes",
+    "wiki": "https://yume.wiki/loveyou/Crimson_Dunes",
+    "mapIds": [
+      25
+    ],
+    "metadata": {
+      "headercolor": "#E0684C",
+      "headerfontcolor": "#7C2626",
+      "image": "LoveYouCrimsonDunes.png",
+      "caption": "Entrance from Copper Pipe Maze.",
+      "Effects": "Wingman",
+      "NPCS": "Dokuro",
+      "Connections": "{{Connection|Copper Pipe Maze}}, {{Connection|Sala Desert}}",
+      "BGM": "{{BGM|title=dunes|speed=70}}",
+      "Map ID": "0025",
+      "VersionAdded": "}}"
+    },
+    "description": "Crimson Dunes is an area accessible from either Copper Pipe Maze or Sala Desert."
+  },
+  "26": {
+    "name": "Copper Zoo",
+    "wiki": "https://yume.wiki/loveyou/Copper_Zoo",
+    "mapIds": [
+      26
+    ],
+    "metadata": {
+      "headercolor": "#2B0200",
+      "headerfontcolor": "#D09D62",
+      "image": "LoveYouCopperZoo.png",
+      "caption": "Entrance from Copper Pipe Maze.",
+      "Collectibles": "\"Copper\" Menu Theme",
+      "Connections": "{{Connection|Copper Pipe Maze}}, {{Connection|Theatre|chaser_type=Trap}}, {{Connection|Sacrificial Ground|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=throat noises|speed=80}}",
+      "Map ID": "0026",
+      "VersionAdded": "}}"
+    },
+    "description": "Copper Zoo is an area accessible from Copper Pipe Maze."
+  },
+  "27": {
+    "name": "Coral Reef",
+    "wiki": "https://yume.wiki/loveyou/Coral_Reef",
+    "mapIds": [
+      6,
+      7,
+      27,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#4394C9",
+      "headerfontcolor": "#25008A",
+      "image": "LoveYouCoralReef.png",
+      "caption": "Connection to Bioluminescent Ocean.",
+      "Collectibles": "\"Ocean Floor\" Wallpaper",
+      "Connections": "{{Connection|Foam World}}, {{Connection|Bioluminescent Ocean}}, {{Connection|Illusion World|one_way_type=NoReturn|isolation_type=Return}}, {{Connection|Hometown|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=aquatic|speed=100}}, {{BGM|title=illusion|speed=50|label=Ruined Passage}}",
+      "Map ID": "0006, 0007, 0027, 0091",
+      "VersionAdded": "}}"
+    },
+    "description": "Coral Reef is an area accessible from Foam World."
+  },
+  "28": {
+    "name": "Black Lake",
+    "wiki": "https://yume.wiki/loveyou/Black_Lake",
+    "mapIds": [
+      28,
+      29,
+      89
+    ],
+    "metadata": {
+      "headercolor": "#171119",
+      "headerfontcolor": "#145FE9",
+      "image": "LoveYouBlackLake.png",
+      "caption": "Entrance from Infected Veins.",
+      "Events": "Sleep Event",
+      "Connections": "{{Connection|Macabre Forest}}, {{Connection|Sorrowful Abyss}}, {{Connection|Infected Veins|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=lake (1)|speed=100}}, {{BGM|title=birds|speed=100|label=Creek}}",
+      "Map ID": "0028, 0029, 0089",
+      "VersionAdded": "}}"
+    },
+    "description": "Black Lake is an area accessible from Infected Veins."
+  },
+  "29": {
+    "name": "Black Lake",
+    "wiki": "https://yume.wiki/loveyou/Black_Lake",
+    "mapIds": [
+      28,
+      29,
+      89
+    ],
+    "metadata": {
+      "headercolor": "#171119",
+      "headerfontcolor": "#145FE9",
+      "image": "LoveYouBlackLake.png",
+      "caption": "Entrance from Infected Veins.",
+      "Events": "Sleep Event",
+      "Connections": "{{Connection|Macabre Forest}}, {{Connection|Sorrowful Abyss}}, {{Connection|Infected Veins|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=lake (1)|speed=100}}, {{BGM|title=birds|speed=100|label=Creek}}",
+      "Map ID": "0028, 0029, 0089",
+      "VersionAdded": "}}"
+    },
+    "description": "Black Lake is an area accessible from Infected Veins."
+  },
+  "31": {
+    "name": "Discomfort Bath",
+    "wiki": "https://yume.wiki/loveyou/Discomfort_Bath",
+    "mapIds": [
+      31
+    ],
+    "metadata": {
+      "headercolor": "#FAE3E9",
+      "headerfontcolor": "#F584C4",
+      "image": "LoveYouDiscomfortBath.png",
+      "caption": "Entrance from Love Complex.",
+      "Events": "Drowning",
+      "Connections": "{{Connection|Love Complex}}, {{Connection|Rosehip Garden}}, {{Connection|Bloody Forest|isolation_type=DeadEnd}}, {{Connection|Milky Red Trails|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=2006 12|speed=90}}",
+      "Map ID": "0031",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "32": {
+    "name": "Greasy Town",
+    "wiki": "https://yume.wiki/loveyou/Greasy_Town",
+    "mapIds": [
+      32,
+      61,
+      70,
+      71
+    ],
+    "metadata": {
+      "headercolor": "#434012",
+      "headerfontcolor": "#739424",
+      "image": "LoveYouGreasyTown.png",
+      "Connections": "{{Connection|Sunset Skyscrapers}}, {{Connection|Illusion World}}, {{Connection|Convenience Store}}, {{Connection|Cannabis Plains}}, {{Connection|Black Market}}",
+      "BGM": "{{BGM|title=drums only|speed=50}}",
+      "Map ID": "0032, 0061, 0070, 0071",
+      "VersionAdded": "}}"
+    },
+    "description": "Greasy Town is an area accessible from either Illusion World or Cannabis Plains."
+  },
+  "33": {
+    "name": "Atlantic Temple",
+    "wiki": "https://yume.wiki/loveyou/Atlantic_Temple",
+    "mapIds": [
+      33
+    ],
+    "metadata": {
+      "headercolor": "#391810",
+      "headerfontcolor": "#E6C8AB",
+      "image": "LoveYouAtlanticTemple.png",
+      "Connections": "{{Connection|Night Field|one_way_type=NoReturn}}, {{Connection|Illusion World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=surreal|speed=110}}",
+      "Map ID": "0033",
+      "VersionAdded": "}}"
+    },
+    "description": "Atlantic Temple is an area accessible from the isolated section of Illusion World."
+  },
+  "34": {
+    "name": "Cannabis Plains",
+    "wiki": "https://yume.wiki/loveyou/Cannabis_Plains",
+    "mapIds": [
+      34
+    ],
+    "metadata": {
+      "headercolor": "#517031",
+      "headerfontcolor": "#5EFC53",
+      "image": "LoveYouCannabisPlains.png",
+      "caption": "Connection to the Nexus.",
+      "Effects": "Rasta",
+      "Collectibles": "\"third eye opening\" wallpaper",
+      "NPCS": "Kanna-chan, Rhubarb Bears",
+      "Connections": "{{Connection|Red Corridors|one_way_type=NoReturn}}, {{Connection|Bioluminescent Ocean}}, {{Connection|Nexus|unlock_type=Unlock}}, {{Connection|Greasy Town}}, {{Connection|Neon Bear Disco}}",
+      "BGM": "{{BGM|title=kanna rave|speed=100}}",
+      "Map ID": "0034",
+      "VersionAdded": "}}"
+    },
+    "description": "Cannabis Plains is an area accessible from either Greasy Town or Bioluminescent Ocean."
+  },
+  "35": {
+    "name": "Red Corridors",
+    "wiki": "https://yume.wiki/loveyou/Red_Corridors",
+    "mapIds": [
+      35
+    ],
+    "metadata": {
+      "headercolor": "#100000",
+      "headerfontcolor": "#F00000",
+      "image": "LoveYouRedCorridors.png",
+      "NPCS": "Kodoko, Black Market Shopkeepers",
+      "Connections": "{{Connection|Health Town}}, {{Connection|Cannabis Plains|one_way_type=NoEntry}}, {{Connection|-30|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=run|speed=100}}",
+      "Map ID": "0035",
+      "VersionAdded": "}}"
+    },
+    "description": "Red Corridors is an area accessible from Cannabis Plains."
+  },
+  "36": {
+    "name": "Bioluminescent Ocean",
+    "wiki": "https://yume.wiki/loveyou/Bioluminescent_Ocean",
+    "mapIds": [
+      8,
+      36,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#FF8FF9",
+      "headerfontcolor": "#F5F582",
+      "image": "LoveYouBioluminescentOcean.png",
+      "caption": "Entrance from Coral Reef.",
+      "Effects": "Scene",
+      "NPCS": "Rave Master",
+      "Connections": "{{Connection|Coral Reef}}, {{Connection|Cannabis Plains}}, {{Connection|Paper Purgatory|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=aquabar|speed=100}}",
+      "Map ID": "0008, 0036, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "Bioluminescent Ocean is an area accessible through Coral Reef"
+  },
+  "37": {
+    "name": "Illusion World",
+    "wiki": "https://yume.wiki/loveyou/Illusion_World",
+    "mapIds": [
+      3,
+      37
+    ],
+    "metadata": {
+      "headercolor": "#75348A",
+      "headerfontcolor": "#EDA4D2",
+      "image": "LoveYouIllusionWorld.png",
+      "caption": "Connection to the Nexus.",
+      "Effects": "Camellia",
+      "Collectibles": "\"Glass\" Menu Theme",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Noir Walk}}, {{Connection|Greasy Town}}, {{Connection|Atlantic Temple|one_way_type=NoReturn}}, {{Connection|Coral Reef|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=illusion|speed=100}}",
+      "Map ID": "0003, 0037",
+      "VersionAdded": "}}"
+    },
+    "description": "Illusion World is an area accessible from the stars in the Nexus."
+  },
+  "38": {
+    "name": "Paper Purgatory",
+    "wiki": "https://yume.wiki/loveyou/Paper_Purgatory",
+    "mapIds": [
+      38,
+      39,
+      40,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#C5C6C1",
+      "headerfontcolor": "#80827D",
+      "image": "LoveYouPaperPurgatory.png",
+      "Connections": "{{Connection|Copper Pipe Maze}}, {{Connection|Bioluminescent Ocean|one_way_type=NoReturn}}",
+      "BGM": "None",
+      "Map ID": "0038, 0039, 0040, 0041",
+      "VersionAdded": "}}"
+    },
+    "description": "Paper Purgatory is an area accessible from Copper Pipe Maze."
+  },
+  "39": {
+    "name": "Paper Purgatory",
+    "wiki": "https://yume.wiki/loveyou/Paper_Purgatory",
+    "mapIds": [
+      38,
+      39,
+      40,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#C5C6C1",
+      "headerfontcolor": "#80827D",
+      "image": "LoveYouPaperPurgatory.png",
+      "Connections": "{{Connection|Copper Pipe Maze}}, {{Connection|Bioluminescent Ocean|one_way_type=NoReturn}}",
+      "BGM": "None",
+      "Map ID": "0038, 0039, 0040, 0041",
+      "VersionAdded": "}}"
+    },
+    "description": "Paper Purgatory is an area accessible from Copper Pipe Maze."
+  },
+  "40": {
+    "name": "Paper Purgatory",
+    "wiki": "https://yume.wiki/loveyou/Paper_Purgatory",
+    "mapIds": [
+      38,
+      39,
+      40,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#C5C6C1",
+      "headerfontcolor": "#80827D",
+      "image": "LoveYouPaperPurgatory.png",
+      "Connections": "{{Connection|Copper Pipe Maze}}, {{Connection|Bioluminescent Ocean|one_way_type=NoReturn}}",
+      "BGM": "None",
+      "Map ID": "0038, 0039, 0040, 0041",
+      "VersionAdded": "}}"
+    },
+    "description": "Paper Purgatory is an area accessible from Copper Pipe Maze."
+  },
+  "41": {
+    "name": "Paper Purgatory",
+    "wiki": "https://yume.wiki/loveyou/Paper_Purgatory",
+    "mapIds": [
+      38,
+      39,
+      40,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#C5C6C1",
+      "headerfontcolor": "#80827D",
+      "image": "LoveYouPaperPurgatory.png",
+      "Connections": "{{Connection|Copper Pipe Maze}}, {{Connection|Bioluminescent Ocean|one_way_type=NoReturn}}",
+      "BGM": "None",
+      "Map ID": "0038, 0039, 0040, 0041",
+      "VersionAdded": "}}"
+    },
+    "description": "Paper Purgatory is an area accessible from Copper Pipe Maze."
+  },
+  "42": {
+    "name": "Infected Veins",
+    "wiki": "https://yume.wiki/loveyou/Infected_Veins",
+    "mapIds": [
+      20,
+      42
+    ],
+    "metadata": {
+      "headercolor": "#0A0000",
+      "headerfontcolor": "#D10000",
+      "image": "LoveYouInfectedVeins.png",
+      "caption": "Entrance from Love Complex.",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Black Lake|one_way_type=NoReturn}}, {{Connection|Love Complex}}, {{Connection|Black Market|chaser_type=Catch}}, {{Connection|Rosehip Garden|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=dirty|speed=100}}",
+      "Map ID": "0020, 0042",
+      "VersionAdded": "}}"
+    },
+    "description": "Infected Veins is an area accessible from Love Complex."
+  },
+  "43": {
+    "name": "Health Town",
+    "wiki": "https://yume.wiki/loveyou/Health_Town",
+    "mapIds": [
+      43
+    ],
+    "metadata": {
+      "headercolor": "#670505",
+      "headerfontcolor": "#FE7F7F",
+      "image": "LoveYouHealthTown.png",
+      "Connections": "{{Connection|Yearning|one_way_type=NoReturn}}, {{Connection|Red Corridors}}, {{Connection|Milky Red Trails|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=temnoe|speed=70}}",
+      "Map ID": "0043",
+      "VersionAdded": "}}"
+    },
+    "description": "Health Town is an area accessible from Red Corridors."
+  },
+  "44": {
+    "name": "Noir Walk",
+    "wiki": "https://yume.wiki/loveyou/Noir_Walk",
+    "mapIds": [
+      24,
+      44,
+      45,
+      68,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BEBEBE",
+      "image": "LoveYouNoirWalk.png",
+      "caption": "Connection to Illusion World.",
+      "Effects": "Noir",
+      "Collectibles": "\"Nocturne\" Menu Theme",
+      "Connections": "{{Connection|Illusion World}}, {{Connection|Convenience Store}}",
+      "BGM": "{{BGM|title=JAZZ|speed=90}}, {{BGM|title=noise|speed=100}}, {{BGM|title=loveyou|speed=100|label=Noir Hotel}}, {{BGM|title=8bitloveyou|speed=100|label=Hotel Elevator}}",
+      "Map ID": "0024, 0044, 0045, 0068, 0118, 0119, 0120, 0121, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "Noir Walk is an area accessible from Illusion World."
+  },
+  "45": {
+    "name": "Noir Walk",
+    "wiki": "https://yume.wiki/loveyou/Noir_Walk",
+    "mapIds": [
+      24,
+      44,
+      45,
+      68,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BEBEBE",
+      "image": "LoveYouNoirWalk.png",
+      "caption": "Connection to Illusion World.",
+      "Effects": "Noir",
+      "Collectibles": "\"Nocturne\" Menu Theme",
+      "Connections": "{{Connection|Illusion World}}, {{Connection|Convenience Store}}",
+      "BGM": "{{BGM|title=JAZZ|speed=90}}, {{BGM|title=noise|speed=100}}, {{BGM|title=loveyou|speed=100|label=Noir Hotel}}, {{BGM|title=8bitloveyou|speed=100|label=Hotel Elevator}}",
+      "Map ID": "0024, 0044, 0045, 0068, 0118, 0119, 0120, 0121, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "Noir Walk is an area accessible from Illusion World."
+  },
+  "46": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "47": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "48": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "49": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "50": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "51": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "52": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "53": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "54": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "55": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "56": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "57": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "58": {
+    "name": "Death World",
+    "wiki": "https://yume.wiki/loveyou/Death_World",
+    "mapIds": [
+      58
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#9393BB",
+      "image": "LoveYouDeathWorld.png",
+      "caption": "Entrance from Love Complex.",
+      "Effects": "Bride",
+      "NPCS": "Kodoko, Aitsuki (NPC)",
+      "Connections": "{{Connection|Spring Cemetery}}, {{Connection|Love Complex|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=noise|speed=50}}",
+      "Map ID": "0058",
+      "VersionAdded": "}}"
+    },
+    "description": "Death World is an area accessible from Love Complex."
+  },
+  "59": {
+    "name": "Sacrificial Ground",
+    "wiki": "https://yume.wiki/loveyou/Sacrificial_Ground",
+    "mapIds": [
+      59,
+      65
+    ],
+    "metadata": {
+      "headercolor": "#2A453C",
+      "headerfontcolor": "#EEEEEE",
+      "image": "LoveYouSacrificialGround.png",
+      "Effects": "Victim",
+      "NPCS": "The Victim, Kodoko",
+      "Connections": "{{Connection|Garage Alley}}, {{Connection|Copper Zoo|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=glitchy3|speed=70}}, {{BGM|title=bitcrush3|speed=50|label=Chasing scene}}",
+      "Map ID": "0059, 0065",
+      "VersionAdded": "}}"
+    },
+    "description": "Sacrificial Ground is an area accessible from Garage Alley."
+  },
+  "60": {
+    "name": "Garage Alley",
+    "wiki": "https://yume.wiki/loveyou/Garage_Alley",
+    "mapIds": [
+      60
+    ],
+    "metadata": {
+      "headercolor": "#4A3829",
+      "headerfontcolor": "#EEEEEE",
+      "image": "LoveYouGarageAlley.png",
+      "caption": "Entrance from -30.",
+      "Connections": "{{Connection|-30}}, {{Connection|Sacrificial Ground}}",
+      "BGM": "{{BGM|title=corridor|speed=50}}",
+      "Map ID": "0060",
+      "VersionAdded": "}}"
+    },
+    "description": "Garage Alley is an area accessible from -30."
+  },
+  "61": {
+    "name": "Greasy Town",
+    "wiki": "https://yume.wiki/loveyou/Greasy_Town",
+    "mapIds": [
+      32,
+      61,
+      70,
+      71
+    ],
+    "metadata": {
+      "headercolor": "#434012",
+      "headerfontcolor": "#739424",
+      "image": "LoveYouGreasyTown.png",
+      "Connections": "{{Connection|Sunset Skyscrapers}}, {{Connection|Illusion World}}, {{Connection|Convenience Store}}, {{Connection|Cannabis Plains}}, {{Connection|Black Market}}",
+      "BGM": "{{BGM|title=drums only|speed=50}}",
+      "Map ID": "0032, 0061, 0070, 0071",
+      "VersionAdded": "}}"
+    },
+    "description": "Greasy Town is an area accessible from either Illusion World or Cannabis Plains."
+  },
+  "62": {
+    "name": "Yearning",
+    "wiki": "https://yume.wiki/loveyou/Yearning",
+    "mapIds": [
+      62,
+      63
+    ],
+    "metadata": {
+      "headercolor": "#96797F",
+      "headerfontcolor": "#300318",
+      "image": "LoveYouYearning.png",
+      "caption": "Entrance from Health Town.",
+      "NPCS": "Miyuki",
+      "Connections": "{{Connection|Love Complex|chaser_type=Catch}}, {{Connection|Health Town|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=heartbeat|speed=50}}",
+      "Map ID": "0062, 0063",
+      "VersionAdded": "}}"
+    },
+    "description": "Yearning is an area accessible from Health Town."
+  },
+  "63": {
+    "name": "Yearning",
+    "wiki": "https://yume.wiki/loveyou/Yearning",
+    "mapIds": [
+      62,
+      63
+    ],
+    "metadata": {
+      "headercolor": "#96797F",
+      "headerfontcolor": "#300318",
+      "image": "LoveYouYearning.png",
+      "caption": "Entrance from Health Town.",
+      "NPCS": "Miyuki",
+      "Connections": "{{Connection|Love Complex|chaser_type=Catch}}, {{Connection|Health Town|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=heartbeat|speed=50}}",
+      "Map ID": "0062, 0063",
+      "VersionAdded": "}}"
+    },
+    "description": "Yearning is an area accessible from Health Town."
+  },
+  "64": {
+    "name": "Ending",
+    "wiki": "https://yume.wiki/loveyou/Ending",
+    "mapIds": [
+      64
+    ],
+    "metadata": {
+      "headercolor": "#520429",
+      "headerfontcolor": "#FFFFFF",
+      "image": "The End.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "All",
+      "Connections": "{{Connection|Yearning|one_way_type=NoEntry}}",
+      "Map ID": "0064",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ending is an unreachable area accessible from Yearning."
+  },
+  "65": {
+    "name": "Sacrificial Ground",
+    "wiki": "https://yume.wiki/loveyou/Sacrificial_Ground",
+    "mapIds": [
+      59,
+      65
+    ],
+    "metadata": {
+      "headercolor": "#2A453C",
+      "headerfontcolor": "#EEEEEE",
+      "image": "LoveYouSacrificialGround.png",
+      "Effects": "Victim",
+      "NPCS": "The Victim, Kodoko",
+      "Connections": "{{Connection|Garage Alley}}, {{Connection|Copper Zoo|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=glitchy3|speed=70}}, {{BGM|title=bitcrush3|speed=50|label=Chasing scene}}",
+      "Map ID": "0059, 0065",
+      "VersionAdded": "}}"
+    },
+    "description": "Sacrificial Ground is an area accessible from Garage Alley."
+  },
+  "68": {
+    "name": "Noir Walk",
+    "wiki": "https://yume.wiki/loveyou/Noir_Walk",
+    "mapIds": [
+      24,
+      44,
+      45,
+      68,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BEBEBE",
+      "image": "LoveYouNoirWalk.png",
+      "caption": "Connection to Illusion World.",
+      "Effects": "Noir",
+      "Collectibles": "\"Nocturne\" Menu Theme",
+      "Connections": "{{Connection|Illusion World}}, {{Connection|Convenience Store}}",
+      "BGM": "{{BGM|title=JAZZ|speed=90}}, {{BGM|title=noise|speed=100}}, {{BGM|title=loveyou|speed=100|label=Noir Hotel}}, {{BGM|title=8bitloveyou|speed=100|label=Hotel Elevator}}",
+      "Map ID": "0024, 0044, 0045, 0068, 0118, 0119, 0120, 0121, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "Noir Walk is an area accessible from Illusion World."
+  },
+  "69": {
+    "name": "Spring Cemetery",
+    "wiki": "https://yume.wiki/loveyou/Spring_Cemetery",
+    "mapIds": [
+      69
+    ],
+    "metadata": {
+      "headercolor": "#313042",
+      "headerfontcolor": "#BDBABD",
+      "image": "LoveYouSpringCemetery.png",
+      "Connections": "{{Connection|Death World}}",
+      "BGM": "{{BGM|title=noise|speed=50}}",
+      "Map ID": "0069",
+      "VersionAdded": "}}"
+    },
+    "description": "Spring Cemetery is an area accessible from Death World."
+  },
+  "70": {
+    "name": "Greasy Town",
+    "wiki": "https://yume.wiki/loveyou/Greasy_Town",
+    "mapIds": [
+      32,
+      61,
+      70,
+      71
+    ],
+    "metadata": {
+      "headercolor": "#434012",
+      "headerfontcolor": "#739424",
+      "image": "LoveYouGreasyTown.png",
+      "Connections": "{{Connection|Sunset Skyscrapers}}, {{Connection|Illusion World}}, {{Connection|Convenience Store}}, {{Connection|Cannabis Plains}}, {{Connection|Black Market}}",
+      "BGM": "{{BGM|title=drums only|speed=50}}",
+      "Map ID": "0032, 0061, 0070, 0071",
+      "VersionAdded": "}}"
+    },
+    "description": "Greasy Town is an area accessible from either Illusion World or Cannabis Plains."
+  },
+  "71": {
+    "name": "Greasy Town",
+    "wiki": "https://yume.wiki/loveyou/Greasy_Town",
+    "mapIds": [
+      32,
+      61,
+      70,
+      71
+    ],
+    "metadata": {
+      "headercolor": "#434012",
+      "headerfontcolor": "#739424",
+      "image": "LoveYouGreasyTown.png",
+      "Connections": "{{Connection|Sunset Skyscrapers}}, {{Connection|Illusion World}}, {{Connection|Convenience Store}}, {{Connection|Cannabis Plains}}, {{Connection|Black Market}}",
+      "BGM": "{{BGM|title=drums only|speed=50}}",
+      "Map ID": "0032, 0061, 0070, 0071",
+      "VersionAdded": "}}"
+    },
+    "description": "Greasy Town is an area accessible from either Illusion World or Cannabis Plains."
+  },
+  "72": {
+    "name": "Aitsuki's Home",
+    "wiki": "https://yume.wiki/loveyou/Aitsuki%27s_Home",
+    "mapIds": [
+      1,
+      11,
+      16,
+      17,
+      72,
+      73
+    ],
+    "metadata": {
+      "headercolor": "#C7AA91",
+      "headerfontcolor": "#C2597F",
+      "image": "AitsukisRoom.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Theatre|one_way_type=NoEntry}}, {{Connection|Hometown|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=foam|speed=70|label=Dream Entrance}}",
+      "Map ID": "0001, 0011, 0016, 0017, 0072, 0073",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Aitsuki's Home''' is the game's starting point, and where Aitsuki resides."
+  },
+  "73": {
+    "name": "Aitsuki's Home",
+    "wiki": "https://yume.wiki/loveyou/Aitsuki%27s_Home",
+    "mapIds": [
+      1,
+      11,
+      16,
+      17,
+      72,
+      73
+    ],
+    "metadata": {
+      "headercolor": "#C7AA91",
+      "headerfontcolor": "#C2597F",
+      "image": "AitsukisRoom.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Theatre|one_way_type=NoEntry}}, {{Connection|Hometown|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=foam|speed=70|label=Dream Entrance}}",
+      "Map ID": "0001, 0011, 0016, 0017, 0072, 0073",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Aitsuki's Home''' is the game's starting point, and where Aitsuki resides."
+  },
+  "74": {
+    "name": "Black Market",
+    "wiki": "https://yume.wiki/loveyou/Black_Market",
+    "mapIds": [
+      74,
+      75,
+      107,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#A5987E",
+      "image": "LoveYouBlackMarket.png",
+      "Effects": "Goat",
+      "Events": "None",
+      "Collectibles": "\"Intestines\" Menu Theme",
+      "NPCS": "Goat Skull, Kodoko, Black Market Shopkeepers",
+      "Connections": "{{Connection|Greasy Town}}, {{Connection|Love Complex|one_way_type=NoReturn}}, {{Connection|Infected Veins|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=847|speed=50}}, {{BGM|title=drums only|speed=50|label=Market Passage}}, {{BGM|title=buzz|speed=50|label=Backyard}}",
+      "Map ID": "0074, 0075, 0107, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Black Market is an area accessible from Greasy Town."
+  },
+  "75": {
+    "name": "Black Market",
+    "wiki": "https://yume.wiki/loveyou/Black_Market",
+    "mapIds": [
+      74,
+      75,
+      107,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#A5987E",
+      "image": "LoveYouBlackMarket.png",
+      "Effects": "Goat",
+      "Events": "None",
+      "Collectibles": "\"Intestines\" Menu Theme",
+      "NPCS": "Goat Skull, Kodoko, Black Market Shopkeepers",
+      "Connections": "{{Connection|Greasy Town}}, {{Connection|Love Complex|one_way_type=NoReturn}}, {{Connection|Infected Veins|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=847|speed=50}}, {{BGM|title=drums only|speed=50|label=Market Passage}}, {{BGM|title=buzz|speed=50|label=Backyard}}",
+      "Map ID": "0074, 0075, 0107, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Black Market is an area accessible from Greasy Town."
+  },
+  "76": {
+    "name": "Oxidized Passage",
+    "wiki": "https://yume.wiki/loveyou/Oxidized_Passage",
+    "mapIds": [
+      76
+    ],
+    "metadata": {
+      "headercolor": "#4A2412",
+      "headerfontcolor": "#35AC9E",
+      "image": "LoveYouOxidizedPassage.png",
+      "caption": "Connection to Copper Pipe Maze.",
+      "Connections": "{{Connection|Copper World}}, {{Connection|Copper Pipe Maze}}",
+      "BGM": "{{BGM|title=copper world|speed=70}}",
+      "Map ID": "0076",
+      "VersionAdded": "}}"
+    },
+    "description": "Oxidized Passage is an area accessible from Copper World."
+  },
+  "77": {
+    "name": "-30",
+    "wiki": "https://yume.wiki/loveyou/-30",
+    "mapIds": [
+      12,
+      23,
+      77
+    ],
+    "metadata": {
+      "headercolor": "#4D4340",
+      "headerfontcolor": "#B0AAF0",
+      "image": "LoveYou-30.png",
+      "caption": "Entrance to the Nexus.",
+      "Effects": "None",
+      "Events": "First Date",
+      "Collectibles": "\"-30 Sunset\" Wallpaper",
+      "NPCS": "Kodoko, Miyuki",
+      "Connections": "{{Connection|Convenience Store}}, {{Connection|Garage Alley}}, {{Connection|Bloody Forest}}, {{Connection|Nexus|unlock_type=Unlock}}, {{Connection|Love Drains}}, {{Connection|Copper Pipe Maze|one_way_type=NoEntry}}, {{Connection|Red Corridors|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=noise|speed=100}}, {{BGM|title=glitchy2|speed=70|label=First Date event}}",
+      "Map ID": "0012, 0023, 0077",
+      "VersionAdded": "}}"
+    },
+    "description": "-30 is an area accessible from Copper Pipe Maze."
+  },
+  "78": {
+    "name": "Sala Desert",
+    "wiki": "https://yume.wiki/loveyou/Sala_Desert",
+    "mapIds": [
+      78
+    ],
+    "metadata": {
+      "headercolor": "#CAA383",
+      "headerfontcolor": "#A6E2FF",
+      "image": "LoveYouSalaDesert.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Crimson Dunes}}, {{Connection|Theatre}}",
+      "BGM": "{{BGM|title=dunes|speed=80}}",
+      "Map ID": "0078",
+      "VersionAdded": "}}"
+    },
+    "description": "Sala Desert is an area accessible from Crimson Dunes."
+  },
+  "79": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "82": {
+    "name": "Love Complex",
+    "wiki": "https://yume.wiki/loveyou/Love_Complex",
+    "mapIds": [
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      79,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#E8CFCF",
+      "headerfontcolor": "#EB5959",
+      "image": "LoveYouLoveComplex.png",
+      "caption": "Entrance from Love Drains.",
+      "NPCS": "Kodoko, Black Market Shopkeepers, Vulnerability",
+      "Connections": "{{Connection|Love Drains}}, {{Connection|Death World|one_way_type=NoReturn}}, {{Connection|Infected Veins}}, {{Connection|Discomfort Bath}}, {{Connection|Blooming Passage}}, {{Connection|Black Market|one_way_type=NoEntry}}, {{Connection|Yearning|chaser_type=Trap}}, {{Connection|Rosehip Garden|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=temnoe|speed=100}}, {{BGM|title=heartbeat|speed=100|label=Passage}}, {{BGM|title=kanna rave|speed=50|label=\"Lovely\" Room}}, {{BGM|title=roses bell|speed=50|label=Stairs to Blooming Passage}}",
+      "Map ID": "0046 (Hallways), 0047 (to Love Drains), 0048, 0049 (to Heart Effect), 0050 (from Discomfort Bath), 0051 (Stabbing Room), 0052 (to Discomfort Bath), 0053, 0054, 0055, 0056, 0057, 0079, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Love Complex is an area accessible from Love Drains."
+  },
+  "83": {
+    "name": "Rosehip Garden",
+    "wiki": "https://yume.wiki/loveyou/Rosehip_Garden",
+    "mapIds": [
+      83,
+      84,
+      88
+    ],
+    "metadata": {
+      "headercolor": "#5B5F2A",
+      "headerfontcolor": "#7D031D",
+      "image": "LoveYouRosehipGarden.png",
+      "Effects": "Candle",
+      "Events": "None",
+      "Collectibles": "\"Untitled\" Wallpaper",
+      "NPCS": "Kyandoruko, Kodoko",
+      "Connections": "{{Connection|Discomfort Bath}}, {{Connection|Love Complex|one_way_type=NoReturn}}, {{Connection|Infected Veins|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=roses|speed=100}}",
+      "Map ID": "0083, 0084, 0088",
+      "VersionAdded": "}}"
+    },
+    "description": "Rosehip Garden is an area accessible from Discomfort Bath."
+  },
+  "84": {
+    "name": "Rosehip Garden",
+    "wiki": "https://yume.wiki/loveyou/Rosehip_Garden",
+    "mapIds": [
+      83,
+      84,
+      88
+    ],
+    "metadata": {
+      "headercolor": "#5B5F2A",
+      "headerfontcolor": "#7D031D",
+      "image": "LoveYouRosehipGarden.png",
+      "Effects": "Candle",
+      "Events": "None",
+      "Collectibles": "\"Untitled\" Wallpaper",
+      "NPCS": "Kyandoruko, Kodoko",
+      "Connections": "{{Connection|Discomfort Bath}}, {{Connection|Love Complex|one_way_type=NoReturn}}, {{Connection|Infected Veins|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=roses|speed=100}}",
+      "Map ID": "0083, 0084, 0088",
+      "VersionAdded": "}}"
+    },
+    "description": "Rosehip Garden is an area accessible from Discomfort Bath."
+  },
+  "85": {
+    "name": "Sunset Skyscrapers",
+    "wiki": "https://yume.wiki/loveyou/Sunset_Skyscrapers",
+    "mapIds": [
+      85,
+      86,
+      110,
+      111
+    ],
+    "metadata": {
+      "headercolor": "#7279A0",
+      "headerfontcolor": "#D1B9B6",
+      "image": "LoveYouSunsetSkyscrapers.png",
+      "Events": "Smile dog",
+      "NPCS": "Sailor, Smile Dog",
+      "Connections": "{{Connection|Greasy Town}}, {{Connection|Gothic Purple Abyss|effects_needed=Scene}}",
+      "BGM": "{{BGM|title=chill|speed=100}}, {{BGM|title=pc ambient|speed=100|label=Computer Room}}, {{BGM|title=2006 12|speed=50|label=Smile Dog Room}}",
+      "Map ID": "0085, 0086, 0110, 0111",
+      "VersionAdded": "}}"
+    },
+    "description": "Sunset Skyscrapers is an area accessible from Greasy Town."
+  },
+  "86": {
+    "name": "Sunset Skyscrapers",
+    "wiki": "https://yume.wiki/loveyou/Sunset_Skyscrapers",
+    "mapIds": [
+      85,
+      86,
+      110,
+      111
+    ],
+    "metadata": {
+      "headercolor": "#7279A0",
+      "headerfontcolor": "#D1B9B6",
+      "image": "LoveYouSunsetSkyscrapers.png",
+      "Events": "Smile dog",
+      "NPCS": "Sailor, Smile Dog",
+      "Connections": "{{Connection|Greasy Town}}, {{Connection|Gothic Purple Abyss|effects_needed=Scene}}",
+      "BGM": "{{BGM|title=chill|speed=100}}, {{BGM|title=pc ambient|speed=100|label=Computer Room}}, {{BGM|title=2006 12|speed=50|label=Smile Dog Room}}",
+      "Map ID": "0085, 0086, 0110, 0111",
+      "VersionAdded": "}}"
+    },
+    "description": "Sunset Skyscrapers is an area accessible from Greasy Town."
+  },
+  "87": {
+    "name": "Theatre",
+    "wiki": "https://yume.wiki/loveyou/Theatre",
+    "mapIds": [
+      87,
+      113,
+      114,
+      115,
+      116,
+      117,
+      129
+    ],
+    "metadata": {
+      "headercolor": "#4F3345",
+      "headerfontcolor": "#CEBAAD",
+      "image": "LoveYouTheatre.png",
+      "caption": "Entrance from Golden Resin World.",
+      "Effects": "None",
+      "Events": "Performance, Slug Performance",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Sala Desert}}, {{Connection|Copper Zoo|chaser_type=Catch}}, {{Connection|Aitsuki's Home|one_way_type=NoReturn}}, {{Connection|Golden Resin World}}",
+      "BGM": "{{BGM|title=theatre|speed=100}}, {{BGM|title=illusion|speed=50|label=Statue Room}}",
+      "Map ID": "0087, 0113, 0114, 0115, 0116, 0117, 0129",
+      "VersionAdded": "}}"
+    },
+    "description": "The Theatre is an area accessible from Golden Resin World."
+  },
+  "88": {
+    "name": "Rosehip Garden",
+    "wiki": "https://yume.wiki/loveyou/Rosehip_Garden",
+    "mapIds": [
+      83,
+      84,
+      88
+    ],
+    "metadata": {
+      "headercolor": "#5B5F2A",
+      "headerfontcolor": "#7D031D",
+      "image": "LoveYouRosehipGarden.png",
+      "Effects": "Candle",
+      "Events": "None",
+      "Collectibles": "\"Untitled\" Wallpaper",
+      "NPCS": "Kyandoruko, Kodoko",
+      "Connections": "{{Connection|Discomfort Bath}}, {{Connection|Love Complex|one_way_type=NoReturn}}, {{Connection|Infected Veins|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=roses|speed=100}}",
+      "Map ID": "0083, 0084, 0088",
+      "VersionAdded": "}}"
+    },
+    "description": "Rosehip Garden is an area accessible from Discomfort Bath."
+  },
+  "89": {
+    "name": "Black Lake",
+    "wiki": "https://yume.wiki/loveyou/Black_Lake",
+    "mapIds": [
+      28,
+      29,
+      89
+    ],
+    "metadata": {
+      "headercolor": "#171119",
+      "headerfontcolor": "#145FE9",
+      "image": "LoveYouBlackLake.png",
+      "caption": "Entrance from Infected Veins.",
+      "Events": "Sleep Event",
+      "Connections": "{{Connection|Macabre Forest}}, {{Connection|Sorrowful Abyss}}, {{Connection|Infected Veins|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=lake (1)|speed=100}}, {{BGM|title=birds|speed=100|label=Creek}}",
+      "Map ID": "0028, 0029, 0089",
+      "VersionAdded": "}}"
+    },
+    "description": "Black Lake is an area accessible from Infected Veins."
+  },
+  "90": {
+    "name": "Hometown",
+    "wiki": "https://yume.wiki/loveyou/Hometown",
+    "mapIds": [
+      90
+    ],
+    "metadata": {
+      "headercolor": "#F0E4BC",
+      "headerfontcolor": "#4F4137",
+      "image": "LoveYouHometown.png",
+      "caption": "Entrance from Coral Reef.",
+      "Effects": "Sailor",
+      "NPCS": "Sailor",
+      "Connections": "{{Connection|Coral Reef|one_way_type=NoEntry}}, {{Connection|Aitsuki's Home|one_way_type=NoReturn}}, {{Connection|Summer House|effects_needed=Emo|chance_description=Variable #32 is less than 30 (30% chance)}}, {{Connection|Palliative Ward|one_way_type=NoEntry}}",
+      "BGM": "None",
+      "Map ID": "0090",
+      "VersionAdded": "}}"
+    },
+    "description": "Hometown is an area accessible from Coral Reef."
+  },
+  "91": {
+    "name": "Coral Reef",
+    "wiki": "https://yume.wiki/loveyou/Coral_Reef",
+    "mapIds": [
+      6,
+      7,
+      27,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#4394C9",
+      "headerfontcolor": "#25008A",
+      "image": "LoveYouCoralReef.png",
+      "caption": "Connection to Bioluminescent Ocean.",
+      "Collectibles": "\"Ocean Floor\" Wallpaper",
+      "Connections": "{{Connection|Foam World}}, {{Connection|Bioluminescent Ocean}}, {{Connection|Illusion World|one_way_type=NoReturn|isolation_type=Return}}, {{Connection|Hometown|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=aquatic|speed=100}}, {{BGM|title=illusion|speed=50|label=Ruined Passage}}",
+      "Map ID": "0006, 0007, 0027, 0091",
+      "VersionAdded": "}}"
+    },
+    "description": "Coral Reef is an area accessible from Foam World."
+  },
+  "92": {
+    "name": "Night Field",
+    "wiki": "https://yume.wiki/loveyou/Night_Field",
+    "mapIds": [
+      92,
+      94,
+      95
+    ],
+    "metadata": {
+      "headercolor": "#312B20",
+      "headerfontcolor": "#BAA17D",
+      "image": "LoveYouNightField.png",
+      "Events": "Bath Scene",
+      "Connections": "{{Connection|Atlantic Temple|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=rain|speed=60|label=Bathhouse}}",
+      "Map ID": "0092 (Night Road), 0094 (Night Field), 0095 (Bathhouse)",
+      "VersionAdded": "}}"
+    },
+    "description": "Night Field is an area accessible from Atlantic Temple."
+  },
+  "93": {
+    "name": "Foam World",
+    "wiki": "https://yume.wiki/loveyou/Foam_World",
+    "mapIds": [
+      4,
+      5,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#C476A6",
+      "headerfontcolor": "#FFFFFF",
+      "image": "LoveYouFoamWorld.png",
+      "caption": "Connection to the Nexus.",
+      "Events": "Karma",
+      "Collectibles": "\"Soap\" Menu Theme, \"Shampoo\" Menu Theme, \"Psychedelic\" Wallpaper",
+      "NPCS": "Foam World Inhabitants, Hamigaki",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Coral Reef}}, {{Connection|Nostalgic House|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=foamworld|speed=100}}, {{BGM|title=foam|speed=100|label=House Interiors}}, {{BGM|title=aquabar|speed=130|label=Party House}}",
+      "Map ID": "0004, 0005, 0093",
+      "VersionAdded": "}}"
+    },
+    "description": "Foam World is an area accessible from the bubbles in the Nexus."
+  },
+  "94": {
+    "name": "Night Field",
+    "wiki": "https://yume.wiki/loveyou/Night_Field",
+    "mapIds": [
+      92,
+      94,
+      95
+    ],
+    "metadata": {
+      "headercolor": "#312B20",
+      "headerfontcolor": "#BAA17D",
+      "image": "LoveYouNightField.png",
+      "Events": "Bath Scene",
+      "Connections": "{{Connection|Atlantic Temple|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=rain|speed=60|label=Bathhouse}}",
+      "Map ID": "0092 (Night Road), 0094 (Night Field), 0095 (Bathhouse)",
+      "VersionAdded": "}}"
+    },
+    "description": "Night Field is an area accessible from Atlantic Temple."
+  },
+  "95": {
+    "name": "Night Field",
+    "wiki": "https://yume.wiki/loveyou/Night_Field",
+    "mapIds": [
+      92,
+      94,
+      95
+    ],
+    "metadata": {
+      "headercolor": "#312B20",
+      "headerfontcolor": "#BAA17D",
+      "image": "LoveYouNightField.png",
+      "Events": "Bath Scene",
+      "Connections": "{{Connection|Atlantic Temple|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=rain|speed=60|label=Bathhouse}}",
+      "Map ID": "0092 (Night Road), 0094 (Night Field), 0095 (Bathhouse)",
+      "VersionAdded": "}}"
+    },
+    "description": "Night Field is an area accessible from Atlantic Temple."
+  },
+  "96": {
+    "name": "Palliative Ward",
+    "wiki": "https://yume.wiki/loveyou/Palliative_Ward",
+    "mapIds": [
+      96,
+      123,
+      126
+    ],
+    "metadata": {
+      "headercolor": "#362133",
+      "headerfontcolor": "#C7ACBE",
+      "image": "LoveYouPalliativeWorld.png",
+      "Effects": "Sansara",
+      "Events": "&&&&&",
+      "NPCS": "Kodoko, Dharmarāja (Yama), The Patient",
+      "Connections": "{{Connection|Milky Red Trails}}, {{Connection|Hometown|chaser_type=Catch}}, {{Connection|Orange Railroad Crossing|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=hospice|speed=50}}",
+      "Map ID": "0096, 0123, 0126",
+      "VersionAdded": "}}"
+    },
+    "description": "Palliative Ward is an area accessible from Milky Red Trails."
+  },
+  "97": {
+    "name": "Macabre Forest",
+    "wiki": "https://yume.wiki/loveyou/Macabre_Forest",
+    "mapIds": [
+      97
+    ],
+    "metadata": {
+      "headercolor": "#3D4134",
+      "headerfontcolor": "#B3B895",
+      "image": "LoveYouMacabreForest.png",
+      "Collectibles": "\"Cursed\" Menu Theme",
+      "NPCS": "Long Horse",
+      "Connections": "{{Connection|Black Lake}}",
+      "BGM": "{{BGM|title=lake (1)|speed=60}}",
+      "Map ID": "0097",
+      "VersionAdded": "}}"
+    },
+    "description": "Macabre Forest is an area accessible from Black Lake."
+  },
+  "98": {
+    "name": "Milky Red Trails",
+    "wiki": "https://yume.wiki/loveyou/Milky_Red_Trails",
+    "mapIds": [
+      98,
+      99,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#EEECED",
+      "headerfontcolor": "#881825",
+      "image": "LoveYouMilkyRedTrails.png",
+      "caption": "Entrance from Discomfort Bath.",
+      "Effects": "Trenchcoat",
+      "Events": "Corrupted Bathroom",
+      "NPCS": "Kodoko, Vulnerability",
+      "Connections": "{{Connection|Discomfort Bath|one_way_type=NoEntry}}, {{Connection|Palliative Ward|}}, {{Connection|Health Town|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=cute|speed=60}}, {{BGM|title=bitcrush3|speed=50|label=Bathroom}}, {{BGM|title=lovelydrains|speed=50|Ovule Ocean}}",
+      "Map ID": "0098, 0099, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "Milky Red Trails is an area accessible from the isolated area in Discomfort Bath."
+  },
+  "99": {
+    "name": "Milky Red Trails",
+    "wiki": "https://yume.wiki/loveyou/Milky_Red_Trails",
+    "mapIds": [
+      98,
+      99,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#EEECED",
+      "headerfontcolor": "#881825",
+      "image": "LoveYouMilkyRedTrails.png",
+      "caption": "Entrance from Discomfort Bath.",
+      "Effects": "Trenchcoat",
+      "Events": "Corrupted Bathroom",
+      "NPCS": "Kodoko, Vulnerability",
+      "Connections": "{{Connection|Discomfort Bath|one_way_type=NoEntry}}, {{Connection|Palliative Ward|}}, {{Connection|Health Town|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=cute|speed=60}}, {{BGM|title=bitcrush3|speed=50|label=Bathroom}}, {{BGM|title=lovelydrains|speed=50|Ovule Ocean}}",
+      "Map ID": "0098, 0099, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "Milky Red Trails is an area accessible from the isolated area in Discomfort Bath."
+  },
+  "100": {
+    "name": "Bioluminescent Ocean",
+    "wiki": "https://yume.wiki/loveyou/Bioluminescent_Ocean",
+    "mapIds": [
+      8,
+      36,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#FF8FF9",
+      "headerfontcolor": "#F5F582",
+      "image": "LoveYouBioluminescentOcean.png",
+      "caption": "Entrance from Coral Reef.",
+      "Effects": "Scene",
+      "NPCS": "Rave Master",
+      "Connections": "{{Connection|Coral Reef}}, {{Connection|Cannabis Plains}}, {{Connection|Paper Purgatory|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=aquabar|speed=100}}",
+      "Map ID": "0008, 0036, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "Bioluminescent Ocean is an area accessible through Coral Reef"
+  },
+  "101": {
+    "name": "Milky Red Trails",
+    "wiki": "https://yume.wiki/loveyou/Milky_Red_Trails",
+    "mapIds": [
+      98,
+      99,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#EEECED",
+      "headerfontcolor": "#881825",
+      "image": "LoveYouMilkyRedTrails.png",
+      "caption": "Entrance from Discomfort Bath.",
+      "Effects": "Trenchcoat",
+      "Events": "Corrupted Bathroom",
+      "NPCS": "Kodoko, Vulnerability",
+      "Connections": "{{Connection|Discomfort Bath|one_way_type=NoEntry}}, {{Connection|Palliative Ward|}}, {{Connection|Health Town|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=cute|speed=60}}, {{BGM|title=bitcrush3|speed=50|label=Bathroom}}, {{BGM|title=lovelydrains|speed=50|Ovule Ocean}}",
+      "Map ID": "0098, 0099, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "Milky Red Trails is an area accessible from the isolated area in Discomfort Bath."
+  },
+  "102": {
+    "name": "Milky Red Trails",
+    "wiki": "https://yume.wiki/loveyou/Milky_Red_Trails",
+    "mapIds": [
+      98,
+      99,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#EEECED",
+      "headerfontcolor": "#881825",
+      "image": "LoveYouMilkyRedTrails.png",
+      "caption": "Entrance from Discomfort Bath.",
+      "Effects": "Trenchcoat",
+      "Events": "Corrupted Bathroom",
+      "NPCS": "Kodoko, Vulnerability",
+      "Connections": "{{Connection|Discomfort Bath|one_way_type=NoEntry}}, {{Connection|Palliative Ward|}}, {{Connection|Health Town|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=cute|speed=60}}, {{BGM|title=bitcrush3|speed=50|label=Bathroom}}, {{BGM|title=lovelydrains|speed=50|Ovule Ocean}}",
+      "Map ID": "0098, 0099, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "Milky Red Trails is an area accessible from the isolated area in Discomfort Bath."
+  },
+  "103": {
+    "name": "Golden Resin World",
+    "wiki": "https://yume.wiki/loveyou/Golden_Resin_World",
+    "mapIds": [
+      103
+    ],
+    "metadata": {
+      "headercolor": "#8B3C02",
+      "headerfontcolor": "#D3C98D",
+      "image": "LoveYouGoldenResinWorld.png",
+      "caption": "Connection to the Nexus.",
+      "Collectibles": "\"Ruminating Resin\" Wallpaper",
+      "Connections": "{{Connection|Convenience Store}}, {{Connection|Nexus}}, {{Connection|Railroad Forest}}, {{Connection|Theatre}}, {{Connection|Midnight Cattail Bog|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=autumn|speed=100}}",
+      "Map ID": "0103",
+      "VersionAdded": "}}"
+    },
+    "description": "Golden Resin World is an area accessible from the orange-green diamond in the Nexus."
+  },
+  "104": {
+    "name": "Convenience Store",
+    "wiki": "https://yume.wiki/loveyou/Convenience_Store",
+    "mapIds": [
+      104
+    ],
+    "metadata": {
+      "headercolor": "#DACFC5",
+      "headerfontcolor": "#485975",
+      "image": "LoveYouConvenienceStore.png",
+      "NPCS": "Foam World Inhabitant",
+      "Connections": "{{Connection|Golden Resin World}}, {{Connection|-30}}, {{Connection|Greasy Town}}, {{Connection|Noir Walk}}",
+      "BGM": "{{BGM|title=buzz|speed=100}}",
+      "Map ID": "0104",
+      "VersionAdded": "}}"
+    },
+    "description": "Convenience Store is an area accessible from Golden Resin World, -30, Noir Walk and Greasy Town."
+  },
+  "105": {
+    "name": "Blooming Passage",
+    "wiki": "https://yume.wiki/loveyou/Blooming_Passage",
+    "mapIds": [
+      105,
+      106,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#130203",
+      "headerfontcolor": "#E0ADB8",
+      "image": "LoveYouBloomingPassage.png",
+      "caption": "Entrance from Love Complex.",
+      "NPCS": "Kiko",
+      "Connections": "{{Connection|Love Complex}}",
+      "BGM": "{{BGM|title=roses bell|speed=50}}, {{BGM|title=forest|speed=100|label=Sunset Fields}}",
+      "Map ID": "0105, 0106, 0124",
+      "VersionAdded": "}}"
+    },
+    "description": "Blooming Passage is an area accessible from Love Complex."
+  },
+  "106": {
+    "name": "Blooming Passage",
+    "wiki": "https://yume.wiki/loveyou/Blooming_Passage",
+    "mapIds": [
+      105,
+      106,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#130203",
+      "headerfontcolor": "#E0ADB8",
+      "image": "LoveYouBloomingPassage.png",
+      "caption": "Entrance from Love Complex.",
+      "NPCS": "Kiko",
+      "Connections": "{{Connection|Love Complex}}",
+      "BGM": "{{BGM|title=roses bell|speed=50}}, {{BGM|title=forest|speed=100|label=Sunset Fields}}",
+      "Map ID": "0105, 0106, 0124",
+      "VersionAdded": "}}"
+    },
+    "description": "Blooming Passage is an area accessible from Love Complex."
+  },
+  "107": {
+    "name": "Black Market",
+    "wiki": "https://yume.wiki/loveyou/Black_Market",
+    "mapIds": [
+      74,
+      75,
+      107,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#A5987E",
+      "image": "LoveYouBlackMarket.png",
+      "Effects": "Goat",
+      "Events": "None",
+      "Collectibles": "\"Intestines\" Menu Theme",
+      "NPCS": "Goat Skull, Kodoko, Black Market Shopkeepers",
+      "Connections": "{{Connection|Greasy Town}}, {{Connection|Love Complex|one_way_type=NoReturn}}, {{Connection|Infected Veins|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=847|speed=50}}, {{BGM|title=drums only|speed=50|label=Market Passage}}, {{BGM|title=buzz|speed=50|label=Backyard}}",
+      "Map ID": "0074, 0075, 0107, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Black Market is an area accessible from Greasy Town."
+  },
+  "108": {
+    "name": "Gothic Purple Abyss",
+    "wiki": "https://yume.wiki/loveyou/Gothic_Purple_Abyss",
+    "mapIds": [
+      108,
+      112
+    ],
+    "metadata": {
+      "headercolor": "#311C2A",
+      "headerfontcolor": "#B37AA2",
+      "image": "LoveYouGothicPurpleAbyss.png",
+      "caption": "Connection to Sunset Skyscrapers.",
+      "Effects": "Emo",
+      "NPCS": "Stripe",
+      "Connections": "{{Connection|Sunset Skyscrapers}}, {{Connection|Black Streets|one_way_type=NoReturn}}",
+      "BGM": "None",
+      "Map ID": "0108, 0112",
+      "VersionAdded": "}}"
+    },
+    "description": "Gothic Purple Abyss is an area accessible from Sunset Skyscrapers."
+  },
+  "109": {
+    "name": "Black Streets",
+    "wiki": "https://yume.wiki/loveyou/Black_Streets",
+    "mapIds": [
+      109
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FFFFFF",
+      "image": "LoveYouBlackStreets.png",
+      "caption": "Entrance from Gothic Purple Abyss.",
+      "Connections": "{{Connection|Gothic Purple Abyss|one_way_type=NoEntry}}",
+      "BGM": "None",
+      "Map ID": "0109",
+      "VersionAdded": "}}"
+    },
+    "description": "Black Streets is an area accessible from Gothic Purple Abyss."
+  },
+  "110": {
+    "name": "Sunset Skyscrapers",
+    "wiki": "https://yume.wiki/loveyou/Sunset_Skyscrapers",
+    "mapIds": [
+      85,
+      86,
+      110,
+      111
+    ],
+    "metadata": {
+      "headercolor": "#7279A0",
+      "headerfontcolor": "#D1B9B6",
+      "image": "LoveYouSunsetSkyscrapers.png",
+      "Events": "Smile dog",
+      "NPCS": "Sailor, Smile Dog",
+      "Connections": "{{Connection|Greasy Town}}, {{Connection|Gothic Purple Abyss|effects_needed=Scene}}",
+      "BGM": "{{BGM|title=chill|speed=100}}, {{BGM|title=pc ambient|speed=100|label=Computer Room}}, {{BGM|title=2006 12|speed=50|label=Smile Dog Room}}",
+      "Map ID": "0085, 0086, 0110, 0111",
+      "VersionAdded": "}}"
+    },
+    "description": "Sunset Skyscrapers is an area accessible from Greasy Town."
+  },
+  "111": {
+    "name": "Sunset Skyscrapers",
+    "wiki": "https://yume.wiki/loveyou/Sunset_Skyscrapers",
+    "mapIds": [
+      85,
+      86,
+      110,
+      111
+    ],
+    "metadata": {
+      "headercolor": "#7279A0",
+      "headerfontcolor": "#D1B9B6",
+      "image": "LoveYouSunsetSkyscrapers.png",
+      "Events": "Smile dog",
+      "NPCS": "Sailor, Smile Dog",
+      "Connections": "{{Connection|Greasy Town}}, {{Connection|Gothic Purple Abyss|effects_needed=Scene}}",
+      "BGM": "{{BGM|title=chill|speed=100}}, {{BGM|title=pc ambient|speed=100|label=Computer Room}}, {{BGM|title=2006 12|speed=50|label=Smile Dog Room}}",
+      "Map ID": "0085, 0086, 0110, 0111",
+      "VersionAdded": "}}"
+    },
+    "description": "Sunset Skyscrapers is an area accessible from Greasy Town."
+  },
+  "112": {
+    "name": "Gothic Purple Abyss",
+    "wiki": "https://yume.wiki/loveyou/Gothic_Purple_Abyss",
+    "mapIds": [
+      108,
+      112
+    ],
+    "metadata": {
+      "headercolor": "#311C2A",
+      "headerfontcolor": "#B37AA2",
+      "image": "LoveYouGothicPurpleAbyss.png",
+      "caption": "Connection to Sunset Skyscrapers.",
+      "Effects": "Emo",
+      "NPCS": "Stripe",
+      "Connections": "{{Connection|Sunset Skyscrapers}}, {{Connection|Black Streets|one_way_type=NoReturn}}",
+      "BGM": "None",
+      "Map ID": "0108, 0112",
+      "VersionAdded": "}}"
+    },
+    "description": "Gothic Purple Abyss is an area accessible from Sunset Skyscrapers."
+  },
+  "113": {
+    "name": "Theatre",
+    "wiki": "https://yume.wiki/loveyou/Theatre",
+    "mapIds": [
+      87,
+      113,
+      114,
+      115,
+      116,
+      117,
+      129
+    ],
+    "metadata": {
+      "headercolor": "#4F3345",
+      "headerfontcolor": "#CEBAAD",
+      "image": "LoveYouTheatre.png",
+      "caption": "Entrance from Golden Resin World.",
+      "Effects": "None",
+      "Events": "Performance, Slug Performance",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Sala Desert}}, {{Connection|Copper Zoo|chaser_type=Catch}}, {{Connection|Aitsuki's Home|one_way_type=NoReturn}}, {{Connection|Golden Resin World}}",
+      "BGM": "{{BGM|title=theatre|speed=100}}, {{BGM|title=illusion|speed=50|label=Statue Room}}",
+      "Map ID": "0087, 0113, 0114, 0115, 0116, 0117, 0129",
+      "VersionAdded": "}}"
+    },
+    "description": "The Theatre is an area accessible from Golden Resin World."
+  },
+  "114": {
+    "name": "Theatre",
+    "wiki": "https://yume.wiki/loveyou/Theatre",
+    "mapIds": [
+      87,
+      113,
+      114,
+      115,
+      116,
+      117,
+      129
+    ],
+    "metadata": {
+      "headercolor": "#4F3345",
+      "headerfontcolor": "#CEBAAD",
+      "image": "LoveYouTheatre.png",
+      "caption": "Entrance from Golden Resin World.",
+      "Effects": "None",
+      "Events": "Performance, Slug Performance",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Sala Desert}}, {{Connection|Copper Zoo|chaser_type=Catch}}, {{Connection|Aitsuki's Home|one_way_type=NoReturn}}, {{Connection|Golden Resin World}}",
+      "BGM": "{{BGM|title=theatre|speed=100}}, {{BGM|title=illusion|speed=50|label=Statue Room}}",
+      "Map ID": "0087, 0113, 0114, 0115, 0116, 0117, 0129",
+      "VersionAdded": "}}"
+    },
+    "description": "The Theatre is an area accessible from Golden Resin World."
+  },
+  "115": {
+    "name": "Theatre",
+    "wiki": "https://yume.wiki/loveyou/Theatre",
+    "mapIds": [
+      87,
+      113,
+      114,
+      115,
+      116,
+      117,
+      129
+    ],
+    "metadata": {
+      "headercolor": "#4F3345",
+      "headerfontcolor": "#CEBAAD",
+      "image": "LoveYouTheatre.png",
+      "caption": "Entrance from Golden Resin World.",
+      "Effects": "None",
+      "Events": "Performance, Slug Performance",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Sala Desert}}, {{Connection|Copper Zoo|chaser_type=Catch}}, {{Connection|Aitsuki's Home|one_way_type=NoReturn}}, {{Connection|Golden Resin World}}",
+      "BGM": "{{BGM|title=theatre|speed=100}}, {{BGM|title=illusion|speed=50|label=Statue Room}}",
+      "Map ID": "0087, 0113, 0114, 0115, 0116, 0117, 0129",
+      "VersionAdded": "}}"
+    },
+    "description": "The Theatre is an area accessible from Golden Resin World."
+  },
+  "116": {
+    "name": "Theatre",
+    "wiki": "https://yume.wiki/loveyou/Theatre",
+    "mapIds": [
+      87,
+      113,
+      114,
+      115,
+      116,
+      117,
+      129
+    ],
+    "metadata": {
+      "headercolor": "#4F3345",
+      "headerfontcolor": "#CEBAAD",
+      "image": "LoveYouTheatre.png",
+      "caption": "Entrance from Golden Resin World.",
+      "Effects": "None",
+      "Events": "Performance, Slug Performance",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Sala Desert}}, {{Connection|Copper Zoo|chaser_type=Catch}}, {{Connection|Aitsuki's Home|one_way_type=NoReturn}}, {{Connection|Golden Resin World}}",
+      "BGM": "{{BGM|title=theatre|speed=100}}, {{BGM|title=illusion|speed=50|label=Statue Room}}",
+      "Map ID": "0087, 0113, 0114, 0115, 0116, 0117, 0129",
+      "VersionAdded": "}}"
+    },
+    "description": "The Theatre is an area accessible from Golden Resin World."
+  },
+  "117": {
+    "name": "Theatre",
+    "wiki": "https://yume.wiki/loveyou/Theatre",
+    "mapIds": [
+      87,
+      113,
+      114,
+      115,
+      116,
+      117,
+      129
+    ],
+    "metadata": {
+      "headercolor": "#4F3345",
+      "headerfontcolor": "#CEBAAD",
+      "image": "LoveYouTheatre.png",
+      "caption": "Entrance from Golden Resin World.",
+      "Effects": "None",
+      "Events": "Performance, Slug Performance",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Sala Desert}}, {{Connection|Copper Zoo|chaser_type=Catch}}, {{Connection|Aitsuki's Home|one_way_type=NoReturn}}, {{Connection|Golden Resin World}}",
+      "BGM": "{{BGM|title=theatre|speed=100}}, {{BGM|title=illusion|speed=50|label=Statue Room}}",
+      "Map ID": "0087, 0113, 0114, 0115, 0116, 0117, 0129",
+      "VersionAdded": "}}"
+    },
+    "description": "The Theatre is an area accessible from Golden Resin World."
+  },
+  "118": {
+    "name": "Noir Walk",
+    "wiki": "https://yume.wiki/loveyou/Noir_Walk",
+    "mapIds": [
+      24,
+      44,
+      45,
+      68,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BEBEBE",
+      "image": "LoveYouNoirWalk.png",
+      "caption": "Connection to Illusion World.",
+      "Effects": "Noir",
+      "Collectibles": "\"Nocturne\" Menu Theme",
+      "Connections": "{{Connection|Illusion World}}, {{Connection|Convenience Store}}",
+      "BGM": "{{BGM|title=JAZZ|speed=90}}, {{BGM|title=noise|speed=100}}, {{BGM|title=loveyou|speed=100|label=Noir Hotel}}, {{BGM|title=8bitloveyou|speed=100|label=Hotel Elevator}}",
+      "Map ID": "0024, 0044, 0045, 0068, 0118, 0119, 0120, 0121, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "Noir Walk is an area accessible from Illusion World."
+  },
+  "119": {
+    "name": "Noir Walk",
+    "wiki": "https://yume.wiki/loveyou/Noir_Walk",
+    "mapIds": [
+      24,
+      44,
+      45,
+      68,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BEBEBE",
+      "image": "LoveYouNoirWalk.png",
+      "caption": "Connection to Illusion World.",
+      "Effects": "Noir",
+      "Collectibles": "\"Nocturne\" Menu Theme",
+      "Connections": "{{Connection|Illusion World}}, {{Connection|Convenience Store}}",
+      "BGM": "{{BGM|title=JAZZ|speed=90}}, {{BGM|title=noise|speed=100}}, {{BGM|title=loveyou|speed=100|label=Noir Hotel}}, {{BGM|title=8bitloveyou|speed=100|label=Hotel Elevator}}",
+      "Map ID": "0024, 0044, 0045, 0068, 0118, 0119, 0120, 0121, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "Noir Walk is an area accessible from Illusion World."
+  },
+  "120": {
+    "name": "Noir Walk",
+    "wiki": "https://yume.wiki/loveyou/Noir_Walk",
+    "mapIds": [
+      24,
+      44,
+      45,
+      68,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BEBEBE",
+      "image": "LoveYouNoirWalk.png",
+      "caption": "Connection to Illusion World.",
+      "Effects": "Noir",
+      "Collectibles": "\"Nocturne\" Menu Theme",
+      "Connections": "{{Connection|Illusion World}}, {{Connection|Convenience Store}}",
+      "BGM": "{{BGM|title=JAZZ|speed=90}}, {{BGM|title=noise|speed=100}}, {{BGM|title=loveyou|speed=100|label=Noir Hotel}}, {{BGM|title=8bitloveyou|speed=100|label=Hotel Elevator}}",
+      "Map ID": "0024, 0044, 0045, 0068, 0118, 0119, 0120, 0121, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "Noir Walk is an area accessible from Illusion World."
+  },
+  "121": {
+    "name": "Noir Walk",
+    "wiki": "https://yume.wiki/loveyou/Noir_Walk",
+    "mapIds": [
+      24,
+      44,
+      45,
+      68,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BEBEBE",
+      "image": "LoveYouNoirWalk.png",
+      "caption": "Connection to Illusion World.",
+      "Effects": "Noir",
+      "Collectibles": "\"Nocturne\" Menu Theme",
+      "Connections": "{{Connection|Illusion World}}, {{Connection|Convenience Store}}",
+      "BGM": "{{BGM|title=JAZZ|speed=90}}, {{BGM|title=noise|speed=100}}, {{BGM|title=loveyou|speed=100|label=Noir Hotel}}, {{BGM|title=8bitloveyou|speed=100|label=Hotel Elevator}}",
+      "Map ID": "0024, 0044, 0045, 0068, 0118, 0119, 0120, 0121, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "Noir Walk is an area accessible from Illusion World."
+  },
+  "122": {
+    "name": "Noir Walk",
+    "wiki": "https://yume.wiki/loveyou/Noir_Walk",
+    "mapIds": [
+      24,
+      44,
+      45,
+      68,
+      118,
+      119,
+      120,
+      121,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BEBEBE",
+      "image": "LoveYouNoirWalk.png",
+      "caption": "Connection to Illusion World.",
+      "Effects": "Noir",
+      "Collectibles": "\"Nocturne\" Menu Theme",
+      "Connections": "{{Connection|Illusion World}}, {{Connection|Convenience Store}}",
+      "BGM": "{{BGM|title=JAZZ|speed=90}}, {{BGM|title=noise|speed=100}}, {{BGM|title=loveyou|speed=100|label=Noir Hotel}}, {{BGM|title=8bitloveyou|speed=100|label=Hotel Elevator}}",
+      "Map ID": "0024, 0044, 0045, 0068, 0118, 0119, 0120, 0121, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "Noir Walk is an area accessible from Illusion World."
+  },
+  "123": {
+    "name": "Palliative Ward",
+    "wiki": "https://yume.wiki/loveyou/Palliative_Ward",
+    "mapIds": [
+      96,
+      123,
+      126
+    ],
+    "metadata": {
+      "headercolor": "#362133",
+      "headerfontcolor": "#C7ACBE",
+      "image": "LoveYouPalliativeWorld.png",
+      "Effects": "Sansara",
+      "Events": "&&&&&",
+      "NPCS": "Kodoko, Dharmarāja (Yama), The Patient",
+      "Connections": "{{Connection|Milky Red Trails}}, {{Connection|Hometown|chaser_type=Catch}}, {{Connection|Orange Railroad Crossing|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=hospice|speed=50}}",
+      "Map ID": "0096, 0123, 0126",
+      "VersionAdded": "}}"
+    },
+    "description": "Palliative Ward is an area accessible from Milky Red Trails."
+  },
+  "124": {
+    "name": "Blooming Passage",
+    "wiki": "https://yume.wiki/loveyou/Blooming_Passage",
+    "mapIds": [
+      105,
+      106,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#130203",
+      "headerfontcolor": "#E0ADB8",
+      "image": "LoveYouBloomingPassage.png",
+      "caption": "Entrance from Love Complex.",
+      "NPCS": "Kiko",
+      "Connections": "{{Connection|Love Complex}}",
+      "BGM": "{{BGM|title=roses bell|speed=50}}, {{BGM|title=forest|speed=100|label=Sunset Fields}}",
+      "Map ID": "0105, 0106, 0124",
+      "VersionAdded": "}}"
+    },
+    "description": "Blooming Passage is an area accessible from Love Complex."
+  },
+  "126": {
+    "name": "Palliative Ward",
+    "wiki": "https://yume.wiki/loveyou/Palliative_Ward",
+    "mapIds": [
+      96,
+      123,
+      126
+    ],
+    "metadata": {
+      "headercolor": "#362133",
+      "headerfontcolor": "#C7ACBE",
+      "image": "LoveYouPalliativeWorld.png",
+      "Effects": "Sansara",
+      "Events": "&&&&&",
+      "NPCS": "Kodoko, Dharmarāja (Yama), The Patient",
+      "Connections": "{{Connection|Milky Red Trails}}, {{Connection|Hometown|chaser_type=Catch}}, {{Connection|Orange Railroad Crossing|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=hospice|speed=50}}",
+      "Map ID": "0096, 0123, 0126",
+      "VersionAdded": "}}"
+    },
+    "description": "Palliative Ward is an area accessible from Milky Red Trails."
+  },
+  "127": {
+    "name": "Midnight Cattail Bog",
+    "wiki": "https://yume.wiki/loveyou/Midnight_Cattail_Bog",
+    "mapIds": [
+      127
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BAA17D",
+      "image": "LoveYouMidnightCattailBog.png",
+      "caption": "Entrance from Golden Resin World.",
+      "Connections": "{{Connection|Her Decomposing Remains}}, {{Connection|Sorrowful Abyss|one_way_type=NoReturn|chance_description=Variable #32 is 90 or higher (10% chance)}}, {{Connection|Golden Resin World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=railroad killer|speed=90}}",
+      "Map ID": "0127",
+      "VersionAdded": "}}"
+    },
+    "description": "Midnight Cattail Bog is an area accessible from Golden Resin World."
+  },
+  "129": {
+    "name": "Theatre",
+    "wiki": "https://yume.wiki/loveyou/Theatre",
+    "mapIds": [
+      87,
+      113,
+      114,
+      115,
+      116,
+      117,
+      129
+    ],
+    "metadata": {
+      "headercolor": "#4F3345",
+      "headerfontcolor": "#CEBAAD",
+      "image": "LoveYouTheatre.png",
+      "caption": "Entrance from Golden Resin World.",
+      "Effects": "None",
+      "Events": "Performance, Slug Performance",
+      "NPCS": "Kodoko",
+      "Connections": "{{Connection|Sala Desert}}, {{Connection|Copper Zoo|chaser_type=Catch}}, {{Connection|Aitsuki's Home|one_way_type=NoReturn}}, {{Connection|Golden Resin World}}",
+      "BGM": "{{BGM|title=theatre|speed=100}}, {{BGM|title=illusion|speed=50|label=Statue Room}}",
+      "Map ID": "0087, 0113, 0114, 0115, 0116, 0117, 0129",
+      "VersionAdded": "}}"
+    },
+    "description": "The Theatre is an area accessible from Golden Resin World."
+  },
+  "130": {
+    "name": "Black Market",
+    "wiki": "https://yume.wiki/loveyou/Black_Market",
+    "mapIds": [
+      74,
+      75,
+      107,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#A5987E",
+      "image": "LoveYouBlackMarket.png",
+      "Effects": "Goat",
+      "Events": "None",
+      "Collectibles": "\"Intestines\" Menu Theme",
+      "NPCS": "Goat Skull, Kodoko, Black Market Shopkeepers",
+      "Connections": "{{Connection|Greasy Town}}, {{Connection|Love Complex|one_way_type=NoReturn}}, {{Connection|Infected Veins|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=847|speed=50}}, {{BGM|title=drums only|speed=50|label=Market Passage}}, {{BGM|title=buzz|speed=50|label=Backyard}}",
+      "Map ID": "0074, 0075, 0107, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Black Market is an area accessible from Greasy Town."
+  },
+  "131": {
+    "name": "Sorrowful Abyss",
+    "wiki": "https://yume.wiki/Love_You:Sorrowful_Abyss",
+    "mapIds": [
+      131,
+      132
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#E9FF1F",
+      "image": "LoveYouSorrowfulAbyss.png",
+      "caption": "Entrance from Black Lake.",
+      "Effects": "None",
+      "Events": "None",
+      "Collectibles": "\"Yellow Heartbreak\" Menu Theme",
+      "NPCS": "None",
+      "Connections": "{{Connection|Black Lake}}, {{Connection|Midnight Cattail Bog|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=tragic|speed=60}}",
+      "Map ID": "0131, 0132",
+      "VersionAdded": "}}"
+    },
+    "description": "Sorrowful Abyss is an area accessible from Black Lake."
+  },
+  "132": {
+    "name": "Sorrowful Abyss",
+    "wiki": "https://yume.wiki/Love_You:Sorrowful_Abyss",
+    "mapIds": [
+      131,
+      132
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#E9FF1F",
+      "image": "LoveYouSorrowfulAbyss.png",
+      "caption": "Entrance from Black Lake.",
+      "Effects": "None",
+      "Events": "None",
+      "Collectibles": "\"Yellow Heartbreak\" Menu Theme",
+      "NPCS": "None",
+      "Connections": "{{Connection|Black Lake}}, {{Connection|Midnight Cattail Bog|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=tragic|speed=60}}",
+      "Map ID": "0131, 0132",
+      "VersionAdded": "}}"
+    },
+    "description": "Sorrowful Abyss is an area accessible from Black Lake."
+  },
+  "135": {
+    "name": "Summer House",
+    "wiki": "https://yume.wiki/Love_You:Summer_House",
+    "mapIds": [
+      135
+    ],
+    "metadata": {
+      "headercolor": "#23290C",
+      "headerfontcolor": "#6E8032",
+      "image": "LoveYouSummerHouse.png",
+      "Connections": "{{Connection|Hometown}}",
+      "BGM": "None",
+      "Map ID": "0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Summer House is an area accessible from Hometown."
+  },
+  "136": {
+    "name": "Her Decomposing Remains",
+    "wiki": "https://yume.wiki/Love_You:Her_Decomposing_Remains",
+    "mapIds": [
+      136
+    ],
+    "metadata": {
+      "headercolor": "#4C1B2C",
+      "headerfontcolor": "#C3837B",
+      "image": "LoveYouHerDecomposingRemains.png",
+      "Effects": "Plague Doctor",
+      "Events": "Tea Party",
+      "NPCS": "Ekireiko, Tea Lady",
+      "Connections": "{{Connection|Midnight Cattail Bog}}",
+      "BGM": "{{BGM|title=cute|speed=50}}, {{BGM|title=loveyou|speed=100|label=Tea Party}}",
+      "Map ID": "0136",
+      "VersionAdded": "}}"
+    },
+    "description": "Her Decomposing Remains is an area accessible from Midnight Cattail Bog."
+  },
+  "138": {
+    "name": "Orange Railroad Crossing",
+    "wiki": "https://yume.wiki/loveyou/Orange_Railroad_Crossing",
+    "mapIds": [
+      22,
+      138,
+      139
+    ],
+    "metadata": {
+      "headercolor": "#431902",
+      "headerfontcolor": "#FF7E18",
+      "image": "LoveYouOrangeRailroadCrossing.png",
+      "caption": "Entrance from Railroad Forest.",
+      "NPCS": "Smoking Motorman, Kodoko",
+      "Connections": "{{Connection|Railroad Forest}}, {{Connection|Red Railroad Crossing|one_way_type=NoReturn}}, {{Connection|Palliative Ward|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=railroad killer|speed=50}}, {{BGM|title=buzz|speed=50|label=Smoking Motorman}}",
+      "Map ID": "0022, 0138, 0139",
+      "VersionAdded": "}}"
+    },
+    "description": "Orange Railroad Crossing is an area accessible from Railroad Forest."
+  },
+  "139": {
+    "name": "Orange Railroad Crossing",
+    "wiki": "https://yume.wiki/loveyou/Orange_Railroad_Crossing",
+    "mapIds": [
+      22,
+      138,
+      139
+    ],
+    "metadata": {
+      "headercolor": "#431902",
+      "headerfontcolor": "#FF7E18",
+      "image": "LoveYouOrangeRailroadCrossing.png",
+      "caption": "Entrance from Railroad Forest.",
+      "NPCS": "Smoking Motorman, Kodoko",
+      "Connections": "{{Connection|Railroad Forest}}, {{Connection|Red Railroad Crossing|one_way_type=NoReturn}}, {{Connection|Palliative Ward|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=railroad killer|speed=50}}, {{BGM|title=buzz|speed=50|label=Smoking Motorman}}",
+      "Map ID": "0022, 0138, 0139",
+      "VersionAdded": "}}"
+    },
+    "description": "Orange Railroad Crossing is an area accessible from Railroad Forest."
+  },
+  "140": {
+    "name": "Red Railroad Crossing",
+    "wiki": "https://yume.wiki/Love_You:Red_Railroad_Crossing",
+    "mapIds": [
+      140
+    ],
+    "metadata": {
+      "headercolor": "#3B1103",
+      "headerfontcolor": "#993A2B",
+      "image": "LoveYouRedAbandonedStation.png",
+      "Connections": "{{Connection|Orange Railroad Crossing|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=glitchy3|speed=130}}",
+      "Map ID": "0140",
+      "VersionAdded": "}}"
+    },
+    "description": "Red Railroad Crossing is an area accessible from Orange Railroad Crossing."
+  },
+  "143": {
+    "name": "Nostalgic House",
+    "wiki": "https://yume.wiki/Love_You:Nostalgic_House",
+    "mapIds": [
+      143,
+      144,
+      145,
+      146,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#732C39",
+      "headerfontcolor": "#C6AB9A",
+      "image": "Nostalgichouse.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Foam World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=nostalgic|speed=100}}",
+      "Map ID": "0143, 0144, 0145, 0146, 0147",
+      "VersionAdded": "}}"
+    },
+    "description": "Nostalgic House is a currently inaccessible area accessible from Foam World."
+  },
+  "144": {
+    "name": "Nostalgic House",
+    "wiki": "https://yume.wiki/Love_You:Nostalgic_House",
+    "mapIds": [
+      143,
+      144,
+      145,
+      146,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#732C39",
+      "headerfontcolor": "#C6AB9A",
+      "image": "Nostalgichouse.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Foam World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=nostalgic|speed=100}}",
+      "Map ID": "0143, 0144, 0145, 0146, 0147",
+      "VersionAdded": "}}"
+    },
+    "description": "Nostalgic House is a currently inaccessible area accessible from Foam World."
+  },
+  "145": {
+    "name": "Nostalgic House",
+    "wiki": "https://yume.wiki/Love_You:Nostalgic_House",
+    "mapIds": [
+      143,
+      144,
+      145,
+      146,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#732C39",
+      "headerfontcolor": "#C6AB9A",
+      "image": "Nostalgichouse.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Foam World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=nostalgic|speed=100}}",
+      "Map ID": "0143, 0144, 0145, 0146, 0147",
+      "VersionAdded": "}}"
+    },
+    "description": "Nostalgic House is a currently inaccessible area accessible from Foam World."
+  },
+  "146": {
+    "name": "Nostalgic House",
+    "wiki": "https://yume.wiki/Love_You:Nostalgic_House",
+    "mapIds": [
+      143,
+      144,
+      145,
+      146,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#732C39",
+      "headerfontcolor": "#C6AB9A",
+      "image": "Nostalgichouse.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Foam World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=nostalgic|speed=100}}",
+      "Map ID": "0143, 0144, 0145, 0146, 0147",
+      "VersionAdded": "}}"
+    },
+    "description": "Nostalgic House is a currently inaccessible area accessible from Foam World."
+  },
+  "147": {
+    "name": "Nostalgic House",
+    "wiki": "https://yume.wiki/Love_You:Nostalgic_House",
+    "mapIds": [
+      143,
+      144,
+      145,
+      146,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#732C39",
+      "headerfontcolor": "#C6AB9A",
+      "image": "Nostalgichouse.png",
+      "Effects": "None",
+      "Events": "None",
+      "NPCS": "None",
+      "Connections": "{{Connection|Foam World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=nostalgic|speed=100}}",
+      "Map ID": "0143, 0144, 0145, 0146, 0147",
+      "VersionAdded": "}}"
+    },
+    "description": "Nostalgic House is a currently inaccessible area accessible from Foam World."
+  },
+  "155": {
+    "name": "Neon Bear Disco",
+    "wiki": "https://yume.wiki/Love_You:Neon_Bear_Disco",
+    "mapIds": [
+      155
+    ],
+    "metadata": {
+      "headercolor": "#3C1300",
+      "headerfontcolor": "#5C8634",
+      "image": "LoveYouNeonBearDisco.png",
+      "caption": "Entrance from Cannabis Plains.",
+      "Wallpapers": "\"MP3\" Menu Theme",
+      "NPCS": "Rhubarb Bears",
+      "Connections": "{{Connection|Cannabis Plains}}",
+      "BGM": "{{BGM|title=neo|speed=90}}",
+      "Map ID": "0155",
+      "VersionAdded": "}}"
+    },
+    "description": "Neon Bear Disco is an area accessible from Cannabis Plains."
+  }
+}
