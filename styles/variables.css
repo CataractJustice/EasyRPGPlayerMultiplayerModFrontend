@@ -16,7 +16,7 @@
 
 	/* Dark mode by default (mirrors Yumebooru) */
 	--color-bg-body: var(--palette-bg-dark);
-	--image-bg-body: url(/background.png);
+	--image-bg-body: none;
 	--color-bg-panel: var(--palette-gray-900);
 	--color-bg-panel-hover: #252525;
 	--color-bg-input: #161616;
@@ -138,7 +138,7 @@ html.light {
 }
 
 html.light {
-	--image-bg-body: url(/background-white.png);
+	--image-bg-body: none;
 	--color-bg-body: var(--palette-bg-light);
 	--color-bg-panel: var(--palette-gray-100);
 	--color-bg-panel-hover: #ffffff;

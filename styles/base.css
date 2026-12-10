@@ -367,8 +367,14 @@ main {
 }
 
 .footer-menu-toggle {
-	font-size: var(--font-size-lg);
+	margin: 0px;
+	padding: 0px;
+	font-size: 1.5vw;
 	line-height: 1;
+	background: none !important;
+	border: none !important;
+	outline: none !important;
+	color: var(--color-text-primary);
 }
 
 .footer-menu {
@@ -413,7 +419,7 @@ main {
 	flex-wrap: wrap;
 }
 
-.footer button,
+.footer-menu button,
 .footer a {
 	padding: var(--space-md) var(--space-lg);
 
@@ -426,14 +432,15 @@ main {
 	text-decoration: none;
 
 	cursor: pointer;
+	text-align: center;
 }
 
-.footer button:hover,
+.footer-menu button:hover,
 .footer a:hover {
 	background: var(--color-bg-button-hover);
 }
 
-.footer button:active,
+.footer-menu button:active,
 .footer a:active {
 	background: var(--color-bg-button-active);
 }
