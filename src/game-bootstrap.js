@@ -3,7 +3,6 @@ import { ChatController } from "./chat.js";
 import {
 	PLAYER_SCALE_MIN,
 	PLAYER_SCALE_MAX,
-	INTEGRATED_CHAT_PLAYER_WIDTH,
 	getPlayerScale,
 	savePlayerScale,
 	playerWidthCss,
@@ -79,7 +78,7 @@ function initIntegratedChat(playerFrame, chat) {
  */
 function applyPlayerScale(scale) {
 	if (isIntegratedChatMode()) {
-		document.documentElement.style.setProperty("--player-width", INTEGRATED_CHAT_PLAYER_WIDTH);
+		document.documentElement.style.setProperty("--player-width", `${480 * scale}px`);
 	} else {
 		document.documentElement.style.setProperty("--player-width", playerWidthCss(scale));
 	}
@@ -101,6 +100,9 @@ export async function initGamePage() {
 	const gameMain = document.getElementById("game-main");
 	const integratedChatEnabled = isIntegratedChatMode();
 	gameMain?.classList.toggle("integrated-chat", integratedChatEnabled);
+	if (integratedChatEnabled) {
+		document.documentElement.style.setProperty("--chat-width", "0px");
+	}
 	if (!integratedChatEnabled) {
 		const playerActions = document.getElementById("game-player-actions");
 		const chatHeaderActions = document.getElementById("chat-header-actions");

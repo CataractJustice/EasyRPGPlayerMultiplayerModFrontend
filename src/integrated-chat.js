@@ -21,7 +21,6 @@
 export function setupIntegratedChat({ chat, playerFrame, elements }) {
 	const { chatContainer, chatForm, chatInput, usernamePrompt, usernameInput, usernameError, fullscreenArea } = elements;
 
-	chatContainer.hidden = false;
 	chatContainer.classList.add("visually-hidden");
 	// Clicks always belong to the game; the inputs are focused from code
 	chatContainer.style.pointerEvents = "none";
