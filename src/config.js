@@ -108,7 +108,7 @@ export const RECENT_EMOJIS_LIMIT = 16;
 export const SOCIAL_LINKS = [
 	{
 		name: "Discord",
-		url: "https://discord.gg/hq7Tf6HkjE",
+		url: "https://discord.gg/PGTxXCdgzn",
 		icon: "discord",
 	},
 	{
