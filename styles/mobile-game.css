@@ -545,3 +545,38 @@ body.mobile-keyboard-chat-active #game-page {
 		opacity: var(--touch-apad-opacity, 0.85);
 	}
 }
+
+.mobile-socials {
+	display: flex;
+	gap: 0.5rem;
+	justify-content: center;
+	margin-top: 0.5rem;
+	padding-top: 0.5rem;
+	border-top: 1px solid var(--color-border-subtle);
+}
+
+.mobile-menu-actions .mobile-socials a {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	height: 44px;
+	padding: 0;
+	border: 1px solid var(--color-border-default);
+	border-radius: 0.4rem;
+	background: var(--color-bg-button);
+	color: var(--color-text-primary);
+	text-decoration: none;
+	cursor: pointer;
+}
+
+.mobile-menu-actions .mobile-socials a svg {
+	width: 20px;
+	height: 20px;
+	fill: currentColor;
+}
+
+.mobile-menu-actions .mobile-socials a:hover {
+	background: var(--color-bg-button-hover);
+	color: var(--color-text-info);
+}

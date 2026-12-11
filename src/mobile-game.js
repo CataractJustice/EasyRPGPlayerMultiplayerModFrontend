@@ -1,6 +1,7 @@
 import { loadItem, saveItem } from "./storage.js";
 import { initI18n, t, onLanguageChange } from "./i18n.js";
 import { setupLanguageSelector } from "./language-selector.js";
+import { SOCIAL_LINKS, SOCIAL_ICONS } from "./config.js";
 
 const gameFrame = document.getElementById("game-page");
 const stage = document.getElementById("mobile-stage");
@@ -24,6 +25,33 @@ const routeGame = decodeURIComponent(
 const gameId = params.get("game") || (routeGame.includes(".") ? "" : routeGame);
 const usesIntegratedChat = params.has("integrated-chat");
 const testPlayEnabled = params.has("test-play");
+
+function setupSocials() {
+	const actions = document.querySelector(".mobile-menu-actions");
+	if (!actions) return;
+
+	const socials = document.createElement("div");
+	socials.className = "mobile-socials";
+
+	for (const { name, url, icon } of SOCIAL_LINKS) {
+		const svg = SOCIAL_ICONS[icon];
+		if (!svg) continue;
+
+		const link = document.createElement("a");
+		link.href = url;
+		link.target = "_blank";
+		link.rel = "noopener noreferrer";
+		link.ariaLabel = name;
+		link.title = name;
+		link.className = "mobile-social-link";
+		link.innerHTML = svg;
+		socials.appendChild(link);
+	}
+
+	actions.appendChild(socials);
+}
+
+setupSocials();
 
 initI18n().then(() => {
 	if (!gameId) {

@@ -250,9 +250,7 @@
 
 	<footer class="footer">
 		<span data-i18n="app.name">EasyRPG Multiplayer</span>
-		<span class="footer-socials">
-			
-		</span>
+		<span class="footer-socials" id="footer-socials" role="group" aria-label="Social links"></span>
 		<button id="footer-menu-toggle" type="button" aria-expanded="false" aria-label="Menu" class="footer-menu-toggle">⚙</button>
 		<div id="footer-menu" class="footer-menu" hidden role="menu">
 			<button id="player-scale-toggle" type="button" role="menuitem" aria-label="Player scale: 2x" data-i18n-aria-label="game.playerScale.ariaLabel">Player scale 2x</button>
@@ -471,7 +469,27 @@
 	</div>
 </dialog>
 
-	<script>
+	<script type="module">
+		import { SOCIAL_LINKS, SOCIAL_ICONS } from "/src/config.js";
+
+		const container = document.getElementById("footer-socials");
+		if (container) {
+			for (const { name, url, icon } of SOCIAL_LINKS) {
+				const svg = SOCIAL_ICONS[icon];
+				if (!svg) continue;
+
+				const link = document.createElement("a");
+				link.href = url;
+				link.target = "_blank";
+				link.rel = "noopener noreferrer";
+				link.ariaLabel = name;
+				link.title = name;
+				link.className = "footer-social-link";
+				link.innerHTML = svg;
+				container.appendChild(link);
+			}
+		}
+
 		(function () {
 			const toggle = document.getElementById("footer-menu-toggle");
 			const menu = document.getElementById("footer-menu");
