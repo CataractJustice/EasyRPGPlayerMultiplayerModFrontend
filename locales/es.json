@@ -142,6 +142,7 @@
 	"sprite.close": "Cerrar",
 	"sprite.category.all": "Todos los sprites",
 	"sprite.category.favorites": "\u2605 Favoritos",
+	"sprite.category.custom": "Conjuntos de caracteres personalizados",
 	"sprite.remove": "Eliminar selección",
 	"sprite.animate": "Animar",
 	"sprite.prev": "Anterior",
@@ -154,6 +155,7 @@
 	"sprite.error.load": "No se pudieron cargar los sprites de personajes.",
 	"sprite.empty.all": "No hay sprites de personajes disponibles.",
 	"sprite.empty.favorites": "No tienes sprites favoritos aún.",
+	"sprite.empty.custom": "No hay conjuntos de caracteres personalizados disponibles.",
 
 	"auth.passwordsDontMatch": "Las contraseñas no coinciden.",
 	"auth.usernameRules": "El nombre de usuario solo puede contener letras, números, guiones (-) y guiones bajos (_).",

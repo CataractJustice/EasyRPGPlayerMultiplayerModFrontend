@@ -6,6 +6,7 @@ import {
 	saveSpriteFavorite,
 	removeSpriteFavorite
 } from "./api-sprite-favorites.js";
+import { fetchCustomCharsets } from "./api-customcharsets.js";
 
 /**
  * Loads a character sprite and creates an animated canvas.
@@ -255,12 +256,19 @@ export class SpritePickerController {
         this.#elements.categoryFavorites =
             document.getElementById("sprite-category-favorites");
 
+        this.#elements.categoryCustom =
+            document.getElementById("sprite-category-custom");
+
         this.#elements.categoryAll.addEventListener("click", () => {
             this.#setCategory("all");
         });
 
         this.#elements.categoryFavorites.addEventListener("click", () => {
             this.#setCategory("favorites");
+        });
+
+        this.#elements.categoryCustom.addEventListener("click", () => {
+            this.#setCategory("custom");
         });
 
         this.#elements.modal.addEventListener("click", (event) => {
@@ -327,12 +335,31 @@ export class SpritePickerController {
                     Array.from({ length: 8 }, (_, index) => ({
                         sheet,
                         filename,
-                        index
+                        index,
+                        source: "game"
                     }))
             );
 
             const totalPages = Math.max(1, Math.ceil(this.#items.length / SPRITES_PER_PAGE));
             this.#pageIndex = Math.min(this.#pageIndex, totalPages - 1);
+
+            try {
+                const customCharsets = await fetchCustomCharsets();
+                const customItems = Object.entries(customCharsets)
+                    .filter(([sheet, filename]) => typeof filename === "string")
+                    .flatMap(
+                        ([sheet, filename]) =>
+                            Array.from({ length: 8 }, (_, index) => ({
+                                sheet,
+                                filename,
+                                index,
+                                source: "custom"
+                            }))
+                    );
+                this.#items = [...this.#items, ...customItems];
+            } catch (error) {
+                console.warn("Could not load custom charsets", error);
+            }
 
             await this.#renderPage();
         } catch (error) {
@@ -446,7 +473,9 @@ export class SpritePickerController {
         empty.textContent =
             this.#category === "favorites"
                 ? t("sprite.empty.favorites")
-                : t("sprite.empty.all");
+                : this.#category === "custom"
+                    ? t("sprite.empty.custom")
+                    : t("sprite.empty.all");
 
         this.#elements.grid.appendChild(empty);
         return;
@@ -775,8 +804,13 @@ export class SpritePickerController {
     #getVisibleItems() {
         if (this.#category === "favorites") {
             return this.#items.filter(sprite =>
+                sprite.source !== "custom" &&
                 this.#isFavorite(sprite.sheet, sprite.index)
             );
+        }
+
+        if (this.#category === "custom") {
+            return this.#items.filter(sprite => sprite.source === "custom");
         }
 
         return this.#items;
@@ -792,6 +826,10 @@ export class SpritePickerController {
 
         this.#elements.categoryFavorites.classList.toggle(
             "active", category === "favorites"
+        );
+
+        this.#elements.categoryCustom.classList.toggle(
+            "active", category === "custom"
         );
 
         this.#renderPage();

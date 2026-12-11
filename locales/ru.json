@@ -143,6 +143,7 @@
 	"sprite.close": "Закрыть",
 	"sprite.category.all": "Все спрайты",
 	"sprite.category.favorites": "\u2605 Избранное",
+	"sprite.category.custom": "Наборы персонажей",
 	"sprite.remove": "Снять выбор",
 	"sprite.animate": "Анимация",
 	"sprite.prev": "Назад",
@@ -155,6 +156,7 @@
 	"sprite.error.load": "Не удалось загрузить спрайты персонажей.",
 	"sprite.empty.all": "Спрайты персонажей недоступны.",
 	"sprite.empty.favorites": "Пока нет избранных спрайтов.",
+	"sprite.empty.custom": "Наборы персонажей недоступны.",
 
 	"auth.passwordsDontMatch": "Пароли не совпадают.",
 	"auth.usernameRules": "Имя пользователя может содержать только буквы, цифры, дефисы (-) и подчёркивания (_).",

@@ -143,6 +143,7 @@
 	"sprite.close": "Close",
 	"sprite.category.all": "All Sprites",
 	"sprite.category.favorites": "\u2605 Favorites",
+	"sprite.category.custom": "Custom Charsets",
 	"sprite.remove": "Remove Selection",
 	"sprite.animate": "Animate",
 	"sprite.prev": "Previous",
@@ -155,6 +156,7 @@
 	"sprite.error.load": "Unable to load character sprites.",
 	"sprite.empty.all": "No character sprites available.",
 	"sprite.empty.favorites": "No favorite sprites yet.",
+	"sprite.empty.custom": "No custom charsets available.",
 
 	"auth.passwordsDontMatch": "Passwords do not match.",
 	"auth.usernameRules": "Username may only contain letters, numbers, dashes (-) and underscores (_).",
