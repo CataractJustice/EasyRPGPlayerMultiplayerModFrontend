@@ -283,5 +283,24 @@
 
 	"error.gameControlsMoved": "Los controles de acción del juego no pudieron moverse al encabezado del chat.",
 	"error.gameCanvasNotReady": "El lienzo del juego no está listo para una captura de pantalla.",
-	"error.screenshotNotCreated": "No se pudo crear la captura de pantalla."
+	"error.screenshotNotCreated": "No se pudo crear la captura de pantalla.",
+
+	"ban.button": "Banear",
+	"ban.buttonTitle": "Banear a {name}",
+	"ban.unban": "Desbanear",
+	"ban.title": "Banear jugador",
+	"ban.targetLabel": "Jugador:",
+	"ban.label.reason": "Motivo (opcional)",
+	"ban.placeholder.reason": "Motivo del baneo",
+	"ban.label.duration": "Duración",
+	"ban.duration.permanent": "Permanente",
+	"ban.duration.1h": "1 hora",
+	"ban.duration.24h": "24 horas",
+	"ban.duration.7d": "7 días",
+	"ban.duration.30d": "30 días",
+	"ban.cancel": "Cancelar",
+	"ban.submit": "Banear",
+	"ban.error.failed": "No se pudo banear al jugador.",
+	"ban.success": "{name} ha sido baneado.",
+	"ban.unbanSuccess": "{name} ha sido desbaneado."
 }

@@ -67,6 +67,7 @@ export class AuthService {
 					accountType: data.accountType,
 					username: data.username || null,
 					guestUuid: data.guestUuid,
+					role: data.role ?? 0,
 					authToken: data.authToken,
 					expiresAt: data.expiresAt,
 					ttlDays: data.ttlDays
@@ -93,6 +94,7 @@ export class AuthService {
 					accountType: data.accountType,
 					username: data.username,
 					guestUuid: data.guestUuid,
+					role: data.role ?? 0,
 					authToken: data.authToken,
 					achievements: data.achievements,
 					items: data.items,
@@ -123,6 +125,7 @@ export class AuthService {
 					accountType: "registered",
 					username: data.username,
 					guestUuid: null,
+					role: data.role ?? 0,
 					authToken: data.authToken,
 					expiresAt: null,
 					ttlDays: null
@@ -151,6 +154,7 @@ export class AuthService {
 					accountType: "registered",
 					username: data.username,
 					guestUuid: null,
+					role: data.role ?? 0,
 					authToken: data.authToken,
 					expiresAt: null,
 					ttlDays: null

@@ -66,6 +66,10 @@ export function createMultiplayerApi(chat, auth, options = {}) {
 			return auth.guestUuid;
 		},
 
+		getRole() {
+			return auth.role ?? 0;
+		},
+
 		getUsernameById(accountId) {
 			return fetchUsernameById(accountId);
 		},

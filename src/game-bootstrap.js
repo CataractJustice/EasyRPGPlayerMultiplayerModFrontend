@@ -15,6 +15,8 @@ import {
 	respondFriendRequest,
 	removeFriend
 } from "./api-players.js";
+import { fetchBans, unbanPlayer } from "./api-bans.js";
+import { BanDialogController } from "./ban-dialog.js";
 import { PLAYER_LIST_REFRESH_MS } from "./config.js";
 import { AuthController } from "./auth/index.js";
 import { SaveDialogController } from "./save-dialog.js";
@@ -150,6 +152,8 @@ let currentPlayersMode = "game";
 let currentFriendsMode = "friends";
 let currentMapId = null;
 let friendsData = { friends: [], outgoing: [], incoming: [] };
+let lastKnownPlayers = [];
+let bannedAccountIds = new Set();
 
 // Track which players are currently being tracked
 const trackedPlayers = new Set();
@@ -338,6 +342,11 @@ const trackedPlayers = new Set();
 				runFriendAction(() => removeFriend(player.id))
 			));
 		}
+
+		if (isModerator()) {
+			actions.append(makeBanActionButton(player));
+		}
+
 		row.append(actions);
 		return row;
 	}
@@ -395,6 +404,11 @@ const trackedPlayers = new Set();
 				runFriendAction(() => removeFriend(friend.id))
 			));
 		}
+
+		if (isModerator() && !isSelf) {
+			actions.append(makeBanActionButton(friend));
+		}
+
 		row.append(actions);
 		return row;
 	}
@@ -403,6 +417,7 @@ const trackedPlayers = new Set();
 		let players = [];
 		try {
 			players = await getPlayerList(currentPlayersMode, currentMapId, gameId);
+			lastKnownPlayers = players;
 		} catch (error) {
 			console.warn("Could not load player list", error);
 		}
@@ -539,6 +554,57 @@ const trackedPlayers = new Set();
 		}
 	};
 
+	const isModerator = () => (auth.role ?? 0) >= 1;
+
+	async function refreshBans() {
+		if (!isModerator()) {
+			bannedAccountIds = new Set();
+			return;
+		}
+		try {
+			const { accounts } = await fetchBans();
+			bannedAccountIds = new Set(accounts.map((a) => String(a.accountId)));
+		} catch (error) {
+			console.warn("Could not load ban list", error);
+		}
+	}
+
+	function openBanForTarget(target) {
+		if (!isModerator()) {
+			return;
+		}
+		banDialog.open({
+			...target,
+			game: gameId
+		});
+	}
+
+	function makeBanActionButton(entry) {
+		const idStr = entry?.id != null ? String(entry.id) : "";
+		const isConn = idStr.startsWith("conn-");
+		const isBanned = !isConn && idStr && bannedAccountIds.has(idStr);
+		if (isBanned) {
+			return makeButton(t("ban.unban"), "player-action--unban", async () => {
+				try {
+					await unbanPlayer({ accountId: idStr });
+					await refreshBans();
+					if (!playersList.hidden) renderPlayers();
+					if (!friendsList.hidden) renderFriends();
+					chat.receiveSystemMessage(t("ban.unbanSuccess", { name: playerName(entry) }));
+				} catch (error) {
+					console.warn("Unban failed", error);
+				}
+			});
+		}
+		return makeButton(t("ban.button"), "player-action--ban", () => {
+			openBanForTarget({
+				accountId: isConn ? null : (idStr || null),
+				connectionId: isConn ? Number(idStr.slice(5)) : null,
+				username: entry?.name || null
+			});
+		});
+	}
+
 	const auth = new AuthController({
 		usernameForm: document.getElementById("username-form"),
 		usernameInput: document.getElementById("username-input"),
@@ -551,7 +617,53 @@ const trackedPlayers = new Set();
 		currentUsername = result.username ?? null;
 		sendNameToPlayer();
 		updateAccountMenu(auth);
+		const mod = (result.role ?? 0) >= 1;
+		chat.setModeration({
+			enabled: mod,
+			selfUsername: currentUsername,
+			selfAccountId: result.accountId ?? null,
+			onBan: (authorTarget) => {
+				let accountId = authorTarget.accountId;
+				let connectionId = null;
+				if (!accountId && authorTarget.username) {
+					const match = lastKnownPlayers.find((p) => p.name === authorTarget.username);
+					if (match?.id) {
+						const idStr = String(match.id);
+						if (idStr.startsWith("conn-")) {
+							connectionId = Number(idStr.slice(5));
+						} else {
+							accountId = idStr;
+						}
+					}
+				}
+				openBanForTarget({
+					accountId,
+					connectionId,
+					username: authorTarget.username
+				});
+			}
+		});
+		refreshBans().then(() => {
+			if (!playersList.hidden) renderPlayers();
+			if (!friendsList.hidden) renderFriends();
+		});
 	});
+
+	const banDialog = new BanDialogController({
+		dialog: document.getElementById("ban-dialog"),
+		form: document.getElementById("ban-form"),
+		targetLabel: document.getElementById("ban-target-name"),
+		reasonInput: document.getElementById("ban-reason"),
+		durationSelect: document.getElementById("ban-duration"),
+		errorElement: document.getElementById("ban-error"),
+		submitButton: document.getElementById("ban-submit")
+	}, async (target) => {
+		await refreshBans();
+		if (!playersList.hidden) renderPlayers();
+		if (!friendsList.hidden) renderFriends();
+		chat.receiveSystemMessage(t("ban.success", { name: target.username || target.accountId || t("player.unknown") }));
+	});
+	window.closeBanDialog = () => banDialog.close();
 
 	const saveDialog = new SaveDialogController({
 		dialog: document.getElementById("saveFileDialog"),

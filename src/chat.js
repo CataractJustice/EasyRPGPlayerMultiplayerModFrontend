@@ -33,6 +33,10 @@ export class ChatController {
 	#scroller = null;
 	#emojiRegistry = null;
 	#emojiPicker = null;
+	#canModerate = false;
+	#selfUsername = null;
+	#selfAccountId = null;
+	#onBanAuthor = null;
 
 	/** Optional observers, used to mirror the chat into the in-game (integrated) chat */
 	onMessageDisplayed = null;
@@ -153,6 +157,27 @@ export class ChatController {
 		return this.#isGlobal;
 	}
 
+	setModeration({ enabled, selfUsername = null, selfAccountId = null, onBan = null } = {}) {
+		this.#canModerate = !!enabled;
+		this.#selfUsername = selfUsername ?? null;
+		this.#selfAccountId = selfAccountId ?? null;
+		if (typeof onBan === "function") {
+			this.#onBanAuthor = onBan;
+		}
+		this.#elements.chatMessages?.classList.toggle("chat-messages--moderator", this.#canModerate);
+		if (!this.#canModerate || !this.#elements.chatMessages) {
+			return;
+		}
+		for (const btn of this.#elements.chatMessages.querySelectorAll(".message-ban-btn")) {
+			const msg = btn.closest(".chat-message");
+			const author = msg?.dataset.author || "";
+			const accountId = msg?.dataset.accountId || "";
+			const isSelf = (this.#selfAccountId && accountId && String(this.#selfAccountId) === accountId)
+				|| (this.#selfUsername && author && this.#selfUsername === author);
+			btn.hidden = !!isSelf;
+		}
+	}
+
 	/**
 	 * Focus the chat text input so the user can start typing immediately.
 	 *
@@ -175,6 +200,12 @@ export class ChatController {
 		const messageElement = document.createElement("div");
 		messageElement.className = `chat-message ${isGlobal ? "chat-message--global" : "chat-message--local"}`;
 		messageElement.dataset.global = String(isGlobal);
+		if (data.author) {
+			messageElement.dataset.author = data.author;
+		}
+		if (data.accountId != null) {
+			messageElement.dataset.accountId = String(data.accountId);
+		}
 
 		const metaElement = document.createElement("div");
 		metaElement.className = "message-meta";
@@ -220,6 +251,24 @@ export class ChatController {
 		timeElement.title = received.toLocaleString();
 
 		metaElement.append(timeElement);
+
+		if (data.author || data.accountId != null) {
+			const banButton = document.createElement("button");
+			banButton.type = "button";
+			banButton.className = "message-ban-btn";
+			banButton.textContent = t("ban.button");
+			banButton.title = t("ban.buttonTitle", { name: data.author || String(data.accountId) });
+			const isSelf = (this.#selfAccountId && data.accountId != null && String(this.#selfAccountId) === String(data.accountId))
+				|| (this.#selfUsername && data.author && this.#selfUsername === data.author);
+			banButton.hidden = !!isSelf;
+			banButton.addEventListener("click", () => {
+				this.#onBanAuthor?.({
+					username: data.author || null,
+					accountId: data.accountId ?? null
+				});
+			});
+			metaElement.append(banButton);
+		}
 
 		const textElement = document.createElement("span");
 		textElement.className = "message-text";
@@ -412,6 +461,24 @@ export class ChatController {
 		timeElement.title = received.toLocaleString();
 		metaElement.textContent = message;
 		metaElement.append(timeElement);
+
+		if (data.author || data.accountId != null) {
+			const banButton = document.createElement("button");
+			banButton.type = "button";
+			banButton.className = "message-ban-btn";
+			banButton.textContent = t("ban.button");
+			banButton.title = t("ban.buttonTitle", { name: data.author || String(data.accountId) });
+			const isSelf = (this.#selfAccountId && data.accountId != null && String(this.#selfAccountId) === String(data.accountId))
+				|| (this.#selfUsername && data.author && this.#selfUsername === data.author);
+			banButton.hidden = !!isSelf;
+			banButton.addEventListener("click", () => {
+				this.#onBanAuthor?.({
+					username: data.author || null,
+					accountId: data.accountId ?? null
+				});
+			});
+			metaElement.append(banButton);
+		}
 
 		messageElement.append(metaElement);
 		// Follow new messages, unless scrolled up to read older ones

@@ -284,5 +284,24 @@
 
 	"error.gameControlsMoved": "Не удалось переместить кнопки управления игрой в заголовок чата.",
 	"error.gameCanvasNotReady": "Игровой экран не готов для создания скриншота.",
-	"error.screenshotNotCreated": "Не удалось создать скриншот игры."
+	"error.screenshotNotCreated": "Не удалось создать скриншот игры.",
+
+	"ban.button": "Бан",
+	"ban.buttonTitle": "Забанить {name}",
+	"ban.unban": "Разбанить",
+	"ban.title": "Забанить игрока",
+	"ban.targetLabel": "Игрок:",
+	"ban.label.reason": "Причина (необязательно)",
+	"ban.placeholder.reason": "Причина бана",
+	"ban.label.duration": "Длительность",
+	"ban.duration.permanent": "Навсегда",
+	"ban.duration.1h": "1 час",
+	"ban.duration.24h": "24 часа",
+	"ban.duration.7d": "7 дней",
+	"ban.duration.30d": "30 дней",
+	"ban.cancel": "Отмена",
+	"ban.submit": "Забанить",
+	"ban.error.failed": "Не удалось забанить игрока.",
+	"ban.success": "Игрок {name} забанен.",
+	"ban.unbanSuccess": "Игрок {name} разбанен."
 }

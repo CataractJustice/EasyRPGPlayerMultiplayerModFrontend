@@ -624,3 +624,38 @@
 		</form>
 	</div>
 </dialog>
+
+<!-- BAN PLAYER DIALOG -->
+<dialog id="ban-dialog" class="account-dialog" aria-labelledby="ban-dialog-title">
+	<div class="account-dialog__content">
+		<header class="account-dialog__header">
+			<h2 id="ban-dialog-title" data-i18n="ban.title">Ban Player</h2>
+			<button type="button" class="account-dialog__close" aria-label="Close" data-i18n-aria-label="account.close" onclick="closeBanDialog()">&times;</button>
+		</header>
+		<p class="ban-dialog-target">
+			<span data-i18n="ban.targetLabel">Player:</span>
+			<strong id="ban-target-name">—</strong>
+		</p>
+		<form id="ban-form" class="account-form" novalidate>
+			<div class="form-group">
+				<label for="ban-reason" data-i18n="ban.label.reason">Reason (optional)</label>
+				<input type="text" id="ban-reason" class="form-input" placeholder="Reason for ban" maxlength="200" data-i18n-placeholder="ban.placeholder.reason">
+			</div>
+			<div class="form-group">
+				<label for="ban-duration" data-i18n="ban.label.duration">Duration</label>
+				<select id="ban-duration" class="form-input">
+					<option value="" data-i18n="ban.duration.permanent">Permanent</option>
+					<option value="3600000" data-i18n="ban.duration.1h">1 hour</option>
+					<option value="86400000" data-i18n="ban.duration.24h">24 hours</option>
+					<option value="604800000" data-i18n="ban.duration.7d">7 days</option>
+					<option value="2592000000" data-i18n="ban.duration.30d">30 days</option>
+				</select>
+			</div>
+			<p id="ban-error" class="form-error" role="alert" aria-live="assertive"></p>
+			<div class="form-actions">
+				<button type="button" class="btn btn--secondary" onclick="closeBanDialog()" data-i18n="ban.cancel">Cancel</button>
+				<button type="submit" id="ban-submit" class="btn btn--danger" data-i18n="ban.submit">Ban</button>
+			</div>
+		</form>
+	</div>
+</dialog>

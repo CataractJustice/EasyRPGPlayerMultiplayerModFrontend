@@ -16,6 +16,7 @@ export class AuthSession {
 	#authToken = null;
 	#isAuthenticated = false;
 	#expiresAt = null;
+	#role = 0;
 
 	get username() {
 		return this.#username;
@@ -43,6 +44,10 @@ export class AuthSession {
 
 	get expiresAt() {
 		return this.#expiresAt;
+	}
+
+	get role() {
+		return this.#role;
 	}
 
 	async init() {
@@ -89,6 +94,7 @@ export class AuthSession {
 		this.#guestUuid = data.guestUuid;
 		this.#authToken = data.authToken;
 		this.#expiresAt = data.expiresAt || null;
+		this.#role = Number(data.role) || 0;
 		this.#isAuthenticated = data.accountType === "registered";
 
 		this.saveToStorage(data);
@@ -123,6 +129,7 @@ export class AuthSession {
 		this.#guestUuid = null;
 		this.#isAuthenticated = false;
 		this.#expiresAt = null;
+		this.#role = 0;
 		this.clearStorage();
 	}
 
@@ -145,7 +152,8 @@ export class AuthSession {
 			accountType: this.#accountType,
 			guestUuid: this.#guestUuid,
 			authToken: this.#authToken,
-			expiresAt: this.#expiresAt
+			expiresAt: this.#expiresAt,
+			role: this.#role
 		};
 	}
 }

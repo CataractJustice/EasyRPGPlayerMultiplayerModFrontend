@@ -53,6 +53,10 @@ export class AuthController {
 		return authSession.expiresAt;
 	}
 
+	get role() {
+		return authSession.role;
+	}
+
 	async init() {
 		const initResult = await authSession.init();
 

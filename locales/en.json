@@ -284,5 +284,24 @@
 
 	"error.gameControlsMoved": "The game action controls could not be moved into the chat header.",
 	"error.gameCanvasNotReady": "The game canvas is not ready for a screenshot.",
-	"error.screenshotNotCreated": "The game screenshot could not be created."
+	"error.screenshotNotCreated": "The game screenshot could not be created.",
+
+	"ban.button": "Ban",
+	"ban.buttonTitle": "Ban {name}",
+	"ban.unban": "Unban",
+	"ban.title": "Ban Player",
+	"ban.targetLabel": "Player:",
+	"ban.label.reason": "Reason (optional)",
+	"ban.placeholder.reason": "Reason for ban",
+	"ban.label.duration": "Duration",
+	"ban.duration.permanent": "Permanent",
+	"ban.duration.1h": "1 hour",
+	"ban.duration.24h": "24 hours",
+	"ban.duration.7d": "7 days",
+	"ban.duration.30d": "30 days",
+	"ban.cancel": "Cancel",
+	"ban.submit": "Ban",
+	"ban.error.failed": "Failed to ban player.",
+	"ban.success": "Banned {name}.",
+	"ban.unbanSuccess": "Unbanned {name}."
 }
