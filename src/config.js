@@ -15,7 +15,7 @@ export const STORAGE_KEY_AUTH_TOKEN = "easyrpg_auth_token";
 export const STORAGE_KEY_RECENT_EMOJIS = "easyrpg_recent_emojis";
 
 /**
- * Player display scale (1x-4x). 1x = 320x240, default 2x = 640x480.
+ * Player display scale (1x-5x). 1x = 320x240, default 2x = 640x480.
  * The choice is persisted in localStorage.
  */
 
@@ -25,7 +25,7 @@ export const PLAYER_BASE_WIDTH = 320;
 export const PLAYER_BASE_HEIGHT = 240;
 
 export const PLAYER_SCALE_MIN = 1;
-export const PLAYER_SCALE_MAX = 4;
+export const PLAYER_SCALE_MAX = 5;
 export const PLAYER_SCALE_DEFAULT = 2;
 
 /* Integrated chat mode keeps the player at a fixed 960px width. */
@@ -41,11 +41,34 @@ export function normalizePlayerScale(value) {
 	return scale;
 }
 
+export function calculateOptimalPlayerScale() {
+	if (typeof window === "undefined") {
+		return PLAYER_SCALE_DEFAULT;
+	}
+
+	const headerHeight = 56;
+	const footerHeight = 72;
+	const viewportHeight = window.innerHeight;
+	const availableHeight = viewportHeight - headerHeight - footerHeight;
+
+	const baseHeight = PLAYER_BASE_HEIGHT;
+	const maxScaleByHeight = Math.floor(availableHeight / baseHeight);
+
+	const viewportWidth = window.innerWidth;
+	const chatWidth = 320;
+	const availableWidth = viewportWidth - chatWidth;
+	const maxScaleByWidth = Math.floor(availableWidth / PLAYER_BASE_WIDTH);
+
+	const optimalScale = Math.min(maxScaleByHeight, maxScaleByWidth);
+
+	return Math.max(PLAYER_SCALE_MIN, Math.min(optimalScale, PLAYER_SCALE_MAX));
+}
+
 export function getPlayerScale() {
 	const raw = loadItem(STORAGE_KEY_PLAYER_SCALE);
 	const scale = raw !== null ? normalizePlayerScale(raw) : null;
 
-	return scale ?? PLAYER_SCALE_DEFAULT;
+	return scale ?? calculateOptimalPlayerScale();
 }
 
 export function savePlayerScale(scale) {
