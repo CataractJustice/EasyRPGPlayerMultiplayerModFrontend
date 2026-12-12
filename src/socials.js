@@ -2,7 +2,7 @@ import { SOCIAL_LINKS } from "./config.js";
 
 const ICON_CACHE = new Map();
 
-async function loadIcon(icon) {
+export async function loadIcon(icon) {
 	if (ICON_CACHE.has(icon)) {
 		return ICON_CACHE.get(icon);
 	}
