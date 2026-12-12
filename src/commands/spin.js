@@ -24,12 +24,20 @@ export const spinCommand = {
 			|| args.length > 3
 			|| (direction !== "right" && direction !== "left")
 			|| !Number.isInteger(delay)
-			|| delay < MIN_DELAY_MS
-			|| delay > MAX_DELAY_MS
 			|| !Number.isInteger(parsedRepeat)
-			|| parsedRepeat < MIN_REPEAT_TIMES
-			|| parsedRepeat > MAX_REPEAT_TIMES
 		) {
+			context.showMessage(`Usage: ${spinCommand.usage}`);
+			return;
+		}
+
+		if (delay < MIN_DELAY_MS || delay > MAX_DELAY_MS) {
+			context.showMessage(`Delay must be in range of ${MIN_DELAY_MS}-${MAX_DELAY_MS}ms.`);
+			context.showMessage(`Usage: ${spinCommand.usage}`);
+			return;
+		}
+
+		if (repeat < MIN_REPEAT_TIMES || repeat > MAX_REPEAT_TIMES) {
+			context.showMessage(`Repeat count must be in range of ${MIN_REPEAT_TIMES}-${MAX_REPEAT_TIMES}.`);
 			context.showMessage(`Usage: ${spinCommand.usage}`);
 			return;
 		}

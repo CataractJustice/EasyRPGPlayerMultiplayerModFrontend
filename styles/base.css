@@ -349,7 +349,7 @@ html.light #theme-toggle .theme-icon--dark {
 	width: 100%;
 
 	margin: 0;
-	padding: var(--space-lg) var(--space-3xl);
+	padding: 0;
 
 	background: var(--color-bg-header);
 	border-top: 1px solid var(--color-border-subtle);
@@ -363,7 +363,7 @@ html.light #theme-toggle .theme-icon--dark {
 .footer-menu-toggle {
 	margin: 0px;
 	padding: 0px;
-	font-size: 1.5vw;
+	font-size: 32px;
 	line-height: 1;
 	background: none !important;
 	border: none !important;
