@@ -1,10 +1,10 @@
 {
-	"app.name": "EasyRPG Multiplayer",
-	"app.poweredBy": "",
+	"app.name": "ynfg.online",
+	"app.poweredBy": "Работает на базе EasyRPG",
 
 	"nav.games": "Игры",
 
-	"meta.description": "EasyRPG Multiplayer",
+	"meta.description": "Простой мультиплеер для Yume Nikki и её фанатских игр. Играйте в Yume Nikki и фанатские игры вместе с друзьями онлайн.",
 
 	"theme.switchToLight": "Переключить на светлую тему",
 	"theme.switchToDark": "Переключить на тёмную тему",

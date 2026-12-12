@@ -1,10 +1,10 @@
 {
-	"app.name": "EasyRPG Multiplayer",
-	"app.poweredBy": "",
+	"app.name": "ynfg.online",
+	"app.poweredBy": "Powered by EasyRPG",
 
 	"nav.games": "Games",
 
-	"meta.description": "EasyRPG Multiplayer",
+	"meta.description": "Simple Yume Nikki and fangames multiplayer. Play Yume Nikki and fangames with your friends online.",
 
 	"theme.switchToLight": "Switch to light theme",
 	"theme.switchToDark": "Switch to dark theme",
