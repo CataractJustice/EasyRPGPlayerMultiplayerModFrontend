@@ -2,11 +2,13 @@ import { helpCommand } from "./help.js";
 import { infoCommand, INTRODUCTION_MESSAGES } from "./info.js";
 import { infoMessagesCommand, isIntroductionMessagesEnabled } from "./info-messages.js";
 import { clearCommand } from "./clear.js";
+import { lookCommand } from "./look.js";
+import { spinCommand } from "./spin.js";
 import { parseCommand, CommandParseError } from "./parse.js";
 
-export const COMMANDS = [helpCommand, infoCommand, infoMessagesCommand, clearCommand];
+export const COMMANDS = [helpCommand, infoCommand, infoMessagesCommand, clearCommand, lookCommand, spinCommand];
 
-export function handleChatCommand(input, { showMessage, clearMessages } = {}) {
+export function handleChatCommand(input, { showMessage, clearMessages, getPlayer } = {}) {
 	const show = typeof showMessage === "function" ? showMessage : () => {};
 
 	let parsed;
@@ -26,7 +28,7 @@ export function handleChatCommand(input, { showMessage, clearMessages } = {}) {
 		return true;
 	}
 
-	command.run({ showMessage: show, clearMessages, commands: COMMANDS }, parsed.args);
+	command.run({ showMessage: show, clearMessages, getPlayer, commands: COMMANDS }, parsed.args);
 	return true;
 }
 

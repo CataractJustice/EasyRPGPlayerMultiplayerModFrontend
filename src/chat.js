@@ -490,6 +490,7 @@ export class ChatController {
 			handleChatCommand(message, {
 				showMessage: (line) => this.receiveSystemMessage(line),
 				clearMessages: () => this.clearMessages(),
+				getPlayer: () => document.getElementById("Player")?.contentWindow?.easyrpgPlayer,
 			});
 		} else {
 			// "!" at the start sends this one message to the global chat
