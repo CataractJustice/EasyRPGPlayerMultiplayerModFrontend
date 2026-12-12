@@ -349,7 +349,8 @@ html.light #theme-toggle .theme-icon--dark {
 	width: 100%;
 
 	margin: 0;
-	padding: 0;
+	padding-left: 16px;
+	padding-right: 16px;
 
 	background: var(--color-bg-header);
 	border-top: 1px solid var(--color-border-subtle);
@@ -465,8 +466,8 @@ html.light #theme-toggle .theme-icon--dark {
 	}
 
 	.footer-socials svg {
-		width: 20px;
-		height: 20px;
+		width: 32px;
+		height: 32px;
 		fill: currentColor;
 		display: block;
 	}
