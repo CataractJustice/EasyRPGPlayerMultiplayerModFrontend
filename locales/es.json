@@ -1,10 +1,10 @@
 {
-	"app.name": "ynfg.online",
-	"app.poweredBy": "Desarrollado con EasyRPG",
+	"app.name": "EasyRPG Multijugador",
+	"app.poweredBy": "",
 
 	"nav.games": "Juegos",
 
-	"meta.description": "Multijugador sencillo para Yume Nikki y sus juegos derivados. Juega a Yume Nikki y a sus juegos derivados con tus amigos en línea.",
+	"meta.description": "EasyRPG Multijugador",
 
 	"theme.switchToLight": "Cambiar a tema claro",
 	"theme.switchToDark": "Cambiar a tema oscuro",
