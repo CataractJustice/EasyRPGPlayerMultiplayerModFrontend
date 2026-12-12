@@ -77,6 +77,8 @@ function initIntegratedChat(playerFrame, chat) {
  * Apply the player scale to the document's CSS variables.
  * Integrated chat mode keeps the player width fixed at 960px; only the
  * height follows the scale. Otherwise both width and height scale.
+ * The system border frame scales by the same factor as the player, so
+ * --system-border-scale always equals the player scale.
  */
 function applyPlayerScale(scale) {
 	if (isIntegratedChatMode()) {
@@ -85,6 +87,7 @@ function applyPlayerScale(scale) {
 		document.documentElement.style.setProperty("--player-width", playerWidthCss(scale));
 	}
 	document.documentElement.style.setProperty("--player-height", playerHeightCss(scale));
+	document.documentElement.style.setProperty("--system-border-scale", String(scale));
 }
 
 export async function initGamePage() {

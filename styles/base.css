@@ -182,12 +182,6 @@ html.light #theme-toggle .theme-icon--dark {
 	color: var(--color-text-info);
 }
 
-/* Main workspace */
-
-main {
-	padding-top: var(--header-height);
-}
-
 .workspace {
 	flex: 1;
 

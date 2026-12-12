@@ -6,8 +6,11 @@
  * different amount per graphic and side (measured in src/system-border.js).
  * The frame is drawn from the original 8 pixel tile at its natural size
  * (border-image-width), scaled by --system-border-scale like the game itself
- * (320x240 shown at 640x480 is 2x), and positioned so that only the opaque
- * stroke takes space:
+ * (320x240 shown at 640x480 is 2x). --system-border-scale is set from JS to
+ * the same value as the player scale (see applyPlayerScale() in
+ * src/game-bootstrap.js); the value in :root below is only the pre-JS
+ * fallback, matching the default 2x player size in variables.css. The frame
+ * is positioned so that only the opaque stroke takes space:
  *   --sb-<side>      stroke thickness: the border width, i.e. the space it takes
  *   --sb-out-<side>  transparent pixels outside the stroke: the image is drawn
  *                    this far outside the box (border-image-outset), so the
