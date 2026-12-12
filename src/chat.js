@@ -7,6 +7,7 @@ import { t } from "./i18n.js";
 import { EmojiRegistry, appendMessageWithEmojis } from "./emojis.js";
 import { EmojiPickerController } from "./emoji-picker.js";
 import { upgradeChatInputElement } from "./chat-input.js";
+import { handleChatCommand, showIntroductionMessagesIfEnabled as showEnabledIntroductionMessages } from "./commands/index.js";
 
 // Pixels the message log scrolls per Up/Down key press in the chat input
 const ARROW_SCROLL_STEP = 40;
@@ -462,24 +463,6 @@ export class ChatController {
 		metaElement.textContent = message;
 		metaElement.append(timeElement);
 
-		if (data.author || data.accountId != null) {
-			const banButton = document.createElement("button");
-			banButton.type = "button";
-			banButton.className = "message-ban-btn";
-			banButton.textContent = t("ban.button");
-			banButton.title = t("ban.buttonTitle", { name: data.author || String(data.accountId) });
-			const isSelf = (this.#selfAccountId && data.accountId != null && String(this.#selfAccountId) === String(data.accountId))
-				|| (this.#selfUsername && data.author && this.#selfUsername === data.author);
-			banButton.hidden = !!isSelf;
-			banButton.addEventListener("click", () => {
-				this.#onBanAuthor?.({
-					username: data.author || null,
-					accountId: data.accountId ?? null
-				});
-			});
-			metaElement.append(banButton);
-		}
-
 		messageElement.append(metaElement);
 		// Follow new messages, unless scrolled up to read older ones
 		const follow = this.#scroller.isAtBottom();
@@ -492,6 +475,10 @@ export class ChatController {
 		}
 	}
 
+	showIntroductionMessagesIfEnabled() {
+		showEnabledIntroductionMessages((line) => this.receiveSystemMessage(line));
+	}
+
 	#onSubmit(event) {
 		event.preventDefault();
 
@@ -499,17 +486,24 @@ export class ChatController {
 
 		let message = this.#elements.chatInput.value.trim();
 		let isGlobal = this.#isGlobal;
-		// "!" at the start sends this one message to the global chat
-		if (message.startsWith("!")) {
-			isGlobal = true;
-			message = message.slice(1).trim();
-		}
-		if (!message) return;
+		if (message.startsWith("/")) {
+			handleChatCommand(message, {
+				showMessage: (line) => this.receiveSystemMessage(line),
+				clearMessages: () => this.clearMessages(),
+			});
+		} else {
+			// "!" at the start sends this one message to the global chat
+			if (message.startsWith("!")) {
+				isGlobal = true;
+				message = message.slice(1).trim();
+			}
+			if (!message) return;
 
-		this.#emojiRegistry?.recordEmojisInMessage(message);
+			this.#emojiRegistry?.recordEmojisInMessage(message);
 
-		if (typeof this.#onSend === "function") {
-			this.#onSend(message, isGlobal);
+			if (typeof this.#onSend === "function") {
+				this.#onSend(message, isGlobal);
+			}
 		}
 
 		this.#elements.chatInput.value = "";

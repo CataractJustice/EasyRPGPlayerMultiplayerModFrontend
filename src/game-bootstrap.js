@@ -791,6 +791,7 @@ const trackedPlayers = new Set();
 		if (integratedChatEnabled) {
 			initIntegratedChat(playerFrame, chat);
 		}
+		chat.showIntroductionMessagesIfEnabled();
 	}
 
 	auth.init().then(() => updateAccountMenu(auth));
