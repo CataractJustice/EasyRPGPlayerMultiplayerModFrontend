@@ -23,6 +23,7 @@ body {
 	min-height: 100vh;
 	display: flex;
 	flex-direction: column;
+	justify-content: space-between;
 	overflow-x: hidden;
 	background: var(--color-bg-body);
 	background-image: var(--image-bg-body);
