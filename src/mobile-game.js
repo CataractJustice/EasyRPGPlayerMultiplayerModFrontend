@@ -413,7 +413,7 @@ function setupMobileGame() {
 			?.classList.contains("account-menu--open") ?? false;
 		const dialogOpen = gameDocument.querySelector("dialog[open]") !== null;
 		const modalOpen = [
-			...gameDocument.querySelectorAll("#sprite-modal, #screenshots-modal"),
+			...gameDocument.querySelectorAll("#sprite-modal, #frames-modal, #overrides-modal, #screenshots-modal"),
 		].some((modal) => !modal.hidden);
 		document.body.classList.toggle(
 			"game-overlay-open",
@@ -776,7 +776,7 @@ function setupMobileGame() {
 			});
 		}
 		for (const modal of gameDocument.querySelectorAll(
-			"#sprite-modal, #screenshots-modal",
+			"#sprite-modal, #frames-modal, #overrides-modal, #screenshots-modal",
 		)) {
 			gameOverlayObserver.observe(modal, {
 				attributes: true,

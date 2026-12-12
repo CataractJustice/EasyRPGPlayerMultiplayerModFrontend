@@ -1,0 +1,236 @@
+/*
+ * The list of sheets that opens under a sheet name field (src/sheet-picker.js) and
+ * the view of a whole sheet (src/sheet-viewer.js).
+ */
+
+/* ---------- the list of sheets ---------- */
+
+.sheet-popup {
+	position: fixed;
+	z-index: 10100;
+	display: flex;
+	flex-direction: column;
+	min-height: 0;
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-xl, 12px);
+	background: var(--color-bg-panel);
+	color: var(--color-text-primary);
+	box-shadow: var(--shadow-dialog);
+}
+
+.sheet-popup[hidden] {
+	display: none;
+}
+
+.sheet-popup-head {
+	display: flex;
+	flex: none;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-xl, 12px);
+	padding: 8px 14px;
+	border-bottom: 1px solid var(--color-border-default);
+	color: var(--color-text-secondary);
+	font-size: 0.9em;
+}
+
+.sheet-popup-views {
+	display: flex;
+	gap: 6px;
+}
+
+.sheet-popup .sheet-popup-views button {
+	padding: 4px 10px;
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md, 6px);
+	background: var(--color-bg-button);
+	color: var(--color-text-primary);
+	font-size: 0.95em;
+	cursor: pointer;
+}
+
+.sheet-popup .sheet-popup-views button:hover {
+	background: var(--color-bg-button-hover);
+}
+
+.sheet-popup .sheet-popup-views button.active {
+	border-color: var(--color-border-accent, #4da3ff);
+}
+
+.sheet-popup-list {
+	position: relative;
+	display: grid;
+	flex: 1 1 auto;
+	grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+	gap: 10px;
+	align-content: start;
+	min-height: 0;
+	padding: 10px;
+	overflow-y: auto;
+}
+
+.sheet-popup-list.compact {
+	grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+}
+
+.sheet-popup-message {
+	grid-column: 1 / -1;
+	margin: 0;
+	padding: 28px 0;
+	color: var(--color-text-muted);
+	text-align: center;
+}
+
+.sheet-popup .sheet-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 6px;
+	min-width: 0;
+	padding: 8px;
+	border: 2px solid var(--color-border-default);
+	border-radius: var(--radius-md, 6px);
+	background: var(--color-bg-input);
+	color: var(--color-text-primary);
+	text-align: center;
+	cursor: pointer;
+}
+
+.sheet-popup .sheet-card:hover,
+.sheet-popup .sheet-card.active {
+	border-color: var(--color-border-accent, #4da3ff);
+	background: var(--color-bg-panel-hover);
+}
+
+.sheet-popup .sheet-card.current {
+	border-color: var(--color-border-accent, #4da3ff);
+	box-shadow: 0 0 0 2px var(--color-focus-ring, rgba(77, 163, 255, 0.5));
+}
+
+.sheet-card-art {
+	display: grid;
+	place-items: center;
+	width: 100%;
+	min-height: 256px;
+	border-radius: var(--radius-sm, 4px);
+	background: rgba(128, 128, 128, 0.14);
+}
+
+.sheet-popup-list.compact .sheet-card-art {
+	min-height: 128px;
+}
+
+.sheet-card-art canvas {
+	max-width: 100%;
+	height: auto;
+	image-rendering: pixelated;
+	visibility: hidden;
+}
+
+/* Eight small pictures: shown twice as big as they are drawn */
+.sheet-popup-list.compact .sheet-card-art canvas {
+	width: 192px;
+}
+
+.sheet-card.ready .sheet-card-art canvas {
+	visibility: visible;
+}
+
+.sheet-card.failed .sheet-card-art::after {
+	content: "?";
+	color: var(--color-text-muted);
+	font-size: 2em;
+}
+
+.sheet-card-name {
+	max-width: 100%;
+	overflow-wrap: anywhere;
+	font-size: 0.9em;
+}
+
+.sheet-card-tag {
+	padding: 0 8px;
+	border-radius: 999px;
+	background: var(--color-border-accent, #4da3ff);
+	color: #fff;
+	font-size: 0.75em;
+}
+
+/* ---------- a whole sheet ---------- */
+
+.sheet-viewer {
+	--sheet-zoom: 1;
+	display: grid;
+	grid-template-columns: repeat(4, max-content);
+	gap: 6px;
+	justify-content: center;
+}
+
+.sprite-modal .sheet-cell {
+	position: relative;
+	display: block;
+	padding: 2px;
+	border: 2px solid var(--color-border-default);
+	border-radius: var(--radius-md, 6px);
+	background: var(--color-bg-input);
+	line-height: 0;
+	cursor: pointer;
+}
+
+.sprite-modal .sheet-cell:hover {
+	border-color: var(--color-border-accent, #4da3ff);
+}
+
+.sprite-modal .sheet-cell.selected {
+	border-color: var(--color-border-accent, #4da3ff);
+	background: var(--color-bg-panel-hover);
+}
+
+/* One sprite chosen: it stands out. All of them: they are all marked, but quietly. */
+.sprite-modal .sheet-viewer:not(.all-selected) .sheet-cell.selected {
+	box-shadow: 0 0 0 2px var(--color-focus-ring, rgba(77, 163, 255, 0.5));
+}
+
+.sheet-cell canvas {
+	width: calc(var(--cw, 72) * var(--sheet-zoom) * 1px);
+	height: calc(var(--ch, 128) * var(--sheet-zoom) * 1px);
+	border-radius: var(--radius-sm, 4px);
+	background: rgba(128, 128, 128, 0.14);
+	image-rendering: pixelated;
+}
+
+.sheet-cell-index {
+	position: absolute;
+	top: 5px;
+	left: 5px;
+	padding: 2px 5px;
+	border-radius: 4px;
+	background: rgba(0, 0, 0, 0.7);
+	color: #fff;
+	font-size: 11px;
+	line-height: 1;
+	pointer-events: none;
+}
+
+/* No sheet to show yet (none chosen, or it is still loading): quiet boxes, nothing marked */
+.sprite-modal .sheet-viewer.no-sheet .sheet-cell,
+.sprite-modal .sheet-viewer.no-sheet .sheet-cell.selected {
+	border-color: var(--color-border-default);
+	background: var(--color-bg-input);
+	box-shadow: none;
+	cursor: default;
+	opacity: 0.5;
+}
+
+/* A sprite the game has used for the player's character */
+.sheet-cell.seen::after {
+	content: "";
+	position: absolute;
+	top: 7px;
+	right: 7px;
+	width: 9px;
+	height: 9px;
+	border-radius: 50%;
+	background: #4ade80;
+	box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.7);
+}

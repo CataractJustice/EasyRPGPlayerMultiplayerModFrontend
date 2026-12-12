@@ -21,6 +21,10 @@ import { PLAYER_LIST_REFRESH_MS } from "./config.js";
 import { AuthController } from "./auth/index.js";
 import { SaveDialogController } from "./save-dialog.js";
 import { SpritePickerController } from "./sprites.js";
+import { SpriteFrameEditor } from "./sprite-frame-editor.js";
+import { FrameSetStore } from "./frame-sets.js";
+import { SpriteOverridesController } from "./sprite-overrides.js";
+import { AccountSpriteSync } from "./account-sync.js";
 import { ScreenshotsController } from "./screenshots.js";
 import { createMultiplayerApi, forwardChatMessage, forwardName, forwardStartTrackingPlayer, forwardStopTrackingPlayer } from "./multiplayer-api.js";
 import { setupIntegratedChat } from "./integrated-chat.js";
@@ -679,6 +683,12 @@ const trackedPlayers = new Set();
 		status: document.getElementById("saveFileStatus")
 	});
 
+	// The saved frame sets and sprite overrides are kept in the player's account too: they are sent
+	// and fetched once the account is known (see auth.init below)
+	const spriteSync = new AccountSpriteSync(gameId);
+	const frameSetStore = new FrameSetStore(gameId);
+	frameSetStore.syncWith(spriteSync);
+
 	const spritePicker = new SpritePickerController({
 		modal: document.getElementById("sprite-modal"),
 		grid: document.getElementById("sprite-grid"),
@@ -686,8 +696,77 @@ const trackedPlayers = new Set();
 		prev: document.getElementById("sprite-prev"),
 		next: document.getElementById("sprite-next"),
 		close: document.getElementById("sprite-close"),
-		remove: document.getElementById("sprite-remove")
-	}, () => playerFrame, () => auth.accountId);
+		remove: document.getElementById("sprite-remove"),
+		frames: document.getElementById("sprite-frames-open")
+	}, () => playerFrame, () => auth.accountId,
+	(sheet, index) => frameEditor.open(gameId, gameIndexReady, sheet ? { sheet, index } : null),
+	// Saved custom frame sets (the "Frame sets" tab)
+	{
+		store: frameSetStore,
+		apply: set => frameEditor.applySet(set, { enable: true }),
+		edit: async set => {
+			await frameEditor.open(gameId, gameIndexReady, null);
+			await frameEditor.applySet(set);
+		},
+		disable: () => frameEditor.disable(),
+		isActive: set => frameEditor.isActive(set)
+	});
+
+	const frameEditor = new SpriteFrameEditor({
+		modal: document.getElementById("frames-modal"),
+		close: document.getElementById("frames-close"),
+		sheetInput: document.getElementById("frames-sheet"),
+		load: document.getElementById("frames-load"),
+		zoomIn: document.getElementById("frames-zoom-in"),
+		zoomOut: document.getElementById("frames-zoom-out"),
+		zoomLabel: document.getElementById("frames-zoom-label"),
+		viewport: document.getElementById("frames-viewport"),
+		stage: document.getElementById("frames-stage"),
+		sheetCanvas: document.getElementById("frames-sheet-canvas"),
+		preview: document.getElementById("frames-preview"),
+		list: document.getElementById("frames-list"),
+		clear: document.getElementById("frames-clear"),
+		enabled: document.getElementById("frames-enabled"),
+		status: document.getElementById("frames-status"),
+		save: document.getElementById("frames-save"),
+		setName: document.getElementById("frames-set-name")
+	}, () => playerFrame, frameSetStore);
+
+	const spriteOverrides = new SpriteOverridesController({
+		modal: document.getElementById("overrides-modal"),
+		close: document.getElementById("overrides-close"),
+		view: document.getElementById("overrides-view"),
+		list: document.getElementById("overrides-list"),
+		empty: document.getElementById("overrides-empty"),
+		add: document.getElementById("overrides-add"),
+		status: document.getElementById("overrides-status"),
+		editor: document.getElementById("overrides-editor"),
+		editorTitle: document.getElementById("overrides-editor-title"),
+		fromSheet: document.getElementById("overrides-from-sheet"),
+		fromCurrent: document.getElementById("overrides-from-current"),
+		fromPrev: document.getElementById("overrides-from-prev"),
+		fromNext: document.getElementById("overrides-from-next"),
+		fromAll: document.getElementById("overrides-from-all"),
+		fromViewer: document.getElementById("overrides-from-viewer"),
+		toSheet: document.getElementById("overrides-to-sheet"),
+		toPrev: document.getElementById("overrides-to-prev"),
+		toNext: document.getElementById("overrides-to-next"),
+		toSame: document.getElementById("overrides-to-same"),
+		toViewer: document.getElementById("overrides-to-viewer"),
+		zoom1: document.getElementById("overrides-zoom-1"),
+		zoom2: document.getElementById("overrides-zoom-2"),
+		seen: document.getElementById("overrides-seen"),
+		seenList: document.getElementById("overrides-seen-list"),
+		seenHint: document.getElementById("overrides-seen-hint"),
+		seenClear: document.getElementById("overrides-seen-clear"),
+		summary: document.getElementById("overrides-summary"),
+		cancel: document.getElementById("overrides-cancel"),
+		save: document.getElementById("overrides-save"),
+		badge: document.getElementById("sprite-overrides-count")
+	}, () => playerFrame);
+	spriteOverrides.syncWith(spriteSync);
+	document.getElementById("sprite-overrides-open")
+		?.addEventListener("click", () => spriteOverrides.open());
 
 	const screenshots = new ScreenshotsController({
 		modal: document.getElementById("screenshots-modal"),
@@ -794,8 +873,16 @@ const trackedPlayers = new Set();
 		chat.showIntroductionMessagesIfEnabled();
 	}
 
-	auth.init().then(() => updateAccountMenu(auth));
+	auth.init().then(() => {
+		updateAccountMenu(auth);
+		spriteSync.start(auth.accountId);
+	});
 	startPlaytimeTracker(auth, gameId);
+
+	// The sprite windows know the game, and the saved sprite overrides reach the game as soon as it runs
+	frameEditor.attach(gameId, gameIndexReady);
+	spriteOverrides.attach(gameId, gameIndexReady);
+	whenPlayerReady(playerFrame, () => spriteOverrides.applyToGame());
 
 	gameIndexReady.then((index) => {
 		const systemName = index?.cache?.system && Object.keys(index.cache.system)[0];

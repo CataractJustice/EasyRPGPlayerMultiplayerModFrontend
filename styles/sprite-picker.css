@@ -361,3 +361,43 @@ html.light .sprite-item .sprite-favorite:hover,
 html.light .sprite-item .sprite-favorite.favorited:hover {
     color: #ffdf40;
 }
+/* Footer: groups of tools, a small separator between them */
+
+.sprite-footer-left {
+	flex-wrap: wrap;
+	align-items: center;
+}
+
+.count-badge {
+	display: inline-block;
+	min-width: 1.4em;
+	margin-left: 6px;
+	padding: 0 6px;
+	border-radius: 999px;
+	background: var(--color-border-accent, #4da3ff);
+	color: #fff;
+	font-size: 0.8em;
+	line-height: 1.5;
+	text-align: center;
+}
+
+.count-badge[hidden] {
+	display: none;
+}
+
+/* The Frame Sets tab has no pages: its tools take the place of the pagination in the footer */
+
+.sprite-pagination.is-hidden {
+	display: none;
+}
+
+.sprite-tab-toolbar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--space-lg);
+}
+
+.sprite-tab-toolbar[hidden] {
+	display: none;
+}
