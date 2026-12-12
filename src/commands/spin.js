@@ -1,22 +1,34 @@
 const DEFAULT_DELAY_MS = 200;
+const MIN_DELAY_MS = 100;
+const MAX_DELAY_MS = 2000;
+const DEFAULT_REPEAT_TIMES = 1;
+const MIN_REPEAT_TIMES = 1;
+const MAX_REPEAT_TIMES = 10;
 
 export const spinCommand = {
 	name: "spin",
 	description: "Rotate the character 360 degrees.",
-	usage: "/spin <right|left> [delay ms]",
+	usage: "/spin <left|right> [delay ms] [repeat times]",
 	details: [
 		"Rotates the character a full turn clockwise (right) or counterclockwise (left), ending facing the original direction.",
-		"The optional delay is the time in milliseconds between frames and defaults to 200.",
+		"The optional delay is the time in milliseconds between frames. It defaults to 200 and must be between 100 and 2000.",
+		"The optional repeat count is how many full turns to spin. It defaults to 1 and must be between 1 and 10.",
 	],
 	run(context, args) {
 		const direction = args.length >= 1 ? args[0].toLowerCase() : null;
-		const delay = args.length === 2 ? Number(args[1]) : DEFAULT_DELAY_MS;
+		const delay = args.length >= 2 ? Number(args[1]) : DEFAULT_DELAY_MS;
+		const parsedRepeat = args.length === 3 ? Number(args[2]) : DEFAULT_REPEAT_TIMES;
+		const repeat = parsedRepeat;
 		if (
 			args.length < 1
-			|| args.length > 2
+			|| args.length > 3
 			|| (direction !== "right" && direction !== "left")
 			|| !Number.isInteger(delay)
-			|| delay < 0
+			|| delay < MIN_DELAY_MS
+			|| delay > MAX_DELAY_MS
+			|| !Number.isInteger(parsedRepeat)
+			|| parsedRepeat < MIN_REPEAT_TIMES
+			|| parsedRepeat > MAX_REPEAT_TIMES
 		) {
 			context.showMessage(`Usage: ${spinCommand.usage}`);
 			return;
@@ -40,7 +52,10 @@ export const spinCommand = {
 
 		const startFacing = ((Math.trunc(start) % 4) + 4) % 4;
 		const step = direction === "right" ? 1 : -1;
-		const frames = [1, 2, 3, 4].map((index) => ((startFacing + step * index) % 4 + 4) % 4);
+		const frames = Array.from(
+			{ length: 4 * repeat },
+			(_, index) => ((startFacing + step * (index + 1)) % 4 + 4) % 4,
+		);
 
 		player.setPlayerFacing(frames[0]);
 		for (let i = 1; i < frames.length; i++) {
