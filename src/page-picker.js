@@ -9,10 +9,10 @@ import { setupLanguageSelector } from "./language-selector.js";
  *
  * Renders the game cards and refreshes player counts.
  */
-export function initPickerPage() {
-	initI18n();
+export async function initPickerPage() {
+	await initI18n();
 	setupLanguageSelector();
-
+	
 	const pickerMain = document.getElementById("picker-main");
 	const pickerList = document.getElementById("picker-list");
 	const totalPlayersElement = document.getElementById("total-players");

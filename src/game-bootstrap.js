@@ -81,6 +81,8 @@ function initIntegratedChat(playerFrame, chat) {
  * Apply the player scale to the document's CSS variables.
  * Integrated chat mode keeps the player width fixed at 960px; only the
  * height follows the scale. Otherwise both width and height scale.
+ * The system border frame scales by the same factor as the player, so
+ * --system-border-scale always equals the player scale.
  */
 function applyPlayerScale(scale) {
 	if (isIntegratedChatMode()) {
@@ -89,6 +91,7 @@ function applyPlayerScale(scale) {
 		document.documentElement.style.setProperty("--player-width", playerWidthCss(scale));
 	}
 	document.documentElement.style.setProperty("--player-height", playerHeightCss(scale));
+	document.documentElement.style.setProperty("--system-border-scale", String(scale));
 }
 
 export async function initGamePage() {
@@ -659,6 +662,7 @@ const trackedPlayers = new Set();
 		targetLabel: document.getElementById("ban-target-name"),
 		reasonInput: document.getElementById("ban-reason"),
 		durationSelect: document.getElementById("ban-duration"),
+		ipCheckbox: document.getElementById("ban-by-ip"),
 		errorElement: document.getElementById("ban-error"),
 		submitButton: document.getElementById("ban-submit")
 	}, async (target) => {
@@ -866,6 +870,7 @@ const trackedPlayers = new Set();
 		if (integratedChatEnabled) {
 			initIntegratedChat(playerFrame, chat);
 		}
+		chat.showIntroductionMessagesIfEnabled();
 	}
 
 	auth.init().then(() => {
