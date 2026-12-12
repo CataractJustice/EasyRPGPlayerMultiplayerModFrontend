@@ -7,6 +7,21 @@ import {
 	removeSpriteFavorite
 } from "./api-sprite-favorites.js";
 import { fetchCustomCharsets } from "./api-customcharsets.js";
+import { loadCharsetCatalog, loadCharsetImage, findSheet } from "./charset-catalog.js";
+
+/**
+ * Splits the key a favorite is kept under ("sheet:index") into its parts,
+ * or returns null when it is not a sprite the server would take.
+ */
+function parseFavoriteKey(key) {
+    const separator = key.lastIndexOf(":");
+    const sheet = key.substring(0, separator);
+    const index = Number(key.substring(separator + 1));
+    if (separator <= 0 || !Number.isInteger(index) || index < 0 || index > 7) {
+        return null;
+    }
+    return { sheet, index };
+}
 
 /**
  * Loads a character sprite and creates an animated canvas.
@@ -207,6 +222,14 @@ export class SpritePickerController {
     #category = "all";
     #favorites = new Set();
     #getAccountId = null;
+    #openFrameEditor = null;
+    #frameSets = null;
+    #indexPromise = null;
+    #catalogPromise = null;
+    // Cards of the "Frame sets" tab: {set, button, canvas, image, cell}
+    #frameSetCards = [];
+    #frameSetTimer = null;
+    #frameSetTick = 0;
 
     /**
      * @param {Object} elements - DOM element references.
@@ -220,16 +243,30 @@ export class SpritePickerController {
      * @param {Function} getPlayerFrame - Returns the player iframe element.
      * @param {Function} [getAccountId] - Returns the current account id string,
      *   or null when there is no persistent account.
+     * @param {Function} [openFrameEditor] - Called with (sheet, index) to open the
+     *   custom frames editor on a sheet. sheet is null for "wherever you were".
+     * @param {Object} [frameSets] - The saved custom frame sets, shown in their own tab:
+     *   {store, apply(set), edit(set), disable(), isActive(set)}.
      */
-    constructor(elements, getPlayerFrame, getAccountId = null) {
+    constructor(elements, getPlayerFrame, getAccountId = null, openFrameEditor = null, frameSets = null) {
         this.#elements = elements;
         this.#getPlayerFrame = getPlayerFrame;
         this.#getAccountId = getAccountId;
+        this.#openFrameEditor = openFrameEditor;
+        this.#frameSets = frameSets;
+        this.#frameSets?.store.onChange(() => {
+            if (!this.#elements.modal.hidden && this.#category === "frames") {
+                this.#renderPage();
+            }
+        });
 
         this.#elements.prev.addEventListener("click", () => this.#prevPage());
         this.#elements.next.addEventListener("click", () => this.#nextPage());
         this.#elements.close.addEventListener("click", () => this.close());
         this.#elements.remove.addEventListener("click", () => this.#removeSelection());
+        this.#elements.frames?.addEventListener("click", () => {
+            this.#openFrameEditor?.(this.#selected?.sheet ?? null, this.#selected?.index);
+        });
 
         const pageInput = this.#elements.page?.querySelector("#sprite-page-input");
         if (pageInput) {
@@ -258,6 +295,15 @@ export class SpritePickerController {
 
         this.#elements.categoryCustom =
             document.getElementById("sprite-category-custom");
+
+        this.#elements.categoryFrames =
+            document.getElementById("sprite-category-frames");
+
+        this.#elements.framesToolbar = document.getElementById("sprite-frames-toolbar");
+
+        this.#elements.categoryFrames?.addEventListener("click", () => {
+            this.#setCategory("frames");
+        });
 
         this.#elements.categoryAll.addEventListener("click", () => {
             this.#setCategory("all");
@@ -305,12 +351,17 @@ export class SpritePickerController {
     for (const animation of this.#animations) {
         animation.setAnimationEnabled(this.#animationEnabled);
     }
+    this.#restartFrameSetAnimation();
 });
         }
     }
 
     async open(gameId, gameIndexPromise) {
         this.#gameId = gameId;
+        if (gameIndexPromise !== this.#indexPromise) {
+            this.#catalogPromise = null;
+        }
+        this.#indexPromise = gameIndexPromise;
 
         await this.#loadFavoritesFromServer();
 
@@ -380,6 +431,8 @@ export class SpritePickerController {
 
     #cleanup() {
         this.#renderId++;
+        this.#stopFrameSetAnimation();
+        this.#frameSetCards = [];
 
         for (const animation of this.#animations) {
             try {
@@ -465,6 +518,11 @@ export class SpritePickerController {
         start + SPRITES_PER_PAGE
     );
 
+    if (this.#category === "frames") {
+        await this.#renderFrameSets(renderId);
+        return;
+    }
+
     this.#updatePagination();
 
     if (!items.length) {
@@ -544,10 +602,19 @@ export class SpritePickerController {
 
             this.#updateSelection();
 
+            // Custom frames would hide the sprite that was just chosen
+            this.#frameSets?.disable();
+            this.#markFrameSets();
+
             const player = this.#getPlayerFrame();
 
             player?.contentWindow?.easyrpgPlayer
                 ?.setOwnSprite?.(sheet, index);
+        });
+
+        // Double click: the whole sheet of this sprite, to make a custom one from it
+        selectButton.addEventListener("dblclick", () => {
+            this.#openFrameEditor?.(sheet, index);
         });
 
         selectButton.appendChild(label);
@@ -647,6 +714,10 @@ export class SpritePickerController {
     }
 
     #removeSelection() {
+        // Back to the real sprite also means no custom frames
+        this.#frameSets?.disable();
+        this.#markFrameSets();
+
         if (!this.#selected) return;
 
         this.#selected = null;
@@ -654,6 +725,182 @@ export class SpritePickerController {
 
         const player = this.#getPlayerFrame();
         player?.contentWindow?.easyrpgPlayer?.unsetOwnSprite?.();
+    }
+
+    // ---------- frame sets (the "Frame sets" tab) ----------
+
+    #ensureCatalog() {
+        if (!this.#catalogPromise) {
+            this.#catalogPromise = loadCharsetCatalog(this.#indexPromise);
+        }
+        return this.#catalogPromise;
+    }
+
+    #setPaginationVisible(visible) {
+        this.#elements.page?.closest(".sprite-pagination")?.classList.toggle("is-hidden", !visible);
+    }
+
+    async #renderFrameSets(renderId) {
+        const grid = this.#elements.grid;
+        const sets = this.#frameSets ? this.#frameSets.store.list() : [];
+        this.#setPaginationVisible(false);
+
+        if (sets.length === 0) {
+            const empty = document.createElement("p");
+            empty.className = "frameset-empty";
+            empty.textContent = t("frames.sets.empty");
+            grid.appendChild(empty);
+            return;
+        }
+
+        const cards = sets.map(set => this.#createFrameSetCard(set));
+        for (const card of cards) {
+            grid.appendChild(card.item);
+        }
+        this.#frameSetCards = cards;
+        this.#markFrameSets();
+
+        const catalog = await this.#ensureCatalog();
+        await Promise.all(cards.map(async card => {
+            const entry = findSheet(catalog, card.set.sheet);
+            if (!entry) {
+                card.button.classList.add("unavailable");
+                return;
+            }
+            try {
+                const image = await loadCharsetImage(this.#gameId, entry.filename);
+                if (renderId !== this.#renderId) return;
+                const width = image.width / 12;
+                const height = image.height / 8;
+                if (!Number.isInteger(width) || !Number.isInteger(height)) return;
+                const scale = Math.max(1, Math.floor(Math.min(48 / width, 64 / height)));
+                card.canvas.width = width * scale;
+                card.canvas.height = height * scale;
+                // Fits the card whatever the size of a frame is
+                const fit = Math.min(48 / card.canvas.width, 64 / card.canvas.height, 2);
+                card.canvas.style.width = `${Math.round(card.canvas.width * fit)}px`;
+                card.canvas.style.height = `${Math.round(card.canvas.height * fit)}px`;
+                card.image = image;
+                card.cell = { width, height };
+                this.#drawFrameSetCard(card, 0);
+            } catch (error) {
+                console.warn(`Could not load sheet ${card.set.sheet}:`, error);
+                card.button.classList.add("unavailable");
+            }
+        }));
+
+        if (renderId !== this.#renderId) return;
+        this.#restartFrameSetAnimation();
+    }
+
+    #createFrameSetCard(set) {
+        const item = document.createElement("div");
+        item.className = "sprite-item frameset-item";
+        item.dataset.setId = set.id;
+
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "sprite-select";
+        button.title = t("frames.sets.use.title");
+        button.setAttribute("aria-pressed", "false");
+
+        const canvas = document.createElement("canvas");
+        canvas.className = "sprite-preview";
+        canvas.setAttribute("aria-hidden", "true");
+
+        const label = document.createElement("span");
+        label.className = "sprite-label";
+        label.textContent = set.name || t("frames.sets.defaultName", { sheet: set.sheet, count: set.frames.length });
+
+        const count = document.createElement("small");
+        count.className = "frameset-count";
+        count.textContent = t("frames.sets.count", { count: set.frames.length });
+
+        button.append(canvas, label, count);
+
+        button.addEventListener("click", async () => {
+            if (!this.#frameSets) return;
+            if (this.#frameSets.isActive(set)) {
+                this.#frameSets.disable();
+            } else {
+                button.disabled = true;
+                await this.#frameSets.apply(set);
+                button.disabled = false;
+            }
+            this.#markFrameSets();
+        });
+
+        const actions = document.createElement("span");
+        actions.className = "frameset-actions";
+        const edit = document.createElement("button");
+        edit.type = "button";
+        edit.className = "frameset-action";
+        edit.textContent = "✎";
+        edit.title = t("frames.sets.edit");
+        edit.setAttribute("aria-label", t("frames.sets.edit"));
+        edit.addEventListener("click", event => {
+            event.stopPropagation();
+            this.#frameSets?.edit(set);
+        });
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.className = "frameset-action";
+        remove.textContent = "×";
+        remove.title = t("frames.sets.remove");
+        remove.setAttribute("aria-label", t("frames.sets.remove"));
+        remove.addEventListener("click", event => {
+            event.stopPropagation();
+            this.#frameSets?.store.remove(set.id);
+        });
+        actions.append(edit, remove);
+
+        item.append(button, actions);
+        return { set, item, button, canvas, image: null, cell: null };
+    }
+
+    // Marks the set that is on in the game
+    #markFrameSets() {
+        for (const card of this.#frameSetCards) {
+            const active = !!this.#frameSets?.isActive(card.set);
+            card.button.classList.toggle("selected", active);
+            card.button.setAttribute("aria-pressed", String(active));
+        }
+    }
+
+    #drawFrameSetCard(card, tick) {
+        if (!card.image || !card.cell) return;
+        const frame = card.set.frames[tick % card.set.frames.length];
+        const ctx = card.canvas.getContext("2d");
+        ctx.imageSmoothingEnabled = false;
+        ctx.clearRect(0, 0, card.canvas.width, card.canvas.height);
+        ctx.drawImage(
+            card.image,
+            frame.col * card.cell.width, frame.row * card.cell.height, card.cell.width, card.cell.height,
+            0, 0, card.canvas.width, card.canvas.height
+        );
+    }
+
+    #stopFrameSetAnimation() {
+        if (this.#frameSetTimer !== null) {
+            clearInterval(this.#frameSetTimer);
+            this.#frameSetTimer = null;
+        }
+    }
+
+    // The cards play their frames, unless "Animate" is off: then they show the first one
+    #restartFrameSetAnimation() {
+        this.#stopFrameSetAnimation();
+        this.#frameSetTick = 0;
+        for (const card of this.#frameSetCards) {
+            this.#drawFrameSetCard(card, 0);
+        }
+        if (!this.#animationEnabled || this.#frameSetCards.length === 0) return;
+        this.#frameSetTimer = setInterval(() => {
+            this.#frameSetTick++;
+            for (const card of this.#frameSetCards) {
+                this.#drawFrameSetCard(card, this.#frameSetTick);
+            }
+        }, 133);
     }
 
     #getFavoritesKey() {
@@ -666,12 +913,35 @@ export class SpritePickerController {
         if (accountId) {
             try {
                 const serverFavorites = await getSpriteFavorites(this.#gameId);
-                this.#favorites = new Set(
+                const favorites = new Set(
                     serverFavorites.map(
                         (sprite) => `${sprite.sheet}:${sprite.spriteIndex}`
                     )
                 );
+
+                // The account keeps the favorites. The first time this browser meets an account,
+                // the favorites it already has (picked before accounts kept them, or for another
+                // account) are added to the account instead of being thrown away.
+                let toUpload = [];
+                if (this.#getFavoritesAccount() !== String(accountId)) {
+                    this.#loadFavoritesLocal();
+                    toUpload = [...this.#favorites].filter(
+                        (key) => !favorites.has(key) && parseFavoriteKey(key)
+                    );
+                    for (const key of toUpload) {
+                        favorites.add(key);
+                    }
+                }
+
+                this.#favorites = favorites;
                 this.#persistLocal();
+
+                if (toUpload.length === 0) {
+                    this.#setFavoritesAccount(accountId);
+                } else {
+                    // Not waited for: the picker opens at once
+                    this.#uploadFavorites(accountId, toUpload);
+                }
                 return;
             } catch (error) {
                 console.warn("Could not load sprite favorites from server", error);
@@ -679,6 +949,38 @@ export class SpritePickerController {
         }
 
         this.#loadFavoritesLocal();
+    }
+
+    async #uploadFavorites(accountId, keys) {
+        try {
+            for (const key of keys) {
+                // Taken off the list in the meantime
+                if (!this.#favorites.has(key)) continue;
+                const { sheet, index } = parseFavoriteKey(key);
+                await saveSpriteFavorite(this.#gameId, sheet, index);
+            }
+            this.#setFavoritesAccount(accountId);
+        } catch (error) {
+            // Tried again the next time the picker opens
+            console.warn("Could not add the favorites of this browser to the account", error);
+        }
+    }
+
+    // The account the favorites kept in this browser were last in step with
+    #getFavoritesAccount() {
+        try {
+            return localStorage.getItem(`sprite-favorites-account:${this.#gameId}`);
+        } catch {
+            return null;
+        }
+    }
+
+    #setFavoritesAccount(accountId) {
+        try {
+            localStorage.setItem(`sprite-favorites-account:${this.#gameId}`, String(accountId));
+        } catch (_) {
+            // localStorage unavailable: asked again the next time
+        }
     }
 
     #loadFavoritesLocal() {
@@ -831,6 +1133,17 @@ export class SpritePickerController {
         this.#elements.categoryCustom.classList.toggle(
             "active", category === "custom"
         );
+
+        this.#elements.categoryFrames?.classList.toggle(
+            "active", category === "frames"
+        );
+
+        this.#setPaginationVisible(category !== "frames");
+
+        // Custom frames and Sprite overrides are opened from the Frame Sets tab
+        if (this.#elements.framesToolbar) {
+            this.#elements.framesToolbar.hidden = category !== "frames";
+        }
 
         this.#renderPage();
     }

@@ -1,0 +1,336 @@
+/* Sprite overrides window (src/sprite-overrides.js). It reuses the sprite picker window. */
+
+.overrides-dialog {
+	width: min(1000px, 100%);
+}
+
+.overrides-help {
+	margin: 0 0 var(--space-xl);
+	color: var(--color-text-secondary);
+}
+
+.sprite-modal .primary {
+	border-color: var(--color-border-accent, #4da3ff);
+	background: var(--color-bg-button-active, var(--color-bg-button));
+}
+
+/* The list of rules */
+
+.overrides-list {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-lg);
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.overrides-row {
+	display: flex;
+	align-items: center;
+	gap: var(--space-xl);
+	padding: var(--space-lg) var(--space-xl);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	background: var(--color-bg-input);
+}
+
+.overrides-row.disabled .overrides-sprite,
+.overrides-row.disabled .overrides-arrow-inline {
+	opacity: 0.45;
+}
+
+.overrides-sprite {
+	display: flex;
+	flex: 1 1 0;
+	align-items: center;
+	gap: var(--space-lg);
+	min-width: 0;
+}
+
+.overrides-thumb {
+	flex: none;
+	width: 48px;
+	height: 64px;
+	border-radius: var(--radius-sm, 4px);
+	background: rgba(128, 128, 128, 0.16);
+	image-rendering: pixelated;
+}
+
+.overrides-sprite-text {
+	display: flex;
+	flex-direction: column;
+	min-width: 0;
+}
+
+.overrides-sprite-name {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.overrides-sprite-detail {
+	color: var(--color-text-muted);
+	font-size: 0.85em;
+}
+
+.overrides-arrow-inline {
+	flex: none;
+	color: var(--color-text-muted);
+	font-size: 1.4em;
+}
+
+.overrides-row-buttons {
+	display: flex;
+	flex: none;
+	gap: var(--space-sm);
+}
+
+.overrides-empty {
+	padding: var(--space-4xl) var(--space-xl);
+	text-align: center;
+	color: var(--color-text-muted);
+	border: 1px dashed var(--color-border-default);
+	border-radius: var(--radius-md);
+}
+
+.overrides-empty p {
+	margin: 0;
+}
+
+.overrides-empty .overrides-empty-title {
+	margin-bottom: var(--space-md);
+	color: var(--color-text-secondary);
+	font-weight: 600;
+}
+
+.overrides-empty[hidden] {
+	display: none;
+}
+
+.overrides-status {
+	flex: 1;
+	margin: 0;
+	text-align: right;
+	color: var(--color-text-secondary);
+}
+
+.overrides-status.error,
+.overrides-summary.error {
+	color: var(--color-error-text, #ff8a80);
+}
+
+/* The editor: replace this ... with this ... */
+
+.overrides-editor-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-xl);
+	margin-bottom: var(--space-xl);
+}
+
+.overrides-editor h3 {
+	margin: 0;
+}
+
+.overrides-zoom {
+	display: flex;
+	gap: var(--space-sm, 4px);
+}
+
+.sprite-modal .overrides-zoom button {
+	padding: 4px 12px;
+}
+
+.sprite-modal .overrides-zoom button.active,
+.sprite-modal .overrides-mode.selected {
+	border-color: var(--color-border-accent, #4da3ff);
+	background: var(--color-bg-panel-hover);
+}
+
+/* The two steps side by side at 1x; one under the other at 2x, where a sheet is as wide as the window */
+.overrides-steps {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+	gap: var(--space-lg);
+	align-items: start;
+}
+
+.overrides-editor[data-zoom="2"] .overrides-steps {
+	grid-template-columns: minmax(0, 1fr);
+}
+
+.overrides-step {
+	min-width: 0;
+	padding: var(--space-lg) var(--space-xl);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	background: var(--color-bg-input);
+}
+
+.overrides-step-head {
+	display: flex;
+	align-items: center;
+	gap: var(--space-lg);
+	margin-bottom: var(--space-lg);
+}
+
+.overrides-step-head h4 {
+	margin: 0;
+	font-size: 1.05em;
+}
+
+.overrides-step-number {
+	display: grid;
+	place-items: center;
+	width: 24px;
+	height: 24px;
+	border-radius: 50%;
+	background: var(--color-border-accent, #4da3ff);
+	color: #fff;
+	font-size: 0.85em;
+	font-weight: 600;
+}
+
+.overrides-picker-row {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-lg);
+	margin-bottom: var(--space-lg);
+}
+
+.overrides-picker-row input {
+	flex: 1 1 160px;
+	min-width: 0;
+	padding: 8px var(--space-lg);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	background: var(--color-bg-panel);
+	color: var(--color-text-primary);
+}
+
+/* Previous / next sheet */
+.sprite-modal .overrides-nav {
+	flex: none;
+	padding: 8px 12px;
+	font-size: 0.8em;
+}
+
+.overrides-arrow {
+	align-self: center;
+	color: var(--color-text-muted);
+	font-size: 1.6em;
+	line-height: 1;
+	text-align: center;
+}
+
+.overrides-arrow::before {
+	content: "\2192";
+}
+
+.overrides-editor[data-zoom="2"] .overrides-arrow::before {
+	content: "\2193";
+}
+
+.overrides-summary {
+	min-height: 1.4em;
+	margin: var(--space-xl) 0 0;
+	color: var(--color-text-secondary);
+}
+
+/* The sprites the game gave your character, a row for each sheet with the numbers it used */
+
+.overrides-seen {
+	margin-bottom: var(--space-xl);
+	padding: var(--space-lg) var(--space-xl);
+	border: 1px dashed var(--color-border-default);
+	border-radius: var(--radius-md);
+}
+
+.overrides-seen[hidden],
+.overrides-seen-hint[hidden],
+.overrides-seen-clear[hidden] {
+	display: none;
+}
+
+.overrides-seen-head {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-lg);
+}
+
+.overrides-seen-head h4 {
+	margin: 0;
+	font-size: 1em;
+}
+
+.sprite-modal .overrides-seen-clear {
+	padding: 3px 10px;
+	font-size: 0.85em;
+}
+
+.overrides-seen-hint {
+	margin: var(--space-md) 0 0;
+	color: var(--color-text-muted);
+	font-size: 0.9em;
+}
+
+.overrides-seen-list {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-md);
+	max-height: 180px;
+	margin-top: var(--space-md);
+	overflow-y: auto;
+}
+
+.overrides-seen-list:empty {
+	display: none;
+}
+
+.overrides-seen-group {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--space-md);
+}
+
+.sprite-modal .overrides-seen-sheet {
+	padding: 4px 10px;
+	font-size: 0.9em;
+}
+
+.sprite-modal .overrides-seen-chip {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2px;
+	min-width: 38px;
+	padding: 3px 4px;
+	font-size: 0.75em;
+	line-height: 1.1;
+}
+
+.overrides-seen-chip canvas {
+	width: 24px;
+	height: 32px;
+	image-rendering: pixelated;
+}
+
+@media (max-width: 760px) {
+	.overrides-steps {
+		grid-template-columns: minmax(0, 1fr);
+	}
+
+	.overrides-arrow::before {
+		content: "\2193";
+	}
+}
+
+@media (max-width: 600px) {
+	.overrides-row {
+		flex-wrap: wrap;
+	}
+}
