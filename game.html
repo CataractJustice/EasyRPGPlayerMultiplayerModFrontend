@@ -34,6 +34,7 @@
 	</script>
 	<script type="module" src="/src/i18n.js"></script>
 	<script type="module" src="/src/game.js"></script>
+	<script type="module" src="/src/socials.js"></script>
 </head>
 <body>
 
@@ -469,27 +470,7 @@
 	</div>
 </dialog>
 
-	<script type="module">
-		import { SOCIAL_LINKS, SOCIAL_ICONS } from "/src/config.js";
-
-		const container = document.getElementById("footer-socials");
-		if (container) {
-			for (const { name, url, icon } of SOCIAL_LINKS) {
-				const svg = SOCIAL_ICONS[icon];
-				if (!svg) continue;
-
-				const link = document.createElement("a");
-				link.href = url;
-				link.target = "_blank";
-				link.rel = "noopener noreferrer";
-				link.ariaLabel = name;
-				link.title = name;
-				link.className = "footer-social-link";
-				link.innerHTML = svg;
-				container.appendChild(link);
-			}
-		}
-
+	<script>
 		(function () {
 			const toggle = document.getElementById("footer-menu-toggle");
 			const menu = document.getElementById("footer-menu");
