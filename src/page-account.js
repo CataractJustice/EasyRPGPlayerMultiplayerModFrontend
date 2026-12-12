@@ -80,7 +80,7 @@ function renderRows(rows) {
  * profile of another player at /account/<id>.
  */
 export async function initAccountPage() {
-	initI18n();
+	await initI18n();
 	setupLanguageSelector();
 
 	const title = document.getElementById("profile-title");
