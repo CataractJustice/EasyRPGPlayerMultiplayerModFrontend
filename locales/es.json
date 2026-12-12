@@ -295,6 +295,7 @@
 	"ban.label.reason": "Motivo (opcional)",
 	"ban.placeholder.reason": "Motivo del baneo",
 	"ban.label.duration": "Duración",
+	"ban.label.banIp": "Banear también la dirección IP",
 	"ban.duration.permanent": "Permanente",
 	"ban.duration.1h": "1 hora",
 	"ban.duration.24h": "24 horas",

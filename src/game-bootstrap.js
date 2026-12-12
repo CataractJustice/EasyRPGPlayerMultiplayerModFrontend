@@ -655,6 +655,7 @@ const trackedPlayers = new Set();
 		targetLabel: document.getElementById("ban-target-name"),
 		reasonInput: document.getElementById("ban-reason"),
 		durationSelect: document.getElementById("ban-duration"),
+		ipCheckbox: document.getElementById("ban-by-ip"),
 		errorElement: document.getElementById("ban-error"),
 		submitButton: document.getElementById("ban-submit")
 	}, async (target) => {

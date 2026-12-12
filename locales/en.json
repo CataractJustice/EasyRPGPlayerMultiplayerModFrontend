@@ -296,6 +296,7 @@
 	"ban.label.reason": "Reason (optional)",
 	"ban.placeholder.reason": "Reason for ban",
 	"ban.label.duration": "Duration",
+	"ban.label.banIp": "Also ban IP address",
 	"ban.duration.permanent": "Permanent",
 	"ban.duration.1h": "1 hour",
 	"ban.duration.24h": "24 hours",

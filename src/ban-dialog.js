@@ -7,6 +7,7 @@ export class BanDialogController {
 	#targetLabel = null;
 	#reasonInput = null;
 	#durationSelect = null;
+	#ipCheckbox = null;
 	#errorElement = null;
 	#submitButton = null;
 	#onBanned = null;
@@ -29,6 +30,7 @@ export class BanDialogController {
 		this.#targetLabel = elements.targetLabel;
 		this.#reasonInput = elements.reasonInput;
 		this.#durationSelect = elements.durationSelect;
+		this.#ipCheckbox = elements.ipCheckbox ?? null;
 		this.#errorElement = elements.errorElement;
 		this.#submitButton = elements.submitButton;
 		this.#onBanned = onBanned;
@@ -57,6 +59,9 @@ export class BanDialogController {
 		}
 		if (this.#durationSelect) {
 			this.#durationSelect.value = "";
+		}
+		if (this.#ipCheckbox) {
+			this.#ipCheckbox.checked = false;
 		}
 		if (this.#errorElement) {
 			this.#errorElement.textContent = "";
@@ -109,7 +114,8 @@ export class BanDialogController {
 				username: this.#target.username ?? null,
 				game: this.#target.game ?? null,
 				reason,
-				expiresAt
+				expiresAt,
+				banIp: this.#ipCheckbox?.checked ?? false
 			});
 			const bannedTarget = this.#target;
 			this.close();

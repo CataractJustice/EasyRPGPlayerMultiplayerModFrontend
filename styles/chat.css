@@ -1075,6 +1075,22 @@
 	color: var(--color-text-secondary);
 }
 
+.form-checkbox {
+	display: flex;
+	align-items: center;
+	gap: var(--space-sm);
+	cursor: pointer;
+}
+
+.form-checkbox input {
+	width: 16px;
+	height: 16px;
+	margin: 0;
+	flex-shrink: 0;
+	accent-color: var(--color-text-danger);
+	cursor: pointer;
+}
+
 .btn--danger {
 	background: var(--color-text-danger);
 	color: #fff;

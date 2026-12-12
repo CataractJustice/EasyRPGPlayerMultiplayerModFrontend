@@ -673,6 +673,12 @@
 					<option value="2592000000" data-i18n="ban.duration.30d">30 days</option>
 				</select>
 			</div>
+			<div class="form-group">
+				<label class="form-checkbox">
+					<input type="checkbox" id="ban-by-ip">
+					<span data-i18n="ban.label.banIp">Also ban IP address</span>
+				</label>
+			</div>
 			<p id="ban-error" class="form-error" role="alert" aria-live="assertive"></p>
 			<div class="form-actions">
 				<button type="button" class="btn btn--secondary" onclick="closeBanDialog()" data-i18n="ban.cancel">Cancel</button>

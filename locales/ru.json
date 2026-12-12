@@ -296,6 +296,7 @@
 	"ban.label.reason": "Причина (необязательно)",
 	"ban.placeholder.reason": "Причина бана",
 	"ban.label.duration": "Длительность",
+	"ban.label.banIp": "Забанить также IP-адрес",
 	"ban.duration.permanent": "Навсегда",
 	"ban.duration.1h": "1 час",
 	"ban.duration.24h": "24 часа",
