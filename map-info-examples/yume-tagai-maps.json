@@ -1,0 +1,1664 @@
+{
+  "2": {
+    "name": "Underground Room",
+    "wiki": "https://yume.wiki/tagai/Underground_Room",
+    "mapIds": [
+      2,
+      76
+    ],
+    "metadata": {
+      "headercolor": "#A7A09F",
+      "headerfontcolor": "#000000",
+      "image": "Tagai-Undergroundroom.png",
+      "Connections": "{{Connection|Bedroom}}",
+      "Map ID": "0002, 0076",
+      "VersionAdded": "}}"
+    },
+    "description": "The Underground Room is where the game's first act, centering around Makitsuki, starts."
+  },
+  "3": {
+    "name": "Endless Road",
+    "wiki": "https://yume.wiki/tagai/Endless_Road",
+    "mapIds": [
+      3,
+      10
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#9C6871",
+      "image": "EndlessRoad.png",
+      "Events": "Girl Beyond the Cliff, The Long Way Down",
+      "Connections": "{{Connection|School|one_way_type=NoReturn}}",
+      "Map ID": "0003, 0010",
+      "VersionAdded": "}}"
+    },
+    "description": "The Endless Road is an area randomly accessible upon sleeping in Makitsuki's bed."
+  },
+  "4": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/tagai/Bedroom",
+    "mapIds": [
+      4,
+      5,
+      9,
+      63,
+      77,
+      78
+    ],
+    "metadata": {
+      "headercolor": "#F5EFEA",
+      "headerfontcolor": "#B44F18",
+      "image": "TagaiBedroom.png",
+      "Connections": "{{Connection|Underground Room}}, {{Connection|Endless Road|one_way_type=NoReturn}}, {{Connection|Apartments|one_way_type=NoReturn|unlock_conditions=Requires having the Loose Hair effect.}}, {{Connection|Makitsuki's Nexus}}, {{Connection|Sakiyuki's Nexus|unlock_conditions=After completing the first act.}}",
+      "Map ID": "0004, 0005, 0009, 0063, 0077, 0078",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bedroom is the dream world's base camp."
+  },
+  "5": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/tagai/Bedroom",
+    "mapIds": [
+      4,
+      5,
+      9,
+      63,
+      77,
+      78
+    ],
+    "metadata": {
+      "headercolor": "#F5EFEA",
+      "headerfontcolor": "#B44F18",
+      "image": "TagaiBedroom.png",
+      "Connections": "{{Connection|Underground Room}}, {{Connection|Endless Road|one_way_type=NoReturn}}, {{Connection|Apartments|one_way_type=NoReturn|unlock_conditions=Requires having the Loose Hair effect.}}, {{Connection|Makitsuki's Nexus}}, {{Connection|Sakiyuki's Nexus|unlock_conditions=After completing the first act.}}",
+      "Map ID": "0004, 0005, 0009, 0063, 0077, 0078",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bedroom is the dream world's base camp."
+  },
+  "6": {
+    "name": "Makitsuki's Nexus",
+    "wiki": "https://yume.wiki/tagai/Makitsuki%27s_Nexus",
+    "mapIds": [
+      6
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#EB0000",
+      "image": "TagaiNexus.png",
+      "Connections": "{{Connection|Bedroom}}, {{Connection|Flower World}}, {{Connection|Snake World}}, {{Connection|Gold World}}, {{Connection|Spinning Block World}}, {{Connection|Blue Tree World}}",
+      "Map ID": "0006",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Makitsuki's Nexus''' is the entrance to the rest of Makitsuki's dream world."
+  },
+  "7": {
+    "name": "Flower World",
+    "wiki": "https://yume.wiki/tagai/Flower_World",
+    "mapIds": [
+      7
+    ],
+    "metadata": {
+      "headercolor": "#EFEFD5",
+      "headerfontcolor": "#9D4D85",
+      "image": "FlowerWorld.png",
+      "Effects": "Deer",
+      "Connections": "{{Connection|Makitsuki's Nexus}}, {{Connection|School}}",
+      "Map ID": "0007",
+      "VersionAdded": "}}"
+    },
+    "description": "The Flower World is an area accessible from the door with a rounded top in Makitsuki's Nexus."
+  },
+  "8": {
+    "name": "Snake World",
+    "wiki": "https://yume.wiki/tagai/Snake_World",
+    "mapIds": [
+      8
+    ],
+    "metadata": {
+      "headercolor": "#723011",
+      "headerfontcolor": "#D4A796",
+      "image": "SnakeWorld.png",
+      "Effects": "White Snake",
+      "NPCS": "White Snake",
+      "Connections": "{{Connection|Makitsuki's Nexus}}, {{Connection|Scaly Passage}}",
+      "Map ID": "0008",
+      "VersionAdded": "}}"
+    },
+    "description": "The Snake World is an area accessible from the brown zig-zag decorated door in Makitsuki's Nexus."
+  },
+  "9": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/tagai/Bedroom",
+    "mapIds": [
+      4,
+      5,
+      9,
+      63,
+      77,
+      78
+    ],
+    "metadata": {
+      "headercolor": "#F5EFEA",
+      "headerfontcolor": "#B44F18",
+      "image": "TagaiBedroom.png",
+      "Connections": "{{Connection|Underground Room}}, {{Connection|Endless Road|one_way_type=NoReturn}}, {{Connection|Apartments|one_way_type=NoReturn|unlock_conditions=Requires having the Loose Hair effect.}}, {{Connection|Makitsuki's Nexus}}, {{Connection|Sakiyuki's Nexus|unlock_conditions=After completing the first act.}}",
+      "Map ID": "0004, 0005, 0009, 0063, 0077, 0078",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bedroom is the dream world's base camp."
+  },
+  "10": {
+    "name": "Endless Road",
+    "wiki": "https://yume.wiki/tagai/Endless_Road",
+    "mapIds": [
+      3,
+      10
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#9C6871",
+      "image": "EndlessRoad.png",
+      "Events": "Girl Beyond the Cliff, The Long Way Down",
+      "Connections": "{{Connection|School|one_way_type=NoReturn}}",
+      "Map ID": "0003, 0010",
+      "VersionAdded": "}}"
+    },
+    "description": "The Endless Road is an area randomly accessible upon sleeping in Makitsuki's bed."
+  },
+  "11": {
+    "name": "Yellow Stone World",
+    "wiki": "https://yume.wiki/tagai/Yellow_Stone_World",
+    "mapIds": [
+      11
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BEBA60",
+      "image": "Tagai-Yellowstoneworld.png",
+      "caption": "Entrance from Scaly Passage.",
+      "Events": "Cyclops Girl Rave",
+      "Connections": "{{Connection|Scaly Passage}}, {{Connection|Gelatinous Wilds}}",
+      "Map ID": "0011",
+      "VersionAdded": "}}"
+    },
+    "description": "The Yellow Stone World is an area accessible from the stone arch in the Scaly Passage."
+  },
+  "12": {
+    "name": "Gold World",
+    "wiki": "https://yume.wiki/tagai/Gold_World",
+    "mapIds": [
+      12
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#EED231",
+      "image": "GoldWorld.png",
+      "Effects": "Shell",
+      "Connections": "{{Connection|Makitsuki's Nexus}}, {{Connection|Ice Crack World}}",
+      "Map ID": "0012",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gold World is an area accessible from the door with a gold decoration in Makitsuki's Nexus."
+  },
+  "13": {
+    "name": "School",
+    "wiki": "https://yume.wiki/tagai/School",
+    "mapIds": [
+      13,
+      14,
+      18,
+      19,
+      20,
+      21,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#C48E6C",
+      "headerfontcolor": "#412427",
+      "image": "SchoolTagai.png",
+      "Events": "Little Bird's Flight",
+      "NPCS": "Pupils",
+      "Connections": "{{Connection|Flower World}}, {{Connection|Streetlight Maze}}, {{Connection|Service Rooms}}, {{Connection|Endless Road|one_way_type=NoEntry}}",
+      "Map ID": "0013, 0014, 0018, 0019, 0020, 0021, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The School is an area accessible from the Flower World."
+  },
+  "14": {
+    "name": "School",
+    "wiki": "https://yume.wiki/tagai/School",
+    "mapIds": [
+      13,
+      14,
+      18,
+      19,
+      20,
+      21,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#C48E6C",
+      "headerfontcolor": "#412427",
+      "image": "SchoolTagai.png",
+      "Events": "Little Bird's Flight",
+      "NPCS": "Pupils",
+      "Connections": "{{Connection|Flower World}}, {{Connection|Streetlight Maze}}, {{Connection|Service Rooms}}, {{Connection|Endless Road|one_way_type=NoEntry}}",
+      "Map ID": "0013, 0014, 0018, 0019, 0020, 0021, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The School is an area accessible from the Flower World."
+  },
+  "15": {
+    "name": "Ice Crack World",
+    "wiki": "https://yume.wiki/tagai/Ice_Crack_World",
+    "mapIds": [
+      15,
+      16
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000E3A",
+      "image": "IceCrackWorld.png.png",
+      "Connections": "{{Connection|Gold World}}, {{Connection|Service Rooms}}",
+      "Map ID": "0015 (Chocolate Blood Hand), 0016",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ice Crack World is an area accessible from a pit in Gold World."
+  },
+  "16": {
+    "name": "Ice Crack World",
+    "wiki": "https://yume.wiki/tagai/Ice_Crack_World",
+    "mapIds": [
+      15,
+      16
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000E3A",
+      "image": "IceCrackWorld.png.png",
+      "Connections": "{{Connection|Gold World}}, {{Connection|Service Rooms}}",
+      "Map ID": "0015 (Chocolate Blood Hand), 0016",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ice Crack World is an area accessible from a pit in Gold World."
+  },
+  "17": {
+    "name": "Service Rooms",
+    "wiki": "https://yume.wiki/tagai/Service_Rooms",
+    "mapIds": [
+      17,
+      27,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#15231F",
+      "headerfontcolor": "#079D31",
+      "image": "ServiceRooms.png",
+      "Effects": "Board",
+      "Events": "Beast of the Service Rooms",
+      "NPCS": "Great Feline Beast",
+      "Connections": "{{Connection|School}}, {{Connection|Ice Crack World}}",
+      "Map ID": "0017, 0027, 0038",
+      "VersionAdded": "}}"
+    },
+    "description": "The Service Rooms are an area accessible from the School's basement in a rusty metal door."
+  },
+  "18": {
+    "name": "School",
+    "wiki": "https://yume.wiki/tagai/School",
+    "mapIds": [
+      13,
+      14,
+      18,
+      19,
+      20,
+      21,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#C48E6C",
+      "headerfontcolor": "#412427",
+      "image": "SchoolTagai.png",
+      "Events": "Little Bird's Flight",
+      "NPCS": "Pupils",
+      "Connections": "{{Connection|Flower World}}, {{Connection|Streetlight Maze}}, {{Connection|Service Rooms}}, {{Connection|Endless Road|one_way_type=NoEntry}}",
+      "Map ID": "0013, 0014, 0018, 0019, 0020, 0021, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The School is an area accessible from the Flower World."
+  },
+  "19": {
+    "name": "School",
+    "wiki": "https://yume.wiki/tagai/School",
+    "mapIds": [
+      13,
+      14,
+      18,
+      19,
+      20,
+      21,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#C48E6C",
+      "headerfontcolor": "#412427",
+      "image": "SchoolTagai.png",
+      "Events": "Little Bird's Flight",
+      "NPCS": "Pupils",
+      "Connections": "{{Connection|Flower World}}, {{Connection|Streetlight Maze}}, {{Connection|Service Rooms}}, {{Connection|Endless Road|one_way_type=NoEntry}}",
+      "Map ID": "0013, 0014, 0018, 0019, 0020, 0021, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The School is an area accessible from the Flower World."
+  },
+  "20": {
+    "name": "School",
+    "wiki": "https://yume.wiki/tagai/School",
+    "mapIds": [
+      13,
+      14,
+      18,
+      19,
+      20,
+      21,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#C48E6C",
+      "headerfontcolor": "#412427",
+      "image": "SchoolTagai.png",
+      "Events": "Little Bird's Flight",
+      "NPCS": "Pupils",
+      "Connections": "{{Connection|Flower World}}, {{Connection|Streetlight Maze}}, {{Connection|Service Rooms}}, {{Connection|Endless Road|one_way_type=NoEntry}}",
+      "Map ID": "0013, 0014, 0018, 0019, 0020, 0021, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The School is an area accessible from the Flower World."
+  },
+  "21": {
+    "name": "School",
+    "wiki": "https://yume.wiki/tagai/School",
+    "mapIds": [
+      13,
+      14,
+      18,
+      19,
+      20,
+      21,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#C48E6C",
+      "headerfontcolor": "#412427",
+      "image": "SchoolTagai.png",
+      "Events": "Little Bird's Flight",
+      "NPCS": "Pupils",
+      "Connections": "{{Connection|Flower World}}, {{Connection|Streetlight Maze}}, {{Connection|Service Rooms}}, {{Connection|Endless Road|one_way_type=NoEntry}}",
+      "Map ID": "0013, 0014, 0018, 0019, 0020, 0021, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The School is an area accessible from the Flower World."
+  },
+  "24": {
+    "name": "Streetlight Maze",
+    "wiki": "https://yume.wiki/tagai/Streetlight_Maze",
+    "mapIds": [
+      24
+    ],
+    "metadata": {
+      "headercolor": "#070A11",
+      "headerfontcolor": "#D29800",
+      "image": "StreetlightMaze.png",
+      "Connections": "{{Connection|School}}, {{Connection|Spiral Towers}}, {{Connection|Aquarium}}, {{Connection|Scaly Passage}}, {{Connection|River Path}}",
+      "Map ID": "0024",
+      "VersionAdded": "}}"
+    },
+    "description": "The Streetlight Maze is an area accessible by interacting with orbs of light in certain parts of Makitsuki's dream world."
+  },
+  "25": {
+    "name": "Spinning Block World",
+    "wiki": "https://yume.wiki/tagai/Spinning_Block_World",
+    "mapIds": [
+      25
+    ],
+    "metadata": {
+      "headercolor": "#EFF7FE",
+      "headerfontcolor": "#5A67A2",
+      "image": "SpinningBlockWorld.png",
+      "Effects": "Shaved Ice",
+      "Connections": "{{Connection|Makitsuki's Nexus}}, {{Connection|Aquarium}}",
+      "Map ID": "0025",
+      "VersionAdded": "}}"
+    },
+    "description": "The Spinning Block World is an area accessible from the light-blue door in Makitsuki's Nexus."
+  },
+  "26": {
+    "name": "Scaly Passage",
+    "wiki": "https://yume.wiki/tagai/Scaly_Passage",
+    "mapIds": [
+      26,
+      37
+    ],
+    "metadata": {
+      "headercolor": "#E2CFC1",
+      "headerfontcolor": "#9B2986",
+      "image": "ScalyPassage.png",
+      "Connections": "{{Connection|Snake World}}, {{Connection|Yellow Stone World}}, {{Connection|Streetlight Maze}}",
+      "Map ID": "0026, 0037",
+      "VersionAdded": "}}"
+    },
+    "description": "The Scaly Passage is an area accessible by interacting with a white snake in a square-shaped pit in the Snake World."
+  },
+  "27": {
+    "name": "Service Rooms",
+    "wiki": "https://yume.wiki/tagai/Service_Rooms",
+    "mapIds": [
+      17,
+      27,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#15231F",
+      "headerfontcolor": "#079D31",
+      "image": "ServiceRooms.png",
+      "Effects": "Board",
+      "Events": "Beast of the Service Rooms",
+      "NPCS": "Great Feline Beast",
+      "Connections": "{{Connection|School}}, {{Connection|Ice Crack World}}",
+      "Map ID": "0017, 0027, 0038",
+      "VersionAdded": "}}"
+    },
+    "description": "The Service Rooms are an area accessible from the School's basement in a rusty metal door."
+  },
+  "29": {
+    "name": "Gelatinous Wilds",
+    "wiki": "https://yume.wiki/tagai/Gelatinous_Wilds",
+    "mapIds": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FF5991",
+      "image": "Tagai-Gelatinouswilds.png",
+      "caption": "Entrance from Yellow Stone World.",
+      "Effects": "Marble",
+      "Connections": "{{Connection|Yellow Stone World}}",
+      "Map ID": "0029, 0030, 0031, 0032, 0033, 0034 (Marble Effect House)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gelatinous Wilds is an area accessible by going between a pair of twin pillars in the Yellow Stone World."
+  },
+  "30": {
+    "name": "Gelatinous Wilds",
+    "wiki": "https://yume.wiki/tagai/Gelatinous_Wilds",
+    "mapIds": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FF5991",
+      "image": "Tagai-Gelatinouswilds.png",
+      "caption": "Entrance from Yellow Stone World.",
+      "Effects": "Marble",
+      "Connections": "{{Connection|Yellow Stone World}}",
+      "Map ID": "0029, 0030, 0031, 0032, 0033, 0034 (Marble Effect House)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gelatinous Wilds is an area accessible by going between a pair of twin pillars in the Yellow Stone World."
+  },
+  "31": {
+    "name": "Gelatinous Wilds",
+    "wiki": "https://yume.wiki/tagai/Gelatinous_Wilds",
+    "mapIds": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FF5991",
+      "image": "Tagai-Gelatinouswilds.png",
+      "caption": "Entrance from Yellow Stone World.",
+      "Effects": "Marble",
+      "Connections": "{{Connection|Yellow Stone World}}",
+      "Map ID": "0029, 0030, 0031, 0032, 0033, 0034 (Marble Effect House)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gelatinous Wilds is an area accessible by going between a pair of twin pillars in the Yellow Stone World."
+  },
+  "32": {
+    "name": "Gelatinous Wilds",
+    "wiki": "https://yume.wiki/tagai/Gelatinous_Wilds",
+    "mapIds": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FF5991",
+      "image": "Tagai-Gelatinouswilds.png",
+      "caption": "Entrance from Yellow Stone World.",
+      "Effects": "Marble",
+      "Connections": "{{Connection|Yellow Stone World}}",
+      "Map ID": "0029, 0030, 0031, 0032, 0033, 0034 (Marble Effect House)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gelatinous Wilds is an area accessible by going between a pair of twin pillars in the Yellow Stone World."
+  },
+  "33": {
+    "name": "Gelatinous Wilds",
+    "wiki": "https://yume.wiki/tagai/Gelatinous_Wilds",
+    "mapIds": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FF5991",
+      "image": "Tagai-Gelatinouswilds.png",
+      "caption": "Entrance from Yellow Stone World.",
+      "Effects": "Marble",
+      "Connections": "{{Connection|Yellow Stone World}}",
+      "Map ID": "0029, 0030, 0031, 0032, 0033, 0034 (Marble Effect House)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gelatinous Wilds is an area accessible by going between a pair of twin pillars in the Yellow Stone World."
+  },
+  "34": {
+    "name": "Gelatinous Wilds",
+    "wiki": "https://yume.wiki/tagai/Gelatinous_Wilds",
+    "mapIds": [
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FF5991",
+      "image": "Tagai-Gelatinouswilds.png",
+      "caption": "Entrance from Yellow Stone World.",
+      "Effects": "Marble",
+      "Connections": "{{Connection|Yellow Stone World}}",
+      "Map ID": "0029, 0030, 0031, 0032, 0033, 0034 (Marble Effect House)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gelatinous Wilds is an area accessible by going between a pair of twin pillars in the Yellow Stone World."
+  },
+  "35": {
+    "name": "River Path",
+    "wiki": "https://yume.wiki/tagai/River_Path",
+    "mapIds": [
+      35,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#6F8996",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Tagai-Riverpath.png",
+      "caption": "Entrance from Streetlight Maze.",
+      "Connections": "{{Connection|Streetlight Maze}}, {{Connection|Suburbs}}",
+      "Map ID": "0035, 0056",
+      "VersionAdded": "}}"
+    },
+    "description": "The River Path is an area accessible from a fence in the Streetlight Maze."
+  },
+  "36": {
+    "name": "Aquarium",
+    "wiki": "https://yume.wiki/tagai/Aquarium",
+    "mapIds": [
+      36,
+      49
+    ],
+    "metadata": {
+      "headercolor": "#1C1C2D",
+      "headerfontcolor": "#03BAA2",
+      "image": "AquariamTagai.png",
+      "Events": "Menu Theme Change",
+      "NPCS": "Aquarium Attendant",
+      "Connections": "{{Connection|Spinning Block World}}, {{Connection|Streetlight Maze}}",
+      "Map ID": "0036, 0049",
+      "VersionAdded": "}}"
+    },
+    "description": "The Aquarium is an area accessible from a blue structure in the Spinning Block World."
+  },
+  "37": {
+    "name": "Scaly Passage",
+    "wiki": "https://yume.wiki/tagai/Scaly_Passage",
+    "mapIds": [
+      26,
+      37
+    ],
+    "metadata": {
+      "headercolor": "#E2CFC1",
+      "headerfontcolor": "#9B2986",
+      "image": "ScalyPassage.png",
+      "Connections": "{{Connection|Snake World}}, {{Connection|Yellow Stone World}}, {{Connection|Streetlight Maze}}",
+      "Map ID": "0026, 0037",
+      "VersionAdded": "}}"
+    },
+    "description": "The Scaly Passage is an area accessible by interacting with a white snake in a square-shaped pit in the Snake World."
+  },
+  "38": {
+    "name": "Service Rooms",
+    "wiki": "https://yume.wiki/tagai/Service_Rooms",
+    "mapIds": [
+      17,
+      27,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#15231F",
+      "headerfontcolor": "#079D31",
+      "image": "ServiceRooms.png",
+      "Effects": "Board",
+      "Events": "Beast of the Service Rooms",
+      "NPCS": "Great Feline Beast",
+      "Connections": "{{Connection|School}}, {{Connection|Ice Crack World}}",
+      "Map ID": "0017, 0027, 0038",
+      "VersionAdded": "}}"
+    },
+    "description": "The Service Rooms are an area accessible from the School's basement in a rusty metal door."
+  },
+  "39": {
+    "name": "Blue Tree World",
+    "wiki": "https://yume.wiki/tagai/Blue_Tree_World",
+    "mapIds": [
+      39
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00AFE6",
+      "image": "BlueTreeWorld.png",
+      "Effects": "Bonfire",
+      "Connections": "{{Connection|Makitsuki's Nexus}}, {{Connection|Spiral Towers}}",
+      "Map ID": "0039",
+      "VersionAdded": "}}"
+    },
+    "description": "The Blue Tree World is an area accessible from the dark-blue door with a fiery pattern in Makitsuki's Nexus."
+  },
+  "40": {
+    "name": "Spiral Towers",
+    "wiki": "https://yume.wiki/tagai/Spiral_Towers",
+    "mapIds": [
+      40,
+      54
+    ],
+    "metadata": {
+      "headercolor": "#263778",
+      "headerfontcolor": "#FF9CB5",
+      "image": "SpiralTowers.png",
+      "Connections": "{{Connection|Blue Tree World}}, {{Connection|Streetlight Maze}}, {{Connection|Ribbon Stairway}}",
+      "Map ID": "0040, 0054",
+      "VersionAdded": "}}"
+    },
+    "description": "The Spiral Towers is an area accessible by going between a pair of pink structures in Blue Tree World."
+  },
+  "41": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/tagai/Apartments",
+    "mapIds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#07134b",
+      "headerfontcolor": "#ffa77e",
+      "image": "Tagai-Apartments.png",
+      "caption": "Entrance from Suburbs.",
+      "Effects": "Loose Hair",
+      "Events": "Sisterly Hug",
+      "NPCS": "Amorphous Giants, Sakiyuki",
+      "Connections": "{{Connection|Bedroom|one_way_type=NoReturn}}, {{Connection|Suburbs}}",
+      "Map ID": "0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0050, 0051",
+      "VersionAdded": "}}"
+    },
+    "description": "The Apartments is an area accessible at the end of the Suburbs."
+  },
+  "42": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/tagai/Apartments",
+    "mapIds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#07134b",
+      "headerfontcolor": "#ffa77e",
+      "image": "Tagai-Apartments.png",
+      "caption": "Entrance from Suburbs.",
+      "Effects": "Loose Hair",
+      "Events": "Sisterly Hug",
+      "NPCS": "Amorphous Giants, Sakiyuki",
+      "Connections": "{{Connection|Bedroom|one_way_type=NoReturn}}, {{Connection|Suburbs}}",
+      "Map ID": "0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0050, 0051",
+      "VersionAdded": "}}"
+    },
+    "description": "The Apartments is an area accessible at the end of the Suburbs."
+  },
+  "43": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/tagai/Apartments",
+    "mapIds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#07134b",
+      "headerfontcolor": "#ffa77e",
+      "image": "Tagai-Apartments.png",
+      "caption": "Entrance from Suburbs.",
+      "Effects": "Loose Hair",
+      "Events": "Sisterly Hug",
+      "NPCS": "Amorphous Giants, Sakiyuki",
+      "Connections": "{{Connection|Bedroom|one_way_type=NoReturn}}, {{Connection|Suburbs}}",
+      "Map ID": "0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0050, 0051",
+      "VersionAdded": "}}"
+    },
+    "description": "The Apartments is an area accessible at the end of the Suburbs."
+  },
+  "44": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/tagai/Apartments",
+    "mapIds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#07134b",
+      "headerfontcolor": "#ffa77e",
+      "image": "Tagai-Apartments.png",
+      "caption": "Entrance from Suburbs.",
+      "Effects": "Loose Hair",
+      "Events": "Sisterly Hug",
+      "NPCS": "Amorphous Giants, Sakiyuki",
+      "Connections": "{{Connection|Bedroom|one_way_type=NoReturn}}, {{Connection|Suburbs}}",
+      "Map ID": "0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0050, 0051",
+      "VersionAdded": "}}"
+    },
+    "description": "The Apartments is an area accessible at the end of the Suburbs."
+  },
+  "45": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/tagai/Apartments",
+    "mapIds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#07134b",
+      "headerfontcolor": "#ffa77e",
+      "image": "Tagai-Apartments.png",
+      "caption": "Entrance from Suburbs.",
+      "Effects": "Loose Hair",
+      "Events": "Sisterly Hug",
+      "NPCS": "Amorphous Giants, Sakiyuki",
+      "Connections": "{{Connection|Bedroom|one_way_type=NoReturn}}, {{Connection|Suburbs}}",
+      "Map ID": "0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0050, 0051",
+      "VersionAdded": "}}"
+    },
+    "description": "The Apartments is an area accessible at the end of the Suburbs."
+  },
+  "46": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/tagai/Apartments",
+    "mapIds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#07134b",
+      "headerfontcolor": "#ffa77e",
+      "image": "Tagai-Apartments.png",
+      "caption": "Entrance from Suburbs.",
+      "Effects": "Loose Hair",
+      "Events": "Sisterly Hug",
+      "NPCS": "Amorphous Giants, Sakiyuki",
+      "Connections": "{{Connection|Bedroom|one_way_type=NoReturn}}, {{Connection|Suburbs}}",
+      "Map ID": "0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0050, 0051",
+      "VersionAdded": "}}"
+    },
+    "description": "The Apartments is an area accessible at the end of the Suburbs."
+  },
+  "47": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/tagai/Apartments",
+    "mapIds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#07134b",
+      "headerfontcolor": "#ffa77e",
+      "image": "Tagai-Apartments.png",
+      "caption": "Entrance from Suburbs.",
+      "Effects": "Loose Hair",
+      "Events": "Sisterly Hug",
+      "NPCS": "Amorphous Giants, Sakiyuki",
+      "Connections": "{{Connection|Bedroom|one_way_type=NoReturn}}, {{Connection|Suburbs}}",
+      "Map ID": "0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0050, 0051",
+      "VersionAdded": "}}"
+    },
+    "description": "The Apartments is an area accessible at the end of the Suburbs."
+  },
+  "48": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/tagai/Apartments",
+    "mapIds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#07134b",
+      "headerfontcolor": "#ffa77e",
+      "image": "Tagai-Apartments.png",
+      "caption": "Entrance from Suburbs.",
+      "Effects": "Loose Hair",
+      "Events": "Sisterly Hug",
+      "NPCS": "Amorphous Giants, Sakiyuki",
+      "Connections": "{{Connection|Bedroom|one_way_type=NoReturn}}, {{Connection|Suburbs}}",
+      "Map ID": "0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0050, 0051",
+      "VersionAdded": "}}"
+    },
+    "description": "The Apartments is an area accessible at the end of the Suburbs."
+  },
+  "49": {
+    "name": "Aquarium",
+    "wiki": "https://yume.wiki/tagai/Aquarium",
+    "mapIds": [
+      36,
+      49
+    ],
+    "metadata": {
+      "headercolor": "#1C1C2D",
+      "headerfontcolor": "#03BAA2",
+      "image": "AquariamTagai.png",
+      "Events": "Menu Theme Change",
+      "NPCS": "Aquarium Attendant",
+      "Connections": "{{Connection|Spinning Block World}}, {{Connection|Streetlight Maze}}",
+      "Map ID": "0036, 0049",
+      "VersionAdded": "}}"
+    },
+    "description": "The Aquarium is an area accessible from a blue structure in the Spinning Block World."
+  },
+  "50": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/tagai/Apartments",
+    "mapIds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#07134b",
+      "headerfontcolor": "#ffa77e",
+      "image": "Tagai-Apartments.png",
+      "caption": "Entrance from Suburbs.",
+      "Effects": "Loose Hair",
+      "Events": "Sisterly Hug",
+      "NPCS": "Amorphous Giants, Sakiyuki",
+      "Connections": "{{Connection|Bedroom|one_way_type=NoReturn}}, {{Connection|Suburbs}}",
+      "Map ID": "0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0050, 0051",
+      "VersionAdded": "}}"
+    },
+    "description": "The Apartments is an area accessible at the end of the Suburbs."
+  },
+  "51": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/tagai/Apartments",
+    "mapIds": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#07134b",
+      "headerfontcolor": "#ffa77e",
+      "image": "Tagai-Apartments.png",
+      "caption": "Entrance from Suburbs.",
+      "Effects": "Loose Hair",
+      "Events": "Sisterly Hug",
+      "NPCS": "Amorphous Giants, Sakiyuki",
+      "Connections": "{{Connection|Bedroom|one_way_type=NoReturn}}, {{Connection|Suburbs}}",
+      "Map ID": "0041, 0042, 0043, 0044, 0045, 0046, 0047, 0048, 0050, 0051",
+      "VersionAdded": "}}"
+    },
+    "description": "The Apartments is an area accessible at the end of the Suburbs."
+  },
+  "52": {
+    "name": "School",
+    "wiki": "https://yume.wiki/tagai/School",
+    "mapIds": [
+      13,
+      14,
+      18,
+      19,
+      20,
+      21,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#C48E6C",
+      "headerfontcolor": "#412427",
+      "image": "SchoolTagai.png",
+      "Events": "Little Bird's Flight",
+      "NPCS": "Pupils",
+      "Connections": "{{Connection|Flower World}}, {{Connection|Streetlight Maze}}, {{Connection|Service Rooms}}, {{Connection|Endless Road|one_way_type=NoEntry}}",
+      "Map ID": "0013, 0014, 0018, 0019, 0020, 0021, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The School is an area accessible from the Flower World."
+  },
+  "53": {
+    "name": "Ribbon Stairway",
+    "wiki": "https://yume.wiki/tagai/Ribbon_Stairway",
+    "mapIds": [
+      53,
+      55,
+      83
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#90FFFF",
+      "image": "Tagai-Ribbonstairway.png",
+      "caption": "Entrance from Spiral Towers.",
+      "Effects": "Little Bird",
+      "NPCS": "White Bird",
+      "Connections": "{{Connection|Spiral Towers}}, {{Connection|Shadow Puppet World}}",
+      "Map ID": "0053, 0055, 0083 (Blue Flower Path)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ribbon Stairway is an area accessible from one of the Spiral Towers."
+  },
+  "54": {
+    "name": "Spiral Towers",
+    "wiki": "https://yume.wiki/tagai/Spiral_Towers",
+    "mapIds": [
+      40,
+      54
+    ],
+    "metadata": {
+      "headercolor": "#263778",
+      "headerfontcolor": "#FF9CB5",
+      "image": "SpiralTowers.png",
+      "Connections": "{{Connection|Blue Tree World}}, {{Connection|Streetlight Maze}}, {{Connection|Ribbon Stairway}}",
+      "Map ID": "0040, 0054",
+      "VersionAdded": "}}"
+    },
+    "description": "The Spiral Towers is an area accessible by going between a pair of pink structures in Blue Tree World."
+  },
+  "55": {
+    "name": "Ribbon Stairway",
+    "wiki": "https://yume.wiki/tagai/Ribbon_Stairway",
+    "mapIds": [
+      53,
+      55,
+      83
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#90FFFF",
+      "image": "Tagai-Ribbonstairway.png",
+      "caption": "Entrance from Spiral Towers.",
+      "Effects": "Little Bird",
+      "NPCS": "White Bird",
+      "Connections": "{{Connection|Spiral Towers}}, {{Connection|Shadow Puppet World}}",
+      "Map ID": "0053, 0055, 0083 (Blue Flower Path)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ribbon Stairway is an area accessible from one of the Spiral Towers."
+  },
+  "56": {
+    "name": "River Path",
+    "wiki": "https://yume.wiki/tagai/River_Path",
+    "mapIds": [
+      35,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#6F8996",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Tagai-Riverpath.png",
+      "caption": "Entrance from Streetlight Maze.",
+      "Connections": "{{Connection|Streetlight Maze}}, {{Connection|Suburbs}}",
+      "Map ID": "0035, 0056",
+      "VersionAdded": "}}"
+    },
+    "description": "The River Path is an area accessible from a fence in the Streetlight Maze."
+  },
+  "57": {
+    "name": "Suburbs",
+    "wiki": "https://yume.wiki/tagai/Suburbs",
+    "mapIds": [
+      57,
+      58,
+      59,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#9AD9FB",
+      "headerfontcolor": "#000000",
+      "image": "Tagai-Suburbs.png",
+      "caption": "Entrance from River Path.",
+      "Connections": "{{Connection|River Path}}, {{Connection|Apartments}}",
+      "Map ID": "0057, 0058, 0059, 0060 (Apartments Entrance)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Suburbs is an area accessible from the eastern exit of the River Path."
+  },
+  "58": {
+    "name": "Suburbs",
+    "wiki": "https://yume.wiki/tagai/Suburbs",
+    "mapIds": [
+      57,
+      58,
+      59,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#9AD9FB",
+      "headerfontcolor": "#000000",
+      "image": "Tagai-Suburbs.png",
+      "caption": "Entrance from River Path.",
+      "Connections": "{{Connection|River Path}}, {{Connection|Apartments}}",
+      "Map ID": "0057, 0058, 0059, 0060 (Apartments Entrance)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Suburbs is an area accessible from the eastern exit of the River Path."
+  },
+  "59": {
+    "name": "Suburbs",
+    "wiki": "https://yume.wiki/tagai/Suburbs",
+    "mapIds": [
+      57,
+      58,
+      59,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#9AD9FB",
+      "headerfontcolor": "#000000",
+      "image": "Tagai-Suburbs.png",
+      "caption": "Entrance from River Path.",
+      "Connections": "{{Connection|River Path}}, {{Connection|Apartments}}",
+      "Map ID": "0057, 0058, 0059, 0060 (Apartments Entrance)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Suburbs is an area accessible from the eastern exit of the River Path."
+  },
+  "60": {
+    "name": "Suburbs",
+    "wiki": "https://yume.wiki/tagai/Suburbs",
+    "mapIds": [
+      57,
+      58,
+      59,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#9AD9FB",
+      "headerfontcolor": "#000000",
+      "image": "Tagai-Suburbs.png",
+      "caption": "Entrance from River Path.",
+      "Connections": "{{Connection|River Path}}, {{Connection|Apartments}}",
+      "Map ID": "0057, 0058, 0059, 0060 (Apartments Entrance)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Suburbs is an area accessible from the eastern exit of the River Path."
+  },
+  "61": {
+    "name": "Cannibal's Carnival",
+    "wiki": "https://yume.wiki/tagai/Cannibal%27s_Carnival",
+    "mapIds": [
+      61
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FF5EA6",
+      "image": "Tagai-Cannibalscarnival.png",
+      "caption": "Entrance from Sakiyuki's Nexus.",
+      "Effects": "Butter Knife",
+      "Connections": "{{Connection|Sakiyuki's Nexus}}, {{Connection|Underworldly Passage}}",
+      "Map ID": "0061",
+      "VersionAdded": "}}"
+    },
+    "description": "The '''Cannibal's Carnival''' is an area accessible from the red door in Sakiyuki's Nexus."
+  },
+  "63": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/tagai/Bedroom",
+    "mapIds": [
+      4,
+      5,
+      9,
+      63,
+      77,
+      78
+    ],
+    "metadata": {
+      "headercolor": "#F5EFEA",
+      "headerfontcolor": "#B44F18",
+      "image": "TagaiBedroom.png",
+      "Connections": "{{Connection|Underground Room}}, {{Connection|Endless Road|one_way_type=NoReturn}}, {{Connection|Apartments|one_way_type=NoReturn|unlock_conditions=Requires having the Loose Hair effect.}}, {{Connection|Makitsuki's Nexus}}, {{Connection|Sakiyuki's Nexus|unlock_conditions=After completing the first act.}}",
+      "Map ID": "0004, 0005, 0009, 0063, 0077, 0078",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bedroom is the dream world's base camp."
+  },
+  "65": {
+    "name": "Sakiyuki's Nexus",
+    "wiki": "https://yume.wiki/tagai/Sakiyuki%27s_Nexus",
+    "mapIds": [
+      65
+    ],
+    "metadata": {
+      "headercolor": "#0B2563",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Tagai-Sakiyukinexus.png",
+      "Connections": "{{Connection|Bedroom}}, {{Connection|Burner World}}, {{Connection|Cannibal's Carnival}}, {{Connection|Snowy Settlement}}, {{Connection|Soap World}}",
+      "Map ID": "0065",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Sakiyuki's Nexus''' is the starting point of Sakiyuki's dream world."
+  },
+  "66": {
+    "name": "Burner World",
+    "wiki": "https://yume.wiki/tagai/Burner_World",
+    "mapIds": [
+      66
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ACFFFF",
+      "image": "Tagai-Burnerworld.png",
+      "caption": "Entrance from Sakiyuki's Nexus.",
+      "Effects": "Boar Piglet",
+      "NPCS": "Boar Piglet",
+      "Connections": "{{Connection|Sakiyuki's Nexus}}, {{Connection|Ribbon Passage}}",
+      "Map ID": "0066",
+      "VersionAdded": "}}"
+    },
+    "description": "The Burner World is an area accessible from the dark blue door in Sakiyuki's Nexus."
+  },
+  "67": {
+    "name": "Snowy Settlement",
+    "wiki": "https://yume.wiki/tagai/Snowy_Settlement",
+    "mapIds": [
+      67,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#1656A0",
+      "image": "Tagai-Snowysettlement.png",
+      "Effects": "Plum Tree",
+      "caption": "Entrance from Sakiyuki's Nexus.",
+      "Connections": "{{Connection|Sakiyuki's Nexus}}, {{Connection|Monochrome Park}}",
+      "Map ID": "0067, 0068",
+      "VersionAdded": "}}"
+    },
+    "description": "The Snowy Settlement is an area accessible from the light brown door in Sakiyuki's Nexus."
+  },
+  "68": {
+    "name": "Snowy Settlement",
+    "wiki": "https://yume.wiki/tagai/Snowy_Settlement",
+    "mapIds": [
+      67,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#1656A0",
+      "image": "Tagai-Snowysettlement.png",
+      "Effects": "Plum Tree",
+      "caption": "Entrance from Sakiyuki's Nexus.",
+      "Connections": "{{Connection|Sakiyuki's Nexus}}, {{Connection|Monochrome Park}}",
+      "Map ID": "0067, 0068",
+      "VersionAdded": "}}"
+    },
+    "description": "The Snowy Settlement is an area accessible from the light brown door in Sakiyuki's Nexus."
+  },
+  "69": {
+    "name": "Soap World",
+    "wiki": "https://yume.wiki/tagai/Soap_World",
+    "mapIds": [
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EBD7E1",
+      "headerfontcolor": "#000000",
+      "image": "Tagai-Soapworld.png",
+      "caption": "Entrance from Sakiyuki's Nexus.",
+      "Connections": "{{Connection|Sakiyuki's Nexus}}, {{Connection|Water Purification Building}}",
+      "Map ID": "0069, 0070",
+      "VersionAdded": "}}"
+    },
+    "description": "The Soap World is an area accessible from the light blue door in Sakiyuki's Nexus."
+  },
+  "70": {
+    "name": "Soap World",
+    "wiki": "https://yume.wiki/tagai/Soap_World",
+    "mapIds": [
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EBD7E1",
+      "headerfontcolor": "#000000",
+      "image": "Tagai-Soapworld.png",
+      "caption": "Entrance from Sakiyuki's Nexus.",
+      "Connections": "{{Connection|Sakiyuki's Nexus}}, {{Connection|Water Purification Building}}",
+      "Map ID": "0069, 0070",
+      "VersionAdded": "}}"
+    },
+    "description": "The Soap World is an area accessible from the light blue door in Sakiyuki's Nexus."
+  },
+  "71": {
+    "name": "Shadow Puppet World",
+    "wiki": "https://yume.wiki/tagai/Shadow_Puppet_World",
+    "mapIds": [
+      71,
+      84
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FF6F3B",
+      "image": "Tagai-Shadowpuppetworld.png",
+      "caption": "Entrance from Ribbon Stairway.",
+      "Effects": "Tray",
+      "Connections": "{{Connection|Ribbon Stairway}}",
+      "Map ID": "0071, 0084",
+      "VersionAdded": "}}"
+    },
+    "description": "The Shadow Puppet is an area accessible from the Blue Flower Passage in Ribbon Stairway."
+  },
+  "73": {
+    "name": "Water Purification Building",
+    "wiki": "https://yume.wiki/tagai/Water_Purification_Building",
+    "mapIds": [
+      73,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#4B5368",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Tagai-Waterpurification.png",
+      "caption": "Entrance from Soap World.",
+      "Effects": "Kappa",
+      "Connections": "{{Connection|Soap World}}",
+      "Map ID": "0073, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "The Water Purification Building is an area accessible from a metallic corridor in the Soap World."
+  },
+  "74": {
+    "name": "Ribbon Passage",
+    "wiki": "https://yume.wiki/tagai/Ribbon_Passage",
+    "mapIds": [
+      74,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#A82A00",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Tagai-Ribbonpassage.png",
+      "caption": "Entrance from Burner World.",
+      "Connections": "{{Connection|Thread Maze}}, {{Connection|Burner World}}",
+      "Map ID": "0074, 0079",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ribbon Passage is an area accessible from the carnival tent in Burner World."
+  },
+  "75": {
+    "name": "Thread Maze",
+    "wiki": "https://yume.wiki/tagai/Thread_Maze",
+    "mapIds": [
+      75
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FF4C4C",
+      "image": "Tagai-Threadmaze.png",
+      "Connections": "{{Connection|Underworldly Passage}}, {{Connection|Ribbon Passage}}",
+      "Map ID": "0075",
+      "VersionAdded": "}}"
+    },
+    "description": "The Thread Maze is an area accessible from the Underworldly Passage or the Ribbon Passage."
+  },
+  "76": {
+    "name": "Underground Room",
+    "wiki": "https://yume.wiki/tagai/Underground_Room",
+    "mapIds": [
+      2,
+      76
+    ],
+    "metadata": {
+      "headercolor": "#A7A09F",
+      "headerfontcolor": "#000000",
+      "image": "Tagai-Undergroundroom.png",
+      "Connections": "{{Connection|Bedroom}}",
+      "Map ID": "0002, 0076",
+      "VersionAdded": "}}"
+    },
+    "description": "The Underground Room is where the game's first act, centering around Makitsuki, starts."
+  },
+  "77": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/tagai/Bedroom",
+    "mapIds": [
+      4,
+      5,
+      9,
+      63,
+      77,
+      78
+    ],
+    "metadata": {
+      "headercolor": "#F5EFEA",
+      "headerfontcolor": "#B44F18",
+      "image": "TagaiBedroom.png",
+      "Connections": "{{Connection|Underground Room}}, {{Connection|Endless Road|one_way_type=NoReturn}}, {{Connection|Apartments|one_way_type=NoReturn|unlock_conditions=Requires having the Loose Hair effect.}}, {{Connection|Makitsuki's Nexus}}, {{Connection|Sakiyuki's Nexus|unlock_conditions=After completing the first act.}}",
+      "Map ID": "0004, 0005, 0009, 0063, 0077, 0078",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bedroom is the dream world's base camp."
+  },
+  "78": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/tagai/Bedroom",
+    "mapIds": [
+      4,
+      5,
+      9,
+      63,
+      77,
+      78
+    ],
+    "metadata": {
+      "headercolor": "#F5EFEA",
+      "headerfontcolor": "#B44F18",
+      "image": "TagaiBedroom.png",
+      "Connections": "{{Connection|Underground Room}}, {{Connection|Endless Road|one_way_type=NoReturn}}, {{Connection|Apartments|one_way_type=NoReturn|unlock_conditions=Requires having the Loose Hair effect.}}, {{Connection|Makitsuki's Nexus}}, {{Connection|Sakiyuki's Nexus|unlock_conditions=After completing the first act.}}",
+      "Map ID": "0004, 0005, 0009, 0063, 0077, 0078",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bedroom is the dream world's base camp."
+  },
+  "79": {
+    "name": "Ribbon Passage",
+    "wiki": "https://yume.wiki/tagai/Ribbon_Passage",
+    "mapIds": [
+      74,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#A82A00",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Tagai-Ribbonpassage.png",
+      "caption": "Entrance from Burner World.",
+      "Connections": "{{Connection|Thread Maze}}, {{Connection|Burner World}}",
+      "Map ID": "0074, 0079",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ribbon Passage is an area accessible from the carnival tent in Burner World."
+  },
+  "80": {
+    "name": "Underworldly Passage",
+    "wiki": "https://yume.wiki/tagai/Underworldly_Passage",
+    "mapIds": [
+      80,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#FF5985",
+      "headerfontcolor": "#000000",
+      "image": "Tagai-Underworldlypassage.png",
+      "Connections": "{{Connection|Cannibal's Carnival}}, {{Connection|Thread Maze}}",
+      "Map ID": "0080, 0081",
+      "VersionAdded": "}}"
+    },
+    "description": "The Underworldly Passage is an area accessible from the tent-like corpse in Cannibal's Carnival."
+  },
+  "81": {
+    "name": "Underworldly Passage",
+    "wiki": "https://yume.wiki/tagai/Underworldly_Passage",
+    "mapIds": [
+      80,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#FF5985",
+      "headerfontcolor": "#000000",
+      "image": "Tagai-Underworldlypassage.png",
+      "Connections": "{{Connection|Cannibal's Carnival}}, {{Connection|Thread Maze}}",
+      "Map ID": "0080, 0081",
+      "VersionAdded": "}}"
+    },
+    "description": "The Underworldly Passage is an area accessible from the tent-like corpse in Cannibal's Carnival."
+  },
+  "82": {
+    "name": "Water Purification Building",
+    "wiki": "https://yume.wiki/tagai/Water_Purification_Building",
+    "mapIds": [
+      73,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#4B5368",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Tagai-Waterpurification.png",
+      "caption": "Entrance from Soap World.",
+      "Effects": "Kappa",
+      "Connections": "{{Connection|Soap World}}",
+      "Map ID": "0073, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "The Water Purification Building is an area accessible from a metallic corridor in the Soap World."
+  },
+  "83": {
+    "name": "Ribbon Stairway",
+    "wiki": "https://yume.wiki/tagai/Ribbon_Stairway",
+    "mapIds": [
+      53,
+      55,
+      83
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#90FFFF",
+      "image": "Tagai-Ribbonstairway.png",
+      "caption": "Entrance from Spiral Towers.",
+      "Effects": "Little Bird",
+      "NPCS": "White Bird",
+      "Connections": "{{Connection|Spiral Towers}}, {{Connection|Shadow Puppet World}}",
+      "Map ID": "0053, 0055, 0083 (Blue Flower Path)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ribbon Stairway is an area accessible from one of the Spiral Towers."
+  },
+  "84": {
+    "name": "Shadow Puppet World",
+    "wiki": "https://yume.wiki/tagai/Shadow_Puppet_World",
+    "mapIds": [
+      71,
+      84
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FF6F3B",
+      "image": "Tagai-Shadowpuppetworld.png",
+      "caption": "Entrance from Ribbon Stairway.",
+      "Effects": "Tray",
+      "Connections": "{{Connection|Ribbon Stairway}}",
+      "Map ID": "0071, 0084",
+      "VersionAdded": "}}"
+    },
+    "description": "The Shadow Puppet is an area accessible from the Blue Flower Passage in Ribbon Stairway."
+  },
+  "85": {
+    "name": "Monochrome Park",
+    "wiki": "https://yume.wiki/tagai/Monochrome_Park",
+    "mapIds": [
+      85,
+      86,
+      87
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "black",
+      "image": "Tagai-Monochromepark.png",
+      "caption": "Entrance from Snowy Settlement.",
+      "Effects": "Stuffed Animal",
+      "Events": "Carp Banner",
+      "Connections": "{{Connection|Snowy Settlement}}",
+      "Map ID": "0085, 0086, 0087 (Giant Stuffed Animal)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Monochrome Park is an area accessible by interacting with a road sign in an igloo hidden within Snowy Settlement."
+  },
+  "86": {
+    "name": "Monochrome Park",
+    "wiki": "https://yume.wiki/tagai/Monochrome_Park",
+    "mapIds": [
+      85,
+      86,
+      87
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "black",
+      "image": "Tagai-Monochromepark.png",
+      "caption": "Entrance from Snowy Settlement.",
+      "Effects": "Stuffed Animal",
+      "Events": "Carp Banner",
+      "Connections": "{{Connection|Snowy Settlement}}",
+      "Map ID": "0085, 0086, 0087 (Giant Stuffed Animal)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Monochrome Park is an area accessible by interacting with a road sign in an igloo hidden within Snowy Settlement."
+  },
+  "87": {
+    "name": "Monochrome Park",
+    "wiki": "https://yume.wiki/tagai/Monochrome_Park",
+    "mapIds": [
+      85,
+      86,
+      87
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "black",
+      "image": "Tagai-Monochromepark.png",
+      "caption": "Entrance from Snowy Settlement.",
+      "Effects": "Stuffed Animal",
+      "Events": "Carp Banner",
+      "Connections": "{{Connection|Snowy Settlement}}",
+      "Map ID": "0085, 0086, 0087 (Giant Stuffed Animal)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Monochrome Park is an area accessible by interacting with a road sign in an igloo hidden within Snowy Settlement."
+  }
+}

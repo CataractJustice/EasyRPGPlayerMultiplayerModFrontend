@@ -1,0 +1,1534 @@
+{
+  "1": {
+    "name": "Tanuki Woods",
+    "wiki": "https://yume.wiki/braingirl/Tanuki_Woods",
+    "mapIds": [
+      1,
+      2,
+      4
+    ],
+    "metadata": {
+      "headercolor": "#5a8c41",
+      "headerfontcolor": "#663a19",
+      "image": "Tanuki woods.png",
+      "Effects": "Swimsuit (Pseudo-Effect), Towel (Pseudo-Effect)",
+      "Events": "TV Channels",
+      "BGM": "NTRGRL (Woods) Drag Me Down (Hot Springs)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Museum}}, {{Connection|River Path}}",
+      "Map ID": "0001, 0002, 0004",
+      "NPCS": "}}"
+    },
+    "description": "Tanuki Woods is an area accessible from the golden tanuki statue in Streets Hub's northeastern section."
+  },
+  "2": {
+    "name": "Tanuki Woods",
+    "wiki": "https://yume.wiki/braingirl/Tanuki_Woods",
+    "mapIds": [
+      1,
+      2,
+      4
+    ],
+    "metadata": {
+      "headercolor": "#5a8c41",
+      "headerfontcolor": "#663a19",
+      "image": "Tanuki woods.png",
+      "Effects": "Swimsuit (Pseudo-Effect), Towel (Pseudo-Effect)",
+      "Events": "TV Channels",
+      "BGM": "NTRGRL (Woods) Drag Me Down (Hot Springs)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Museum}}, {{Connection|River Path}}",
+      "Map ID": "0001, 0002, 0004",
+      "NPCS": "}}"
+    },
+    "description": "Tanuki Woods is an area accessible from the golden tanuki statue in Streets Hub's northeastern section."
+  },
+  "3": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "4": {
+    "name": "Tanuki Woods",
+    "wiki": "https://yume.wiki/braingirl/Tanuki_Woods",
+    "mapIds": [
+      1,
+      2,
+      4
+    ],
+    "metadata": {
+      "headercolor": "#5a8c41",
+      "headerfontcolor": "#663a19",
+      "image": "Tanuki woods.png",
+      "Effects": "Swimsuit (Pseudo-Effect), Towel (Pseudo-Effect)",
+      "Events": "TV Channels",
+      "BGM": "NTRGRL (Woods) Drag Me Down (Hot Springs)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Museum}}, {{Connection|River Path}}",
+      "Map ID": "0001, 0002, 0004",
+      "NPCS": "}}"
+    },
+    "description": "Tanuki Woods is an area accessible from the golden tanuki statue in Streets Hub's northeastern section."
+  },
+  "5": {
+    "name": "Hamlet",
+    "wiki": "https://yume.wiki/braingirl/Hamlet",
+    "mapIds": [
+      5,
+      10,
+      11
+    ],
+    "metadata": {
+      "headercolor": "#8d7747",
+      "headerfontcolor": "#43352e",
+      "image": "Hamlet.png",
+      "Events": "Ambush",
+      "BGM": "Spider Spider",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Cellar}}, {{Connection|Graveyard}}",
+      "Map ID": "0005, 0010, 0011",
+      "NPCS": "}}"
+    },
+    "description": "The Hamlet is an area accessible from the statue of a crow's head in Streets Hub's northwestern section."
+  },
+  "6": {
+    "name": "Ecstasy Grasslands",
+    "wiki": "https://yume.wiki/braingirl/Ecstasy_Grasslands",
+    "mapIds": [
+      6,
+      7,
+      8,
+      13,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#667ba3",
+      "headerfontcolor": "#603944",
+      "image": "Ecstasy_grasslands.png",
+      "Events": "Labyrinth Tunes",
+      "BGM": "What a nice day, Sheep Rave (Grasslands Labyrinth Speakers)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Cubic Ruins}}",
+      "Map ID": "0006, 0007, 0008, 0013, 0050",
+      "NPCS": "Leonard, Morris }}"
+    },
+    "description": "The Ecstasy Grasslands are an area accessible from the bush-like creature in Streets Hub's southwestern section.   ==Features== The Ecstasy Grasslands are a large field of blue grass with scattered towering bushes and cubic structures that have eyes and mouths. There is a pair of small lakes, one of which has an isle with a fast-moving bug running around. Inhabiting the area are humanoid creatures with avian heads, as well as green bugs. By entering the open mouths on the structures, Mikan can enter the Grasslands Labyrinth's different sections from various starting points."
+  },
+  "7": {
+    "name": "Ecstasy Grasslands",
+    "wiki": "https://yume.wiki/braingirl/Ecstasy_Grasslands",
+    "mapIds": [
+      6,
+      7,
+      8,
+      13,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#667ba3",
+      "headerfontcolor": "#603944",
+      "image": "Ecstasy_grasslands.png",
+      "Events": "Labyrinth Tunes",
+      "BGM": "What a nice day, Sheep Rave (Grasslands Labyrinth Speakers)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Cubic Ruins}}",
+      "Map ID": "0006, 0007, 0008, 0013, 0050",
+      "NPCS": "Leonard, Morris }}"
+    },
+    "description": "The Ecstasy Grasslands are an area accessible from the bush-like creature in Streets Hub's southwestern section.   ==Features== The Ecstasy Grasslands are a large field of blue grass with scattered towering bushes and cubic structures that have eyes and mouths. There is a pair of small lakes, one of which has an isle with a fast-moving bug running around. Inhabiting the area are humanoid creatures with avian heads, as well as green bugs. By entering the open mouths on the structures, Mikan can enter the Grasslands Labyrinth's different sections from various starting points."
+  },
+  "8": {
+    "name": "Ecstasy Grasslands",
+    "wiki": "https://yume.wiki/braingirl/Ecstasy_Grasslands",
+    "mapIds": [
+      6,
+      7,
+      8,
+      13,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#667ba3",
+      "headerfontcolor": "#603944",
+      "image": "Ecstasy_grasslands.png",
+      "Events": "Labyrinth Tunes",
+      "BGM": "What a nice day, Sheep Rave (Grasslands Labyrinth Speakers)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Cubic Ruins}}",
+      "Map ID": "0006, 0007, 0008, 0013, 0050",
+      "NPCS": "Leonard, Morris }}"
+    },
+    "description": "The Ecstasy Grasslands are an area accessible from the bush-like creature in Streets Hub's southwestern section.   ==Features== The Ecstasy Grasslands are a large field of blue grass with scattered towering bushes and cubic structures that have eyes and mouths. There is a pair of small lakes, one of which has an isle with a fast-moving bug running around. Inhabiting the area are humanoid creatures with avian heads, as well as green bugs. By entering the open mouths on the structures, Mikan can enter the Grasslands Labyrinth's different sections from various starting points."
+  },
+  "9": {
+    "name": "Streets Hub",
+    "wiki": "https://yume.wiki/braingirl/Streets_Hub",
+    "mapIds": [
+      9
+    ],
+    "metadata": {
+      "headercolor": "#2a243b",
+      "headerfontcolor": "#c5c1d7",
+      "image": "Streets hub.png",
+      "Effects": "Marble Soda (Item)",
+      "BGM": "Yure Yure",
+      "Connections": "{{Connection|Bedroom}}, {{Connection|Ecstasy Grasslands}}, {{Connection|Hamlet}}, {{Connection|Shrine Garden}}, {{Connection|Tanuki Woods}}, {{Connection|Terminal Room|unlock_conditions=Only through Debug Mode}}",
+      "Map ID": "0009",
+      "NPCS": "}}"
+    },
+    "description": "The Streets Hub is the area Mikan is transported to after going to bed and falling asleep in her Bedroom. It serves as the ingress to the rest of the dream world."
+  },
+  "10": {
+    "name": "Hamlet",
+    "wiki": "https://yume.wiki/braingirl/Hamlet",
+    "mapIds": [
+      5,
+      10,
+      11
+    ],
+    "metadata": {
+      "headercolor": "#8d7747",
+      "headerfontcolor": "#43352e",
+      "image": "Hamlet.png",
+      "Events": "Ambush",
+      "BGM": "Spider Spider",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Cellar}}, {{Connection|Graveyard}}",
+      "Map ID": "0005, 0010, 0011",
+      "NPCS": "}}"
+    },
+    "description": "The Hamlet is an area accessible from the statue of a crow's head in Streets Hub's northwestern section."
+  },
+  "11": {
+    "name": "Hamlet",
+    "wiki": "https://yume.wiki/braingirl/Hamlet",
+    "mapIds": [
+      5,
+      10,
+      11
+    ],
+    "metadata": {
+      "headercolor": "#8d7747",
+      "headerfontcolor": "#43352e",
+      "image": "Hamlet.png",
+      "Events": "Ambush",
+      "BGM": "Spider Spider",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Cellar}}, {{Connection|Graveyard}}",
+      "Map ID": "0005, 0010, 0011",
+      "NPCS": "}}"
+    },
+    "description": "The Hamlet is an area accessible from the statue of a crow's head in Streets Hub's northwestern section."
+  },
+  "13": {
+    "name": "Ecstasy Grasslands",
+    "wiki": "https://yume.wiki/braingirl/Ecstasy_Grasslands",
+    "mapIds": [
+      6,
+      7,
+      8,
+      13,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#667ba3",
+      "headerfontcolor": "#603944",
+      "image": "Ecstasy_grasslands.png",
+      "Events": "Labyrinth Tunes",
+      "BGM": "What a nice day, Sheep Rave (Grasslands Labyrinth Speakers)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Cubic Ruins}}",
+      "Map ID": "0006, 0007, 0008, 0013, 0050",
+      "NPCS": "Leonard, Morris }}"
+    },
+    "description": "The Ecstasy Grasslands are an area accessible from the bush-like creature in Streets Hub's southwestern section.   ==Features== The Ecstasy Grasslands are a large field of blue grass with scattered towering bushes and cubic structures that have eyes and mouths. There is a pair of small lakes, one of which has an isle with a fast-moving bug running around. Inhabiting the area are humanoid creatures with avian heads, as well as green bugs. By entering the open mouths on the structures, Mikan can enter the Grasslands Labyrinth's different sections from various starting points."
+  },
+  "14": {
+    "name": "Terminal Room",
+    "wiki": "https://yume.wiki/braingirl/Terminal_Room",
+    "mapIds": [
+      14
+    ],
+    "metadata": {
+      "headercolor": "#1b151f",
+      "headerfontcolor": "#78608a",
+      "image": "Terminal room.png",
+      "Effects": "Duckling Dress, Electric Light, Marble Soda (Item), Entry Ticket (Item)",
+      "BGM": "Leave Me Alone",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0014",
+      "NPCS": "}}"
+    },
+    "description": "The Terminal Room is a small area accessible from Streets Hub by entering the code \"5552\" into the metal payphone."
+  },
+  "16": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "17": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "18": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "19": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "20": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "21": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "22": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "25": {
+    "name": "Shrine Garden",
+    "wiki": "https://yume.wiki/braingirl/Shrine_Garden",
+    "mapIds": [
+      25,
+      27,
+      28,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#4b5e5e",
+      "headerfontcolor": "#d3d9db",
+      "image": "Shrine garden.png",
+      "Effects": "Electric Light",
+      "Collectibles": "Moss Menu Theme",
+      "Events": "Spirit Shrine",
+      "BGM": "Depressed Deer, Slaughtered Deer (Area at night), Gakuzen (Sprit Shrines), heavy_rainout (Garden Ascend), heavy_rainin (Garden Ascend interiors)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Saloon}}, {{Connection|Industrial Tunnels}}",
+      "Map ID": "0025, 0027, 0028, 0060, 0061",
+      "NPCS": "}}"
+    },
+    "description": "The Shrine Garden is an area accessible from the bloodied shrine statue in Streets Hub's southeastern section.    ==Features== The Shrine Garden is a gloomy, forested location that features sets of small concrete shrines, brown buildings, and fields of white flowers."
+  },
+  "27": {
+    "name": "Shrine Garden",
+    "wiki": "https://yume.wiki/braingirl/Shrine_Garden",
+    "mapIds": [
+      25,
+      27,
+      28,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#4b5e5e",
+      "headerfontcolor": "#d3d9db",
+      "image": "Shrine garden.png",
+      "Effects": "Electric Light",
+      "Collectibles": "Moss Menu Theme",
+      "Events": "Spirit Shrine",
+      "BGM": "Depressed Deer, Slaughtered Deer (Area at night), Gakuzen (Sprit Shrines), heavy_rainout (Garden Ascend), heavy_rainin (Garden Ascend interiors)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Saloon}}, {{Connection|Industrial Tunnels}}",
+      "Map ID": "0025, 0027, 0028, 0060, 0061",
+      "NPCS": "}}"
+    },
+    "description": "The Shrine Garden is an area accessible from the bloodied shrine statue in Streets Hub's southeastern section.    ==Features== The Shrine Garden is a gloomy, forested location that features sets of small concrete shrines, brown buildings, and fields of white flowers."
+  },
+  "28": {
+    "name": "Shrine Garden",
+    "wiki": "https://yume.wiki/braingirl/Shrine_Garden",
+    "mapIds": [
+      25,
+      27,
+      28,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#4b5e5e",
+      "headerfontcolor": "#d3d9db",
+      "image": "Shrine garden.png",
+      "Effects": "Electric Light",
+      "Collectibles": "Moss Menu Theme",
+      "Events": "Spirit Shrine",
+      "BGM": "Depressed Deer, Slaughtered Deer (Area at night), Gakuzen (Sprit Shrines), heavy_rainout (Garden Ascend), heavy_rainin (Garden Ascend interiors)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Saloon}}, {{Connection|Industrial Tunnels}}",
+      "Map ID": "0025, 0027, 0028, 0060, 0061",
+      "NPCS": "}}"
+    },
+    "description": "The Shrine Garden is an area accessible from the bloodied shrine statue in Streets Hub's southeastern section.    ==Features== The Shrine Garden is a gloomy, forested location that features sets of small concrete shrines, brown buildings, and fields of white flowers."
+  },
+  "31": {
+    "name": "Saloon",
+    "wiki": "https://yume.wiki/braingirl/Saloon",
+    "mapIds": [
+      31,
+      32,
+      33,
+      49,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#271214",
+      "headerfontcolor": "#bc7671",
+      "image": "Saloon.png",
+      "Events": "Vanishing Act",
+      "BGM": "Beer Stains, Further, Yellowman, Zofukuki",
+      "Connections": "{{Connection|Shrine Garden}}",
+      "Map ID": "0031, 0032, 0033, 0049, 0052",
+      "NPCS": "}}"
+    },
+    "description": "The Saloon is an area accessible by descending down the stairs of a building in the Shrine Garden."
+  },
+  "32": {
+    "name": "Saloon",
+    "wiki": "https://yume.wiki/braingirl/Saloon",
+    "mapIds": [
+      31,
+      32,
+      33,
+      49,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#271214",
+      "headerfontcolor": "#bc7671",
+      "image": "Saloon.png",
+      "Events": "Vanishing Act",
+      "BGM": "Beer Stains, Further, Yellowman, Zofukuki",
+      "Connections": "{{Connection|Shrine Garden}}",
+      "Map ID": "0031, 0032, 0033, 0049, 0052",
+      "NPCS": "}}"
+    },
+    "description": "The Saloon is an area accessible by descending down the stairs of a building in the Shrine Garden."
+  },
+  "33": {
+    "name": "Saloon",
+    "wiki": "https://yume.wiki/braingirl/Saloon",
+    "mapIds": [
+      31,
+      32,
+      33,
+      49,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#271214",
+      "headerfontcolor": "#bc7671",
+      "image": "Saloon.png",
+      "Events": "Vanishing Act",
+      "BGM": "Beer Stains, Further, Yellowman, Zofukuki",
+      "Connections": "{{Connection|Shrine Garden}}",
+      "Map ID": "0031, 0032, 0033, 0049, 0052",
+      "NPCS": "}}"
+    },
+    "description": "The Saloon is an area accessible by descending down the stairs of a building in the Shrine Garden."
+  },
+  "34": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "35": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "36": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "37": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "38": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "39": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "40": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "41": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "42": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "43": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "44": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "45": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/braingirl/Bedroom",
+    "mapIds": [
+      3,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#B96E58",
+      "headerfontcolor": "#6C516B",
+      "image": "Bedroom.png",
+      "Events": "Now You See Me",
+      "BGM": "{{BGM|title=Vista|speed=100|label=Balcony (Default)}}, {{BGM|title=Rising_Vista|speed=100|label=Balcony (Morning)}}, {{BGM|title=Bright_Vista|speed=100|label=Balcony (Day)}}, {{BGM|title=Balcony_Night|speed=100|label=Balcony (Night)}}, {{BGM|title=Melancholic_Vista_v3.1_B|speed=100|label=Balcony (Storm)}}, {{BGM|title=heavy-rainin 90|speed=100|label=Bedroom (Storm)}}",
+      "Connections": "{{Connection|Streets Hub}}",
+      "Map ID": "0003, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0034, 0035, 0036, 0037, 0038, 0039, 0040, 0041, 0042, 0043, 0044, 0045",
+      "NPCS": "}}"
+    },
+    "description": "The Bedroom is the main area accessible in the real world."
+  },
+  "46": {
+    "name": "Museum",
+    "wiki": "https://yume.wiki/braingirl/Museum",
+    "mapIds": [
+      46,
+      53
+    ],
+    "metadata": {
+      "headercolor": "#e7b05f",
+      "headerfontcolor": "#5b5f32",
+      "image": "Museum_braingirl.png",
+      "Effects": "Entry Ticket (Item)",
+      "BGM": "Holding Cell, Crossed Eyes",
+      "Connections": "{{Connection|Tanuki Woods}}",
+      "Map ID": "0046, 0053",
+      "NPCS": "}}"
+    },
+    "description": "The Museum is an area accessible from the mannequin in the southwest of Tanuki Woods."
+  },
+  "49": {
+    "name": "Saloon",
+    "wiki": "https://yume.wiki/braingirl/Saloon",
+    "mapIds": [
+      31,
+      32,
+      33,
+      49,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#271214",
+      "headerfontcolor": "#bc7671",
+      "image": "Saloon.png",
+      "Events": "Vanishing Act",
+      "BGM": "Beer Stains, Further, Yellowman, Zofukuki",
+      "Connections": "{{Connection|Shrine Garden}}",
+      "Map ID": "0031, 0032, 0033, 0049, 0052",
+      "NPCS": "}}"
+    },
+    "description": "The Saloon is an area accessible by descending down the stairs of a building in the Shrine Garden."
+  },
+  "50": {
+    "name": "Ecstasy Grasslands",
+    "wiki": "https://yume.wiki/braingirl/Ecstasy_Grasslands",
+    "mapIds": [
+      6,
+      7,
+      8,
+      13,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#667ba3",
+      "headerfontcolor": "#603944",
+      "image": "Ecstasy_grasslands.png",
+      "Events": "Labyrinth Tunes",
+      "BGM": "What a nice day, Sheep Rave (Grasslands Labyrinth Speakers)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Cubic Ruins}}",
+      "Map ID": "0006, 0007, 0008, 0013, 0050",
+      "NPCS": "Leonard, Morris }}"
+    },
+    "description": "The Ecstasy Grasslands are an area accessible from the bush-like creature in Streets Hub's southwestern section.   ==Features== The Ecstasy Grasslands are a large field of blue grass with scattered towering bushes and cubic structures that have eyes and mouths. There is a pair of small lakes, one of which has an isle with a fast-moving bug running around. Inhabiting the area are humanoid creatures with avian heads, as well as green bugs. By entering the open mouths on the structures, Mikan can enter the Grasslands Labyrinth's different sections from various starting points."
+  },
+  "51": {
+    "name": "Cellar",
+    "wiki": "https://yume.wiki/braingirl/Cellar",
+    "mapIds": [
+      51
+    ],
+    "metadata": {
+      "headercolor": "#3d2a3d",
+      "headerfontcolor": "#e7d19e",
+      "image": "Cellar.png",
+      "BGM": "Smells like Roaches",
+      "Connections": "{{Connection|Hamlet}}, {{Connection|Psychedelic Farm}}",
+      "Map ID": "0051",
+      "NPCS": "}}"
+    },
+    "description": "The Cellar is an area from a house in the Hamlet."
+  },
+  "52": {
+    "name": "Saloon",
+    "wiki": "https://yume.wiki/braingirl/Saloon",
+    "mapIds": [
+      31,
+      32,
+      33,
+      49,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#271214",
+      "headerfontcolor": "#bc7671",
+      "image": "Saloon.png",
+      "Events": "Vanishing Act",
+      "BGM": "Beer Stains, Further, Yellowman, Zofukuki",
+      "Connections": "{{Connection|Shrine Garden}}",
+      "Map ID": "0031, 0032, 0033, 0049, 0052",
+      "NPCS": "}}"
+    },
+    "description": "The Saloon is an area accessible by descending down the stairs of a building in the Shrine Garden."
+  },
+  "53": {
+    "name": "Museum",
+    "wiki": "https://yume.wiki/braingirl/Museum",
+    "mapIds": [
+      46,
+      53
+    ],
+    "metadata": {
+      "headercolor": "#e7b05f",
+      "headerfontcolor": "#5b5f32",
+      "image": "Museum_braingirl.png",
+      "Effects": "Entry Ticket (Item)",
+      "BGM": "Holding Cell, Crossed Eyes",
+      "Connections": "{{Connection|Tanuki Woods}}",
+      "Map ID": "0046, 0053",
+      "NPCS": "}}"
+    },
+    "description": "The Museum is an area accessible from the mannequin in the southwest of Tanuki Woods."
+  },
+  "54": {
+    "name": "Cubic Ruins",
+    "wiki": "https://yume.wiki/braingirl/Cubic_Ruins",
+    "mapIds": [
+      54,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#5f664a",
+      "headerfontcolor": "#d8c3b6",
+      "image": "Cubic ruins.png",
+      "Effects": "Duckling Dress",
+      "Events": "Eye Tile Escape",
+      "BGM": "braingirl_untitled_summit",
+      "Connections": "{{Connection|Ecstasy Grasslands}}",
+      "Map ID": "0054, 0056",
+      "NPCS": "}}"
+    },
+    "description": "The Cubic Ruins are an area accessible from the deepest section of the Grasslands Labyrinth in Ecstasy Grasslands."
+  },
+  "55": {
+    "name": "River Path",
+    "wiki": "https://yume.wiki/braingirl/River_Path",
+    "mapIds": [
+      55
+    ],
+    "metadata": {
+      "headercolor": "#a399bb",
+      "headerfontcolor": "#7f4053",
+      "image": "River path.png",
+      "BGM": "Keeps going on forever",
+      "Connections": "{{Connection|Tanuki Woods}}",
+      "Map ID": "0055",
+      "NPCS": "}}"
+    },
+    "description": "River Path is an area accessible from the ghost creature by the campfire in Tanuki Woods."
+  },
+  "56": {
+    "name": "Cubic Ruins",
+    "wiki": "https://yume.wiki/braingirl/Cubic_Ruins",
+    "mapIds": [
+      54,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#5f664a",
+      "headerfontcolor": "#d8c3b6",
+      "image": "Cubic ruins.png",
+      "Effects": "Duckling Dress",
+      "Events": "Eye Tile Escape",
+      "BGM": "braingirl_untitled_summit",
+      "Connections": "{{Connection|Ecstasy Grasslands}}",
+      "Map ID": "0054, 0056",
+      "NPCS": "}}"
+    },
+    "description": "The Cubic Ruins are an area accessible from the deepest section of the Grasslands Labyrinth in Ecstasy Grasslands."
+  },
+  "57": {
+    "name": "Industrial Tunnels",
+    "wiki": "https://yume.wiki/braingirl/Industrial_Tunnels",
+    "mapIds": [
+      57,
+      67
+    ],
+    "metadata": {
+      "headercolor": "#2c3920",
+      "headerfontcolor": "#f26ecd",
+      "image": "Industrial_tunnels.png",
+      "Events": "Smiler Scare, Picture Pages",
+      "BGM": "Power Room, A past yet to see",
+      "Connections": "{{Connection|Shrine Garden}}",
+      "Map ID": "0057, 0067",
+      "NPCS": "}}"
+    },
+    "description": "The Industrial Tunnels are an area accessible from entering a building on the northwestern side of the Shrine Garden."
+  },
+  "58": {
+    "name": "Psychedelic Farm",
+    "wiki": "https://yume.wiki/braingirl/Psychedelic_Farm",
+    "mapIds": [
+      58,
+      59,
+      63,
+      65
+    ],
+    "metadata": {
+      "headercolor": "#2e453d",
+      "headerfontcolor": "#ba9f7d",
+      "image": "Psychedelic farm.png",
+      "Collectibles": "Raspberry Menu Theme",
+      "Events": "Horse Race",
+      "BGM": "Weird Icecram Girl, Jellyfish Massacre, Can't Focus",
+      "Connections": "{{Connection|Cellar}}",
+      "Map ID": "0058, 0059, 0063, 0065",
+      "NPCS": "}}"
+    },
+    "description": "The Psychedelic Farm is accessible from a pink gateway in the Cellar."
+  },
+  "59": {
+    "name": "Psychedelic Farm",
+    "wiki": "https://yume.wiki/braingirl/Psychedelic_Farm",
+    "mapIds": [
+      58,
+      59,
+      63,
+      65
+    ],
+    "metadata": {
+      "headercolor": "#2e453d",
+      "headerfontcolor": "#ba9f7d",
+      "image": "Psychedelic farm.png",
+      "Collectibles": "Raspberry Menu Theme",
+      "Events": "Horse Race",
+      "BGM": "Weird Icecram Girl, Jellyfish Massacre, Can't Focus",
+      "Connections": "{{Connection|Cellar}}",
+      "Map ID": "0058, 0059, 0063, 0065",
+      "NPCS": "}}"
+    },
+    "description": "The Psychedelic Farm is accessible from a pink gateway in the Cellar."
+  },
+  "60": {
+    "name": "Shrine Garden",
+    "wiki": "https://yume.wiki/braingirl/Shrine_Garden",
+    "mapIds": [
+      25,
+      27,
+      28,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#4b5e5e",
+      "headerfontcolor": "#d3d9db",
+      "image": "Shrine garden.png",
+      "Effects": "Electric Light",
+      "Collectibles": "Moss Menu Theme",
+      "Events": "Spirit Shrine",
+      "BGM": "Depressed Deer, Slaughtered Deer (Area at night), Gakuzen (Sprit Shrines), heavy_rainout (Garden Ascend), heavy_rainin (Garden Ascend interiors)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Saloon}}, {{Connection|Industrial Tunnels}}",
+      "Map ID": "0025, 0027, 0028, 0060, 0061",
+      "NPCS": "}}"
+    },
+    "description": "The Shrine Garden is an area accessible from the bloodied shrine statue in Streets Hub's southeastern section.    ==Features== The Shrine Garden is a gloomy, forested location that features sets of small concrete shrines, brown buildings, and fields of white flowers."
+  },
+  "61": {
+    "name": "Shrine Garden",
+    "wiki": "https://yume.wiki/braingirl/Shrine_Garden",
+    "mapIds": [
+      25,
+      27,
+      28,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#4b5e5e",
+      "headerfontcolor": "#d3d9db",
+      "image": "Shrine garden.png",
+      "Effects": "Electric Light",
+      "Collectibles": "Moss Menu Theme",
+      "Events": "Spirit Shrine",
+      "BGM": "Depressed Deer, Slaughtered Deer (Area at night), Gakuzen (Sprit Shrines), heavy_rainout (Garden Ascend), heavy_rainin (Garden Ascend interiors)",
+      "Connections": "{{Connection|Streets Hub}}, {{Connection|Saloon}}, {{Connection|Industrial Tunnels}}",
+      "Map ID": "0025, 0027, 0028, 0060, 0061",
+      "NPCS": "}}"
+    },
+    "description": "The Shrine Garden is an area accessible from the bloodied shrine statue in Streets Hub's southeastern section.    ==Features== The Shrine Garden is a gloomy, forested location that features sets of small concrete shrines, brown buildings, and fields of white flowers."
+  },
+  "62": {
+    "name": "Graveyard",
+    "wiki": "https://yume.wiki/braingirl/Graveyard",
+    "mapIds": [
+      62
+    ],
+    "metadata": {
+      "headercolor": "#512e3e",
+      "headerfontcolor": "#807e94",
+      "image": "Graveyard.png",
+      "BGM": "Eternal Synapses",
+      "Connections": "{{Connection|Hamlet}}, {{Connection|Crypt}}",
+      "Map ID": "0062",
+      "NPCS": "}}"
+    },
+    "description": "The Graveyard is accessible from an apple in the Hamlet."
+  },
+  "63": {
+    "name": "Psychedelic Farm",
+    "wiki": "https://yume.wiki/braingirl/Psychedelic_Farm",
+    "mapIds": [
+      58,
+      59,
+      63,
+      65
+    ],
+    "metadata": {
+      "headercolor": "#2e453d",
+      "headerfontcolor": "#ba9f7d",
+      "image": "Psychedelic farm.png",
+      "Collectibles": "Raspberry Menu Theme",
+      "Events": "Horse Race",
+      "BGM": "Weird Icecram Girl, Jellyfish Massacre, Can't Focus",
+      "Connections": "{{Connection|Cellar}}",
+      "Map ID": "0058, 0059, 0063, 0065",
+      "NPCS": "}}"
+    },
+    "description": "The Psychedelic Farm is accessible from a pink gateway in the Cellar."
+  },
+  "64": {
+    "name": "Crypt",
+    "wiki": "https://yume.wiki/braingirl/Crypt",
+    "mapIds": [
+      64,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#424822",
+      "headerfontcolor": "#9fa2d6",
+      "image": "Crypt.png",
+      "Collectibles": "Tapestry Menu Theme",
+      "BGM": "Fireside, Return?",
+      "Connections": "{{Connection|Graveyard}}",
+      "Map ID": "0064, 0066",
+      "NPCS": "}}"
+    },
+    "description": "The Crypt is an area accessible from a building on the left in the Graveyard."
+  },
+  "65": {
+    "name": "Psychedelic Farm",
+    "wiki": "https://yume.wiki/braingirl/Psychedelic_Farm",
+    "mapIds": [
+      58,
+      59,
+      63,
+      65
+    ],
+    "metadata": {
+      "headercolor": "#2e453d",
+      "headerfontcolor": "#ba9f7d",
+      "image": "Psychedelic farm.png",
+      "Collectibles": "Raspberry Menu Theme",
+      "Events": "Horse Race",
+      "BGM": "Weird Icecram Girl, Jellyfish Massacre, Can't Focus",
+      "Connections": "{{Connection|Cellar}}",
+      "Map ID": "0058, 0059, 0063, 0065",
+      "NPCS": "}}"
+    },
+    "description": "The Psychedelic Farm is accessible from a pink gateway in the Cellar."
+  },
+  "66": {
+    "name": "Crypt",
+    "wiki": "https://yume.wiki/braingirl/Crypt",
+    "mapIds": [
+      64,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#424822",
+      "headerfontcolor": "#9fa2d6",
+      "image": "Crypt.png",
+      "Collectibles": "Tapestry Menu Theme",
+      "BGM": "Fireside, Return?",
+      "Connections": "{{Connection|Graveyard}}",
+      "Map ID": "0064, 0066",
+      "NPCS": "}}"
+    },
+    "description": "The Crypt is an area accessible from a building on the left in the Graveyard."
+  },
+  "67": {
+    "name": "Industrial Tunnels",
+    "wiki": "https://yume.wiki/braingirl/Industrial_Tunnels",
+    "mapIds": [
+      57,
+      67
+    ],
+    "metadata": {
+      "headercolor": "#2c3920",
+      "headerfontcolor": "#f26ecd",
+      "image": "Industrial_tunnels.png",
+      "Events": "Smiler Scare, Picture Pages",
+      "BGM": "Power Room, A past yet to see",
+      "Connections": "{{Connection|Shrine Garden}}",
+      "Map ID": "0057, 0067",
+      "NPCS": "}}"
+    },
+    "description": "The Industrial Tunnels are an area accessible from entering a building on the northwestern side of the Shrine Garden."
+  }
+}

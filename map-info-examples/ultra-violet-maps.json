@@ -1,0 +1,2463 @@
+{
+  "1": {
+    "name": "Sometsuki's Room",
+    "wiki": "https://yume.wiki/ultraviolet/Sometsuki%27s_Room",
+    "mapIds": [
+      1,
+      14,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#805d9c",
+      "headerfontcolor": "#e1dcde",
+      "image": "UV SometsukisRoom.png",
+      "JapaneseName": "自室",
+      "Name": "Jishitsu, My Room",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=BGM012夢日記|filename=BGM012夢日記.wav|label=Laptop}}, {{BGM|title=BGM046ミニゲームイントロ|filename=BGM046ミニゲームイントロ.wav|label=PANErabbit countdown}}, {{BGM|title=BGM047ミニゲームメイン|filename=BGM047ミニゲームメイン.wav|label=PANErabbit}}, {{BGM|title=BGM002nice bed|filename=BGM002nice bed.wav|label=Dream Room}},",
+      "Map ID": "0001, 0014, 0033, 0034",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Sometsuki's Room''' is the game's starting point, and the place where Sometsuki resides."
+  },
+  "2": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/ultraviolet/Nexus",
+    "mapIds": [
+      2
+    ],
+    "metadata": {
+      "headercolor": "#e1dce1",
+      "headerfontcolor": "#515152",
+      "image": "UV Nexus.png",
+      "JapaneseName": "入口",
+      "Name": "Iriguchi, Entrance",
+      "Connections": "{{Connection|Sometsuki's Room}}, {{Connection|Snow World}}, {{Connection|Pastel World}}, {{Connection|Old Storehouse World}}, {{Connection|Ancient Ruins}}, {{Connection|Macabre World}}, {{Connection|Cyber World}}, {{Connection|Boreal Forest}}, {{Connection|Seabed}}, {{Connection|Countryside|one_way_type=NoEntry}}",
+      "BGM": "None",
+      "Map ID": "0002",
+      "VersionAdded": "}}"
+    },
+    "description": "The Nexus is the central hub of the dream world."
+  },
+  "3": {
+    "name": "Dessert World",
+    "wiki": "https://yume.wiki/ultraviolet/Dessert_World",
+    "mapIds": [
+      3,
+      9,
+      16,
+      19
+    ],
+    "metadata": {
+      "headercolor": "#d87f97",
+      "headerfontcolor": "#fffffc",
+      "image": "UV DessertWorld.png",
+      "JapaneseName": "糖分",
+      "Name": "Tōbun, Sugar Content",
+      "Effects": "Cake",
+      "NPCS": "Royal Cake, Dessert-Folk, Schoolgirl",
+      "Connections": "{{Connection|Vast Plains}}",
+      "BGM": "{{BGM|title=BGM016かわいいぽ|filename=BGM016かわいいぽ.wav}}",
+      "Map ID": "0003, 0009, 0016, 0019",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dessert World is an area accessible from the eastern end of the Vast Plains."
+  },
+  "5": {
+    "name": "Old Storehouse World",
+    "wiki": "https://yume.wiki/ultraviolet/Old_Storehouse_World",
+    "mapIds": [
+      5,
+      11,
+      15,
+      18,
+      24
+    ],
+    "metadata": {
+      "headercolor": "#3a475b",
+      "headerfontcolor": "#929cd3",
+      "image": "UV OldStorehouseWorld.png",
+      "JapaneseName": "紺海",
+      "Name": "Kon Umi, Navy Blue Sea",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Armory}}, {{Connection|Floating Library|effects_needed=Rabbit}}, {{Connection|Seabed|one_way_type=NoReturn}}, {{Connection|Bloody Water Dungeon|effects_needed=Nail Hammer}}",
+      "BGM": "{{BGM|title=BGM006静か暗い|filename=BGM006静か暗い.wav}}",
+      "Map ID": "0005, 0011, 0015, 0018, 0024",
+      "VersionAdded": "}}"
+    },
+    "description": "The Old Storehouse World is an area accessible from the navy blue door in the Nexus."
+  },
+  "6": {
+    "name": "Snow World",
+    "wiki": "https://yume.wiki/ultraviolet/Snow_World",
+    "mapIds": [
+      6
+    ],
+    "metadata": {
+      "headercolor": "#cddddd",
+      "headerfontcolor": "#373f33",
+      "image": "UV SnowWorld.png",
+      "JapaneseName": "雪原",
+      "Name": "Setsugen, Snow Field",
+      "Effects": "Shikkenken",
+      "Collectibles": "orange Window Type",
+      "NPCS": "Shikkenken, Fuyuki",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Countryside}}",
+      "BGM": "{{BGM|title=BGM017ぽぽぽ癒し系|filename=BGM017ぽぽぽ癒し系.wav}}",
+      "Map ID": "0006",
+      "VersionAdded": "}}"
+    },
+    "description": "The Snow World is an area accessible from the light blue door in the Nexus."
+  },
+  "7": {
+    "name": "Bookstore",
+    "wiki": "https://yume.wiki/ultraviolet/Bookstore",
+    "mapIds": [
+      7,
+      28,
+      46,
+      47,
+      140
+    ],
+    "metadata": {
+      "headercolor": "#004191",
+      "headerfontcolor": "#699ec7",
+      "image": "UV Bookstore.png",
+      "Name": "Shoten Tojiko, Closed Bookstore",
+      "JapaneseName": "書店閉込",
+      "NPCS": "Schoolgirl",
+      "Connections": "{{Connection|Glass Pipe World}}, {{Connection|Cliff of Memories}}",
+      "BGM": "{{BGM|title=BGM015重たい音|filename=BGM015重たい音.wav}}",
+      "Map ID": "0007, 0028, 0046, 0047, 0140",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bookstore is an area accessible from the Glass Pipe World."
+  },
+  "8": {
+    "name": "Pastel World",
+    "wiki": "https://yume.wiki/ultraviolet/Pastel_World",
+    "mapIds": [
+      8,
+      10,
+      22,
+      23
+    ],
+    "metadata": {
+      "headercolor": "#75d6b7",
+      "headerfontcolor": "#000000",
+      "image": "UV PastelWorld.png",
+      "JapaneseName": "パステル",
+      "Name": "Pasuteru, Pastel",
+      "Effects": "Rabbit",
+      "Collectibles": "Dream Diary",
+      "NPCS": "Bunny Shopkeeper",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Needle Maze}}",
+      "BGM": "{{BGM|title=BGM003癒し系|filename=BGM003癒し系.wav}}, {{BGM|title=BGM005お店|filename=BGM005お店.wav|label=Bunny Mart}}",
+      "Map ID": "0008, 0010, 0022, 0023",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pastel World is an area accessible from the polka-dotted door in the Nexus."
+  },
+  "9": {
+    "name": "Dessert World",
+    "wiki": "https://yume.wiki/ultraviolet/Dessert_World",
+    "mapIds": [
+      3,
+      9,
+      16,
+      19
+    ],
+    "metadata": {
+      "headercolor": "#d87f97",
+      "headerfontcolor": "#fffffc",
+      "image": "UV DessertWorld.png",
+      "JapaneseName": "糖分",
+      "Name": "Tōbun, Sugar Content",
+      "Effects": "Cake",
+      "NPCS": "Royal Cake, Dessert-Folk, Schoolgirl",
+      "Connections": "{{Connection|Vast Plains}}",
+      "BGM": "{{BGM|title=BGM016かわいいぽ|filename=BGM016かわいいぽ.wav}}",
+      "Map ID": "0003, 0009, 0016, 0019",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dessert World is an area accessible from the eastern end of the Vast Plains."
+  },
+  "10": {
+    "name": "Pastel World",
+    "wiki": "https://yume.wiki/ultraviolet/Pastel_World",
+    "mapIds": [
+      8,
+      10,
+      22,
+      23
+    ],
+    "metadata": {
+      "headercolor": "#75d6b7",
+      "headerfontcolor": "#000000",
+      "image": "UV PastelWorld.png",
+      "JapaneseName": "パステル",
+      "Name": "Pasuteru, Pastel",
+      "Effects": "Rabbit",
+      "Collectibles": "Dream Diary",
+      "NPCS": "Bunny Shopkeeper",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Needle Maze}}",
+      "BGM": "{{BGM|title=BGM003癒し系|filename=BGM003癒し系.wav}}, {{BGM|title=BGM005お店|filename=BGM005お店.wav|label=Bunny Mart}}",
+      "Map ID": "0008, 0010, 0022, 0023",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pastel World is an area accessible from the polka-dotted door in the Nexus."
+  },
+  "11": {
+    "name": "Old Storehouse World",
+    "wiki": "https://yume.wiki/ultraviolet/Old_Storehouse_World",
+    "mapIds": [
+      5,
+      11,
+      15,
+      18,
+      24
+    ],
+    "metadata": {
+      "headercolor": "#3a475b",
+      "headerfontcolor": "#929cd3",
+      "image": "UV OldStorehouseWorld.png",
+      "JapaneseName": "紺海",
+      "Name": "Kon Umi, Navy Blue Sea",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Armory}}, {{Connection|Floating Library|effects_needed=Rabbit}}, {{Connection|Seabed|one_way_type=NoReturn}}, {{Connection|Bloody Water Dungeon|effects_needed=Nail Hammer}}",
+      "BGM": "{{BGM|title=BGM006静か暗い|filename=BGM006静か暗い.wav}}",
+      "Map ID": "0005, 0011, 0015, 0018, 0024",
+      "VersionAdded": "}}"
+    },
+    "description": "The Old Storehouse World is an area accessible from the navy blue door in the Nexus."
+  },
+  "12": {
+    "name": "Ancient Ruins",
+    "wiki": "https://yume.wiki/ultraviolet/Ancient_Ruins",
+    "mapIds": [
+      12
+    ],
+    "metadata": {
+      "headercolor": "#6b5d4a",
+      "headerfontcolor": "#f5ffff",
+      "image": "UV AncientRuins.png",
+      "JapaneseName": "遺跡",
+      "Name": "Iseki, Ruins",
+      "Events": "Decapitating Fall (Activated in the Pinkish Continent)",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Liminal Building}}, {{Connection|Streetlamp World}}, {{Connection|Pinkish Continent|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=BGM007からからころころ|filename=BGM007からからころころ_slow.mp3|label=slow}}",
+      "Map ID": "0012",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ancient Ruins is an area accessible from the stone mosaic tile door in the Nexus."
+  },
+  "13": {
+    "name": "Macabre World",
+    "wiki": "https://yume.wiki/ultraviolet/Macabre_World",
+    "mapIds": [
+      13
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FFFFFF",
+      "image": "UV MacabreWorld.png",
+      "JapaneseName": "白肉",
+      "Name": "Shironiku, White Flesh",
+      "Effects": "Headless",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=BGM008とことんヘビィ|filename=BGM008とことんヘビィ.wav}}",
+      "Map ID": "0013",
+      "VersionAdded": "}}"
+    },
+    "description": "The Macabre World is an area accessible from the gray-and-red door in the Nexus."
+  },
+  "14": {
+    "name": "Sometsuki's Room",
+    "wiki": "https://yume.wiki/ultraviolet/Sometsuki%27s_Room",
+    "mapIds": [
+      1,
+      14,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#805d9c",
+      "headerfontcolor": "#e1dcde",
+      "image": "UV SometsukisRoom.png",
+      "JapaneseName": "自室",
+      "Name": "Jishitsu, My Room",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=BGM012夢日記|filename=BGM012夢日記.wav|label=Laptop}}, {{BGM|title=BGM046ミニゲームイントロ|filename=BGM046ミニゲームイントロ.wav|label=PANErabbit countdown}}, {{BGM|title=BGM047ミニゲームメイン|filename=BGM047ミニゲームメイン.wav|label=PANErabbit}}, {{BGM|title=BGM002nice bed|filename=BGM002nice bed.wav|label=Dream Room}},",
+      "Map ID": "0001, 0014, 0033, 0034",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Sometsuki's Room''' is the game's starting point, and the place where Sometsuki resides."
+  },
+  "15": {
+    "name": "Old Storehouse World",
+    "wiki": "https://yume.wiki/ultraviolet/Old_Storehouse_World",
+    "mapIds": [
+      5,
+      11,
+      15,
+      18,
+      24
+    ],
+    "metadata": {
+      "headercolor": "#3a475b",
+      "headerfontcolor": "#929cd3",
+      "image": "UV OldStorehouseWorld.png",
+      "JapaneseName": "紺海",
+      "Name": "Kon Umi, Navy Blue Sea",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Armory}}, {{Connection|Floating Library|effects_needed=Rabbit}}, {{Connection|Seabed|one_way_type=NoReturn}}, {{Connection|Bloody Water Dungeon|effects_needed=Nail Hammer}}",
+      "BGM": "{{BGM|title=BGM006静か暗い|filename=BGM006静か暗い.wav}}",
+      "Map ID": "0005, 0011, 0015, 0018, 0024",
+      "VersionAdded": "}}"
+    },
+    "description": "The Old Storehouse World is an area accessible from the navy blue door in the Nexus."
+  },
+  "16": {
+    "name": "Dessert World",
+    "wiki": "https://yume.wiki/ultraviolet/Dessert_World",
+    "mapIds": [
+      3,
+      9,
+      16,
+      19
+    ],
+    "metadata": {
+      "headercolor": "#d87f97",
+      "headerfontcolor": "#fffffc",
+      "image": "UV DessertWorld.png",
+      "JapaneseName": "糖分",
+      "Name": "Tōbun, Sugar Content",
+      "Effects": "Cake",
+      "NPCS": "Royal Cake, Dessert-Folk, Schoolgirl",
+      "Connections": "{{Connection|Vast Plains}}",
+      "BGM": "{{BGM|title=BGM016かわいいぽ|filename=BGM016かわいいぽ.wav}}",
+      "Map ID": "0003, 0009, 0016, 0019",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dessert World is an area accessible from the eastern end of the Vast Plains."
+  },
+  "18": {
+    "name": "Old Storehouse World",
+    "wiki": "https://yume.wiki/ultraviolet/Old_Storehouse_World",
+    "mapIds": [
+      5,
+      11,
+      15,
+      18,
+      24
+    ],
+    "metadata": {
+      "headercolor": "#3a475b",
+      "headerfontcolor": "#929cd3",
+      "image": "UV OldStorehouseWorld.png",
+      "JapaneseName": "紺海",
+      "Name": "Kon Umi, Navy Blue Sea",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Armory}}, {{Connection|Floating Library|effects_needed=Rabbit}}, {{Connection|Seabed|one_way_type=NoReturn}}, {{Connection|Bloody Water Dungeon|effects_needed=Nail Hammer}}",
+      "BGM": "{{BGM|title=BGM006静か暗い|filename=BGM006静か暗い.wav}}",
+      "Map ID": "0005, 0011, 0015, 0018, 0024",
+      "VersionAdded": "}}"
+    },
+    "description": "The Old Storehouse World is an area accessible from the navy blue door in the Nexus."
+  },
+  "19": {
+    "name": "Dessert World",
+    "wiki": "https://yume.wiki/ultraviolet/Dessert_World",
+    "mapIds": [
+      3,
+      9,
+      16,
+      19
+    ],
+    "metadata": {
+      "headercolor": "#d87f97",
+      "headerfontcolor": "#fffffc",
+      "image": "UV DessertWorld.png",
+      "JapaneseName": "糖分",
+      "Name": "Tōbun, Sugar Content",
+      "Effects": "Cake",
+      "NPCS": "Royal Cake, Dessert-Folk, Schoolgirl",
+      "Connections": "{{Connection|Vast Plains}}",
+      "BGM": "{{BGM|title=BGM016かわいいぽ|filename=BGM016かわいいぽ.wav}}",
+      "Map ID": "0003, 0009, 0016, 0019",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dessert World is an area accessible from the eastern end of the Vast Plains."
+  },
+  "20": {
+    "name": "Armory",
+    "wiki": "https://yume.wiki/ultraviolet/Armory",
+    "mapIds": [
+      20,
+      70,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#98cfe3",
+      "headerfontcolor": "#5d221f",
+      "image": "UV Armory.png",
+      "Name": "Bukiko, Armory",
+      "JapaneseName": "武器庫",
+      "Effects": "Nail Hammer",
+      "NPCS": "Sometsuki's Clone",
+      "Connections": "{{Connection|Red Metallic Zone}}, {{Connection|Old Storehouse World}}",
+      "BGM": "{{BGM|title=GM010ダーク耳鳴り|filename=BGM010ダーク耳鳴り_slow.mp3}}",
+      "Map ID": "0020, 0070, 0072",
+      "VersionAdded": "}}"
+    },
+    "description": "The Armory is an area accessible from the Old Storehouse World."
+  },
+  "21": {
+    "name": "Schoolgirl's Room",
+    "wiki": "https://yume.wiki/ultraviolet/Schoolgirl%27s_Room",
+    "mapIds": [
+      21,
+      39,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#96cba6",
+      "headerfontcolor": "#000000",
+      "image": "UV SchoolgirlsRoom.png",
+      "Name": "Heya, Room",
+      "JapaneseName": "部屋",
+      "Events": "Schoolgirl's Diary",
+      "Collectibles": "\"green\" Window Type",
+      "NPCS": "Midoriko",
+      "Connections": "{{Connection|Fantasy Badlands}}",
+      "BGM": "{{BGM|title=BGM043あたたかいよ|filename=BGM043あたたかいよ.wav}}, {{BGM|title=BGM045ん”|filename=BGM045ん”.wav|label=Schoolgirl's Diary Event}}, {{BGM|title=BGM044あたたかくないよ|filename=BGM044あたたかくないよ_slow.mp3|label=Schoolgirl's Trap}}",
+      "Map ID": "0021, 0039, 0109",
+      "VersionAdded": "}}"
+    },
+    "description": "The '''Schoolgirl's Room''' is an area accessible from a small rocky building in the Fantasy Badlands."
+  },
+  "22": {
+    "name": "Pastel World",
+    "wiki": "https://yume.wiki/ultraviolet/Pastel_World",
+    "mapIds": [
+      8,
+      10,
+      22,
+      23
+    ],
+    "metadata": {
+      "headercolor": "#75d6b7",
+      "headerfontcolor": "#000000",
+      "image": "UV PastelWorld.png",
+      "JapaneseName": "パステル",
+      "Name": "Pasuteru, Pastel",
+      "Effects": "Rabbit",
+      "Collectibles": "Dream Diary",
+      "NPCS": "Bunny Shopkeeper",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Needle Maze}}",
+      "BGM": "{{BGM|title=BGM003癒し系|filename=BGM003癒し系.wav}}, {{BGM|title=BGM005お店|filename=BGM005お店.wav|label=Bunny Mart}}",
+      "Map ID": "0008, 0010, 0022, 0023",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pastel World is an area accessible from the polka-dotted door in the Nexus."
+  },
+  "23": {
+    "name": "Pastel World",
+    "wiki": "https://yume.wiki/ultraviolet/Pastel_World",
+    "mapIds": [
+      8,
+      10,
+      22,
+      23
+    ],
+    "metadata": {
+      "headercolor": "#75d6b7",
+      "headerfontcolor": "#000000",
+      "image": "UV PastelWorld.png",
+      "JapaneseName": "パステル",
+      "Name": "Pasuteru, Pastel",
+      "Effects": "Rabbit",
+      "Collectibles": "Dream Diary",
+      "NPCS": "Bunny Shopkeeper",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Needle Maze}}",
+      "BGM": "{{BGM|title=BGM003癒し系|filename=BGM003癒し系.wav}}, {{BGM|title=BGM005お店|filename=BGM005お店.wav|label=Bunny Mart}}",
+      "Map ID": "0008, 0010, 0022, 0023",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pastel World is an area accessible from the polka-dotted door in the Nexus."
+  },
+  "24": {
+    "name": "Old Storehouse World",
+    "wiki": "https://yume.wiki/ultraviolet/Old_Storehouse_World",
+    "mapIds": [
+      5,
+      11,
+      15,
+      18,
+      24
+    ],
+    "metadata": {
+      "headercolor": "#3a475b",
+      "headerfontcolor": "#929cd3",
+      "image": "UV OldStorehouseWorld.png",
+      "JapaneseName": "紺海",
+      "Name": "Kon Umi, Navy Blue Sea",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Armory}}, {{Connection|Floating Library|effects_needed=Rabbit}}, {{Connection|Seabed|one_way_type=NoReturn}}, {{Connection|Bloody Water Dungeon|effects_needed=Nail Hammer}}",
+      "BGM": "{{BGM|title=BGM006静か暗い|filename=BGM006静か暗い.wav}}",
+      "Map ID": "0005, 0011, 0015, 0018, 0024",
+      "VersionAdded": "}}"
+    },
+    "description": "The Old Storehouse World is an area accessible from the navy blue door in the Nexus."
+  },
+  "25": {
+    "name": "Liminal Building",
+    "wiki": "https://yume.wiki/ultraviolet/Liminal_Building",
+    "mapIds": [
+      25,
+      26,
+      30,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#7c94b3",
+      "headerfontcolor": "#222637",
+      "image": "UV LiminalBuilding.png",
+      "Name": "Pinku Tatemono, Pink Building",
+      "JapaneseName": "ピンク建物",
+      "Events": "Cushion Rave, Take Off",
+      "Collectibles": "\"hexe violett\" Window Type",
+      "Connections": "{{Connection|Ancient Ruins}}, {{Connection|Pastel Block World}}",
+      "BGM": "{{BGM|title=BGM001たいとるぽ|filename=BGM001たいとるぽ_slow.mp3}}, {{BGM|title=BGM061展望|filename=BGM061展望.wav|label=Cushion Rave Event}}, {{BGM|title=BGM021切なぽ3拍子|filename=BGM021切なぽ3拍子.wav|label=Rooftop}}, {{BGM|title=BGM019飛ぶ曲ぽぽ|filename=BGM019飛ぶ曲ぽぽ.wav|label=Take Off Event}}",
+      "Map ID": "0025, 0026, 0030, 0074",
+      "VersionAdded": "}}"
+    },
+    "description": "The Liminal Building is an area accessible from one of the passageways of the Ancient Ruins."
+  },
+  "26": {
+    "name": "Liminal Building",
+    "wiki": "https://yume.wiki/ultraviolet/Liminal_Building",
+    "mapIds": [
+      25,
+      26,
+      30,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#7c94b3",
+      "headerfontcolor": "#222637",
+      "image": "UV LiminalBuilding.png",
+      "Name": "Pinku Tatemono, Pink Building",
+      "JapaneseName": "ピンク建物",
+      "Events": "Cushion Rave, Take Off",
+      "Collectibles": "\"hexe violett\" Window Type",
+      "Connections": "{{Connection|Ancient Ruins}}, {{Connection|Pastel Block World}}",
+      "BGM": "{{BGM|title=BGM001たいとるぽ|filename=BGM001たいとるぽ_slow.mp3}}, {{BGM|title=BGM061展望|filename=BGM061展望.wav|label=Cushion Rave Event}}, {{BGM|title=BGM021切なぽ3拍子|filename=BGM021切なぽ3拍子.wav|label=Rooftop}}, {{BGM|title=BGM019飛ぶ曲ぽぽ|filename=BGM019飛ぶ曲ぽぽ.wav|label=Take Off Event}}",
+      "Map ID": "0025, 0026, 0030, 0074",
+      "VersionAdded": "}}"
+    },
+    "description": "The Liminal Building is an area accessible from one of the passageways of the Ancient Ruins."
+  },
+  "27": {
+    "name": "Needle Maze",
+    "wiki": "https://yume.wiki/ultraviolet/Needle_Maze",
+    "mapIds": [
+      27
+    ],
+    "metadata": {
+      "headercolor": "#bee3ff",
+      "headerfontcolor": "#cfa931",
+      "image": "UV NeedleMaze.png",
+      "JapaneseName": "水色ブロック",
+      "Name": "Mizuiro Burokku, Light Blue Blocks",
+      "Connections": "{{Connection|Pastel World}}, {{Connection|Glass Pipe World}}, {{Connection|Vast Plains}}",
+      "BGM": "{{BGM|title=BGM007からからころころ|filename=BGM007からからころころ.wav}}",
+      "Map ID": "0027",
+      "VersionAdded": "}}"
+    },
+    "description": "The Needle Maze is an area accessible from a sewing needle in the Pastel World."
+  },
+  "28": {
+    "name": "Bookstore",
+    "wiki": "https://yume.wiki/ultraviolet/Bookstore",
+    "mapIds": [
+      7,
+      28,
+      46,
+      47,
+      140
+    ],
+    "metadata": {
+      "headercolor": "#004191",
+      "headerfontcolor": "#699ec7",
+      "image": "UV Bookstore.png",
+      "Name": "Shoten Tojiko, Closed Bookstore",
+      "JapaneseName": "書店閉込",
+      "NPCS": "Schoolgirl",
+      "Connections": "{{Connection|Glass Pipe World}}, {{Connection|Cliff of Memories}}",
+      "BGM": "{{BGM|title=BGM015重たい音|filename=BGM015重たい音.wav}}",
+      "Map ID": "0007, 0028, 0046, 0047, 0140",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bookstore is an area accessible from the Glass Pipe World."
+  },
+  "29": {
+    "name": "Glass Pipe World",
+    "wiki": "https://yume.wiki/ultraviolet/Glass_Pipe_World",
+    "mapIds": [
+      29
+    ],
+    "metadata": {
+      "headercolor": "#e7abfe",
+      "headerfontcolor": "#ffffff",
+      "image": "UV GlassPipeWorld.png",
+      "Name": "Murasaki Sora, Purple Sky",
+      "JapaneseName": "紫空",
+      "Map Type": "Medium, Non-looping",
+      "Effects": "Rabbit",
+      "NPCS": "Bunny Siblings",
+      "Connections": "{{Connection|Needle Maze}}, {{Connection|Bookstore}}, {{Connection|Pinkish Continent}}, {{Connection|Space Station}}",
+      "BGM": "{{BGM|title=BGM004きれい|filename=BGM004きれい.wav}}",
+      "Map ID": "0029",
+      "VersionAdded": "}}"
+    },
+    "description": "The Glass Pipe World is an area accessible from a sewing needle with a red thread in Needle Maze, or through the Space Station."
+  },
+  "30": {
+    "name": "Liminal Building",
+    "wiki": "https://yume.wiki/ultraviolet/Liminal_Building",
+    "mapIds": [
+      25,
+      26,
+      30,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#7c94b3",
+      "headerfontcolor": "#222637",
+      "image": "UV LiminalBuilding.png",
+      "Name": "Pinku Tatemono, Pink Building",
+      "JapaneseName": "ピンク建物",
+      "Events": "Cushion Rave, Take Off",
+      "Collectibles": "\"hexe violett\" Window Type",
+      "Connections": "{{Connection|Ancient Ruins}}, {{Connection|Pastel Block World}}",
+      "BGM": "{{BGM|title=BGM001たいとるぽ|filename=BGM001たいとるぽ_slow.mp3}}, {{BGM|title=BGM061展望|filename=BGM061展望.wav|label=Cushion Rave Event}}, {{BGM|title=BGM021切なぽ3拍子|filename=BGM021切なぽ3拍子.wav|label=Rooftop}}, {{BGM|title=BGM019飛ぶ曲ぽぽ|filename=BGM019飛ぶ曲ぽぽ.wav|label=Take Off Event}}",
+      "Map ID": "0025, 0026, 0030, 0074",
+      "VersionAdded": "}}"
+    },
+    "description": "The Liminal Building is an area accessible from one of the passageways of the Ancient Ruins."
+  },
+  "31": {
+    "name": "Pastel Block World",
+    "wiki": "https://yume.wiki/ultraviolet/Pastel_Block_World",
+    "mapIds": [
+      31,
+      131
+    ],
+    "metadata": {
+      "headercolor": "#EAC9DD",
+      "headerfontcolor": "#000000",
+      "image": "UV PastelBlockWorld.png",
+      "Name": "Omocha, Toys",
+      "JapaneseName": "玩具",
+      "Effects": "Coat and Muffler",
+      "Connections": "{{Connection|Liminal Building}}",
+      "BGM": "{{BGM|title=BGM016かわいいぽ|filename=BGM016かわいいぽ_slow.mp3}}",
+      "Map ID": "0031, 0131",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pastel Block World is an area accessible from a door in one of the rooms of the Liminal Building."
+  },
+  "32": {
+    "name": "Cyber World",
+    "wiki": "https://yume.wiki/ultraviolet/Cyber_World",
+    "mapIds": [
+      32,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#000707",
+      "headerfontcolor": "#00f1ff",
+      "image": "UV CyberWorld.png",
+      "JapaneseName": "電子",
+      "Name": "Denshi, Electronic",
+      "Events": "Distorted Cyber World",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Space Station}}, {{Connection|FC Fields}}",
+      "BGM": "{{BGM|title=BGM030てくの おもたい|filename=BGM030てくの おもたい.wav}}, {{BGM|title=BGM030てくの おもたい|filename=BGM030てくの おもたい_slow.mp3|label=Distorted}}",
+      "Map ID": "0032, 0104",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cyber World is an area accessible from the neon door in the Nexus."
+  },
+  "33": {
+    "name": "Sometsuki's Room",
+    "wiki": "https://yume.wiki/ultraviolet/Sometsuki%27s_Room",
+    "mapIds": [
+      1,
+      14,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#805d9c",
+      "headerfontcolor": "#e1dcde",
+      "image": "UV SometsukisRoom.png",
+      "JapaneseName": "自室",
+      "Name": "Jishitsu, My Room",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=BGM012夢日記|filename=BGM012夢日記.wav|label=Laptop}}, {{BGM|title=BGM046ミニゲームイントロ|filename=BGM046ミニゲームイントロ.wav|label=PANErabbit countdown}}, {{BGM|title=BGM047ミニゲームメイン|filename=BGM047ミニゲームメイン.wav|label=PANErabbit}}, {{BGM|title=BGM002nice bed|filename=BGM002nice bed.wav|label=Dream Room}},",
+      "Map ID": "0001, 0014, 0033, 0034",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Sometsuki's Room''' is the game's starting point, and the place where Sometsuki resides."
+  },
+  "34": {
+    "name": "Sometsuki's Room",
+    "wiki": "https://yume.wiki/ultraviolet/Sometsuki%27s_Room",
+    "mapIds": [
+      1,
+      14,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#805d9c",
+      "headerfontcolor": "#e1dcde",
+      "image": "UV SometsukisRoom.png",
+      "JapaneseName": "自室",
+      "Name": "Jishitsu, My Room",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=BGM012夢日記|filename=BGM012夢日記.wav|label=Laptop}}, {{BGM|title=BGM046ミニゲームイントロ|filename=BGM046ミニゲームイントロ.wav|label=PANErabbit countdown}}, {{BGM|title=BGM047ミニゲームメイン|filename=BGM047ミニゲームメイン.wav|label=PANErabbit}}, {{BGM|title=BGM002nice bed|filename=BGM002nice bed.wav|label=Dream Room}},",
+      "Map ID": "0001, 0014, 0033, 0034",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Sometsuki's Room''' is the game's starting point, and the place where Sometsuki resides."
+  },
+  "35": {
+    "name": "Bloody Water Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/Bloody_Water_Dungeon",
+    "mapIds": [
+      35,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#943e60",
+      "headerfontcolor": "#cd98a4",
+      "image": "UV BloodyWaterDungeon.png",
+      "Name": "Sairen, Siren",
+      "JapaneseName": "さいれん",
+      "Effects": "Short Hair",
+      "NPCS": "Schoolgirl",
+      "Connections": "{{Connection|Old Storehouse World}}",
+      "BGM": "{{BGM|title=BGM022アンビエントぽ1|filename=BGM022アンビエントぽ1.wav}}",
+      "Map ID": "0035, 0036",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bloody Water Dungeon is an area accessible from a bloody shelf in the Old Storehouse World."
+  },
+  "36": {
+    "name": "Bloody Water Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/Bloody_Water_Dungeon",
+    "mapIds": [
+      35,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#943e60",
+      "headerfontcolor": "#cd98a4",
+      "image": "UV BloodyWaterDungeon.png",
+      "Name": "Sairen, Siren",
+      "JapaneseName": "さいれん",
+      "Effects": "Short Hair",
+      "NPCS": "Schoolgirl",
+      "Connections": "{{Connection|Old Storehouse World}}",
+      "BGM": "{{BGM|title=BGM022アンビエントぽ1|filename=BGM022アンビエントぽ1.wav}}",
+      "Map ID": "0035, 0036",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bloody Water Dungeon is an area accessible from a bloody shelf in the Old Storehouse World."
+  },
+  "37": {
+    "name": "Emerald Square",
+    "wiki": "https://yume.wiki/ultraviolet/Emerald_Square",
+    "mapIds": [
+      37,
+      81,
+      145
+    ],
+    "metadata": {
+      "headercolor": "#3b5b2c",
+      "headerfontcolor": "#97b490",
+      "image": "UV EmeraldSquare.png",
+      "Name": "Hiroba, Square",
+      "JapaneseName": "広場",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Dark Forest}}, {{Connection|Boreal Forest}}, {{Connection|Banquet Hall}}, {{Connection|Stained Glass World}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん.wav}}, {{BGM|title=BGM038きょーかいぽ|filename=BGM038きょーかいぽ_slow.mp3|label=Church Interior}}",
+      "Map ID": "0037, 0081, 0145",
+      "VersionAdded": "}}"
+    },
+    "description": "The Emerald Square is an area accessible from a figure resembling the area in the Boreal Forest."
+  },
+  "39": {
+    "name": "Schoolgirl's Room",
+    "wiki": "https://yume.wiki/ultraviolet/Schoolgirl%27s_Room",
+    "mapIds": [
+      21,
+      39,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#96cba6",
+      "headerfontcolor": "#000000",
+      "image": "UV SchoolgirlsRoom.png",
+      "Name": "Heya, Room",
+      "JapaneseName": "部屋",
+      "Events": "Schoolgirl's Diary",
+      "Collectibles": "\"green\" Window Type",
+      "NPCS": "Midoriko",
+      "Connections": "{{Connection|Fantasy Badlands}}",
+      "BGM": "{{BGM|title=BGM043あたたかいよ|filename=BGM043あたたかいよ.wav}}, {{BGM|title=BGM045ん”|filename=BGM045ん”.wav|label=Schoolgirl's Diary Event}}, {{BGM|title=BGM044あたたかくないよ|filename=BGM044あたたかくないよ_slow.mp3|label=Schoolgirl's Trap}}",
+      "Map ID": "0021, 0039, 0109",
+      "VersionAdded": "}}"
+    },
+    "description": "The '''Schoolgirl's Room''' is an area accessible from a small rocky building in the Fantasy Badlands."
+  },
+  "40": {
+    "name": "Pinkish Continent",
+    "wiki": "https://yume.wiki/ultraviolet/Pinkish_Continent",
+    "mapIds": [
+      40,
+      42
+    ],
+    "metadata": {
+      "headercolor": "#ffd7ff",
+      "headerfontcolor": "#000000",
+      "image": "UV PinkishContinent.png",
+      "Name": "Pinkuppo Tairiku, Pinkish Continent",
+      "JapaneseName": "ピンクっぽ大陸",
+      "Effects": "Egg",
+      "Events": "Decapitating Fall",
+      "Connections": "{{Connection|Glass Pipe World}}, {{Connection|Ancient Ruins|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=BGM023ふぁーふぁ|filename=BGM023ふぁーふぁ.wav}}",
+      "Map ID": "0040, 0042",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pinkish Continent is an area accessible from the Glass Pipe World."
+  },
+  "41": {
+    "name": "Dark Forest",
+    "wiki": "https://yume.wiki/ultraviolet/Dark_Forest",
+    "mapIds": [
+      41,
+      73
+    ],
+    "metadata": {
+      "headercolor": "#242b28",
+      "headerfontcolor": "#949e9e",
+      "image": "UV DarkForest.png",
+      "JapaneseName": "暗森",
+      "Name": "Kuramori, Dark Forest",
+      "Connections": "{{Connection|Emerald Square}}, {{Connection|Floating Library}}",
+      "BGM": "{{BGM|title=BGM029風|filename=BGM029風_80.mp3}}",
+      "Map ID": "0041, 0073",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dark Forest is an area accessible from the eastern exit of the Emerald Square."
+  },
+  "42": {
+    "name": "Pinkish Continent",
+    "wiki": "https://yume.wiki/ultraviolet/Pinkish_Continent",
+    "mapIds": [
+      40,
+      42
+    ],
+    "metadata": {
+      "headercolor": "#ffd7ff",
+      "headerfontcolor": "#000000",
+      "image": "UV PinkishContinent.png",
+      "Name": "Pinkuppo Tairiku, Pinkish Continent",
+      "JapaneseName": "ピンクっぽ大陸",
+      "Effects": "Egg",
+      "Events": "Decapitating Fall",
+      "Connections": "{{Connection|Glass Pipe World}}, {{Connection|Ancient Ruins|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=BGM023ふぁーふぁ|filename=BGM023ふぁーふぁ.wav}}",
+      "Map ID": "0040, 0042",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pinkish Continent is an area accessible from the Glass Pipe World."
+  },
+  "43": {
+    "name": "Boreal Forest",
+    "wiki": "https://yume.wiki/ultraviolet/Boreal_Forest",
+    "mapIds": [
+      43
+    ],
+    "metadata": {
+      "headercolor": "#093122",
+      "headerfontcolor": "#79a174",
+      "image": "UV BorealForest.png",
+      "JapaneseName": "森林",
+      "Name": "Shinrin, Forest",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM027ぉおおおぉん|filename=BGM027ぉおおおぉん.wav}}",
+      "Map ID": "0043",
+      "VersionAdded": "}}"
+    },
+    "description": "The Boreal Forest is an area accessible from the green door in the Nexus."
+  },
+  "44": {
+    "name": "Floating Library",
+    "wiki": "https://yume.wiki/ultraviolet/Floating_Library",
+    "mapIds": [
+      44,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#472f2b",
+      "headerfontcolor": "#9e75a9",
+      "image": "UV FloatingLibrary.png",
+      "Name": "Toshokan, Library",
+      "JapaneseName": "図書館",
+      "Effects": "Magician",
+      "Collectibles": "hexe Menu Type",
+      "NPCS": "Occultist",
+      "Connections": "{{Connection|Old Storehouse World|effects_needed=Rabbit}}, {{Connection|Dark Forest}}",
+      "BGM": "{{BGM|title=BGM028荘厳っぽ|filename=BGM028荘厳っぽ.wav}}, {{BGM|title=BGM021切なぽ3拍子|filename=BGM021切なぽ3拍子_slow.mp3|label=Blonde NPC's Room}}",
+      "Map ID": "0044, 0061",
+      "VersionAdded": "}}"
+    },
+    "description": "The Floating Library is an area accessible from the door at the end of the Dark Forest."
+  },
+  "46": {
+    "name": "Bookstore",
+    "wiki": "https://yume.wiki/ultraviolet/Bookstore",
+    "mapIds": [
+      7,
+      28,
+      46,
+      47,
+      140
+    ],
+    "metadata": {
+      "headercolor": "#004191",
+      "headerfontcolor": "#699ec7",
+      "image": "UV Bookstore.png",
+      "Name": "Shoten Tojiko, Closed Bookstore",
+      "JapaneseName": "書店閉込",
+      "NPCS": "Schoolgirl",
+      "Connections": "{{Connection|Glass Pipe World}}, {{Connection|Cliff of Memories}}",
+      "BGM": "{{BGM|title=BGM015重たい音|filename=BGM015重たい音.wav}}",
+      "Map ID": "0007, 0028, 0046, 0047, 0140",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bookstore is an area accessible from the Glass Pipe World."
+  },
+  "47": {
+    "name": "Bookstore",
+    "wiki": "https://yume.wiki/ultraviolet/Bookstore",
+    "mapIds": [
+      7,
+      28,
+      46,
+      47,
+      140
+    ],
+    "metadata": {
+      "headercolor": "#004191",
+      "headerfontcolor": "#699ec7",
+      "image": "UV Bookstore.png",
+      "Name": "Shoten Tojiko, Closed Bookstore",
+      "JapaneseName": "書店閉込",
+      "NPCS": "Schoolgirl",
+      "Connections": "{{Connection|Glass Pipe World}}, {{Connection|Cliff of Memories}}",
+      "BGM": "{{BGM|title=BGM015重たい音|filename=BGM015重たい音.wav}}",
+      "Map ID": "0007, 0028, 0046, 0047, 0140",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bookstore is an area accessible from the Glass Pipe World."
+  },
+  "48": {
+    "name": "Cliff of Memories",
+    "wiki": "https://yume.wiki/ultraviolet/Cliff_of_Memories",
+    "mapIds": [
+      48,
+      49,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#cd93f3",
+      "headerfontcolor": "#dfee94",
+      "image": "UV CliffOfMemories.png",
+      "Name": "Omoide, Memories",
+      "JapaneseName": "思い出",
+      "NPCS": "Sora",
+      "Connections": "{{Connection|Bookstore}}",
+      "BGM": "{{BGM|title=BGM013夕日|filename=BGM013夕日.wav}}, {{BGM|title=BGM014夕日2|filename=BGM014夕日2.wav|label=Cliff}}",
+      "Map ID": "0048, 0049, 0050",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cliff of Memories is an area accessible from the Bookstore."
+  },
+  "49": {
+    "name": "Cliff of Memories",
+    "wiki": "https://yume.wiki/ultraviolet/Cliff_of_Memories",
+    "mapIds": [
+      48,
+      49,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#cd93f3",
+      "headerfontcolor": "#dfee94",
+      "image": "UV CliffOfMemories.png",
+      "Name": "Omoide, Memories",
+      "JapaneseName": "思い出",
+      "NPCS": "Sora",
+      "Connections": "{{Connection|Bookstore}}",
+      "BGM": "{{BGM|title=BGM013夕日|filename=BGM013夕日.wav}}, {{BGM|title=BGM014夕日2|filename=BGM014夕日2.wav|label=Cliff}}",
+      "Map ID": "0048, 0049, 0050",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cliff of Memories is an area accessible from the Bookstore."
+  },
+  "50": {
+    "name": "Cliff of Memories",
+    "wiki": "https://yume.wiki/ultraviolet/Cliff_of_Memories",
+    "mapIds": [
+      48,
+      49,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#cd93f3",
+      "headerfontcolor": "#dfee94",
+      "image": "UV CliffOfMemories.png",
+      "Name": "Omoide, Memories",
+      "JapaneseName": "思い出",
+      "NPCS": "Sora",
+      "Connections": "{{Connection|Bookstore}}",
+      "BGM": "{{BGM|title=BGM013夕日|filename=BGM013夕日.wav}}, {{BGM|title=BGM014夕日2|filename=BGM014夕日2.wav|label=Cliff}}",
+      "Map ID": "0048, 0049, 0050",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cliff of Memories is an area accessible from the Bookstore."
+  },
+  "61": {
+    "name": "Floating Library",
+    "wiki": "https://yume.wiki/ultraviolet/Floating_Library",
+    "mapIds": [
+      44,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#472f2b",
+      "headerfontcolor": "#9e75a9",
+      "image": "UV FloatingLibrary.png",
+      "Name": "Toshokan, Library",
+      "JapaneseName": "図書館",
+      "Effects": "Magician",
+      "Collectibles": "hexe Menu Type",
+      "NPCS": "Occultist",
+      "Connections": "{{Connection|Old Storehouse World|effects_needed=Rabbit}}, {{Connection|Dark Forest}}",
+      "BGM": "{{BGM|title=BGM028荘厳っぽ|filename=BGM028荘厳っぽ.wav}}, {{BGM|title=BGM021切なぽ3拍子|filename=BGM021切なぽ3拍子_slow.mp3|label=Blonde NPC's Room}}",
+      "Map ID": "0044, 0061",
+      "VersionAdded": "}}"
+    },
+    "description": "The Floating Library is an area accessible from the door at the end of the Dark Forest."
+  },
+  "66": {
+    "name": "Vast Plains",
+    "wiki": "https://yume.wiki/ultraviolet/Vast_Plains",
+    "mapIds": [
+      66,
+      69
+    ],
+    "metadata": {
+      "headercolor": "#98ba94",
+      "headerfontcolor": "#eae3c4",
+      "image": "UV VastPlains.png",
+      "JapaneseName": "野原",
+      "Name": "Nohara, Field",
+      "Collectibles": "\"cookie\" Window Type",
+      "Connections": "{{Connection|Needle Maze}}, {{Connection|Dessert World}}",
+      "BGM": "None",
+      "Map ID": "0066, 0069",
+      "VersionAdded": "}}"
+    },
+    "description": "The Vast Plains is an area accessible from the needle with the black thread wrapped around it in Needle Maze."
+  },
+  "69": {
+    "name": "Vast Plains",
+    "wiki": "https://yume.wiki/ultraviolet/Vast_Plains",
+    "mapIds": [
+      66,
+      69
+    ],
+    "metadata": {
+      "headercolor": "#98ba94",
+      "headerfontcolor": "#eae3c4",
+      "image": "UV VastPlains.png",
+      "JapaneseName": "野原",
+      "Name": "Nohara, Field",
+      "Collectibles": "\"cookie\" Window Type",
+      "Connections": "{{Connection|Needle Maze}}, {{Connection|Dessert World}}",
+      "BGM": "None",
+      "Map ID": "0066, 0069",
+      "VersionAdded": "}}"
+    },
+    "description": "The Vast Plains is an area accessible from the needle with the black thread wrapped around it in Needle Maze."
+  },
+  "70": {
+    "name": "Armory",
+    "wiki": "https://yume.wiki/ultraviolet/Armory",
+    "mapIds": [
+      20,
+      70,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#98cfe3",
+      "headerfontcolor": "#5d221f",
+      "image": "UV Armory.png",
+      "Name": "Bukiko, Armory",
+      "JapaneseName": "武器庫",
+      "Effects": "Nail Hammer",
+      "NPCS": "Sometsuki's Clone",
+      "Connections": "{{Connection|Red Metallic Zone}}, {{Connection|Old Storehouse World}}",
+      "BGM": "{{BGM|title=GM010ダーク耳鳴り|filename=BGM010ダーク耳鳴り_slow.mp3}}",
+      "Map ID": "0020, 0070, 0072",
+      "VersionAdded": "}}"
+    },
+    "description": "The Armory is an area accessible from the Old Storehouse World."
+  },
+  "71": {
+    "name": "Streetlamp World",
+    "wiki": "https://yume.wiki/ultraviolet/Streetlamp_World",
+    "mapIds": [
+      71
+    ],
+    "metadata": {
+      "headercolor": "#ADC4BE",
+      "headerfontcolor": "#000000",
+      "image": "UV StreetlampWorld.png",
+      "Name": "Kōen, Park",
+      "JapaneseName": "公園",
+      "Effects": "Street Lamp",
+      "Connections": "{{Connection|Ancient Ruins}}, {{Connection|Countryside|isolation_type=Return}}",
+      "BGM": "{{BGM|title=BGM003癒し系|filename=BGM003癒し系_slow.mp3|label=slow}}",
+      "Map ID": "0071",
+      "VersionAdded": "}}"
+    },
+    "description": "The Streetlamp World is an area accessible from the subway passage in the Ancient Ruins."
+  },
+  "72": {
+    "name": "Armory",
+    "wiki": "https://yume.wiki/ultraviolet/Armory",
+    "mapIds": [
+      20,
+      70,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#98cfe3",
+      "headerfontcolor": "#5d221f",
+      "image": "UV Armory.png",
+      "Name": "Bukiko, Armory",
+      "JapaneseName": "武器庫",
+      "Effects": "Nail Hammer",
+      "NPCS": "Sometsuki's Clone",
+      "Connections": "{{Connection|Red Metallic Zone}}, {{Connection|Old Storehouse World}}",
+      "BGM": "{{BGM|title=GM010ダーク耳鳴り|filename=BGM010ダーク耳鳴り_slow.mp3}}",
+      "Map ID": "0020, 0070, 0072",
+      "VersionAdded": "}}"
+    },
+    "description": "The Armory is an area accessible from the Old Storehouse World."
+  },
+  "73": {
+    "name": "Dark Forest",
+    "wiki": "https://yume.wiki/ultraviolet/Dark_Forest",
+    "mapIds": [
+      41,
+      73
+    ],
+    "metadata": {
+      "headercolor": "#242b28",
+      "headerfontcolor": "#949e9e",
+      "image": "UV DarkForest.png",
+      "JapaneseName": "暗森",
+      "Name": "Kuramori, Dark Forest",
+      "Connections": "{{Connection|Emerald Square}}, {{Connection|Floating Library}}",
+      "BGM": "{{BGM|title=BGM029風|filename=BGM029風_80.mp3}}",
+      "Map ID": "0041, 0073",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dark Forest is an area accessible from the eastern exit of the Emerald Square."
+  },
+  "74": {
+    "name": "Liminal Building",
+    "wiki": "https://yume.wiki/ultraviolet/Liminal_Building",
+    "mapIds": [
+      25,
+      26,
+      30,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#7c94b3",
+      "headerfontcolor": "#222637",
+      "image": "UV LiminalBuilding.png",
+      "Name": "Pinku Tatemono, Pink Building",
+      "JapaneseName": "ピンク建物",
+      "Events": "Cushion Rave, Take Off",
+      "Collectibles": "\"hexe violett\" Window Type",
+      "Connections": "{{Connection|Ancient Ruins}}, {{Connection|Pastel Block World}}",
+      "BGM": "{{BGM|title=BGM001たいとるぽ|filename=BGM001たいとるぽ_slow.mp3}}, {{BGM|title=BGM061展望|filename=BGM061展望.wav|label=Cushion Rave Event}}, {{BGM|title=BGM021切なぽ3拍子|filename=BGM021切なぽ3拍子.wav|label=Rooftop}}, {{BGM|title=BGM019飛ぶ曲ぽぽ|filename=BGM019飛ぶ曲ぽぽ.wav|label=Take Off Event}}",
+      "Map ID": "0025, 0026, 0030, 0074",
+      "VersionAdded": "}}"
+    },
+    "description": "The Liminal Building is an area accessible from one of the passageways of the Ancient Ruins."
+  },
+  "75": {
+    "name": "Space Station",
+    "wiki": "https://yume.wiki/ultraviolet/Space_Station",
+    "mapIds": [
+      75,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#1e3753",
+      "headerfontcolor": "#e7e3e3",
+      "image": "UV SpaceStation.png",
+      "Name": "Uchūsen, Spaceship",
+      "JapaneseName": "宇宙船",
+      "Effects": "Android",
+      "Map Type": "Medium, Non-looping",
+      "NPCS": "AO, Schoolgirl",
+      "Connections": "{{Connection|Glass Pipe World}}, {{Connection|Cyber World}}",
+      "BGM": "{{BGM|title=BGM031てくの はねる|filename=BGM031てくの はねる.wav}}",
+      "Map ID": "0075, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "The Space Station is an area accessible from the Cyber World."
+  },
+  "76": {
+    "name": "FC Fields",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Fields",
+    "mapIds": [
+      76,
+      87,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#a0f0a0",
+      "headerfontcolor": "#60a0ff",
+      "image": "UV FCFields.png",
+      "Name": "FC Fīrudo, FC Field",
+      "JapaneseName": "FCフィールド",
+      "Collectibles": "\"old black\" Window Type, \"old blue\" Window Type",
+      "Connections": "{{Connection|Cyber World}}, {{Connection|FC Dungeon}}",
+      "BGM": "{{BGM|title=BGM033 FC おでかけ|filename=BGM033 FC おでかけ.wav}}",
+      "Map ID": "0076, 0087, 0103",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Fields is an area accessible from Cyber World."
+  },
+  "77": {
+    "name": "Countryside",
+    "wiki": "https://yume.wiki/ultraviolet/Countryside",
+    "mapIds": [
+      77,
+      79,
+      86
+    ],
+    "metadata": {
+      "headercolor": "#C3E574",
+      "headerfontcolor": "black",
+      "image": "UV Countryside.png",
+      "Name": "''Den'en'', Countryside",
+      "JapaneseName": "田園",
+      "Collectibles": "orange Window Type",
+      "NPCS": "Fuyuki",
+      "Connections": "{{Connection|Nexus|one_way_type=NoReturn}}, {{Connection|Snow World}}, {{Connection|Streetlamp World|isolation_type=DeadEnd}}, {{Connection|Shrine Labyrinth}}",
+      "BGM": "{{BGM|title=bin061226225013001|filename=bin061226225013001.mp3}}",
+      "Map ID": "0077, 0079, 0086",
+      "VersionAdded": "}}"
+    },
+    "description": "The Countryside is an area accessible from a tree unaffected by the snow in Snow World.   ==Features== The Countryside consists of a sunny field with various trees, grass patches, and streetlamps decorating the area. Bodies of water can also be found that reflect a cloud-filled sky and cicadas can be heard chirping while in the area."
+  },
+  "79": {
+    "name": "Countryside",
+    "wiki": "https://yume.wiki/ultraviolet/Countryside",
+    "mapIds": [
+      77,
+      79,
+      86
+    ],
+    "metadata": {
+      "headercolor": "#C3E574",
+      "headerfontcolor": "black",
+      "image": "UV Countryside.png",
+      "Name": "''Den'en'', Countryside",
+      "JapaneseName": "田園",
+      "Collectibles": "orange Window Type",
+      "NPCS": "Fuyuki",
+      "Connections": "{{Connection|Nexus|one_way_type=NoReturn}}, {{Connection|Snow World}}, {{Connection|Streetlamp World|isolation_type=DeadEnd}}, {{Connection|Shrine Labyrinth}}",
+      "BGM": "{{BGM|title=bin061226225013001|filename=bin061226225013001.mp3}}",
+      "Map ID": "0077, 0079, 0086",
+      "VersionAdded": "}}"
+    },
+    "description": "The Countryside is an area accessible from a tree unaffected by the snow in Snow World.   ==Features== The Countryside consists of a sunny field with various trees, grass patches, and streetlamps decorating the area. Bodies of water can also be found that reflect a cloud-filled sky and cicadas can be heard chirping while in the area."
+  },
+  "80": {
+    "name": "Shrine Labyrinth",
+    "wiki": "https://yume.wiki/ultraviolet/Shrine_Labyrinth",
+    "mapIds": [
+      80,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#e2cd8b",
+      "headerfontcolor": "#404059",
+      "image": "UV ShrineLabyrinth.png",
+      "Name": "Jinja, Shinto Shrine",
+      "JapaneseName": "神社",
+      "Effects": "Miko",
+      "Collectibles": "orange Window Type",
+      "NPCS": "Fuyuki",
+      "Connections": "{{Connection|Countryside}}",
+      "BGM": "{{BGM|title=BGM040落ち着いたぽ|filename=BGM040落ち着いたぽ.wav}}",
+      "Map ID": "0080, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "The Shrine Labyrinth is an area accessible from the Countryside."
+  },
+  "81": {
+    "name": "Emerald Square",
+    "wiki": "https://yume.wiki/ultraviolet/Emerald_Square",
+    "mapIds": [
+      37,
+      81,
+      145
+    ],
+    "metadata": {
+      "headercolor": "#3b5b2c",
+      "headerfontcolor": "#97b490",
+      "image": "UV EmeraldSquare.png",
+      "Name": "Hiroba, Square",
+      "JapaneseName": "広場",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Dark Forest}}, {{Connection|Boreal Forest}}, {{Connection|Banquet Hall}}, {{Connection|Stained Glass World}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん.wav}}, {{BGM|title=BGM038きょーかいぽ|filename=BGM038きょーかいぽ_slow.mp3|label=Church Interior}}",
+      "Map ID": "0037, 0081, 0145",
+      "VersionAdded": "}}"
+    },
+    "description": "The Emerald Square is an area accessible from a figure resembling the area in the Boreal Forest."
+  },
+  "82": {
+    "name": "Space Station",
+    "wiki": "https://yume.wiki/ultraviolet/Space_Station",
+    "mapIds": [
+      75,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#1e3753",
+      "headerfontcolor": "#e7e3e3",
+      "image": "UV SpaceStation.png",
+      "Name": "Uchūsen, Spaceship",
+      "JapaneseName": "宇宙船",
+      "Effects": "Android",
+      "Map Type": "Medium, Non-looping",
+      "NPCS": "AO, Schoolgirl",
+      "Connections": "{{Connection|Glass Pipe World}}, {{Connection|Cyber World}}",
+      "BGM": "{{BGM|title=BGM031てくの はねる|filename=BGM031てくの はねる.wav}}",
+      "Map ID": "0075, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": "The Space Station is an area accessible from the Cyber World."
+  },
+  "86": {
+    "name": "Countryside",
+    "wiki": "https://yume.wiki/ultraviolet/Countryside",
+    "mapIds": [
+      77,
+      79,
+      86
+    ],
+    "metadata": {
+      "headercolor": "#C3E574",
+      "headerfontcolor": "black",
+      "image": "UV Countryside.png",
+      "Name": "''Den'en'', Countryside",
+      "JapaneseName": "田園",
+      "Collectibles": "orange Window Type",
+      "NPCS": "Fuyuki",
+      "Connections": "{{Connection|Nexus|one_way_type=NoReturn}}, {{Connection|Snow World}}, {{Connection|Streetlamp World|isolation_type=DeadEnd}}, {{Connection|Shrine Labyrinth}}",
+      "BGM": "{{BGM|title=bin061226225013001|filename=bin061226225013001.mp3}}",
+      "Map ID": "0077, 0079, 0086",
+      "VersionAdded": "}}"
+    },
+    "description": "The Countryside is an area accessible from a tree unaffected by the snow in Snow World.   ==Features== The Countryside consists of a sunny field with various trees, grass patches, and streetlamps decorating the area. Bodies of water can also be found that reflect a cloud-filled sky and cicadas can be heard chirping while in the area."
+  },
+  "87": {
+    "name": "FC Fields",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Fields",
+    "mapIds": [
+      76,
+      87,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#a0f0a0",
+      "headerfontcolor": "#60a0ff",
+      "image": "UV FCFields.png",
+      "Name": "FC Fīrudo, FC Field",
+      "JapaneseName": "FCフィールド",
+      "Collectibles": "\"old black\" Window Type, \"old blue\" Window Type",
+      "Connections": "{{Connection|Cyber World}}, {{Connection|FC Dungeon}}",
+      "BGM": "{{BGM|title=BGM033 FC おでかけ|filename=BGM033 FC おでかけ.wav}}",
+      "Map ID": "0076, 0087, 0103",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Fields is an area accessible from Cyber World."
+  },
+  "88": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "89": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "90": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "91": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "92": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "93": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "94": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "95": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "96": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "97": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "98": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "99": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "100": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Dungeon",
+    "mapIds": [
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#9FAFFF",
+      "headerfontcolor": "#000000",
+      "image": "UV FCDungeon.png",
+      "Name": "FC Danjon, FC Dungeon",
+      "JapaneseName": "FCダンジョン",
+      "Effects": "Ribbons",
+      "NPCS": "Ribbon NPC",
+      "Connections": "{{Connection|FC Fields}}, {{Connection|FC Caves}}",
+      "BGM": "{{BGM|title=BGM034 FC さわやかちゃん|filename=BGM034 FC さわやかちゃん.wav}}, {{BGM|title=BGM035 FC なにですかねえ|filename=BGM035 FC なにですかねえ.wav|label=Ribbons effect room}}",
+      "Map ID": "0088, 0089, 0090, 0091, 0092, 0093, 0094, 0095, 0096, 0097, 0098, 0099, 0100",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Dungeon is an area accessible from a lone house within the settlement in the FC Fields."
+  },
+  "101": {
+    "name": "Shrine Labyrinth",
+    "wiki": "https://yume.wiki/ultraviolet/Shrine_Labyrinth",
+    "mapIds": [
+      80,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#e2cd8b",
+      "headerfontcolor": "#404059",
+      "image": "UV ShrineLabyrinth.png",
+      "Name": "Jinja, Shinto Shrine",
+      "JapaneseName": "神社",
+      "Effects": "Miko",
+      "Collectibles": "orange Window Type",
+      "NPCS": "Fuyuki",
+      "Connections": "{{Connection|Countryside}}",
+      "BGM": "{{BGM|title=BGM040落ち着いたぽ|filename=BGM040落ち着いたぽ.wav}}",
+      "Map ID": "0080, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "The Shrine Labyrinth is an area accessible from the Countryside."
+  },
+  "102": {
+    "name": "Shrine Labyrinth",
+    "wiki": "https://yume.wiki/ultraviolet/Shrine_Labyrinth",
+    "mapIds": [
+      80,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#e2cd8b",
+      "headerfontcolor": "#404059",
+      "image": "UV ShrineLabyrinth.png",
+      "Name": "Jinja, Shinto Shrine",
+      "JapaneseName": "神社",
+      "Effects": "Miko",
+      "Collectibles": "orange Window Type",
+      "NPCS": "Fuyuki",
+      "Connections": "{{Connection|Countryside}}",
+      "BGM": "{{BGM|title=BGM040落ち着いたぽ|filename=BGM040落ち着いたぽ.wav}}",
+      "Map ID": "0080, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "The Shrine Labyrinth is an area accessible from the Countryside."
+  },
+  "103": {
+    "name": "FC Fields",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Fields",
+    "mapIds": [
+      76,
+      87,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#a0f0a0",
+      "headerfontcolor": "#60a0ff",
+      "image": "UV FCFields.png",
+      "Name": "FC Fīrudo, FC Field",
+      "JapaneseName": "FCフィールド",
+      "Collectibles": "\"old black\" Window Type, \"old blue\" Window Type",
+      "Connections": "{{Connection|Cyber World}}, {{Connection|FC Dungeon}}",
+      "BGM": "{{BGM|title=BGM033 FC おでかけ|filename=BGM033 FC おでかけ.wav}}",
+      "Map ID": "0076, 0087, 0103",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Fields is an area accessible from Cyber World."
+  },
+  "104": {
+    "name": "Cyber World",
+    "wiki": "https://yume.wiki/ultraviolet/Cyber_World",
+    "mapIds": [
+      32,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#000707",
+      "headerfontcolor": "#00f1ff",
+      "image": "UV CyberWorld.png",
+      "JapaneseName": "電子",
+      "Name": "Denshi, Electronic",
+      "Events": "Distorted Cyber World",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Space Station}}, {{Connection|FC Fields}}",
+      "BGM": "{{BGM|title=BGM030てくの おもたい|filename=BGM030てくの おもたい.wav}}, {{BGM|title=BGM030てくの おもたい|filename=BGM030てくの おもたい_slow.mp3|label=Distorted}}",
+      "Map ID": "0032, 0104",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cyber World is an area accessible from the neon door in the Nexus."
+  },
+  "106": {
+    "name": "FC Caves",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Caves",
+    "mapIds": [
+      106,
+      126,
+      136
+    ],
+    "metadata": {
+      "headercolor": "#2800b8",
+      "headerfontcolor": "#ffffff",
+      "image": "UV FCCaves.png",
+      "Name": "FC Dōkutsu, FC Caverns",
+      "JapaneseName": "FC洞窟",
+      "Connections": "{{Connection|FC Dungeon}}",
+      "BGM": "{{BGM|title=BGM041 FC うさとらんす|filename=BGM041 FC うさとらんす.wav}}",
+      "Map ID": "0106, 0126, 0136",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Caves is an area accessible from the FC Dungeon."
+  },
+  "107": {
+    "name": "Seabed",
+    "wiki": "https://yume.wiki/ultraviolet/Seabed",
+    "mapIds": [
+      107
+    ],
+    "metadata": {
+      "headercolor": "#7d7166",
+      "headerfontcolor": "#b7aa9f",
+      "image": "UV Seabed.png",
+      "JapaneseName": "海底",
+      "Name": "Kaitei, Seabed",
+      "Effects": "Sea Hare",
+      "NPCS": "Pink Sea Hare",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Fantasy Badlands}}, {{Connection|Old Storehouse World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=BGM049うみのなか|filename=BGM049うみのなか.wav}}",
+      "Map ID": "0107",
+      "VersionAdded": "}}"
+    },
+    "description": "The Seabed is an area accessible from the black door with the glowing spots on it in the Nexus."
+  },
+  "108": {
+    "name": "Fantasy Badlands",
+    "wiki": "https://yume.wiki/ultraviolet/Fantasy_Badlands",
+    "mapIds": [
+      108
+    ],
+    "metadata": {
+      "headercolor": "#19EE98",
+      "headerfontcolor": "#000000",
+      "image": "UV FantasyBadlands.png",
+      "Name": "Gensō Tairiku, Fantasy Continent",
+      "JapaneseName": "幻想大陸",
+      "Connections": "{{Connection|Seabed}}, {{Connection|Schoolgirl's Room}}",
+      "BGM": "{{BGM|title=BGM042きれいな忘れ物のような|filename=BGM042きれいな忘れ物のような.wav}}",
+      "Map ID": "0108",
+      "VersionAdded": "}}"
+    },
+    "description": "The Fantasy Badlands is an area accessible from a flashing heart-shaped plant in the Seabed."
+  },
+  "109": {
+    "name": "Schoolgirl's Room",
+    "wiki": "https://yume.wiki/ultraviolet/Schoolgirl%27s_Room",
+    "mapIds": [
+      21,
+      39,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#96cba6",
+      "headerfontcolor": "#000000",
+      "image": "UV SchoolgirlsRoom.png",
+      "Name": "Heya, Room",
+      "JapaneseName": "部屋",
+      "Events": "Schoolgirl's Diary",
+      "Collectibles": "\"green\" Window Type",
+      "NPCS": "Midoriko",
+      "Connections": "{{Connection|Fantasy Badlands}}",
+      "BGM": "{{BGM|title=BGM043あたたかいよ|filename=BGM043あたたかいよ.wav}}, {{BGM|title=BGM045ん”|filename=BGM045ん”.wav|label=Schoolgirl's Diary Event}}, {{BGM|title=BGM044あたたかくないよ|filename=BGM044あたたかくないよ_slow.mp3|label=Schoolgirl's Trap}}",
+      "Map ID": "0021, 0039, 0109",
+      "VersionAdded": "}}"
+    },
+    "description": "The '''Schoolgirl's Room''' is an area accessible from a small rocky building in the Fantasy Badlands."
+  },
+  "113": {
+    "name": "Banquet Hall",
+    "wiki": "https://yume.wiki/ultraviolet/Banquet_Hall",
+    "mapIds": [
+      113,
+      114,
+      115,
+      116,
+      130,
+      133,
+      134,
+      135,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#d2cfc8",
+      "headerfontcolor": "#5d5d56",
+      "image": "UV BanquetHall.png",
+      "Name": "Pāti Kaijō, Party Venue",
+      "JapaneseName": "パーティ会場",
+      "Effects": "Violin",
+      "Events": "Guilty Smile",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん_slow.mp3}}, {{BGM|title=BGM029風|filename=BGM029風_70.mp3|label=Balcony}}",
+      "Map ID": "0113, 0114, 0115, 0116, 0130, 0133, 0134, 0135, 0149",
+      "VersionAdded": "}}"
+    },
+    "description": "The Banquet Hall is an area accessible from a building west of the church in Emerald Square."
+  },
+  "114": {
+    "name": "Banquet Hall",
+    "wiki": "https://yume.wiki/ultraviolet/Banquet_Hall",
+    "mapIds": [
+      113,
+      114,
+      115,
+      116,
+      130,
+      133,
+      134,
+      135,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#d2cfc8",
+      "headerfontcolor": "#5d5d56",
+      "image": "UV BanquetHall.png",
+      "Name": "Pāti Kaijō, Party Venue",
+      "JapaneseName": "パーティ会場",
+      "Effects": "Violin",
+      "Events": "Guilty Smile",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん_slow.mp3}}, {{BGM|title=BGM029風|filename=BGM029風_70.mp3|label=Balcony}}",
+      "Map ID": "0113, 0114, 0115, 0116, 0130, 0133, 0134, 0135, 0149",
+      "VersionAdded": "}}"
+    },
+    "description": "The Banquet Hall is an area accessible from a building west of the church in Emerald Square."
+  },
+  "115": {
+    "name": "Banquet Hall",
+    "wiki": "https://yume.wiki/ultraviolet/Banquet_Hall",
+    "mapIds": [
+      113,
+      114,
+      115,
+      116,
+      130,
+      133,
+      134,
+      135,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#d2cfc8",
+      "headerfontcolor": "#5d5d56",
+      "image": "UV BanquetHall.png",
+      "Name": "Pāti Kaijō, Party Venue",
+      "JapaneseName": "パーティ会場",
+      "Effects": "Violin",
+      "Events": "Guilty Smile",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん_slow.mp3}}, {{BGM|title=BGM029風|filename=BGM029風_70.mp3|label=Balcony}}",
+      "Map ID": "0113, 0114, 0115, 0116, 0130, 0133, 0134, 0135, 0149",
+      "VersionAdded": "}}"
+    },
+    "description": "The Banquet Hall is an area accessible from a building west of the church in Emerald Square."
+  },
+  "116": {
+    "name": "Banquet Hall",
+    "wiki": "https://yume.wiki/ultraviolet/Banquet_Hall",
+    "mapIds": [
+      113,
+      114,
+      115,
+      116,
+      130,
+      133,
+      134,
+      135,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#d2cfc8",
+      "headerfontcolor": "#5d5d56",
+      "image": "UV BanquetHall.png",
+      "Name": "Pāti Kaijō, Party Venue",
+      "JapaneseName": "パーティ会場",
+      "Effects": "Violin",
+      "Events": "Guilty Smile",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん_slow.mp3}}, {{BGM|title=BGM029風|filename=BGM029風_70.mp3|label=Balcony}}",
+      "Map ID": "0113, 0114, 0115, 0116, 0130, 0133, 0134, 0135, 0149",
+      "VersionAdded": "}}"
+    },
+    "description": "The Banquet Hall is an area accessible from a building west of the church in Emerald Square."
+  },
+  "126": {
+    "name": "FC Caves",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Caves",
+    "mapIds": [
+      106,
+      126,
+      136
+    ],
+    "metadata": {
+      "headercolor": "#2800b8",
+      "headerfontcolor": "#ffffff",
+      "image": "UV FCCaves.png",
+      "Name": "FC Dōkutsu, FC Caverns",
+      "JapaneseName": "FC洞窟",
+      "Connections": "{{Connection|FC Dungeon}}",
+      "BGM": "{{BGM|title=BGM041 FC うさとらんす|filename=BGM041 FC うさとらんす.wav}}",
+      "Map ID": "0106, 0126, 0136",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Caves is an area accessible from the FC Dungeon."
+  },
+  "130": {
+    "name": "Banquet Hall",
+    "wiki": "https://yume.wiki/ultraviolet/Banquet_Hall",
+    "mapIds": [
+      113,
+      114,
+      115,
+      116,
+      130,
+      133,
+      134,
+      135,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#d2cfc8",
+      "headerfontcolor": "#5d5d56",
+      "image": "UV BanquetHall.png",
+      "Name": "Pāti Kaijō, Party Venue",
+      "JapaneseName": "パーティ会場",
+      "Effects": "Violin",
+      "Events": "Guilty Smile",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん_slow.mp3}}, {{BGM|title=BGM029風|filename=BGM029風_70.mp3|label=Balcony}}",
+      "Map ID": "0113, 0114, 0115, 0116, 0130, 0133, 0134, 0135, 0149",
+      "VersionAdded": "}}"
+    },
+    "description": "The Banquet Hall is an area accessible from a building west of the church in Emerald Square."
+  },
+  "131": {
+    "name": "Pastel Block World",
+    "wiki": "https://yume.wiki/ultraviolet/Pastel_Block_World",
+    "mapIds": [
+      31,
+      131
+    ],
+    "metadata": {
+      "headercolor": "#EAC9DD",
+      "headerfontcolor": "#000000",
+      "image": "UV PastelBlockWorld.png",
+      "Name": "Omocha, Toys",
+      "JapaneseName": "玩具",
+      "Effects": "Coat and Muffler",
+      "Connections": "{{Connection|Liminal Building}}",
+      "BGM": "{{BGM|title=BGM016かわいいぽ|filename=BGM016かわいいぽ_slow.mp3}}",
+      "Map ID": "0031, 0131",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pastel Block World is an area accessible from a door in one of the rooms of the Liminal Building."
+  },
+  "132": {
+    "name": "Hieroglyph World",
+    "wiki": "https://yume.wiki/ultraviolet/Hieroglyph_World",
+    "mapIds": [
+      132
+    ],
+    "metadata": {
+      "headercolor": "#113c24",
+      "headerfontcolor": "#cb90aa",
+      "image": "UV HieroglyphWorld.png",
+      "Name": "Shōkeimoji Sekai, Hieroglyph World",
+      "JapaneseName": "象形文字世界",
+      "Connections": "{{Connection|Red Metallic Zone}}",
+      "BGM": "{{BGM|title=BGM015重たい音|filename=BGM015重たい音.wav}}",
+      "Map ID": "0132",
+      "VersionAdded": "}}"
+    },
+    "description": "The Hieroglyph World is an area accessible from the Red Metallic Zone."
+  },
+  "133": {
+    "name": "Banquet Hall",
+    "wiki": "https://yume.wiki/ultraviolet/Banquet_Hall",
+    "mapIds": [
+      113,
+      114,
+      115,
+      116,
+      130,
+      133,
+      134,
+      135,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#d2cfc8",
+      "headerfontcolor": "#5d5d56",
+      "image": "UV BanquetHall.png",
+      "Name": "Pāti Kaijō, Party Venue",
+      "JapaneseName": "パーティ会場",
+      "Effects": "Violin",
+      "Events": "Guilty Smile",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん_slow.mp3}}, {{BGM|title=BGM029風|filename=BGM029風_70.mp3|label=Balcony}}",
+      "Map ID": "0113, 0114, 0115, 0116, 0130, 0133, 0134, 0135, 0149",
+      "VersionAdded": "}}"
+    },
+    "description": "The Banquet Hall is an area accessible from a building west of the church in Emerald Square."
+  },
+  "134": {
+    "name": "Banquet Hall",
+    "wiki": "https://yume.wiki/ultraviolet/Banquet_Hall",
+    "mapIds": [
+      113,
+      114,
+      115,
+      116,
+      130,
+      133,
+      134,
+      135,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#d2cfc8",
+      "headerfontcolor": "#5d5d56",
+      "image": "UV BanquetHall.png",
+      "Name": "Pāti Kaijō, Party Venue",
+      "JapaneseName": "パーティ会場",
+      "Effects": "Violin",
+      "Events": "Guilty Smile",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん_slow.mp3}}, {{BGM|title=BGM029風|filename=BGM029風_70.mp3|label=Balcony}}",
+      "Map ID": "0113, 0114, 0115, 0116, 0130, 0133, 0134, 0135, 0149",
+      "VersionAdded": "}}"
+    },
+    "description": "The Banquet Hall is an area accessible from a building west of the church in Emerald Square."
+  },
+  "135": {
+    "name": "Banquet Hall",
+    "wiki": "https://yume.wiki/ultraviolet/Banquet_Hall",
+    "mapIds": [
+      113,
+      114,
+      115,
+      116,
+      130,
+      133,
+      134,
+      135,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#d2cfc8",
+      "headerfontcolor": "#5d5d56",
+      "image": "UV BanquetHall.png",
+      "Name": "Pāti Kaijō, Party Venue",
+      "JapaneseName": "パーティ会場",
+      "Effects": "Violin",
+      "Events": "Guilty Smile",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん_slow.mp3}}, {{BGM|title=BGM029風|filename=BGM029風_70.mp3|label=Balcony}}",
+      "Map ID": "0113, 0114, 0115, 0116, 0130, 0133, 0134, 0135, 0149",
+      "VersionAdded": "}}"
+    },
+    "description": "The Banquet Hall is an area accessible from a building west of the church in Emerald Square."
+  },
+  "136": {
+    "name": "FC Caves",
+    "wiki": "https://yume.wiki/ultraviolet/FC_Caves",
+    "mapIds": [
+      106,
+      126,
+      136
+    ],
+    "metadata": {
+      "headercolor": "#2800b8",
+      "headerfontcolor": "#ffffff",
+      "image": "UV FCCaves.png",
+      "Name": "FC Dōkutsu, FC Caverns",
+      "JapaneseName": "FC洞窟",
+      "Connections": "{{Connection|FC Dungeon}}",
+      "BGM": "{{BGM|title=BGM041 FC うさとらんす|filename=BGM041 FC うさとらんす.wav}}",
+      "Map ID": "0106, 0126, 0136",
+      "VersionAdded": "}}"
+    },
+    "description": "The FC Caves is an area accessible from the FC Dungeon."
+  },
+  "140": {
+    "name": "Bookstore",
+    "wiki": "https://yume.wiki/ultraviolet/Bookstore",
+    "mapIds": [
+      7,
+      28,
+      46,
+      47,
+      140
+    ],
+    "metadata": {
+      "headercolor": "#004191",
+      "headerfontcolor": "#699ec7",
+      "image": "UV Bookstore.png",
+      "Name": "Shoten Tojiko, Closed Bookstore",
+      "JapaneseName": "書店閉込",
+      "NPCS": "Schoolgirl",
+      "Connections": "{{Connection|Glass Pipe World}}, {{Connection|Cliff of Memories}}",
+      "BGM": "{{BGM|title=BGM015重たい音|filename=BGM015重たい音.wav}}",
+      "Map ID": "0007, 0028, 0046, 0047, 0140",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bookstore is an area accessible from the Glass Pipe World."
+  },
+  "144": {
+    "name": "Stained Glass World",
+    "wiki": "https://yume.wiki/ultraviolet/Stained_Glass_World",
+    "mapIds": [
+      144
+    ],
+    "metadata": {
+      "headercolor": "#110815",
+      "headerfontcolor": "#f5f5ee",
+      "image": "UV StainedGlassWorld.png",
+      "Name": "Sutendo Gurasu, Stained Glass",
+      "JapaneseName": "ステンドグラス",
+      "Effects": "Stained Glass",
+      "Connections": "{{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM027ぉおおおぉん|filename=BGM027ぉおおおぉん.wav}}",
+      "Map ID": "0144",
+      "VersionAdded": "}}"
+    },
+    "description": "The Stained Glass World is an area accessible from the church in Emerald Square."
+  },
+  "145": {
+    "name": "Emerald Square",
+    "wiki": "https://yume.wiki/ultraviolet/Emerald_Square",
+    "mapIds": [
+      37,
+      81,
+      145
+    ],
+    "metadata": {
+      "headercolor": "#3b5b2c",
+      "headerfontcolor": "#97b490",
+      "image": "UV EmeraldSquare.png",
+      "Name": "Hiroba, Square",
+      "JapaneseName": "広場",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Dark Forest}}, {{Connection|Boreal Forest}}, {{Connection|Banquet Hall}}, {{Connection|Stained Glass World}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん.wav}}, {{BGM|title=BGM038きょーかいぽ|filename=BGM038きょーかいぽ_slow.mp3|label=Church Interior}}",
+      "Map ID": "0037, 0081, 0145",
+      "VersionAdded": "}}"
+    },
+    "description": "The Emerald Square is an area accessible from a figure resembling the area in the Boreal Forest."
+  },
+  "149": {
+    "name": "Banquet Hall",
+    "wiki": "https://yume.wiki/ultraviolet/Banquet_Hall",
+    "mapIds": [
+      113,
+      114,
+      115,
+      116,
+      130,
+      133,
+      134,
+      135,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#d2cfc8",
+      "headerfontcolor": "#5d5d56",
+      "image": "UV BanquetHall.png",
+      "Name": "Pāti Kaijō, Party Venue",
+      "JapaneseName": "パーティ会場",
+      "Effects": "Violin",
+      "Events": "Guilty Smile",
+      "NPCS": "Little Sometsuki",
+      "Connections": "{{Connection|Emerald Square}}",
+      "BGM": "{{BGM|title=BGM024ふしぎちゃん|filename=BGM024ふしぎちゃん_slow.mp3}}, {{BGM|title=BGM029風|filename=BGM029風_70.mp3|label=Balcony}}",
+      "Map ID": "0113, 0114, 0115, 0116, 0130, 0133, 0134, 0135, 0149",
+      "VersionAdded": "}}"
+    },
+    "description": "The Banquet Hall is an area accessible from a building west of the church in Emerald Square."
+  },
+  "150": {
+    "name": "Red Metallic Zone",
+    "wiki": "https://yume.wiki/ultraviolet/Red_Metallic_Zone",
+    "mapIds": [
+      150
+    ],
+    "metadata": {
+      "headercolor": "#F19FA8",
+      "headerfontcolor": "#000000",
+      "image": "UV RedMetallicZone.png",
+      "JapaneseName": "IR",
+      "Connections": "{{Connection|Armory}}, {{Connection|Hieroglyph World}}",
+      "BGM": "None",
+      "Map ID": "0150",
+      "VersionAdded": "}}"
+    },
+    "description": "The Red Metallic Zone is an area accessible from a metallic object in the Armory."
+  }
+}

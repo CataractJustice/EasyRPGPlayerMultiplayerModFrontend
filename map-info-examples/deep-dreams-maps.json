@@ -1,0 +1,2106 @@
+{
+  "1": {
+    "name": "Mariana's Room",
+    "wiki": "https://yume.wiki/deepdreams/Mariana%27s_Room",
+    "mapIds": [
+      1,
+      2,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#422c2d",
+      "headerfontcolor": "#cdc9c2",
+      "image": "Marianas Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=Ambience_Suburban_Early-Morning|speed=100|label=Ending}}, {{BGM|title=Wind-Chimes_Day-Ambience|speed=100|label=Ending}}",
+      "Map ID": "0001, 0002, 0088, 0089, 0090, 0091, 0092",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Mariana's Room''' is where the game begins and where Mariana resides."
+  },
+  "2": {
+    "name": "Mariana's Room",
+    "wiki": "https://yume.wiki/deepdreams/Mariana%27s_Room",
+    "mapIds": [
+      1,
+      2,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#422c2d",
+      "headerfontcolor": "#cdc9c2",
+      "image": "Marianas Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=Ambience_Suburban_Early-Morning|speed=100|label=Ending}}, {{BGM|title=Wind-Chimes_Day-Ambience|speed=100|label=Ending}}",
+      "Map ID": "0001, 0002, 0088, 0089, 0090, 0091, 0092",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Mariana's Room''' is where the game begins and where Mariana resides."
+  },
+  "3": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/deepdreams/Nexus",
+    "mapIds": [
+      3
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "Deep Dreams Nexus.png",
+      "caption": "The Nexus in its initial state.",
+      "Connections": "{{Connection|Mariana's Room}}, {{Connection|Lamp Forest}}, {{Connection|Ashy Desert}}, {{Connection|Mauve Shoal}}, {{Connection|Old Factory}}, {{Connection|Misty Forest|unlock_type=Locked}}, {{Connection|Black Lace|unlock_type=Locked}}, {{Connection|Rainbow Scratch Park|unlock_type=Locked}}, {{Connection|Subnexus|unlock_type=Locked}}",
+      "BGM": "None",
+      "Map ID": "0003",
+      "VersionAdded": "}}"
+    },
+    "description": "The Nexus is the starting point of Mariana's dream world, serving as the central hub binding the rest of the dream world together. It is accessible by exiting through the door in Mariana's Room after falling asleep."
+  },
+  "4": {
+    "name": "Ashy Desert",
+    "wiki": "https://yume.wiki/deepdreams/Ashy_Desert",
+    "mapIds": [
+      4,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#999695",
+      "headerfontcolor": "#2a262c",
+      "image": "Ashy desert.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Mushroom Cavern}}",
+      "BGM": "{{BGM|title=Unforgiving Himalayas|filename=Deep Dreams OST Ashy Desert.ogg}}",
+      "Map ID": "0004, 0060, 0061",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "5": {
+    "name": "Mauve Shoal",
+    "wiki": "https://yume.wiki/deepdreams/Mauve_Shoal",
+    "mapIds": [
+      5
+    ],
+    "metadata": {
+      "headercolor": "#905e8e",
+      "headerfontcolor": "#e8e0ed",
+      "image": "Mauve shoal.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Pastel House}}, {{Connection|Bath House}}",
+      "BGM": "{{BGM|title=Peaceful Mind|filename=Deep Dreams OST Mauve Shoal.ogg}}",
+      "Map ID": "0005",
+      "VersionAdded": "}}"
+    },
+    "description": "The Mauve Shoal is an area accessible from the ladder in the Nexus."
+  },
+  "6": {
+    "name": "Lamp Forest",
+    "wiki": "https://yume.wiki/deepdreams/Lamp_Forest",
+    "mapIds": [
+      6,
+      9,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#575850",
+      "headerfontcolor": "#e8e1b7",
+      "image": "Lamp Forest.png",
+      "Effects": "Glassy",
+      "NPCS": "Stained Glass Lamp",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Cathedral}}",
+      "BGM": "{{BGM|title=More-Tough-Choices|speed=60}}",
+      "Map ID": "0006, 0009, 0056",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "7": {
+    "name": "Old Factory",
+    "wiki": "https://yume.wiki/deepdreams/Old_Factory",
+    "mapIds": [
+      7,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#424942",
+      "headerfontcolor": "#6faa65",
+      "image": "Old Factory.png",
+      "Effects": "Verdant",
+      "Events": "Reactivation",
+      "NPCS": "Verdant Flower",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Victorian Stairs}}",
+      "BGM": "{{BGM|title=Puzzle Game|filename=Deep Dreams OST Old Factory.ogg}}",
+      "Map ID": "0007, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "9": {
+    "name": "Lamp Forest",
+    "wiki": "https://yume.wiki/deepdreams/Lamp_Forest",
+    "mapIds": [
+      6,
+      9,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#575850",
+      "headerfontcolor": "#e8e1b7",
+      "image": "Lamp Forest.png",
+      "Effects": "Glassy",
+      "NPCS": "Stained Glass Lamp",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Cathedral}}",
+      "BGM": "{{BGM|title=More-Tough-Choices|speed=60}}",
+      "Map ID": "0006, 0009, 0056",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "10": {
+    "name": "Cathedral",
+    "wiki": "https://yume.wiki/deepdreams/Cathedral",
+    "mapIds": [
+      10,
+      13,
+      18,
+      48
+    ],
+    "metadata": {
+      "headercolor": "#474d45",
+      "headerfontcolor": "#fefffc",
+      "image": "Deep dreams cathedral .png",
+      "Collectibles": "Kaleidoscope Menu Theme",
+      "NPCS": "Phantom Woman, Koi Fish, Kaleidoscope Butterfly, Ghostly Mariana",
+      "Connections": "{{Connection|Lamp Forest}}, {{Connection|Dream District}}, {{Connection|Train Station}}",
+      "BGM": "{{BGM|title=Iciclesb|speed=50}}",
+      "Map ID": "0010, 0013, 0018, 0048",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cathedral is an area accessible from the Golden Garden sub-area of the Lamp Forest."
+  },
+  "11": {
+    "name": "Pastel House",
+    "wiki": "https://yume.wiki/deepdreams/Pastel_House",
+    "mapIds": [
+      11,
+      12
+    ],
+    "metadata": {
+      "headercolor": "#9c9dda",
+      "headerfontcolor": "#f9e8f2",
+      "image": "DD Pastel 1.png",
+      "Effects": "Pastel",
+      "Connections": "{{Connection|Mauve Shoal}}",
+      "BGM": "{{BGM|title=Whimsical Popsicle|filename=Deep Dreams OST Pastel House.ogg}}",
+      "Map ID": "0011, 0012",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pastel House is an area accessible from one of the houses in the Mauve Shoal."
+  },
+  "12": {
+    "name": "Pastel House",
+    "wiki": "https://yume.wiki/deepdreams/Pastel_House",
+    "mapIds": [
+      11,
+      12
+    ],
+    "metadata": {
+      "headercolor": "#9c9dda",
+      "headerfontcolor": "#f9e8f2",
+      "image": "DD Pastel 1.png",
+      "Effects": "Pastel",
+      "Connections": "{{Connection|Mauve Shoal}}",
+      "BGM": "{{BGM|title=Whimsical Popsicle|filename=Deep Dreams OST Pastel House.ogg}}",
+      "Map ID": "0011, 0012",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pastel House is an area accessible from one of the houses in the Mauve Shoal."
+  },
+  "13": {
+    "name": "Cathedral",
+    "wiki": "https://yume.wiki/deepdreams/Cathedral",
+    "mapIds": [
+      10,
+      13,
+      18,
+      48
+    ],
+    "metadata": {
+      "headercolor": "#474d45",
+      "headerfontcolor": "#fefffc",
+      "image": "Deep dreams cathedral .png",
+      "Collectibles": "Kaleidoscope Menu Theme",
+      "NPCS": "Phantom Woman, Koi Fish, Kaleidoscope Butterfly, Ghostly Mariana",
+      "Connections": "{{Connection|Lamp Forest}}, {{Connection|Dream District}}, {{Connection|Train Station}}",
+      "BGM": "{{BGM|title=Iciclesb|speed=50}}",
+      "Map ID": "0010, 0013, 0018, 0048",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cathedral is an area accessible from the Golden Garden sub-area of the Lamp Forest."
+  },
+  "14": {
+    "name": "Bath House",
+    "wiki": "https://yume.wiki/deepdreams/Bath_House",
+    "mapIds": [
+      14,
+      15,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#94c3d0",
+      "headerfontcolor": "#feffff",
+      "image": "Bath house.png",
+      "Events": "Spa Day",
+      "NPCS": "Marina, Gummi, Illumihottie, Sea Snake, Angel Jellyfish, Flo",
+      "Connections": "{{Connection|Mauve Shoal}}, {{Connection|Water Mill}}, {{Connection|Palace}}",
+      "BGM": "{{BGM|title=Fishbowl Circus|filename=Deep Dreams OST Bath House.ogg}}",
+      "Map ID": "0014, 0015, 0093",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bath House is an area accessible from the house on the jellyfish-shaped island in Mauve Shoal."
+  },
+  "15": {
+    "name": "Bath House",
+    "wiki": "https://yume.wiki/deepdreams/Bath_House",
+    "mapIds": [
+      14,
+      15,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#94c3d0",
+      "headerfontcolor": "#feffff",
+      "image": "Bath house.png",
+      "Events": "Spa Day",
+      "NPCS": "Marina, Gummi, Illumihottie, Sea Snake, Angel Jellyfish, Flo",
+      "Connections": "{{Connection|Mauve Shoal}}, {{Connection|Water Mill}}, {{Connection|Palace}}",
+      "BGM": "{{BGM|title=Fishbowl Circus|filename=Deep Dreams OST Bath House.ogg}}",
+      "Map ID": "0014, 0015, 0093",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bath House is an area accessible from the house on the jellyfish-shaped island in Mauve Shoal."
+  },
+  "16": {
+    "name": "Palace",
+    "wiki": "https://yume.wiki/deepdreams/Palace",
+    "mapIds": [
+      16,
+      33,
+      34,
+      35
+    ],
+    "metadata": {
+      "headercolor": "#fae9be",
+      "headerfontcolor": "#97786b",
+      "image": "DD-Palace-LocImg.png",
+      "Collectibles": "Arabian Menu Theme",
+      "Connections": "{{Connection|Bath House}}, {{Connection|Escher Garden}}",
+      "BGM": "{{BGM|title=The Village|filename=Deep Dreams OST Palace.ogg}}",
+      "Map ID": "0016, 0033, 0034, 0035",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "17": {
+    "name": "Water Mill",
+    "wiki": "https://yume.wiki/deepdreams/Water_Mill",
+    "mapIds": [
+      17,
+      69,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#646764",
+      "headerfontcolor": "#bac7c6",
+      "image": "Water Mill.png",
+      "NPCS": "Mysterious Girl",
+      "Connections": "{{Connection|Bath House}}, {{Connection|River}}, {{Connection|Antennae Field}}",
+      "BGM": "{{BGM|title=Edge of Ocean B|filename=Deep Dreams OST Water Mill.ogg}}",
+      "Map ID": "0017, 0069, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "18": {
+    "name": "Cathedral",
+    "wiki": "https://yume.wiki/deepdreams/Cathedral",
+    "mapIds": [
+      10,
+      13,
+      18,
+      48
+    ],
+    "metadata": {
+      "headercolor": "#474d45",
+      "headerfontcolor": "#fefffc",
+      "image": "Deep dreams cathedral .png",
+      "Collectibles": "Kaleidoscope Menu Theme",
+      "NPCS": "Phantom Woman, Koi Fish, Kaleidoscope Butterfly, Ghostly Mariana",
+      "Connections": "{{Connection|Lamp Forest}}, {{Connection|Dream District}}, {{Connection|Train Station}}",
+      "BGM": "{{BGM|title=Iciclesb|speed=50}}",
+      "Map ID": "0010, 0013, 0018, 0048",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cathedral is an area accessible from the Golden Garden sub-area of the Lamp Forest."
+  },
+  "19": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/deepdreams/Train_Station",
+    "mapIds": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#c2a57a",
+      "headerfontcolor": "#554834",
+      "image": "Train station.png",
+      "Effects": "Nostalgic",
+      "Connections": "{{Connection|Cathedral}}, {{Connection|Mod Street}}, {{Connection|Twilight Valley}}, {{Connection|Lily Field|unlock_type=Locked}}",
+      "BGM": "{{BGM|title=Peaceful-Evening|speed=90}}",
+      "Map ID": "0019, 0020, 0021, 0022, 0023, 0024, 0025, 0027, 0028",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "20": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/deepdreams/Train_Station",
+    "mapIds": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#c2a57a",
+      "headerfontcolor": "#554834",
+      "image": "Train station.png",
+      "Effects": "Nostalgic",
+      "Connections": "{{Connection|Cathedral}}, {{Connection|Mod Street}}, {{Connection|Twilight Valley}}, {{Connection|Lily Field|unlock_type=Locked}}",
+      "BGM": "{{BGM|title=Peaceful-Evening|speed=90}}",
+      "Map ID": "0019, 0020, 0021, 0022, 0023, 0024, 0025, 0027, 0028",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "21": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/deepdreams/Train_Station",
+    "mapIds": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#c2a57a",
+      "headerfontcolor": "#554834",
+      "image": "Train station.png",
+      "Effects": "Nostalgic",
+      "Connections": "{{Connection|Cathedral}}, {{Connection|Mod Street}}, {{Connection|Twilight Valley}}, {{Connection|Lily Field|unlock_type=Locked}}",
+      "BGM": "{{BGM|title=Peaceful-Evening|speed=90}}",
+      "Map ID": "0019, 0020, 0021, 0022, 0023, 0024, 0025, 0027, 0028",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "22": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/deepdreams/Train_Station",
+    "mapIds": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#c2a57a",
+      "headerfontcolor": "#554834",
+      "image": "Train station.png",
+      "Effects": "Nostalgic",
+      "Connections": "{{Connection|Cathedral}}, {{Connection|Mod Street}}, {{Connection|Twilight Valley}}, {{Connection|Lily Field|unlock_type=Locked}}",
+      "BGM": "{{BGM|title=Peaceful-Evening|speed=90}}",
+      "Map ID": "0019, 0020, 0021, 0022, 0023, 0024, 0025, 0027, 0028",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "23": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/deepdreams/Train_Station",
+    "mapIds": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#c2a57a",
+      "headerfontcolor": "#554834",
+      "image": "Train station.png",
+      "Effects": "Nostalgic",
+      "Connections": "{{Connection|Cathedral}}, {{Connection|Mod Street}}, {{Connection|Twilight Valley}}, {{Connection|Lily Field|unlock_type=Locked}}",
+      "BGM": "{{BGM|title=Peaceful-Evening|speed=90}}",
+      "Map ID": "0019, 0020, 0021, 0022, 0023, 0024, 0025, 0027, 0028",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "24": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/deepdreams/Train_Station",
+    "mapIds": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#c2a57a",
+      "headerfontcolor": "#554834",
+      "image": "Train station.png",
+      "Effects": "Nostalgic",
+      "Connections": "{{Connection|Cathedral}}, {{Connection|Mod Street}}, {{Connection|Twilight Valley}}, {{Connection|Lily Field|unlock_type=Locked}}",
+      "BGM": "{{BGM|title=Peaceful-Evening|speed=90}}",
+      "Map ID": "0019, 0020, 0021, 0022, 0023, 0024, 0025, 0027, 0028",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "25": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/deepdreams/Train_Station",
+    "mapIds": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#c2a57a",
+      "headerfontcolor": "#554834",
+      "image": "Train station.png",
+      "Effects": "Nostalgic",
+      "Connections": "{{Connection|Cathedral}}, {{Connection|Mod Street}}, {{Connection|Twilight Valley}}, {{Connection|Lily Field|unlock_type=Locked}}",
+      "BGM": "{{BGM|title=Peaceful-Evening|speed=90}}",
+      "Map ID": "0019, 0020, 0021, 0022, 0023, 0024, 0025, 0027, 0028",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "26": {
+    "name": "Twilight Valley",
+    "wiki": "https://yume.wiki/deepdreams/Twilight_Valley",
+    "mapIds": [
+      26
+    ],
+    "metadata": {
+      "headercolor": "#0c1807",
+      "headerfontcolor": "#FFFFFF",
+      "image": "DD-TwilightValley-LocImg.png",
+      "Connections": "{{Connection|Train Station}}, {{Connection|Stone Ruins}}",
+      "BGM": "{{BGM|title=crickets|speed=100}}",
+      "Map ID": "0026",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "27": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/deepdreams/Train_Station",
+    "mapIds": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#c2a57a",
+      "headerfontcolor": "#554834",
+      "image": "Train station.png",
+      "Effects": "Nostalgic",
+      "Connections": "{{Connection|Cathedral}}, {{Connection|Mod Street}}, {{Connection|Twilight Valley}}, {{Connection|Lily Field|unlock_type=Locked}}",
+      "BGM": "{{BGM|title=Peaceful-Evening|speed=90}}",
+      "Map ID": "0019, 0020, 0021, 0022, 0023, 0024, 0025, 0027, 0028",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "28": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/deepdreams/Train_Station",
+    "mapIds": [
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#c2a57a",
+      "headerfontcolor": "#554834",
+      "image": "Train station.png",
+      "Effects": "Nostalgic",
+      "Connections": "{{Connection|Cathedral}}, {{Connection|Mod Street}}, {{Connection|Twilight Valley}}, {{Connection|Lily Field|unlock_type=Locked}}",
+      "BGM": "{{BGM|title=Peaceful-Evening|speed=90}}",
+      "Map ID": "0019, 0020, 0021, 0022, 0023, 0024, 0025, 0027, 0028",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "29": {
+    "name": "Stone Ruins",
+    "wiki": "https://yume.wiki/deepdreams/Stone_Ruins",
+    "mapIds": [
+      29,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#293237",
+      "headerfontcolor": "#FFFFFF",
+      "image": "DD-StoneRuins-LocImg.png",
+      "Events": "Rave Cave",
+      "Connections": "{{Connection|Twilight Valley}}, {{Connection|Jovian Moon}}",
+      "BGM": "{{BGM|title=torment|speed=50}}, {{BGM|title=hongkongmidnight|speed=150|label=Rave Cave}}",
+      "Map ID": "0029, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "30": {
+    "name": "Jovian Moon",
+    "wiki": "https://yume.wiki/deepdreams/Jovian_Moon",
+    "mapIds": [
+      30,
+      31
+    ],
+    "metadata": {
+      "headercolor": "#3a414d",
+      "headerfontcolor": "#b2b0a9",
+      "image": "DD-JovianMoon-LocImg.png",
+      "Connections": "{{Connection|Stone Ruins}}, {{Connection|Alien Ocean|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Deep-Peace|speed=100}}",
+      "Map ID": "0030, 0031",
+      "VersionAdded": "}}"
+    },
+    "description": "The Jovian Moon is an area accessible from the deepest part of the Stone Ruins."
+  },
+  "31": {
+    "name": "Jovian Moon",
+    "wiki": "https://yume.wiki/deepdreams/Jovian_Moon",
+    "mapIds": [
+      30,
+      31
+    ],
+    "metadata": {
+      "headercolor": "#3a414d",
+      "headerfontcolor": "#b2b0a9",
+      "image": "DD-JovianMoon-LocImg.png",
+      "Connections": "{{Connection|Stone Ruins}}, {{Connection|Alien Ocean|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Deep-Peace|speed=100}}",
+      "Map ID": "0030, 0031",
+      "VersionAdded": "}}"
+    },
+    "description": "The Jovian Moon is an area accessible from the deepest part of the Stone Ruins."
+  },
+  "32": {
+    "name": "Alien Ocean",
+    "wiki": "https://yume.wiki/deepdreams/Alien_Ocean",
+    "mapIds": [
+      32
+    ],
+    "metadata": {
+      "headercolor": "#171c18",
+      "headerfontcolor": "#64FF64",
+      "image": "DD-AlienOcean-LocImg.png",
+      "Effects": "Gelatinous",
+      "Connections": "{{Connection|Jovian Moon|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=At-the-Bottom-of-Europa|speed=80}}",
+      "Map ID": "0032",
+      "VersionAdded": "}}"
+    },
+    "description": "The Alien Ocean is an area accessible by jumping into the waters of the Jovian Moon."
+  },
+  "33": {
+    "name": "Palace",
+    "wiki": "https://yume.wiki/deepdreams/Palace",
+    "mapIds": [
+      16,
+      33,
+      34,
+      35
+    ],
+    "metadata": {
+      "headercolor": "#fae9be",
+      "headerfontcolor": "#97786b",
+      "image": "DD-Palace-LocImg.png",
+      "Collectibles": "Arabian Menu Theme",
+      "Connections": "{{Connection|Bath House}}, {{Connection|Escher Garden}}",
+      "BGM": "{{BGM|title=The Village|filename=Deep Dreams OST Palace.ogg}}",
+      "Map ID": "0016, 0033, 0034, 0035",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "34": {
+    "name": "Palace",
+    "wiki": "https://yume.wiki/deepdreams/Palace",
+    "mapIds": [
+      16,
+      33,
+      34,
+      35
+    ],
+    "metadata": {
+      "headercolor": "#fae9be",
+      "headerfontcolor": "#97786b",
+      "image": "DD-Palace-LocImg.png",
+      "Collectibles": "Arabian Menu Theme",
+      "Connections": "{{Connection|Bath House}}, {{Connection|Escher Garden}}",
+      "BGM": "{{BGM|title=The Village|filename=Deep Dreams OST Palace.ogg}}",
+      "Map ID": "0016, 0033, 0034, 0035",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "35": {
+    "name": "Palace",
+    "wiki": "https://yume.wiki/deepdreams/Palace",
+    "mapIds": [
+      16,
+      33,
+      34,
+      35
+    ],
+    "metadata": {
+      "headercolor": "#fae9be",
+      "headerfontcolor": "#97786b",
+      "image": "DD-Palace-LocImg.png",
+      "Collectibles": "Arabian Menu Theme",
+      "Connections": "{{Connection|Bath House}}, {{Connection|Escher Garden}}",
+      "BGM": "{{BGM|title=The Village|filename=Deep Dreams OST Palace.ogg}}",
+      "Map ID": "0016, 0033, 0034, 0035",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "36": {
+    "name": "Escher Garden",
+    "wiki": "https://yume.wiki/deepdreams/Escher_Garden",
+    "mapIds": [
+      36,
+      37
+    ],
+    "metadata": {
+      "headercolor": "#234430",
+      "headerfontcolor": "#eeeabb",
+      "image": "Escher_Garden_Header.jpg",
+      "Effects": "Vortex",
+      "Connections": "{{Connection|Palace}}, {{Connection|Dark Eden}}",
+      "BGM": "{{BGM|title=Lost Jungle|filename=Deep Dreams OST Escher Garden.ogg}}",
+      "Map ID": "0036, 0037",
+      "VersionAdded": "}}"
+    },
+    "description": "The Escher Garden is an area accessible from the Palace."
+  },
+  "37": {
+    "name": "Escher Garden",
+    "wiki": "https://yume.wiki/deepdreams/Escher_Garden",
+    "mapIds": [
+      36,
+      37
+    ],
+    "metadata": {
+      "headercolor": "#234430",
+      "headerfontcolor": "#eeeabb",
+      "image": "Escher_Garden_Header.jpg",
+      "Effects": "Vortex",
+      "Connections": "{{Connection|Palace}}, {{Connection|Dark Eden}}",
+      "BGM": "{{BGM|title=Lost Jungle|filename=Deep Dreams OST Escher Garden.ogg}}",
+      "Map ID": "0036, 0037",
+      "VersionAdded": "}}"
+    },
+    "description": "The Escher Garden is an area accessible from the Palace."
+  },
+  "38": {
+    "name": "Infinity Street",
+    "wiki": "https://yume.wiki/deepdreams/Infinity_Street",
+    "mapIds": [
+      38
+    ],
+    "metadata": {
+      "headercolor": "#211a12",
+      "headerfontcolor": "#e7ab54",
+      "image": "infinity_street.png",
+      "Connections": "{{Connection|Apartments}}, {{Connection|Lily Field}}",
+      "BGM": "{{BGM|title=static|speed=50}}",
+      "Map ID": "0038",
+      "VersionAdded": "}}"
+    },
+    "description": "The Infinity Street is an area accessible from the Lily Field."
+  },
+  "39": {
+    "name": "Victorian Stairs",
+    "wiki": "https://yume.wiki/deepdreams/Victorian_Stairs",
+    "mapIds": [
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "metadata": {
+      "headercolor": "#3e1b56",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Victorian Stairs.png",
+      "Map Type": "Large, Multiple maps",
+      "Events": "Uninvited Guest, The Manager",
+      "Connections": "{{Connection|Old Factory}}, {{Connection|Mod Street}}, {{Connection|Hospital}}",
+      "BGM": "None",
+      "Map ID": "0039, 0040, 0041, 0042, 0043",
+      "VersionAdded": "}}"
+    },
+    "description": "The Victorian Stairs is an area accessible from a building in the Old Factory."
+  },
+  "40": {
+    "name": "Victorian Stairs",
+    "wiki": "https://yume.wiki/deepdreams/Victorian_Stairs",
+    "mapIds": [
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "metadata": {
+      "headercolor": "#3e1b56",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Victorian Stairs.png",
+      "Map Type": "Large, Multiple maps",
+      "Events": "Uninvited Guest, The Manager",
+      "Connections": "{{Connection|Old Factory}}, {{Connection|Mod Street}}, {{Connection|Hospital}}",
+      "BGM": "None",
+      "Map ID": "0039, 0040, 0041, 0042, 0043",
+      "VersionAdded": "}}"
+    },
+    "description": "The Victorian Stairs is an area accessible from a building in the Old Factory."
+  },
+  "41": {
+    "name": "Victorian Stairs",
+    "wiki": "https://yume.wiki/deepdreams/Victorian_Stairs",
+    "mapIds": [
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "metadata": {
+      "headercolor": "#3e1b56",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Victorian Stairs.png",
+      "Map Type": "Large, Multiple maps",
+      "Events": "Uninvited Guest, The Manager",
+      "Connections": "{{Connection|Old Factory}}, {{Connection|Mod Street}}, {{Connection|Hospital}}",
+      "BGM": "None",
+      "Map ID": "0039, 0040, 0041, 0042, 0043",
+      "VersionAdded": "}}"
+    },
+    "description": "The Victorian Stairs is an area accessible from a building in the Old Factory."
+  },
+  "42": {
+    "name": "Victorian Stairs",
+    "wiki": "https://yume.wiki/deepdreams/Victorian_Stairs",
+    "mapIds": [
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "metadata": {
+      "headercolor": "#3e1b56",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Victorian Stairs.png",
+      "Map Type": "Large, Multiple maps",
+      "Events": "Uninvited Guest, The Manager",
+      "Connections": "{{Connection|Old Factory}}, {{Connection|Mod Street}}, {{Connection|Hospital}}",
+      "BGM": "None",
+      "Map ID": "0039, 0040, 0041, 0042, 0043",
+      "VersionAdded": "}}"
+    },
+    "description": "The Victorian Stairs is an area accessible from a building in the Old Factory."
+  },
+  "43": {
+    "name": "Victorian Stairs",
+    "wiki": "https://yume.wiki/deepdreams/Victorian_Stairs",
+    "mapIds": [
+      39,
+      40,
+      41,
+      42,
+      43
+    ],
+    "metadata": {
+      "headercolor": "#3e1b56",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Victorian Stairs.png",
+      "Map Type": "Large, Multiple maps",
+      "Events": "Uninvited Guest, The Manager",
+      "Connections": "{{Connection|Old Factory}}, {{Connection|Mod Street}}, {{Connection|Hospital}}",
+      "BGM": "None",
+      "Map ID": "0039, 0040, 0041, 0042, 0043",
+      "VersionAdded": "}}"
+    },
+    "description": "The Victorian Stairs is an area accessible from a building in the Old Factory."
+  },
+  "44": {
+    "name": "Dark Eden",
+    "wiki": "https://yume.wiki/deepdreams/Dark_Eden",
+    "mapIds": [
+      44
+    ],
+    "metadata": {
+      "headercolor": "#273811",
+      "headerfontcolor": "#afde58",
+      "image": "Dark_Eden_Header.jpg",
+      "Connections": "{{Connection|Escher Garden}}, {{Connection|Red River}}",
+      "BGM": "{{BGM|title=Darkness-Approaches|speed=120}}",
+      "Map ID": "0044",
+      "VersionAdded": "}}"
+    },
+    "description": "Dark Eden is an area accessible from Escher Garden."
+  },
+  "45": {
+    "name": "Red River",
+    "wiki": "https://yume.wiki/deepdreams/Red_River",
+    "mapIds": [
+      45
+    ],
+    "metadata": {
+      "headercolor": "#7d1609",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Deep Dreams Red Lake.png",
+      "Events": "Hellflower",
+      "Collectibles": "Spiderlily Menu Theme",
+      "Connections": "{{Connection|Dark Eden}}, {{Connection|Black Lace}}, {{Connection|Green Field}}, {{Connection|Crystal Cavern}}",
+      "BGM": "{{BGM|title=Dark-Things|speed=100}}",
+      "Map ID": "0045",
+      "VersionAdded": "}}"
+    },
+    "description": "The Red River is an area accessible from the golden object at the end of Dark Eden."
+  },
+  "46": {
+    "name": "Mod Street",
+    "wiki": "https://yume.wiki/deepdreams/Mod_Street",
+    "mapIds": [
+      46
+    ],
+    "metadata": {
+      "headercolor": "#a8196e",
+      "headerfontcolor": "#ecb48e",
+      "image": "DD-ModStreet-LocImg.png",
+      "Connections": "{{Connection|Train Station}}, {{Connection|Victorian Stairs}}",
+      "BGM": "{{BGM|title=The-Great-Paris-Cookie-Heist|speed=90}}",
+      "Map ID": "0046",
+      "VersionAdded": "}}"
+    },
+    "description": "The Mod Street is an area accessible from one of the doors in the Victorian Stairs."
+  },
+  "47": {
+    "name": "Dream District",
+    "wiki": "https://yume.wiki/deepdreams/Dream_District",
+    "mapIds": [
+      47
+    ],
+    "metadata": {
+      "headercolor": "#334323",
+      "headerfontcolor": "#f3dc71",
+      "image": "Dream district.png",
+      "Connections": "{{Connection|Cathedral}}",
+      "BGM": "{{BGM|title=A Flock of Bubbles|filename=A-Flock-of-Bubbles.ogg|label=Main Area}}",
+      "Map ID": "0047",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "48": {
+    "name": "Cathedral",
+    "wiki": "https://yume.wiki/deepdreams/Cathedral",
+    "mapIds": [
+      10,
+      13,
+      18,
+      48
+    ],
+    "metadata": {
+      "headercolor": "#474d45",
+      "headerfontcolor": "#fefffc",
+      "image": "Deep dreams cathedral .png",
+      "Collectibles": "Kaleidoscope Menu Theme",
+      "NPCS": "Phantom Woman, Koi Fish, Kaleidoscope Butterfly, Ghostly Mariana",
+      "Connections": "{{Connection|Lamp Forest}}, {{Connection|Dream District}}, {{Connection|Train Station}}",
+      "BGM": "{{BGM|title=Iciclesb|speed=50}}",
+      "Map ID": "0010, 0013, 0018, 0048",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cathedral is an area accessible from the Golden Garden sub-area of the Lamp Forest."
+  },
+  "49": {
+    "name": "Old Factory",
+    "wiki": "https://yume.wiki/deepdreams/Old_Factory",
+    "mapIds": [
+      7,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#424942",
+      "headerfontcolor": "#6faa65",
+      "image": "Old Factory.png",
+      "Effects": "Verdant",
+      "Events": "Reactivation",
+      "NPCS": "Verdant Flower",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Victorian Stairs}}",
+      "BGM": "{{BGM|title=Puzzle Game|filename=Deep Dreams OST Old Factory.ogg}}",
+      "Map ID": "0007, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "50": {
+    "name": "Old Factory",
+    "wiki": "https://yume.wiki/deepdreams/Old_Factory",
+    "mapIds": [
+      7,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#424942",
+      "headerfontcolor": "#6faa65",
+      "image": "Old Factory.png",
+      "Effects": "Verdant",
+      "Events": "Reactivation",
+      "NPCS": "Verdant Flower",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Victorian Stairs}}",
+      "BGM": "{{BGM|title=Puzzle Game|filename=Deep Dreams OST Old Factory.ogg}}",
+      "Map ID": "0007, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "51": {
+    "name": "Old Factory",
+    "wiki": "https://yume.wiki/deepdreams/Old_Factory",
+    "mapIds": [
+      7,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#424942",
+      "headerfontcolor": "#6faa65",
+      "image": "Old Factory.png",
+      "Effects": "Verdant",
+      "Events": "Reactivation",
+      "NPCS": "Verdant Flower",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Victorian Stairs}}",
+      "BGM": "{{BGM|title=Puzzle Game|filename=Deep Dreams OST Old Factory.ogg}}",
+      "Map ID": "0007, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "52": {
+    "name": "Old Factory",
+    "wiki": "https://yume.wiki/deepdreams/Old_Factory",
+    "mapIds": [
+      7,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#424942",
+      "headerfontcolor": "#6faa65",
+      "image": "Old Factory.png",
+      "Effects": "Verdant",
+      "Events": "Reactivation",
+      "NPCS": "Verdant Flower",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Victorian Stairs}}",
+      "BGM": "{{BGM|title=Puzzle Game|filename=Deep Dreams OST Old Factory.ogg}}",
+      "Map ID": "0007, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "53": {
+    "name": "Old Factory",
+    "wiki": "https://yume.wiki/deepdreams/Old_Factory",
+    "mapIds": [
+      7,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#424942",
+      "headerfontcolor": "#6faa65",
+      "image": "Old Factory.png",
+      "Effects": "Verdant",
+      "Events": "Reactivation",
+      "NPCS": "Verdant Flower",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Victorian Stairs}}",
+      "BGM": "{{BGM|title=Puzzle Game|filename=Deep Dreams OST Old Factory.ogg}}",
+      "Map ID": "0007, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "54": {
+    "name": "Old Factory",
+    "wiki": "https://yume.wiki/deepdreams/Old_Factory",
+    "mapIds": [
+      7,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#424942",
+      "headerfontcolor": "#6faa65",
+      "image": "Old Factory.png",
+      "Effects": "Verdant",
+      "Events": "Reactivation",
+      "NPCS": "Verdant Flower",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Victorian Stairs}}",
+      "BGM": "{{BGM|title=Puzzle Game|filename=Deep Dreams OST Old Factory.ogg}}",
+      "Map ID": "0007, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "55": {
+    "name": "Old Factory",
+    "wiki": "https://yume.wiki/deepdreams/Old_Factory",
+    "mapIds": [
+      7,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#424942",
+      "headerfontcolor": "#6faa65",
+      "image": "Old Factory.png",
+      "Effects": "Verdant",
+      "Events": "Reactivation",
+      "NPCS": "Verdant Flower",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Victorian Stairs}}",
+      "BGM": "{{BGM|title=Puzzle Game|filename=Deep Dreams OST Old Factory.ogg}}",
+      "Map ID": "0007, 0049, 0050, 0051, 0052, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "56": {
+    "name": "Lamp Forest",
+    "wiki": "https://yume.wiki/deepdreams/Lamp_Forest",
+    "mapIds": [
+      6,
+      9,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#575850",
+      "headerfontcolor": "#e8e1b7",
+      "image": "Lamp Forest.png",
+      "Effects": "Glassy",
+      "NPCS": "Stained Glass Lamp",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Cathedral}}",
+      "BGM": "{{BGM|title=More-Tough-Choices|speed=60}}",
+      "Map ID": "0006, 0009, 0056",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "57": {
+    "name": "Hospital",
+    "wiki": "https://yume.wiki/deepdreams/Hospital",
+    "mapIds": [
+      57
+    ],
+    "metadata": {
+      "headercolor": "#3f4637",
+      "headerfontcolor": "#fdfdc4",
+      "image": "DD Hospital.png",
+      "Effects": "Damage",
+      "Events": "Amputation, Tetsuko's Past",
+      "Connections": "{{Connection|Victorian Stairs}}, {{Connection|Lily Field}}",
+      "BGM": "{{BGM|title=hazydarkness|speed=80}}",
+      "Map ID": "0057",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "58": {
+    "name": "Lily Field",
+    "wiki": "https://yume.wiki/deepdreams/Lily_Field",
+    "mapIds": [
+      58,
+      59
+    ],
+    "metadata": {
+      "headercolor": "#1e3420",
+      "headerfontcolor": "#dfd7e8",
+      "image": "lily_field.png",
+      "Connections": "{{Connection|Hospital}}, {{Connection|Train Station|unlock_type=Unlock}}, {{Connection|Infinity Street}}",
+      "BGM": "{{BGM|title=onthingstocome|speed=90}}",
+      "Map ID": "0058, 0059",
+      "VersionAdded": "}}"
+    },
+    "description": "The Lily Field is an area accessible from the Hospital's exit."
+  },
+  "59": {
+    "name": "Lily Field",
+    "wiki": "https://yume.wiki/deepdreams/Lily_Field",
+    "mapIds": [
+      58,
+      59
+    ],
+    "metadata": {
+      "headercolor": "#1e3420",
+      "headerfontcolor": "#dfd7e8",
+      "image": "lily_field.png",
+      "Connections": "{{Connection|Hospital}}, {{Connection|Train Station|unlock_type=Unlock}}, {{Connection|Infinity Street}}",
+      "BGM": "{{BGM|title=onthingstocome|speed=90}}",
+      "Map ID": "0058, 0059",
+      "VersionAdded": "}}"
+    },
+    "description": "The Lily Field is an area accessible from the Hospital's exit."
+  },
+  "60": {
+    "name": "Ashy Desert",
+    "wiki": "https://yume.wiki/deepdreams/Ashy_Desert",
+    "mapIds": [
+      4,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#999695",
+      "headerfontcolor": "#2a262c",
+      "image": "Ashy desert.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Mushroom Cavern}}",
+      "BGM": "{{BGM|title=Unforgiving Himalayas|filename=Deep Dreams OST Ashy Desert.ogg}}",
+      "Map ID": "0004, 0060, 0061",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "61": {
+    "name": "Ashy Desert",
+    "wiki": "https://yume.wiki/deepdreams/Ashy_Desert",
+    "mapIds": [
+      4,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#999695",
+      "headerfontcolor": "#2a262c",
+      "image": "Ashy desert.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Mushroom Cavern}}",
+      "BGM": "{{BGM|title=Unforgiving Himalayas|filename=Deep Dreams OST Ashy Desert.ogg}}",
+      "Map ID": "0004, 0060, 0061",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "62": {
+    "name": "Mushroom Cavern",
+    "wiki": "https://yume.wiki/deepdreams/Mushroom_Cavern",
+    "mapIds": [
+      62
+    ],
+    "metadata": {
+      "headercolor": "#26363b",
+      "headerfontcolor": "#6eb242",
+      "image": "MC screenshot.png",
+      "Connections": "{{Connection|Ashy Desert}}, {{Connection|River}}",
+      "BGM": "{{BGM|title=Bells of Weirdness|filename=Deep Dreams OST Mushroom Cavern.ogg}}",
+      "Map ID": "0062",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "63": {
+    "name": "Black Lace",
+    "wiki": "https://yume.wiki/deepdreams/Black_Lace",
+    "mapIds": [
+      63
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "Black_Lace_Header.jpg",
+      "Effects": "Monochromatic",
+      "NPCS": "Mono Maiden",
+      "Connections": "{{Connection|Nexus|unlock_type=Unlock}}, {{Connection|Red River}}",
+      "BGM": "{{BGM|title=Alone Again|filename=Deep Dreams OST Black Lace.ogg}}",
+      "Map ID": "0063",
+      "VersionAdded": "}}"
+    },
+    "description": "The Black Lace is an area accessible from one of the portals of the Red River."
+  },
+  "64": {
+    "name": "River",
+    "wiki": "https://yume.wiki/deepdreams/River",
+    "mapIds": [
+      64,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#25392a",
+      "headerfontcolor": "#719924",
+      "image": "Deep Dreams River.png",
+      "Connections": "{{Connection|Water Mill}}, {{Connection|Mushroom Cavern}}",
+      "BGM": "{{BGM|title=Underwater World|filename=Deep Dreams OST River.ogg}}",
+      "Map ID": "0064, 0068",
+      "VersionAdded": "}}"
+    },
+    "description": "The River is an area accessible from the Mushroom Cavern."
+  },
+  "65": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/deepdreams/Apartments",
+    "mapIds": [
+      65,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#1c2711",
+      "headerfontcolor": "#ccd99b",
+      "image": "apartmentsdeepdreams.png",
+      "Events": "UFO Watching",
+      "Connections": "{{Connection|Infinity Street}}, {{Connection|Alley}}, {{Connection|Dark Town}}",
+      "BGM": "{{BGM|title=static|speed=50}}",
+      "Map ID": "0065, 0066",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "66": {
+    "name": "Apartments",
+    "wiki": "https://yume.wiki/deepdreams/Apartments",
+    "mapIds": [
+      65,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#1c2711",
+      "headerfontcolor": "#ccd99b",
+      "image": "apartmentsdeepdreams.png",
+      "Events": "UFO Watching",
+      "Connections": "{{Connection|Infinity Street}}, {{Connection|Alley}}, {{Connection|Dark Town}}",
+      "BGM": "{{BGM|title=static|speed=50}}",
+      "Map ID": "0065, 0066",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "67": {
+    "name": "Alley",
+    "wiki": "https://yume.wiki/deepdreams/Alley",
+    "mapIds": [
+      67
+    ],
+    "metadata": {
+      "headercolor": "#32292e",
+      "headerfontcolor": "#808e8c",
+      "image": "DD Alley.png",
+      "Connections": "{{Connection|Apartments}}, {{Connection|Dark Library}}, {{Connection|Neon Sewers}}",
+      "BGM": "{{BGM|title=Quiet-Dread_Looping|speed=100}}",
+      "Map ID": "0067",
+      "VersionAdded": "}}"
+    },
+    "description": "The Alley is an area accessible from one of the exits of the Apartments or the exit from the Dark Library."
+  },
+  "68": {
+    "name": "River",
+    "wiki": "https://yume.wiki/deepdreams/River",
+    "mapIds": [
+      64,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#25392a",
+      "headerfontcolor": "#719924",
+      "image": "Deep Dreams River.png",
+      "Connections": "{{Connection|Water Mill}}, {{Connection|Mushroom Cavern}}",
+      "BGM": "{{BGM|title=Underwater World|filename=Deep Dreams OST River.ogg}}",
+      "Map ID": "0064, 0068",
+      "VersionAdded": "}}"
+    },
+    "description": "The River is an area accessible from the Mushroom Cavern."
+  },
+  "69": {
+    "name": "Water Mill",
+    "wiki": "https://yume.wiki/deepdreams/Water_Mill",
+    "mapIds": [
+      17,
+      69,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#646764",
+      "headerfontcolor": "#bac7c6",
+      "image": "Water Mill.png",
+      "NPCS": "Mysterious Girl",
+      "Connections": "{{Connection|Bath House}}, {{Connection|River}}, {{Connection|Antennae Field}}",
+      "BGM": "{{BGM|title=Edge of Ocean B|filename=Deep Dreams OST Water Mill.ogg}}",
+      "Map ID": "0017, 0069, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "70": {
+    "name": "Antennae Field",
+    "wiki": "https://yume.wiki/deepdreams/Antennae_Field",
+    "mapIds": [
+      70
+    ],
+    "metadata": {
+      "headercolor": "#2c3810",
+      "headerfontcolor": "#c1c681",
+      "image": "Antennae Field.png",
+      "Connections": "{{Connection|Water Mill}}, {{Connection|Abandoned Lab}}",
+      "BGM": "{{BGM|title=Ambient Rumble|filename=Deep Dreams OST Antennae Field.ogg}}",
+      "Map ID": "0070",
+      "VersionAdded": "}}"
+    },
+    "description": "The Antennae Field is an area accessible from the elevator in the Water Mill."
+  },
+  "71": {
+    "name": "Dark Library",
+    "wiki": "https://yume.wiki/deepdreams/Dark_Library",
+    "mapIds": [
+      71
+    ],
+    "metadata": {
+      "headercolor": "#44222c",
+      "headerfontcolor": "#a0989d",
+      "image": "DD Dark Library.png",
+      "Connections": "{{Connection|Alley}}, {{Connection|Abandoned Lab}}",
+      "BGM": "{{BGM|title=Ambient-Rumble|speed=50}}",
+      "Map ID": "0071",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "72": {
+    "name": "Neon Sewers",
+    "wiki": "https://yume.wiki/deepdreams/Neon_Sewers",
+    "mapIds": [
+      72
+    ],
+    "metadata": {
+      "headercolor": "#461E82",
+      "headerfontcolor": "#FAFF46",
+      "image": "Neon Sewers.png",
+      "Effects": "Toxic",
+      "Connections": "{{Connection|Alley}}, {{Connection|Rainbow Scratch Park}}",
+      "BGM": "{{BGM|title=Mech-Drone-17|speed=100}}",
+      "Map ID": "0072",
+      "VersionAdded": "}}"
+    },
+    "description": "The Neon Sewers is an area accessible from the manhole in the Alley."
+  },
+  "73": {
+    "name": "Rainbow Scratch Park",
+    "wiki": "https://yume.wiki/deepdreams/Rainbow_Scratch_Park",
+    "mapIds": [
+      73,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#070404",
+      "headerfontcolor": "#79d6c4",
+      "image": "Rainbow Scratch Park.png",
+      "Collectibles": "Rainbow Menu Theme",
+      "Connections": "{{Connection|Neon Sewers}}, {{Connection|Nexus|unlock_type=Unlock}}",
+      "BGM": "{{BGM|title=The-Balloon-Heads-Day-Out|speed=110}}",
+      "Map ID": "0073, 0074",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rainbow Scratch Park is an area accessible from the Neon Sewers."
+  },
+  "74": {
+    "name": "Rainbow Scratch Park",
+    "wiki": "https://yume.wiki/deepdreams/Rainbow_Scratch_Park",
+    "mapIds": [
+      73,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#070404",
+      "headerfontcolor": "#79d6c4",
+      "image": "Rainbow Scratch Park.png",
+      "Collectibles": "Rainbow Menu Theme",
+      "Connections": "{{Connection|Neon Sewers}}, {{Connection|Nexus|unlock_type=Unlock}}",
+      "BGM": "{{BGM|title=The-Balloon-Heads-Day-Out|speed=110}}",
+      "Map ID": "0073, 0074",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rainbow Scratch Park is an area accessible from the Neon Sewers."
+  },
+  "75": {
+    "name": "Dark Town",
+    "wiki": "https://yume.wiki/deepdreams/Dark_Town",
+    "mapIds": [
+      75,
+      76,
+      77,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#2c312e",
+      "headerfontcolor": "#919593",
+      "image": "Dark town entrance.png",
+      "Connections": "{{Connection|Apartments}}, {{Connection|Planetarium}}, {{Connection|Docks}}",
+      "BGM": "{{BGM|title=Hidden-Pond|speed=100}}",
+      "Map ID": "0075, 0076, 0077, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "76": {
+    "name": "Dark Town",
+    "wiki": "https://yume.wiki/deepdreams/Dark_Town",
+    "mapIds": [
+      75,
+      76,
+      77,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#2c312e",
+      "headerfontcolor": "#919593",
+      "image": "Dark town entrance.png",
+      "Connections": "{{Connection|Apartments}}, {{Connection|Planetarium}}, {{Connection|Docks}}",
+      "BGM": "{{BGM|title=Hidden-Pond|speed=100}}",
+      "Map ID": "0075, 0076, 0077, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "77": {
+    "name": "Dark Town",
+    "wiki": "https://yume.wiki/deepdreams/Dark_Town",
+    "mapIds": [
+      75,
+      76,
+      77,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#2c312e",
+      "headerfontcolor": "#919593",
+      "image": "Dark town entrance.png",
+      "Connections": "{{Connection|Apartments}}, {{Connection|Planetarium}}, {{Connection|Docks}}",
+      "BGM": "{{BGM|title=Hidden-Pond|speed=100}}",
+      "Map ID": "0075, 0076, 0077, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "78": {
+    "name": "Docks",
+    "wiki": "https://yume.wiki/deepdreams/Docks",
+    "mapIds": [
+      78,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#1e202b",
+      "headerfontcolor": "#9babc7",
+      "image": "Docks deepdreams.png",
+      "Connections": "{{Connection|Dark Town}}, {{Connection|Empty City}}",
+      "BGM": "{{BGM|title=Cold-Moon|speed=90}}, {{BGM|title=Cirrus-Cloud|speed=100|label=Aquarium}}",
+      "Map ID": "0078, 0081",
+      "VersionAdded": "}}"
+    },
+    "description": "The Docks is an area accessible from the Dark Town."
+  },
+  "79": {
+    "name": "Green Field",
+    "wiki": "https://yume.wiki/deepdreams/Green_Field",
+    "mapIds": [
+      79
+    ],
+    "metadata": {
+      "headercolor": "#5b8e5e",
+      "headerfontcolor": "#c6f58b",
+      "image": "Green Field Header.jpg",
+      "Connections": "{{Connection|Red River}}",
+      "BGM": "{{BGM|title=Magic-Clock-Shop|speed=90|label=Boat Ride}}, {{BGM|title=Edge-of-Ocean|speed=150}}",
+      "Map ID": "0079",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "80": {
+    "name": "Crystal Cavern",
+    "wiki": "https://yume.wiki/deepdreams/Crystal_Cavern",
+    "mapIds": [
+      80
+    ],
+    "metadata": {
+      "headercolor": "#320bb3",
+      "headerfontcolor": "#7eddf5",
+      "image": "Crystal Cavern Header.jpg",
+      "Collectibles": "\"Crystalline\" Menu Theme",
+      "Connections": "{{Connection|Red River}}",
+      "BGM": "{{BGM|title=A-Sea-Of-Jewels|speed=130}}",
+      "Map ID": "0080",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "81": {
+    "name": "Docks",
+    "wiki": "https://yume.wiki/deepdreams/Docks",
+    "mapIds": [
+      78,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#1e202b",
+      "headerfontcolor": "#9babc7",
+      "image": "Docks deepdreams.png",
+      "Connections": "{{Connection|Dark Town}}, {{Connection|Empty City}}",
+      "BGM": "{{BGM|title=Cold-Moon|speed=90}}, {{BGM|title=Cirrus-Cloud|speed=100|label=Aquarium}}",
+      "Map ID": "0078, 0081",
+      "VersionAdded": "}}"
+    },
+    "description": "The Docks is an area accessible from the Dark Town."
+  },
+  "82": {
+    "name": "Dark Town",
+    "wiki": "https://yume.wiki/deepdreams/Dark_Town",
+    "mapIds": [
+      75,
+      76,
+      77,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#2c312e",
+      "headerfontcolor": "#919593",
+      "image": "Dark town entrance.png",
+      "Connections": "{{Connection|Apartments}}, {{Connection|Planetarium}}, {{Connection|Docks}}",
+      "BGM": "{{BGM|title=Hidden-Pond|speed=100}}",
+      "Map ID": "0075, 0076, 0077, 0082",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "83": {
+    "name": "Planetarium",
+    "wiki": "https://yume.wiki/deepdreams/Planetarium",
+    "mapIds": [
+      83,
+      84
+    ],
+    "metadata": {
+      "headercolor": "#4967af",
+      "headerfontcolor": "#97dcbe",
+      "image": "Deep dreams planetarium.png",
+      "Effects": "Celestial",
+      "Connections": "{{Connection|Dark Town}}",
+      "BGM": "{{BGM|title=Deep-Space|speed=80}}",
+      "Map ID": "0083, 0084",
+      "VersionAdded": "}}"
+    },
+    "description": "The Planetarium is an area accessible from a building in the Dark Town."
+  },
+  "84": {
+    "name": "Planetarium",
+    "wiki": "https://yume.wiki/deepdreams/Planetarium",
+    "mapIds": [
+      83,
+      84
+    ],
+    "metadata": {
+      "headercolor": "#4967af",
+      "headerfontcolor": "#97dcbe",
+      "image": "Deep dreams planetarium.png",
+      "Effects": "Celestial",
+      "Connections": "{{Connection|Dark Town}}",
+      "BGM": "{{BGM|title=Deep-Space|speed=80}}",
+      "Map ID": "0083, 0084",
+      "VersionAdded": "}}"
+    },
+    "description": "The Planetarium is an area accessible from a building in the Dark Town."
+  },
+  "85": {
+    "name": "Empty City",
+    "wiki": "https://yume.wiki/deepdreams/Empty_City",
+    "mapIds": [
+      85
+    ],
+    "metadata": {
+      "headercolor": "#111f3d",
+      "headerfontcolor": "#6495ea",
+      "image": "empty_city.png",
+      "Connections": "{{Connection|Docks}}, {{Connection|Subnexus}}",
+      "BGM": "{{BGM|title=Surreal-Place|speed=100}}",
+      "Map ID": "0085",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "86": {
+    "name": "Subnexus",
+    "wiki": "https://yume.wiki/deepdreams/Subnexus",
+    "mapIds": [
+      86
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ced1d3",
+      "image": "subnexus_deep_dreams.png",
+      "Connections": "{{Connection|Empty City}}, {{Connection|Nexus|unlock_type=Unlock}}, {{Connection|Tetsuko's Room}}",
+      "BGM": "None",
+      "Map ID": "0086",
+      "VersionAdded": "}}"
+    },
+    "description": "The Subnexus is an area accessible from the deepest part of the Empty City."
+  },
+  "87": {
+    "name": "Tetsuko's Room",
+    "wiki": "https://yume.wiki/deepdreams/Tetsuko%27s_Room",
+    "mapIds": [
+      87
+    ],
+    "metadata": {
+      "headercolor": "#435dfd",
+      "headerfontcolor": "#f5f7ff",
+      "image": "Tetsuko room.png",
+      "Events": "Tetsuko",
+      "NPCS": "Tetsuko",
+      "Connections": "{{Connection|Subnexus}}",
+      "BGM": "None",
+      "Map ID": "0087",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Tetsuko's Room''' is accessible from the northern door of the Subnexus."
+  },
+  "88": {
+    "name": "Mariana's Room",
+    "wiki": "https://yume.wiki/deepdreams/Mariana%27s_Room",
+    "mapIds": [
+      1,
+      2,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#422c2d",
+      "headerfontcolor": "#cdc9c2",
+      "image": "Marianas Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=Ambience_Suburban_Early-Morning|speed=100|label=Ending}}, {{BGM|title=Wind-Chimes_Day-Ambience|speed=100|label=Ending}}",
+      "Map ID": "0001, 0002, 0088, 0089, 0090, 0091, 0092",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Mariana's Room''' is where the game begins and where Mariana resides."
+  },
+  "89": {
+    "name": "Mariana's Room",
+    "wiki": "https://yume.wiki/deepdreams/Mariana%27s_Room",
+    "mapIds": [
+      1,
+      2,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#422c2d",
+      "headerfontcolor": "#cdc9c2",
+      "image": "Marianas Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=Ambience_Suburban_Early-Morning|speed=100|label=Ending}}, {{BGM|title=Wind-Chimes_Day-Ambience|speed=100|label=Ending}}",
+      "Map ID": "0001, 0002, 0088, 0089, 0090, 0091, 0092",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Mariana's Room''' is where the game begins and where Mariana resides."
+  },
+  "90": {
+    "name": "Mariana's Room",
+    "wiki": "https://yume.wiki/deepdreams/Mariana%27s_Room",
+    "mapIds": [
+      1,
+      2,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#422c2d",
+      "headerfontcolor": "#cdc9c2",
+      "image": "Marianas Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=Ambience_Suburban_Early-Morning|speed=100|label=Ending}}, {{BGM|title=Wind-Chimes_Day-Ambience|speed=100|label=Ending}}",
+      "Map ID": "0001, 0002, 0088, 0089, 0090, 0091, 0092",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Mariana's Room''' is where the game begins and where Mariana resides."
+  },
+  "91": {
+    "name": "Mariana's Room",
+    "wiki": "https://yume.wiki/deepdreams/Mariana%27s_Room",
+    "mapIds": [
+      1,
+      2,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#422c2d",
+      "headerfontcolor": "#cdc9c2",
+      "image": "Marianas Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=Ambience_Suburban_Early-Morning|speed=100|label=Ending}}, {{BGM|title=Wind-Chimes_Day-Ambience|speed=100|label=Ending}}",
+      "Map ID": "0001, 0002, 0088, 0089, 0090, 0091, 0092",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Mariana's Room''' is where the game begins and where Mariana resides."
+  },
+  "92": {
+    "name": "Mariana's Room",
+    "wiki": "https://yume.wiki/deepdreams/Mariana%27s_Room",
+    "mapIds": [
+      1,
+      2,
+      88,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#422c2d",
+      "headerfontcolor": "#cdc9c2",
+      "image": "Marianas Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=Ambience_Suburban_Early-Morning|speed=100|label=Ending}}, {{BGM|title=Wind-Chimes_Day-Ambience|speed=100|label=Ending}}",
+      "Map ID": "0001, 0002, 0088, 0089, 0090, 0091, 0092",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Mariana's Room''' is where the game begins and where Mariana resides."
+  },
+  "93": {
+    "name": "Bath House",
+    "wiki": "https://yume.wiki/deepdreams/Bath_House",
+    "mapIds": [
+      14,
+      15,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#94c3d0",
+      "headerfontcolor": "#feffff",
+      "image": "Bath house.png",
+      "Events": "Spa Day",
+      "NPCS": "Marina, Gummi, Illumihottie, Sea Snake, Angel Jellyfish, Flo",
+      "Connections": "{{Connection|Mauve Shoal}}, {{Connection|Water Mill}}, {{Connection|Palace}}",
+      "BGM": "{{BGM|title=Fishbowl Circus|filename=Deep Dreams OST Bath House.ogg}}",
+      "Map ID": "0014, 0015, 0093",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bath House is an area accessible from the house on the jellyfish-shaped island in Mauve Shoal."
+  },
+  "94": {
+    "name": "Water Mill",
+    "wiki": "https://yume.wiki/deepdreams/Water_Mill",
+    "mapIds": [
+      17,
+      69,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#646764",
+      "headerfontcolor": "#bac7c6",
+      "image": "Water Mill.png",
+      "NPCS": "Mysterious Girl",
+      "Connections": "{{Connection|Bath House}}, {{Connection|River}}, {{Connection|Antennae Field}}",
+      "BGM": "{{BGM|title=Edge of Ocean B|filename=Deep Dreams OST Water Mill.ogg}}",
+      "Map ID": "0017, 0069, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "95": {
+    "name": "Abandoned Lab",
+    "wiki": "https://yume.wiki/deepdreams/Abandoned_Lab",
+    "mapIds": [
+      95
+    ],
+    "metadata": {
+      "headercolor": "#171c18",
+      "headerfontcolor": "#70a03c",
+      "image": "DD Abandoned Lab.png",
+      "Effects": "Metallic",
+      "NPCS": "Deactivated Plague Nurse",
+      "Connections": "{{Connection|Antennae Field}}, {{Connection|Dark Library}}, {{Connection|Puppet Path}}",
+      "BGM": "{{BGM|title=Mech Drone 17|filename=Deep Dreams OST Abandoned Lab.ogg}}",
+      "Map ID": "0095",
+      "VersionAdded": "}}"
+    },
+    "description": "The Abandoned Lab is an area accessible from the Antennae Field."
+  },
+  "96": {
+    "name": "Puppet Path",
+    "wiki": "https://yume.wiki/deepdreams/Puppet_Path",
+    "mapIds": [
+      96,
+      98,
+      99
+    ],
+    "metadata": {
+      "headercolor": "#6c6881",
+      "headerfontcolor": "#f5f8fa",
+      "image": "Puppet Path.png",
+      "Connections": "{{Connection|Abandoned Lab}}, {{Connection|Misty Forest}}",
+      "BGM": "{{BGM|title=Deep Peace|filename=Deep Dreams OST Pupper Path.ogg}}",
+      "Map ID": "0096, 0098, 0099",
+      "VersionAdded": "}}"
+    },
+    "description": "The Puppet Path is an area accessible from the cube in the Abandoned Lab."
+  },
+  "97": {
+    "name": "Misty Forest",
+    "wiki": "https://yume.wiki/deepdreams/Misty_Forest",
+    "mapIds": [
+      97,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#8f8e9f",
+      "headerfontcolor": "#d3dedf",
+      "image": "DD Misty Screenshot 1.png",
+      "Effects": "Apparition",
+      "Events": "Carousel Ride",
+      "NPCS": "Angel Bunny",
+      "Connections": "{{Connection|Puppet Path}}, {{Connection|Nexus|unlock_type=Unlock}}",
+      "BGM": "{{BGM|title=I have always loved you|filename=Deep Dreams OST Misty Forest.ogg}}, {{BGM|title=Creaky Country Fair|filename=Deep Dreams OST Carousel Ride.ogg}}",
+      "Map ID": "0097, 0100, 0101",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "98": {
+    "name": "Puppet Path",
+    "wiki": "https://yume.wiki/deepdreams/Puppet_Path",
+    "mapIds": [
+      96,
+      98,
+      99
+    ],
+    "metadata": {
+      "headercolor": "#6c6881",
+      "headerfontcolor": "#f5f8fa",
+      "image": "Puppet Path.png",
+      "Connections": "{{Connection|Abandoned Lab}}, {{Connection|Misty Forest}}",
+      "BGM": "{{BGM|title=Deep Peace|filename=Deep Dreams OST Pupper Path.ogg}}",
+      "Map ID": "0096, 0098, 0099",
+      "VersionAdded": "}}"
+    },
+    "description": "The Puppet Path is an area accessible from the cube in the Abandoned Lab."
+  },
+  "99": {
+    "name": "Puppet Path",
+    "wiki": "https://yume.wiki/deepdreams/Puppet_Path",
+    "mapIds": [
+      96,
+      98,
+      99
+    ],
+    "metadata": {
+      "headercolor": "#6c6881",
+      "headerfontcolor": "#f5f8fa",
+      "image": "Puppet Path.png",
+      "Connections": "{{Connection|Abandoned Lab}}, {{Connection|Misty Forest}}",
+      "BGM": "{{BGM|title=Deep Peace|filename=Deep Dreams OST Pupper Path.ogg}}",
+      "Map ID": "0096, 0098, 0099",
+      "VersionAdded": "}}"
+    },
+    "description": "The Puppet Path is an area accessible from the cube in the Abandoned Lab."
+  },
+  "100": {
+    "name": "Misty Forest",
+    "wiki": "https://yume.wiki/deepdreams/Misty_Forest",
+    "mapIds": [
+      97,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#8f8e9f",
+      "headerfontcolor": "#d3dedf",
+      "image": "DD Misty Screenshot 1.png",
+      "Effects": "Apparition",
+      "Events": "Carousel Ride",
+      "NPCS": "Angel Bunny",
+      "Connections": "{{Connection|Puppet Path}}, {{Connection|Nexus|unlock_type=Unlock}}",
+      "BGM": "{{BGM|title=I have always loved you|filename=Deep Dreams OST Misty Forest.ogg}}, {{BGM|title=Creaky Country Fair|filename=Deep Dreams OST Carousel Ride.ogg}}",
+      "Map ID": "0097, 0100, 0101",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "101": {
+    "name": "Misty Forest",
+    "wiki": "https://yume.wiki/deepdreams/Misty_Forest",
+    "mapIds": [
+      97,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#8f8e9f",
+      "headerfontcolor": "#d3dedf",
+      "image": "DD Misty Screenshot 1.png",
+      "Effects": "Apparition",
+      "Events": "Carousel Ride",
+      "NPCS": "Angel Bunny",
+      "Connections": "{{Connection|Puppet Path}}, {{Connection|Nexus|unlock_type=Unlock}}",
+      "BGM": "{{BGM|title=I have always loved you|filename=Deep Dreams OST Misty Forest.ogg}}, {{BGM|title=Creaky Country Fair|filename=Deep Dreams OST Carousel Ride.ogg}}",
+      "Map ID": "0097, 0100, 0101",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "102": {
+    "name": "Stone Ruins",
+    "wiki": "https://yume.wiki/deepdreams/Stone_Ruins",
+    "mapIds": [
+      29,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#293237",
+      "headerfontcolor": "#FFFFFF",
+      "image": "DD-StoneRuins-LocImg.png",
+      "Events": "Rave Cave",
+      "Connections": "{{Connection|Twilight Valley}}, {{Connection|Jovian Moon}}",
+      "BGM": "{{BGM|title=torment|speed=50}}, {{BGM|title=hongkongmidnight|speed=150|label=Rave Cave}}",
+      "Map ID": "0029, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  }
+}

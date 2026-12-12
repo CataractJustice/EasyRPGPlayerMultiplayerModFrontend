@@ -1,0 +1,4772 @@
+{
+  "3": {
+    "name": "Soutarou's Room",
+    "wiki": "https://yume.wiki/mikan/Soutarou%27s_Room",
+    "mapIds": [
+      3,
+      4,
+      9,
+      10,
+      81,
+      95,
+      143,
+      184,
+      190,
+      191
+    ],
+    "metadata": {
+      "headercolor": "#102029",
+      "headerfontcolor": "#636163",
+      "image": "MmRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Reality Room, 部屋, Heya, Room, 夢部屋, Yume Heya, Dream Room, ベランダ, Beranda, Veranda, 夢ベランダ, Yume Beranda, Dream Veranda",
+      "Events": "Hazy Memory, Suppressed Thoughts, White Building",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dream In Dream|chance_description=1/10 (10%) chance|chance_percentage=10%|one_way_type=NoReturn}}, {{Connection|Scarecrow Doll Void|chance_description=1/365 (0.27%) chance|chance_percentage=0.27%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=save|filename=MmSave.wav|speed=80|label=While saving in the Document}}, {{BGM|title=oto_02|filename=Oto_02.wav|speed=50|label=Dream Balcony and Dream Room }}",
+      "Map ID": "0003, 0004, 0009, 0010, 0081, 0095, 0143, 0184, 0190, 0191",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Soutarou's Room''' is where the game starts and ends. This room and its balcony are the only locations Soutarou can access outside of his dreams."
+  },
+  "4": {
+    "name": "Soutarou's Room",
+    "wiki": "https://yume.wiki/mikan/Soutarou%27s_Room",
+    "mapIds": [
+      3,
+      4,
+      9,
+      10,
+      81,
+      95,
+      143,
+      184,
+      190,
+      191
+    ],
+    "metadata": {
+      "headercolor": "#102029",
+      "headerfontcolor": "#636163",
+      "image": "MmRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Reality Room, 部屋, Heya, Room, 夢部屋, Yume Heya, Dream Room, ベランダ, Beranda, Veranda, 夢ベランダ, Yume Beranda, Dream Veranda",
+      "Events": "Hazy Memory, Suppressed Thoughts, White Building",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dream In Dream|chance_description=1/10 (10%) chance|chance_percentage=10%|one_way_type=NoReturn}}, {{Connection|Scarecrow Doll Void|chance_description=1/365 (0.27%) chance|chance_percentage=0.27%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=save|filename=MmSave.wav|speed=80|label=While saving in the Document}}, {{BGM|title=oto_02|filename=Oto_02.wav|speed=50|label=Dream Balcony and Dream Room }}",
+      "Map ID": "0003, 0004, 0009, 0010, 0081, 0095, 0143, 0184, 0190, 0191",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Soutarou's Room''' is where the game starts and ends. This room and its balcony are the only locations Soutarou can access outside of his dreams."
+  },
+  "9": {
+    "name": "Soutarou's Room",
+    "wiki": "https://yume.wiki/mikan/Soutarou%27s_Room",
+    "mapIds": [
+      3,
+      4,
+      9,
+      10,
+      81,
+      95,
+      143,
+      184,
+      190,
+      191
+    ],
+    "metadata": {
+      "headercolor": "#102029",
+      "headerfontcolor": "#636163",
+      "image": "MmRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Reality Room, 部屋, Heya, Room, 夢部屋, Yume Heya, Dream Room, ベランダ, Beranda, Veranda, 夢ベランダ, Yume Beranda, Dream Veranda",
+      "Events": "Hazy Memory, Suppressed Thoughts, White Building",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dream In Dream|chance_description=1/10 (10%) chance|chance_percentage=10%|one_way_type=NoReturn}}, {{Connection|Scarecrow Doll Void|chance_description=1/365 (0.27%) chance|chance_percentage=0.27%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=save|filename=MmSave.wav|speed=80|label=While saving in the Document}}, {{BGM|title=oto_02|filename=Oto_02.wav|speed=50|label=Dream Balcony and Dream Room }}",
+      "Map ID": "0003, 0004, 0009, 0010, 0081, 0095, 0143, 0184, 0190, 0191",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Soutarou's Room''' is where the game starts and ends. This room and its balcony are the only locations Soutarou can access outside of his dreams."
+  },
+  "10": {
+    "name": "Soutarou's Room",
+    "wiki": "https://yume.wiki/mikan/Soutarou%27s_Room",
+    "mapIds": [
+      3,
+      4,
+      9,
+      10,
+      81,
+      95,
+      143,
+      184,
+      190,
+      191
+    ],
+    "metadata": {
+      "headercolor": "#102029",
+      "headerfontcolor": "#636163",
+      "image": "MmRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Reality Room, 部屋, Heya, Room, 夢部屋, Yume Heya, Dream Room, ベランダ, Beranda, Veranda, 夢ベランダ, Yume Beranda, Dream Veranda",
+      "Events": "Hazy Memory, Suppressed Thoughts, White Building",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dream In Dream|chance_description=1/10 (10%) chance|chance_percentage=10%|one_way_type=NoReturn}}, {{Connection|Scarecrow Doll Void|chance_description=1/365 (0.27%) chance|chance_percentage=0.27%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=save|filename=MmSave.wav|speed=80|label=While saving in the Document}}, {{BGM|title=oto_02|filename=Oto_02.wav|speed=50|label=Dream Balcony and Dream Room }}",
+      "Map ID": "0003, 0004, 0009, 0010, 0081, 0095, 0143, 0184, 0190, 0191",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Soutarou's Room''' is where the game starts and ends. This room and its balcony are the only locations Soutarou can access outside of his dreams."
+  },
+  "12": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/mikan/Nexus",
+    "mapIds": [
+      12
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#676767",
+      "image": "MmNexus.png",
+      "JapaneseName": "扉部屋",
+      "Name": "Tobirabeya, Door Room",
+      "Connections": "{{Connection|Soutarou's Room}}, {{Connection|Black Stone World}}, {{Connection|Plank World}}, {{Connection|Barbed Wire Fence World}}, {{Connection|Inorganic World}}, {{Connection|Door World}}, {{Connection|Rain Puddle World}}",
+      "BGM": "None",
+      "Map ID": "0012",
+      "VersionAdded": "}}"
+    },
+    "description": "The Nexus is the central hub of Soutarou's dream world, to which the rest of the dream world is accessed from."
+  },
+  "13": {
+    "name": "Black Stone World",
+    "wiki": "https://yume.wiki/mikan/Black_Stone_World",
+    "mapIds": [
+      13,
+      17
+    ],
+    "metadata": {
+      "headercolor": "#1E2424",
+      "headerfontcolor": "#3C4848",
+      "image": "MmBlackStone.png",
+      "JapaneseName": "黒石",
+      "Name": "Kuroishi, Black Stone",
+      "Effects": "Black Cat",
+      "NPCS": "Gray Cat",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Red Hand Labyrinth}}, {{Connection|Assembly Line}}, {{Connection|Dark Pillar Waters|chaser_type=Trap}}, {{Connection|Barbed Wire Fence World|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=oto_03|filename=Oto 03.wav|label=Speed 50%}}",
+      "Map ID": "0013, 0017",
+      "VersionAdded": "}}"
+    },
+    "description": "The Black Stone World is an area accessible from the bluish door with three squares in the Nexus."
+  },
+  "14": {
+    "name": "Plank World",
+    "wiki": "https://yume.wiki/mikan/Plank_World",
+    "mapIds": [
+      14
+    ],
+    "metadata": {
+      "headercolor": "#294232",
+      "headerfontcolor": "#25201A",
+      "image": "MmPlank.png",
+      "JapaneseName": "板の世界",
+      "Name": "Ita no Sekai, Plank World",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Bean Sprouts World}}, {{Connection|Dirt Field}}",
+      "BGM": "{{BGM|title=oto_04|filename=oto_04.wav|label=Speed 70%}}",
+      "Map ID": "0014",
+      "VersionAdded": "}}"
+    },
+    "description": "The Plank World is an area accessible from the grayish-green door in the Nexus."
+  },
+  "15": {
+    "name": "Bean Sprouts World",
+    "wiki": "https://yume.wiki/mikan/Bean_Sprouts_World",
+    "mapIds": [
+      15
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#4A4939",
+      "image": "Screenshot-Bean Sprouts World.png",
+      "JapaneseName": "豆もやしの世界",
+      "Name": "Mame Moyashi no Sekai, Bean Sprouts World",
+      "Effects": "Centipede",
+      "Connections": "{{Connection|Plank World}}, {{Connection|Dark Pillar Waters}}",
+      "BGM": "{{BGM|title=oto_05|filename=oto_05.wav|label=Speed 60%}}",
+      "Map ID": "0015",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bean Sprout World is an area accessible by going between a pair of bean sprouts in front of a plank in Plank World."
+  },
+  "16": {
+    "name": "Barbed Wire Fence World",
+    "wiki": "https://yume.wiki/mikan/Barbed_Wire_Fence_World",
+    "mapIds": [
+      16,
+      18
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#52555A",
+      "image": "MmBarbedWireFence.png",
+      "JapaneseName": "鉄柵",
+      "Name": "Tessaku, Iron Fence",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Iron Plate}}, {{Connection|Abandoned House}}, {{Connection|Black Stone World|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_06|filename=Oto_06.wav|label=Speed 50% in Main area - Speed 70% in Lantern section}}",
+      "Map ID": "0016, 0018",
+      "VersionAdded": "}}"
+    },
+    "description": "The Barbed Wire Fence World is an area accessible through the gray door in the Nexus."
+  },
+  "17": {
+    "name": "Black Stone World",
+    "wiki": "https://yume.wiki/mikan/Black_Stone_World",
+    "mapIds": [
+      13,
+      17
+    ],
+    "metadata": {
+      "headercolor": "#1E2424",
+      "headerfontcolor": "#3C4848",
+      "image": "MmBlackStone.png",
+      "JapaneseName": "黒石",
+      "Name": "Kuroishi, Black Stone",
+      "Effects": "Black Cat",
+      "NPCS": "Gray Cat",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Red Hand Labyrinth}}, {{Connection|Assembly Line}}, {{Connection|Dark Pillar Waters|chaser_type=Trap}}, {{Connection|Barbed Wire Fence World|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=oto_03|filename=Oto 03.wav|label=Speed 50%}}",
+      "Map ID": "0013, 0017",
+      "VersionAdded": "}}"
+    },
+    "description": "The Black Stone World is an area accessible from the bluish door with three squares in the Nexus."
+  },
+  "18": {
+    "name": "Barbed Wire Fence World",
+    "wiki": "https://yume.wiki/mikan/Barbed_Wire_Fence_World",
+    "mapIds": [
+      16,
+      18
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#52555A",
+      "image": "MmBarbedWireFence.png",
+      "JapaneseName": "鉄柵",
+      "Name": "Tessaku, Iron Fence",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Iron Plate}}, {{Connection|Abandoned House}}, {{Connection|Black Stone World|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_06|filename=Oto_06.wav|label=Speed 50% in Main area - Speed 70% in Lantern section}}",
+      "Map ID": "0016, 0018",
+      "VersionAdded": "}}"
+    },
+    "description": "The Barbed Wire Fence World is an area accessible through the gray door in the Nexus."
+  },
+  "19": {
+    "name": "Inorganic World",
+    "wiki": "https://yume.wiki/mikan/Inorganic_World",
+    "mapIds": [
+      19,
+      20
+    ],
+    "metadata": {
+      "headercolor": "#331616",
+      "headerfontcolor": "#9C827B",
+      "image": "MmInorganic.png",
+      "JapaneseName": "無機",
+      "Name": "Muki, Inorganic",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Iron Plate|chance_description=1/25 (4%) chance|chance_percentage=4%}}, {{Connection|Old Arcade}}, {{Connection|Inorganic Building}}",
+      "BGM": "{{BGM|title=oto_08|filename=Oto_08.wav|label=Speed 50%}}",
+      "Map ID": "0019, 0020",
+      "VersionAdded": "}}"
+    },
+    "description": "The Inorganic World is an area accessible from the reddish brown, wooden door at the left hand of the Nexus."
+  },
+  "20": {
+    "name": "Inorganic World",
+    "wiki": "https://yume.wiki/mikan/Inorganic_World",
+    "mapIds": [
+      19,
+      20
+    ],
+    "metadata": {
+      "headercolor": "#331616",
+      "headerfontcolor": "#9C827B",
+      "image": "MmInorganic.png",
+      "JapaneseName": "無機",
+      "Name": "Muki, Inorganic",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Iron Plate|chance_description=1/25 (4%) chance|chance_percentage=4%}}, {{Connection|Old Arcade}}, {{Connection|Inorganic Building}}",
+      "BGM": "{{BGM|title=oto_08|filename=Oto_08.wav|label=Speed 50%}}",
+      "Map ID": "0019, 0020",
+      "VersionAdded": "}}"
+    },
+    "description": "The Inorganic World is an area accessible from the reddish brown, wooden door at the left hand of the Nexus."
+  },
+  "21": {
+    "name": "Door World",
+    "wiki": "https://yume.wiki/mikan/Door_World",
+    "mapIds": [
+      21,
+      32
+    ],
+    "metadata": {
+      "headercolor": "#141414",
+      "headerfontcolor": "#3C6266",
+      "image": "MmDoor.png",
+      "JapaneseName": "ドア世界",
+      "Name": "Doa Sekai, Door World",
+      "Events": "Behind the Doors",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Raindrop Road}}, {{Connection|Gray Wasteland}}",
+      "BGM": "{{BGM|title=oto_09|filename=Oto_09.wav|label=Speed 60% in Main area}}, {{BGM|title=None|label=In Giant Door}}",
+      "Map ID": "0021, 0032",
+      "VersionAdded": "}}"
+    },
+    "description": "The Door World is an area accessible from the brown door on the right side of the Nexus."
+  },
+  "22": {
+    "name": "Rain Puddle World",
+    "wiki": "https://yume.wiki/mikan/Rain_Puddle_World",
+    "mapIds": [
+      22,
+      23
+    ],
+    "metadata": {
+      "headercolor": "#5A594A",
+      "headerfontcolor": "#101418",
+      "image": "MmRainPuddle.png",
+      "JapaneseName": "雨水",
+      "Name": "Amamizu, Rain Water",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Sandy Sprout World}}, {{Connection|Maid Mansion}}",
+      "BGM": "{{BGM|title=oto_07|filename=Oto_07.wav}}",
+      "Map ID": "0022, 0023",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rain Puddle World is an area accessible from the purple door with a plant-like etching in the Nexus."
+  },
+  "23": {
+    "name": "Rain Puddle World",
+    "wiki": "https://yume.wiki/mikan/Rain_Puddle_World",
+    "mapIds": [
+      22,
+      23
+    ],
+    "metadata": {
+      "headercolor": "#5A594A",
+      "headerfontcolor": "#101418",
+      "image": "MmRainPuddle.png",
+      "JapaneseName": "雨水",
+      "Name": "Amamizu, Rain Water",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Sandy Sprout World}}, {{Connection|Maid Mansion}}",
+      "BGM": "{{BGM|title=oto_07|filename=Oto_07.wav}}",
+      "Map ID": "0022, 0023",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rain Puddle World is an area accessible from the purple door with a plant-like etching in the Nexus."
+  },
+  "24": {
+    "name": "Dark Pillar Waters",
+    "wiki": "https://yume.wiki/mikan/Dark_Pillar_Waters",
+    "mapIds": [
+      24,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#393031",
+      "image": "Screenshot-Dark Pillar Waters.png",
+      "JapaneseName": "オベリスク",
+      "Name": "Oberisuku, Obelisk",
+      "Connections": "{{Connection|Bean Sprouts World}}, {{Connection|Pillar World}}, {{Connection|Migraine Hallways}}, {{Connection|Red Hand Labyrinth}}, {{Connection|Black Stone World|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_10|filename=oto_10.wav|label=Speed 70%}}",
+      "Map ID": "0024, 0025",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dark Pillar Waters is an area accessible from the large blue leaf in the Bean Sprouts World or through a portal in Red Hand Labyrinth."
+  },
+  "25": {
+    "name": "Dark Pillar Waters",
+    "wiki": "https://yume.wiki/mikan/Dark_Pillar_Waters",
+    "mapIds": [
+      24,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#393031",
+      "image": "Screenshot-Dark Pillar Waters.png",
+      "JapaneseName": "オベリスク",
+      "Name": "Oberisuku, Obelisk",
+      "Connections": "{{Connection|Bean Sprouts World}}, {{Connection|Pillar World}}, {{Connection|Migraine Hallways}}, {{Connection|Red Hand Labyrinth}}, {{Connection|Black Stone World|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_10|filename=oto_10.wav|label=Speed 70%}}",
+      "Map ID": "0024, 0025",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dark Pillar Waters is an area accessible from the large blue leaf in the Bean Sprouts World or through a portal in Red Hand Labyrinth."
+  },
+  "26": {
+    "name": "Iron Plate",
+    "wiki": "https://yume.wiki/mikan/Iron_Plate",
+    "mapIds": [
+      26
+    ],
+    "metadata": {
+      "headercolor": "#2E2D27",
+      "headerfontcolor": "#8A888A",
+      "image": "Ynoproject mikan screenshot 2023-11-7-5-51-56.png",
+      "JapaneseName": "外壁",
+      "Name": "Gaiheki, Exterior Wall",
+      "Effects": "Torso",
+      "Connections": "{{Connection|Barbed Wire Fence World}}, {{Connection|Inorganic World|chance_description=1/30 (3.33%) chance|chance_percentage=3.33%}}, {{Connection|Serene Hill}}",
+      "BGM": "{{BGM|title=oto_04|filename=oto_04.wav|label=Speed 70%}}",
+      "Map ID": "0026",
+      "VersionAdded": "}}"
+    },
+    "description": "The Iron Plate is an area accessible by interacting with the large gray egg in the Barbed Wire Fence World or from the square surrounded by metal spheres in Inorganic World via random chance."
+  },
+  "27": {
+    "name": "Inorganic Building",
+    "wiki": "https://yume.wiki/mikan/Inorganic_Building",
+    "mapIds": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "metadata": {
+      "headercolor": "#918C7E",
+      "headerfontcolor": "#484846",
+      "image": "MM-InorganicBuilding-Entrance.png",
+      "JapaneseName": "無機塊",
+      "Name": "Muki Katamari, Inorganic Clod",
+      "Effects": "Western Style Toilet",
+      "NPCS": "Shapeshifter",
+      "Connections": "{{Connection|Inorganic World}}, {{Connection|Pillar World}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=80% speed}}",
+      "Map ID": "0027, 0028, 0029, 0030",
+      "VersionAdded": "}}"
+    },
+    "description": "The Inorganic Building is an area accessible through a building with a bright doorway in the Inorganic World."
+  },
+  "28": {
+    "name": "Inorganic Building",
+    "wiki": "https://yume.wiki/mikan/Inorganic_Building",
+    "mapIds": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "metadata": {
+      "headercolor": "#918C7E",
+      "headerfontcolor": "#484846",
+      "image": "MM-InorganicBuilding-Entrance.png",
+      "JapaneseName": "無機塊",
+      "Name": "Muki Katamari, Inorganic Clod",
+      "Effects": "Western Style Toilet",
+      "NPCS": "Shapeshifter",
+      "Connections": "{{Connection|Inorganic World}}, {{Connection|Pillar World}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=80% speed}}",
+      "Map ID": "0027, 0028, 0029, 0030",
+      "VersionAdded": "}}"
+    },
+    "description": "The Inorganic Building is an area accessible through a building with a bright doorway in the Inorganic World."
+  },
+  "29": {
+    "name": "Inorganic Building",
+    "wiki": "https://yume.wiki/mikan/Inorganic_Building",
+    "mapIds": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "metadata": {
+      "headercolor": "#918C7E",
+      "headerfontcolor": "#484846",
+      "image": "MM-InorganicBuilding-Entrance.png",
+      "JapaneseName": "無機塊",
+      "Name": "Muki Katamari, Inorganic Clod",
+      "Effects": "Western Style Toilet",
+      "NPCS": "Shapeshifter",
+      "Connections": "{{Connection|Inorganic World}}, {{Connection|Pillar World}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=80% speed}}",
+      "Map ID": "0027, 0028, 0029, 0030",
+      "VersionAdded": "}}"
+    },
+    "description": "The Inorganic Building is an area accessible through a building with a bright doorway in the Inorganic World."
+  },
+  "30": {
+    "name": "Inorganic Building",
+    "wiki": "https://yume.wiki/mikan/Inorganic_Building",
+    "mapIds": [
+      27,
+      28,
+      29,
+      30
+    ],
+    "metadata": {
+      "headercolor": "#918C7E",
+      "headerfontcolor": "#484846",
+      "image": "MM-InorganicBuilding-Entrance.png",
+      "JapaneseName": "無機塊",
+      "Name": "Muki Katamari, Inorganic Clod",
+      "Effects": "Western Style Toilet",
+      "NPCS": "Shapeshifter",
+      "Connections": "{{Connection|Inorganic World}}, {{Connection|Pillar World}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=80% speed}}",
+      "Map ID": "0027, 0028, 0029, 0030",
+      "VersionAdded": "}}"
+    },
+    "description": "The Inorganic Building is an area accessible through a building with a bright doorway in the Inorganic World."
+  },
+  "31": {
+    "name": "Pillar World",
+    "wiki": "https://yume.wiki/mikan/Pillar_World",
+    "mapIds": [
+      31
+    ],
+    "metadata": {
+      "headercolor": "#292A2A",
+      "headerfontcolor": "#506164",
+      "image": "Ynoproject mikan screenshot 2023-11-8-2-24-49.png",
+      "JapaneseName": "柱格子",
+      "Name": "Hashira Koushi, Pillar Grid",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Inorganic Building}}, {{Connection|Hand Sector}}",
+      "BGM": "{{BGM|title=oto_02|filename=oto_02.wav|label=Speed 50%}}",
+      "Map ID": "0031",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pillar World is an area accessible through a doorway in the Inorganic Building or interacting with the floating white ball-like creature in Dark Pillar Waters."
+  },
+  "32": {
+    "name": "Door World",
+    "wiki": "https://yume.wiki/mikan/Door_World",
+    "mapIds": [
+      21,
+      32
+    ],
+    "metadata": {
+      "headercolor": "#141414",
+      "headerfontcolor": "#3C6266",
+      "image": "MmDoor.png",
+      "JapaneseName": "ドア世界",
+      "Name": "Doa Sekai, Door World",
+      "Events": "Behind the Doors",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Raindrop Road}}, {{Connection|Gray Wasteland}}",
+      "BGM": "{{BGM|title=oto_09|filename=Oto_09.wav|label=Speed 60% in Main area}}, {{BGM|title=None|label=In Giant Door}}",
+      "Map ID": "0021, 0032",
+      "VersionAdded": "}}"
+    },
+    "description": "The Door World is an area accessible from the brown door on the right side of the Nexus."
+  },
+  "33": {
+    "name": "Hand Sector",
+    "wiki": "https://yume.wiki/mikan/Hand_Sector",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#9BA191",
+      "headerfontcolor": "#9F817D",
+      "image": "Ynoproject mikan screenshot 2023-11-5-18-46-11.png",
+      "JapaneseName": "クラップ",
+      "Name": "Kurappu, Clap",
+      "Effects": "Pair of Hands",
+      "Connections": "{{Connection|Pillar World}}",
+      "BGM": "{{BGM|title=ten_1|filename=ten_1.wav|label=First room}} {{BGM|title=ten_2|filename=ten_2.wav|label=Second room}} {{BGM|title=ten_3|filename=ten_3.wav|label=Effect room}}",
+      "Map ID": "0033, 0034, 0035, 0036",
+      "VersionAdded": "}}"
+    },
+    "description": "The Hand Sector is an area accessible by going between a pair of pillars of floating squares in Pillar World."
+  },
+  "34": {
+    "name": "Hand Sector",
+    "wiki": "https://yume.wiki/mikan/Hand_Sector",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#9BA191",
+      "headerfontcolor": "#9F817D",
+      "image": "Ynoproject mikan screenshot 2023-11-5-18-46-11.png",
+      "JapaneseName": "クラップ",
+      "Name": "Kurappu, Clap",
+      "Effects": "Pair of Hands",
+      "Connections": "{{Connection|Pillar World}}",
+      "BGM": "{{BGM|title=ten_1|filename=ten_1.wav|label=First room}} {{BGM|title=ten_2|filename=ten_2.wav|label=Second room}} {{BGM|title=ten_3|filename=ten_3.wav|label=Effect room}}",
+      "Map ID": "0033, 0034, 0035, 0036",
+      "VersionAdded": "}}"
+    },
+    "description": "The Hand Sector is an area accessible by going between a pair of pillars of floating squares in Pillar World."
+  },
+  "35": {
+    "name": "Hand Sector",
+    "wiki": "https://yume.wiki/mikan/Hand_Sector",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#9BA191",
+      "headerfontcolor": "#9F817D",
+      "image": "Ynoproject mikan screenshot 2023-11-5-18-46-11.png",
+      "JapaneseName": "クラップ",
+      "Name": "Kurappu, Clap",
+      "Effects": "Pair of Hands",
+      "Connections": "{{Connection|Pillar World}}",
+      "BGM": "{{BGM|title=ten_1|filename=ten_1.wav|label=First room}} {{BGM|title=ten_2|filename=ten_2.wav|label=Second room}} {{BGM|title=ten_3|filename=ten_3.wav|label=Effect room}}",
+      "Map ID": "0033, 0034, 0035, 0036",
+      "VersionAdded": "}}"
+    },
+    "description": "The Hand Sector is an area accessible by going between a pair of pillars of floating squares in Pillar World."
+  },
+  "36": {
+    "name": "Hand Sector",
+    "wiki": "https://yume.wiki/mikan/Hand_Sector",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#9BA191",
+      "headerfontcolor": "#9F817D",
+      "image": "Ynoproject mikan screenshot 2023-11-5-18-46-11.png",
+      "JapaneseName": "クラップ",
+      "Name": "Kurappu, Clap",
+      "Effects": "Pair of Hands",
+      "Connections": "{{Connection|Pillar World}}",
+      "BGM": "{{BGM|title=ten_1|filename=ten_1.wav|label=First room}} {{BGM|title=ten_2|filename=ten_2.wav|label=Second room}} {{BGM|title=ten_3|filename=ten_3.wav|label=Effect room}}",
+      "Map ID": "0033, 0034, 0035, 0036",
+      "VersionAdded": "}}"
+    },
+    "description": "The Hand Sector is an area accessible by going between a pair of pillars of floating squares in Pillar World."
+  },
+  "37": {
+    "name": "Sandy Sprout World",
+    "wiki": "https://yume.wiki/mikan/Sandy_Sprout_World",
+    "mapIds": [
+      37,
+      38,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#8A8C93",
+      "headerfontcolor": "#6B6D71",
+      "image": "Ynoproject mikan screenshot 2023-11-9-4-1-35.png",
+      "JapaneseName": "砂もやしの世界",
+      "Name": "Suna Moyashi no Sekai, Sandy Sprout World",
+      "Events": "God Event",
+      "Connections": "{{Connection|Rain Puddle World}}, {{Connection|Dim Garden}}, {{Connection|Park|chance_percentage=25%}}",
+      "BGM": "{{BGM|title=oto_11|filename=oto_11.wav|label=Speed 50% in main area - Speed 140% in God Event room}} {{BGM|title=oto_11_2|filename=oto_11_2.wav|label=Good God event}} {{BGM|title=oto_11_3|filename=oto_11_3.wav|label=Bad God event}}",
+      "Map ID": "0037, 0038, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sandy Sprout World is an area accessible by interacting with the green sprout creature in the Rain Puddle World."
+  },
+  "38": {
+    "name": "Sandy Sprout World",
+    "wiki": "https://yume.wiki/mikan/Sandy_Sprout_World",
+    "mapIds": [
+      37,
+      38,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#8A8C93",
+      "headerfontcolor": "#6B6D71",
+      "image": "Ynoproject mikan screenshot 2023-11-9-4-1-35.png",
+      "JapaneseName": "砂もやしの世界",
+      "Name": "Suna Moyashi no Sekai, Sandy Sprout World",
+      "Events": "God Event",
+      "Connections": "{{Connection|Rain Puddle World}}, {{Connection|Dim Garden}}, {{Connection|Park|chance_percentage=25%}}",
+      "BGM": "{{BGM|title=oto_11|filename=oto_11.wav|label=Speed 50% in main area - Speed 140% in God Event room}} {{BGM|title=oto_11_2|filename=oto_11_2.wav|label=Good God event}} {{BGM|title=oto_11_3|filename=oto_11_3.wav|label=Bad God event}}",
+      "Map ID": "0037, 0038, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sandy Sprout World is an area accessible by interacting with the green sprout creature in the Rain Puddle World."
+  },
+  "39": {
+    "name": "Park",
+    "wiki": "https://yume.wiki/mikan/Park",
+    "mapIds": [
+      39,
+      40,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#2F5F50",
+      "headerfontcolor": "#183643",
+      "image": "Ynoproject mikan screenshot 2023-11-8-2-16-4.png",
+      "JapaneseName": "公園",
+      "Name": "Kōen, Park",
+      "Effects": "Knuckledusters",
+      "Connections": "{{Connection|Sandy Sprout World}}, {{Connection|Colorful Settlement|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=oto_13|filename=oto_13.wav|label=Speed 100% in entrance - Speed 80% in main area}}",
+      "Map ID": "0039, 0040, 0041",
+      "VersionAdded": "}}"
+    },
+    "description": "The Park is an area accessible from a doorway in Sandy Sprout World."
+  },
+  "40": {
+    "name": "Park",
+    "wiki": "https://yume.wiki/mikan/Park",
+    "mapIds": [
+      39,
+      40,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#2F5F50",
+      "headerfontcolor": "#183643",
+      "image": "Ynoproject mikan screenshot 2023-11-8-2-16-4.png",
+      "JapaneseName": "公園",
+      "Name": "Kōen, Park",
+      "Effects": "Knuckledusters",
+      "Connections": "{{Connection|Sandy Sprout World}}, {{Connection|Colorful Settlement|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=oto_13|filename=oto_13.wav|label=Speed 100% in entrance - Speed 80% in main area}}",
+      "Map ID": "0039, 0040, 0041",
+      "VersionAdded": "}}"
+    },
+    "description": "The Park is an area accessible from a doorway in Sandy Sprout World."
+  },
+  "41": {
+    "name": "Park",
+    "wiki": "https://yume.wiki/mikan/Park",
+    "mapIds": [
+      39,
+      40,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#2F5F50",
+      "headerfontcolor": "#183643",
+      "image": "Ynoproject mikan screenshot 2023-11-8-2-16-4.png",
+      "JapaneseName": "公園",
+      "Name": "Kōen, Park",
+      "Effects": "Knuckledusters",
+      "Connections": "{{Connection|Sandy Sprout World}}, {{Connection|Colorful Settlement|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=oto_13|filename=oto_13.wav|label=Speed 100% in entrance - Speed 80% in main area}}",
+      "Map ID": "0039, 0040, 0041",
+      "VersionAdded": "}}"
+    },
+    "description": "The Park is an area accessible from a doorway in Sandy Sprout World."
+  },
+  "42": {
+    "name": "Gray Wasteland",
+    "wiki": "https://yume.wiki/mikan/Gray_Wasteland",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "metadata": {
+      "headercolor": "#BFBFBF",
+      "headerfontcolor": "#717171",
+      "image": "Ynoproject mikan screenshot 2023-11-5-18-26-33.png",
+      "JapaneseName": "白地",
+      "Name": "Shiro Ji, White Land",
+      "Events": "Smiling Himemi",
+      "NPCS": "Himemi",
+      "Connections": "{{Connection|Door World}}, {{Connection|Gray Route}}",
+      "BGM": "{{BGM|title=oto_14_50%|filename=oto_14_50%.wav|label=Speed 50%}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gray Wasteland is an area accessible from the Giant Door in Door World."
+  },
+  "43": {
+    "name": "Gray Wasteland",
+    "wiki": "https://yume.wiki/mikan/Gray_Wasteland",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "metadata": {
+      "headercolor": "#BFBFBF",
+      "headerfontcolor": "#717171",
+      "image": "Ynoproject mikan screenshot 2023-11-5-18-26-33.png",
+      "JapaneseName": "白地",
+      "Name": "Shiro Ji, White Land",
+      "Events": "Smiling Himemi",
+      "NPCS": "Himemi",
+      "Connections": "{{Connection|Door World}}, {{Connection|Gray Route}}",
+      "BGM": "{{BGM|title=oto_14_50%|filename=oto_14_50%.wav|label=Speed 50%}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gray Wasteland is an area accessible from the Giant Door in Door World."
+  },
+  "44": {
+    "name": "Gray Wasteland",
+    "wiki": "https://yume.wiki/mikan/Gray_Wasteland",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "metadata": {
+      "headercolor": "#BFBFBF",
+      "headerfontcolor": "#717171",
+      "image": "Ynoproject mikan screenshot 2023-11-5-18-26-33.png",
+      "JapaneseName": "白地",
+      "Name": "Shiro Ji, White Land",
+      "Events": "Smiling Himemi",
+      "NPCS": "Himemi",
+      "Connections": "{{Connection|Door World}}, {{Connection|Gray Route}}",
+      "BGM": "{{BGM|title=oto_14_50%|filename=oto_14_50%.wav|label=Speed 50%}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gray Wasteland is an area accessible from the Giant Door in Door World."
+  },
+  "45": {
+    "name": "Gray Wasteland",
+    "wiki": "https://yume.wiki/mikan/Gray_Wasteland",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "metadata": {
+      "headercolor": "#BFBFBF",
+      "headerfontcolor": "#717171",
+      "image": "Ynoproject mikan screenshot 2023-11-5-18-26-33.png",
+      "JapaneseName": "白地",
+      "Name": "Shiro Ji, White Land",
+      "Events": "Smiling Himemi",
+      "NPCS": "Himemi",
+      "Connections": "{{Connection|Door World}}, {{Connection|Gray Route}}",
+      "BGM": "{{BGM|title=oto_14_50%|filename=oto_14_50%.wav|label=Speed 50%}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gray Wasteland is an area accessible from the Giant Door in Door World."
+  },
+  "46": {
+    "name": "Gray Wasteland",
+    "wiki": "https://yume.wiki/mikan/Gray_Wasteland",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "metadata": {
+      "headercolor": "#BFBFBF",
+      "headerfontcolor": "#717171",
+      "image": "Ynoproject mikan screenshot 2023-11-5-18-26-33.png",
+      "JapaneseName": "白地",
+      "Name": "Shiro Ji, White Land",
+      "Events": "Smiling Himemi",
+      "NPCS": "Himemi",
+      "Connections": "{{Connection|Door World}}, {{Connection|Gray Route}}",
+      "BGM": "{{BGM|title=oto_14_50%|filename=oto_14_50%.wav|label=Speed 50%}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gray Wasteland is an area accessible from the Giant Door in Door World."
+  },
+  "47": {
+    "name": "Gray Route",
+    "wiki": "https://yume.wiki/mikan/Gray_Route",
+    "mapIds": [
+      47
+    ],
+    "metadata": {
+      "headercolor": "#BBBBBB",
+      "headerfontcolor": "#626262",
+      "image": "Ynoproject mikan screenshot 2023-11-5-18-0-46.png",
+      "JapaneseName": "白路",
+      "Name": "Haku Ro, White Route",
+      "Connections": "{{Connection|Gray Wasteland}}, {{Connection|Mannequin Street}}, {{Connection|Prison}}",
+      "BGM": "{{BGM|title=oto_14_50%|filename=oto_14_50%.wav|label=Speed 50%}}",
+      "Map ID": "0047",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gray Route is an area accessible by going through the center of a set of four gray rods in the Gray Wasteland."
+  },
+  "48": {
+    "name": "Mannequin Street",
+    "wiki": "https://yume.wiki/mikan/Mannequin_Street",
+    "mapIds": [
+      48
+    ],
+    "metadata": {
+      "headercolor": "#2E3841",
+      "headerfontcolor": "#AEB0B1",
+      "image": "MM-Mannequin_Street.png",
+      "JapaneseName": "ショーウインドー",
+      "Name": "Shō Windō, Show Window",
+      "Effects": "Down Jacket",
+      "Connections": "{{Connection|Gray Route}}",
+      "BGM": "{{BGM|title=showcase|filename=Mm-Showcase.ogg|label=}}",
+      "Map ID": "0048",
+      "VersionAdded": "}}"
+    },
+    "description": "The Mannequin Street is an area accessible by going under the square white archway in the Gray Route."
+  },
+  "49": {
+    "name": "Serene Hill",
+    "wiki": "https://yume.wiki/mikan/Serene_Hill",
+    "mapIds": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#2E4133",
+      "headerfontcolor": "#9B9B89",
+      "image": "MMSereneHill.png",
+      "JapaneseName": "山丘",
+      "Name": "Sankyū, Hill",
+      "Events": "Vending Machine Chaser",
+      "Connections": "{{Connection|Iron Plate}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=Speed 120%}} {{BGM|title=oto_15|filename=oto_15.wav|label=Vending machine area}}",
+      "Map ID": "0049, 0050, 0051, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The Serene Hill is an area accessible from the window with moss growing in the Iron Plate."
+  },
+  "50": {
+    "name": "Serene Hill",
+    "wiki": "https://yume.wiki/mikan/Serene_Hill",
+    "mapIds": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#2E4133",
+      "headerfontcolor": "#9B9B89",
+      "image": "MMSereneHill.png",
+      "JapaneseName": "山丘",
+      "Name": "Sankyū, Hill",
+      "Events": "Vending Machine Chaser",
+      "Connections": "{{Connection|Iron Plate}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=Speed 120%}} {{BGM|title=oto_15|filename=oto_15.wav|label=Vending machine area}}",
+      "Map ID": "0049, 0050, 0051, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The Serene Hill is an area accessible from the window with moss growing in the Iron Plate."
+  },
+  "51": {
+    "name": "Serene Hill",
+    "wiki": "https://yume.wiki/mikan/Serene_Hill",
+    "mapIds": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#2E4133",
+      "headerfontcolor": "#9B9B89",
+      "image": "MMSereneHill.png",
+      "JapaneseName": "山丘",
+      "Name": "Sankyū, Hill",
+      "Events": "Vending Machine Chaser",
+      "Connections": "{{Connection|Iron Plate}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=Speed 120%}} {{BGM|title=oto_15|filename=oto_15.wav|label=Vending machine area}}",
+      "Map ID": "0049, 0050, 0051, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The Serene Hill is an area accessible from the window with moss growing in the Iron Plate."
+  },
+  "52": {
+    "name": "Serene Hill",
+    "wiki": "https://yume.wiki/mikan/Serene_Hill",
+    "mapIds": [
+      49,
+      50,
+      51,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#2E4133",
+      "headerfontcolor": "#9B9B89",
+      "image": "MMSereneHill.png",
+      "JapaneseName": "山丘",
+      "Name": "Sankyū, Hill",
+      "Events": "Vending Machine Chaser",
+      "Connections": "{{Connection|Iron Plate}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=Speed 120%}} {{BGM|title=oto_15|filename=oto_15.wav|label=Vending machine area}}",
+      "Map ID": "0049, 0050, 0051, 0052",
+      "VersionAdded": "}}"
+    },
+    "description": "The Serene Hill is an area accessible from the window with moss growing in the Iron Plate."
+  },
+  "53": {
+    "name": "Sandy Sprout World",
+    "wiki": "https://yume.wiki/mikan/Sandy_Sprout_World",
+    "mapIds": [
+      37,
+      38,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#8A8C93",
+      "headerfontcolor": "#6B6D71",
+      "image": "Ynoproject mikan screenshot 2023-11-9-4-1-35.png",
+      "JapaneseName": "砂もやしの世界",
+      "Name": "Suna Moyashi no Sekai, Sandy Sprout World",
+      "Events": "God Event",
+      "Connections": "{{Connection|Rain Puddle World}}, {{Connection|Dim Garden}}, {{Connection|Park|chance_percentage=25%}}",
+      "BGM": "{{BGM|title=oto_11|filename=oto_11.wav|label=Speed 50% in main area - Speed 140% in God Event room}} {{BGM|title=oto_11_2|filename=oto_11_2.wav|label=Good God event}} {{BGM|title=oto_11_3|filename=oto_11_3.wav|label=Bad God event}}",
+      "Map ID": "0037, 0038, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sandy Sprout World is an area accessible by interacting with the green sprout creature in the Rain Puddle World."
+  },
+  "54": {
+    "name": "Sandy Sprout World",
+    "wiki": "https://yume.wiki/mikan/Sandy_Sprout_World",
+    "mapIds": [
+      37,
+      38,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#8A8C93",
+      "headerfontcolor": "#6B6D71",
+      "image": "Ynoproject mikan screenshot 2023-11-9-4-1-35.png",
+      "JapaneseName": "砂もやしの世界",
+      "Name": "Suna Moyashi no Sekai, Sandy Sprout World",
+      "Events": "God Event",
+      "Connections": "{{Connection|Rain Puddle World}}, {{Connection|Dim Garden}}, {{Connection|Park|chance_percentage=25%}}",
+      "BGM": "{{BGM|title=oto_11|filename=oto_11.wav|label=Speed 50% in main area - Speed 140% in God Event room}} {{BGM|title=oto_11_2|filename=oto_11_2.wav|label=Good God event}} {{BGM|title=oto_11_3|filename=oto_11_3.wav|label=Bad God event}}",
+      "Map ID": "0037, 0038, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sandy Sprout World is an area accessible by interacting with the green sprout creature in the Rain Puddle World."
+  },
+  "55": {
+    "name": "Sandy Sprout World",
+    "wiki": "https://yume.wiki/mikan/Sandy_Sprout_World",
+    "mapIds": [
+      37,
+      38,
+      53,
+      54,
+      55
+    ],
+    "metadata": {
+      "headercolor": "#8A8C93",
+      "headerfontcolor": "#6B6D71",
+      "image": "Ynoproject mikan screenshot 2023-11-9-4-1-35.png",
+      "JapaneseName": "砂もやしの世界",
+      "Name": "Suna Moyashi no Sekai, Sandy Sprout World",
+      "Events": "God Event",
+      "Connections": "{{Connection|Rain Puddle World}}, {{Connection|Dim Garden}}, {{Connection|Park|chance_percentage=25%}}",
+      "BGM": "{{BGM|title=oto_11|filename=oto_11.wav|label=Speed 50% in main area - Speed 140% in God Event room}} {{BGM|title=oto_11_2|filename=oto_11_2.wav|label=Good God event}} {{BGM|title=oto_11_3|filename=oto_11_3.wav|label=Bad God event}}",
+      "Map ID": "0037, 0038, 0053, 0054, 0055",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sandy Sprout World is an area accessible by interacting with the green sprout creature in the Rain Puddle World."
+  },
+  "56": {
+    "name": "Red Hand Labyrinth",
+    "wiki": "https://yume.wiki/mikan/Red_Hand_Labyrinth",
+    "mapIds": [
+      56,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#583535",
+      "headerfontcolor": "#222222",
+      "image": "MM-RedHand-toBlackStone.png",
+      "JapaneseName": "赤の手",
+      "Name": "Aka no Te, Red Hand",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Dark Pillar Waters}}, {{Connection|Factory}}, {{Connection|Abandoned Rooftop}}",
+      "BGM": "{{BGM|title=oto_18|filename=|speed=70}}",
+      "Map ID": "0056 (Nightmare swirl), 0082 (Main area)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Red Hand Labyrinth is an area accessible from a floating object in Black Stone World."
+  },
+  "57": {
+    "name": "Dream In Dream",
+    "wiki": "https://yume.wiki/mikan/Dream_In_Dream",
+    "mapIds": [
+      57
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#EFE7E1",
+      "image": "MM-DreamInDream-LocImg.png",
+      "JapaneseName": "十字架：夢中夢",
+      "Name": "Jūjika: Muchūmu, Cross: Dream In Dream",
+      "Connections": "{{Connection|Bloodied Cross Corridor}}, {{Connection|Soutarou's Room|one_way_type=NoEntry}}",
+      "BGM": "None",
+      "Map ID": "0057",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dream in Dream is an area accessible by sleeping on the couch of Soutarou's Room during a dream session."
+  },
+  "58": {
+    "name": "Bloodied Cross Corridor",
+    "wiki": "https://yume.wiki/mikan/Bloodied_Cross_Corridor",
+    "mapIds": [
+      58
+    ],
+    "metadata": {
+      "headercolor": "#A5A5A8",
+      "headerfontcolor": "#530101",
+      "image": "MM-BloodiedCrossCorridor-LocImg.png",
+      "JapaneseName": "十字架",
+      "Name": "Jūjika, Cross",
+      "Effects": "Tape",
+      "Connections": "{{Connection|Dream In Dream}}",
+      "BGM": "{{BGM|title=oto_16|filename=|label=10% slowed}}",
+      "Map ID": "0058",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bloodied Cross Corridor is an area accessible through the door in the Dream In Dream."
+  },
+  "59": {
+    "name": "Sepia Island",
+    "wiki": "https://yume.wiki/mikan/Sepia_Island",
+    "mapIds": [
+      59,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#F6E6C3",
+      "headerfontcolor": "#000000",
+      "image": "Sepia Island.png",
+      "JapaneseName": "セピア世界",
+      "Name": "Sepia Sekai, Sepia World",
+      "Events": "Eye Box",
+      "Connections": "{{Connection|Raindrop Road}}, {{Connection|Prismatic Zone}}, {{Connection|Factory|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=None|label=In main area}} {{BGM|title=oto_15|filename=oto_15.wav|label=50% speed - path between Raindrop Road and Sepia Island}}",
+      "Map ID": "0059, 0060, 0061",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sepia Island is an area accessible by going south of the Raindrop Road."
+  },
+  "60": {
+    "name": "Sepia Island",
+    "wiki": "https://yume.wiki/mikan/Sepia_Island",
+    "mapIds": [
+      59,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#F6E6C3",
+      "headerfontcolor": "#000000",
+      "image": "Sepia Island.png",
+      "JapaneseName": "セピア世界",
+      "Name": "Sepia Sekai, Sepia World",
+      "Events": "Eye Box",
+      "Connections": "{{Connection|Raindrop Road}}, {{Connection|Prismatic Zone}}, {{Connection|Factory|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=None|label=In main area}} {{BGM|title=oto_15|filename=oto_15.wav|label=50% speed - path between Raindrop Road and Sepia Island}}",
+      "Map ID": "0059, 0060, 0061",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sepia Island is an area accessible by going south of the Raindrop Road."
+  },
+  "61": {
+    "name": "Sepia Island",
+    "wiki": "https://yume.wiki/mikan/Sepia_Island",
+    "mapIds": [
+      59,
+      60,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#F6E6C3",
+      "headerfontcolor": "#000000",
+      "image": "Sepia Island.png",
+      "JapaneseName": "セピア世界",
+      "Name": "Sepia Sekai, Sepia World",
+      "Events": "Eye Box",
+      "Connections": "{{Connection|Raindrop Road}}, {{Connection|Prismatic Zone}}, {{Connection|Factory|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=None|label=In main area}} {{BGM|title=oto_15|filename=oto_15.wav|label=50% speed - path between Raindrop Road and Sepia Island}}",
+      "Map ID": "0059, 0060, 0061",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sepia Island is an area accessible by going south of the Raindrop Road."
+  },
+  "62": {
+    "name": "Prismatic Zone",
+    "wiki": "https://yume.wiki/mikan/Prismatic_Zone",
+    "mapIds": [
+      62
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#2E5589",
+      "image": "Prismatic Zone.png",
+      "JapaneseName": "キラキラ",
+      "Name": "Kirakira, Glittering",
+      "Effects": "Pattern",
+      "Connections": "{{Connection|Sepia Island}}, {{Connection|Foggy Bridge}}",
+      "BGM": "{{BGM|title=oto_21|filename=oto_21.wav}}",
+      "Map ID": "0062",
+      "VersionAdded": "}}"
+    },
+    "description": "The Prismatic Zone is an area accessible by going through the middle of two walls to the north of the Sepia Island."
+  },
+  "63": {
+    "name": "Foggy Bridge",
+    "wiki": "https://yume.wiki/mikan/Foggy_Bridge",
+    "mapIds": [
+      63
+    ],
+    "metadata": {
+      "headercolor": "#A0A2A4",
+      "headerfontcolor": "#676B72",
+      "image": "Foggy Bridge.png",
+      "JapaneseName": "霧の橋",
+      "Name": "Kiri no Hashi, Foggy Bridge",
+      "Events": "Railway NPC",
+      "Connections": "{{Connection|Prismatic Zone}}, {{Connection|Factory}}, {{Connection|Cliffside Train Tracks}}",
+      "BGM": "oto_19",
+      "Map ID": "0063",
+      "VersionAdded": "}}"
+    },
+    "description": "The Foggy Bridge is an area accessible through the bright doorway at the entrance of the Factory."
+  },
+  "64": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "65": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "66": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "67": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "68": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "69": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "70": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "71": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "72": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "73": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "74": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "75": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "76": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "77": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "78": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "79": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "80": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/mikan/Factory",
+    "mapIds": [
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#47494C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Screenshot-Mm Factory.png",
+      "JapaneseName": "機械施設",
+      "Name": "Kikai Shisetsu, Mechanical Facility",
+      "Effects": "Black Hair",
+      "Connections": "{{Connection|Red Hand Labyrinth}}, {{Connection|Foggy Bridge}}, {{Connection|Sepia Island|effects_needed=Knuckledusters (Bag off)|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=oto_17|filename=oto_17.wav|label=Entrance}}, {{BGM|title=oto_22|filename=oto_22.wav|label=150% speed - Dark rooms}}",
+      "Map ID": "0064, 0065, 0066, 0067, 0068, 0069, 0070, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Factory is an area accessible from either a portal in Red Hand Labyrinth or heading east from the Foggy Bridge."
+  },
+  "81": {
+    "name": "Soutarou's Room",
+    "wiki": "https://yume.wiki/mikan/Soutarou%27s_Room",
+    "mapIds": [
+      3,
+      4,
+      9,
+      10,
+      81,
+      95,
+      143,
+      184,
+      190,
+      191
+    ],
+    "metadata": {
+      "headercolor": "#102029",
+      "headerfontcolor": "#636163",
+      "image": "MmRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Reality Room, 部屋, Heya, Room, 夢部屋, Yume Heya, Dream Room, ベランダ, Beranda, Veranda, 夢ベランダ, Yume Beranda, Dream Veranda",
+      "Events": "Hazy Memory, Suppressed Thoughts, White Building",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dream In Dream|chance_description=1/10 (10%) chance|chance_percentage=10%|one_way_type=NoReturn}}, {{Connection|Scarecrow Doll Void|chance_description=1/365 (0.27%) chance|chance_percentage=0.27%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=save|filename=MmSave.wav|speed=80|label=While saving in the Document}}, {{BGM|title=oto_02|filename=Oto_02.wav|speed=50|label=Dream Balcony and Dream Room }}",
+      "Map ID": "0003, 0004, 0009, 0010, 0081, 0095, 0143, 0184, 0190, 0191",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Soutarou's Room''' is where the game starts and ends. This room and its balcony are the only locations Soutarou can access outside of his dreams."
+  },
+  "82": {
+    "name": "Red Hand Labyrinth",
+    "wiki": "https://yume.wiki/mikan/Red_Hand_Labyrinth",
+    "mapIds": [
+      56,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#583535",
+      "headerfontcolor": "#222222",
+      "image": "MM-RedHand-toBlackStone.png",
+      "JapaneseName": "赤の手",
+      "Name": "Aka no Te, Red Hand",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Dark Pillar Waters}}, {{Connection|Factory}}, {{Connection|Abandoned Rooftop}}",
+      "BGM": "{{BGM|title=oto_18|filename=|speed=70}}",
+      "Map ID": "0056 (Nightmare swirl), 0082 (Main area)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Red Hand Labyrinth is an area accessible from a floating object in Black Stone World."
+  },
+  "83": {
+    "name": "Raindrop Road",
+    "wiki": "https://yume.wiki/mikan/Raindrop_Road",
+    "mapIds": [
+      83
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#8B9999",
+      "image": "Raindrop Road.png",
+      "JapaneseName": "ドア世界：ゲート通路",
+      "Name": "Doa Sekai: Gēto Tsūro, Door World: Gate Path",
+      "Connections": "{{Connection|Door World}}, {{Connection|Sepia Island}}",
+      "BGM": "{{BGM|title=oto_24|filename=oto_24.wav}}",
+      "Map ID": "0083",
+      "VersionAdded": "}}"
+    },
+    "description": "The Raindrop Road is an area accessible through the gray door to the northwest of the entrance in Door World."
+  },
+  "84": {
+    "name": "Abandoned Rooftop",
+    "wiki": "https://yume.wiki/mikan/Abandoned_Rooftop",
+    "mapIds": [
+      84,
+      85
+    ],
+    "metadata": {
+      "headercolor": "#3E4041",
+      "headerfontcolor": "white",
+      "image": "Ynoproject mikan screenshot 2023-11-3-2-2-18.png",
+      "JapaneseName": "ダウンタウン",
+      "Name": "Dauntaun, Downtown",
+      "Effects": "Case",
+      "Events": "Dying Girl",
+      "NPCS": "Binbōnin",
+      "Connections": "{{Connection|Red Hand Labyrinth}}",
+      "BGM": "{{BGM|title=oto_04|filename=oto_04.wav|label=Speed 90% - Main area}} {{BGM|title=oto_20|filename=oto_20.wav|label=Speed 80% - Girl's Room}} {{BGM|title=oto_20_2|filename=oto_20_2.wav|label=Speed 50% - Girl's Room (hurt)}}",
+      "Map ID": "0084 (Main area), 0085 (Girl's room)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Abandoned Rooftop is an area accessible from a staircase in the Red Hand Labyrinth."
+  },
+  "85": {
+    "name": "Abandoned Rooftop",
+    "wiki": "https://yume.wiki/mikan/Abandoned_Rooftop",
+    "mapIds": [
+      84,
+      85
+    ],
+    "metadata": {
+      "headercolor": "#3E4041",
+      "headerfontcolor": "white",
+      "image": "Ynoproject mikan screenshot 2023-11-3-2-2-18.png",
+      "JapaneseName": "ダウンタウン",
+      "Name": "Dauntaun, Downtown",
+      "Effects": "Case",
+      "Events": "Dying Girl",
+      "NPCS": "Binbōnin",
+      "Connections": "{{Connection|Red Hand Labyrinth}}",
+      "BGM": "{{BGM|title=oto_04|filename=oto_04.wav|label=Speed 90% - Main area}} {{BGM|title=oto_20|filename=oto_20.wav|label=Speed 80% - Girl's Room}} {{BGM|title=oto_20_2|filename=oto_20_2.wav|label=Speed 50% - Girl's Room (hurt)}}",
+      "Map ID": "0084 (Main area), 0085 (Girl's room)",
+      "VersionAdded": "}}"
+    },
+    "description": "The Abandoned Rooftop is an area accessible from a staircase in the Red Hand Labyrinth."
+  },
+  "87": {
+    "name": "Abandoned House",
+    "wiki": "https://yume.wiki/mikan/Abandoned_House",
+    "mapIds": [
+      87,
+      88
+    ],
+    "metadata": {
+      "headercolor": "#423732",
+      "headerfontcolor": "white",
+      "image": "MM-AbandonHouse-toBarbedWire.png",
+      "JapaneseName": "廃屋",
+      "Name": "Hai Oku, Abandoned House",
+      "Effects": "Envelope",
+      "Connections": "{{Connection|Barbed Wire Fence World}}, {{Connection|Dim Cave}}",
+      "BGM": "oto_31 (Bigger room)",
+      "Map ID": "0087, 0088",
+      "VersionAdded": "}}"
+    },
+    "description": "The Abandoned House is an area accessible by interacting with the floating purple cube in the Barbed Wire Fence World."
+  },
+  "88": {
+    "name": "Abandoned House",
+    "wiki": "https://yume.wiki/mikan/Abandoned_House",
+    "mapIds": [
+      87,
+      88
+    ],
+    "metadata": {
+      "headercolor": "#423732",
+      "headerfontcolor": "white",
+      "image": "MM-AbandonHouse-toBarbedWire.png",
+      "JapaneseName": "廃屋",
+      "Name": "Hai Oku, Abandoned House",
+      "Effects": "Envelope",
+      "Connections": "{{Connection|Barbed Wire Fence World}}, {{Connection|Dim Cave}}",
+      "BGM": "oto_31 (Bigger room)",
+      "Map ID": "0087, 0088",
+      "VersionAdded": "}}"
+    },
+    "description": "The Abandoned House is an area accessible by interacting with the floating purple cube in the Barbed Wire Fence World."
+  },
+  "89": {
+    "name": "Dim Cave",
+    "wiki": "https://yume.wiki/mikan/Dim_Cave",
+    "mapIds": [
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#473A34",
+      "headerfontcolor": "#27231D",
+      "image": "Dim Cave.png",
+      "JapaneseName": "廃屋：線路",
+      "Name": "Hai Oku: Senro, Abandoned House: Railroad Tracks",
+      "Events": "Cave Chaser",
+      "Connections": "{{Connection|Abandoned House}}, {{Connection|Cliffside Train Tracks}}",
+      "BGM": "{{BGM|title=oto_25|filename=oto_25.wav|label=Speed 70%}}",
+      "Map ID": "0089, 0090, 0091",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dim Cave is an area accessible by following the railway either left or right inside the Abandoned House."
+  },
+  "90": {
+    "name": "Dim Cave",
+    "wiki": "https://yume.wiki/mikan/Dim_Cave",
+    "mapIds": [
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#473A34",
+      "headerfontcolor": "#27231D",
+      "image": "Dim Cave.png",
+      "JapaneseName": "廃屋：線路",
+      "Name": "Hai Oku: Senro, Abandoned House: Railroad Tracks",
+      "Events": "Cave Chaser",
+      "Connections": "{{Connection|Abandoned House}}, {{Connection|Cliffside Train Tracks}}",
+      "BGM": "{{BGM|title=oto_25|filename=oto_25.wav|label=Speed 70%}}",
+      "Map ID": "0089, 0090, 0091",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dim Cave is an area accessible by following the railway either left or right inside the Abandoned House."
+  },
+  "91": {
+    "name": "Dim Cave",
+    "wiki": "https://yume.wiki/mikan/Dim_Cave",
+    "mapIds": [
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#473A34",
+      "headerfontcolor": "#27231D",
+      "image": "Dim Cave.png",
+      "JapaneseName": "廃屋：線路",
+      "Name": "Hai Oku: Senro, Abandoned House: Railroad Tracks",
+      "Events": "Cave Chaser",
+      "Connections": "{{Connection|Abandoned House}}, {{Connection|Cliffside Train Tracks}}",
+      "BGM": "{{BGM|title=oto_25|filename=oto_25.wav|label=Speed 70%}}",
+      "Map ID": "0089, 0090, 0091",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dim Cave is an area accessible by following the railway either left or right inside the Abandoned House."
+  },
+  "92": {
+    "name": "Cliffside Train Tracks",
+    "wiki": "https://yume.wiki/mikan/Cliffside_Train_Tracks",
+    "mapIds": [
+      92,
+      93,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#64564F",
+      "headerfontcolor": "#9D9A99",
+      "image": "Cliffside Traintracks.png",
+      "JapaneseName": "廃屋：川のほとり",
+      "Name": "Hai Oku: Kawa no Hotori, Abandoned House: Riverside",
+      "Events": "Railway NPC",
+      "Connections": "{{Connection|Dim Cave}}, {{Connection|Foggy Bridge}}, {{Connection|Projector Room|effects_needed=Black Cat or Down Jacket}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=Speed 50%}}",
+      "Map ID": "0092, 0093, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cliffside Train Tracks is an area accessible from the Dim Cave or through the person standing by the Foggy Bridge."
+  },
+  "93": {
+    "name": "Cliffside Train Tracks",
+    "wiki": "https://yume.wiki/mikan/Cliffside_Train_Tracks",
+    "mapIds": [
+      92,
+      93,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#64564F",
+      "headerfontcolor": "#9D9A99",
+      "image": "Cliffside Traintracks.png",
+      "JapaneseName": "廃屋：川のほとり",
+      "Name": "Hai Oku: Kawa no Hotori, Abandoned House: Riverside",
+      "Events": "Railway NPC",
+      "Connections": "{{Connection|Dim Cave}}, {{Connection|Foggy Bridge}}, {{Connection|Projector Room|effects_needed=Black Cat or Down Jacket}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=Speed 50%}}",
+      "Map ID": "0092, 0093, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cliffside Train Tracks is an area accessible from the Dim Cave or through the person standing by the Foggy Bridge."
+  },
+  "94": {
+    "name": "Cliffside Train Tracks",
+    "wiki": "https://yume.wiki/mikan/Cliffside_Train_Tracks",
+    "mapIds": [
+      92,
+      93,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#64564F",
+      "headerfontcolor": "#9D9A99",
+      "image": "Cliffside Traintracks.png",
+      "JapaneseName": "廃屋：川のほとり",
+      "Name": "Hai Oku: Kawa no Hotori, Abandoned House: Riverside",
+      "Events": "Railway NPC",
+      "Connections": "{{Connection|Dim Cave}}, {{Connection|Foggy Bridge}}, {{Connection|Projector Room|effects_needed=Black Cat or Down Jacket}}",
+      "BGM": "{{BGM|title=oto_12|filename=oto_12.wav|label=Speed 50%}}",
+      "Map ID": "0092, 0093, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cliffside Train Tracks is an area accessible from the Dim Cave or through the person standing by the Foggy Bridge."
+  },
+  "95": {
+    "name": "Soutarou's Room",
+    "wiki": "https://yume.wiki/mikan/Soutarou%27s_Room",
+    "mapIds": [
+      3,
+      4,
+      9,
+      10,
+      81,
+      95,
+      143,
+      184,
+      190,
+      191
+    ],
+    "metadata": {
+      "headercolor": "#102029",
+      "headerfontcolor": "#636163",
+      "image": "MmRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Reality Room, 部屋, Heya, Room, 夢部屋, Yume Heya, Dream Room, ベランダ, Beranda, Veranda, 夢ベランダ, Yume Beranda, Dream Veranda",
+      "Events": "Hazy Memory, Suppressed Thoughts, White Building",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dream In Dream|chance_description=1/10 (10%) chance|chance_percentage=10%|one_way_type=NoReturn}}, {{Connection|Scarecrow Doll Void|chance_description=1/365 (0.27%) chance|chance_percentage=0.27%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=save|filename=MmSave.wav|speed=80|label=While saving in the Document}}, {{BGM|title=oto_02|filename=Oto_02.wav|speed=50|label=Dream Balcony and Dream Room }}",
+      "Map ID": "0003, 0004, 0009, 0010, 0081, 0095, 0143, 0184, 0190, 0191",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Soutarou's Room''' is where the game starts and ends. This room and its balcony are the only locations Soutarou can access outside of his dreams."
+  },
+  "96": {
+    "name": "Dirt Field",
+    "wiki": "https://yume.wiki/mikan/Dirt_Field",
+    "mapIds": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#3D2E2B",
+      "headerfontcolor": "#435141",
+      "image": "Screenshot-Dirt Field.png",
+      "JapaneseName": "針の大地",
+      "Name": "Hari no Daichi, Land of Needles, 巨塔, Kyotō, Giant Tower",
+      "Events": "Black Cat Flight",
+      "Connections": "{{Connection|Plank World}}, {{Connection|Rooms of Nothingness}}, {{Connection|Misty Wetlands}}",
+      "BGM": "{{BGM|title=oto_26_1|filename=oto_26_1.wav|label=Daytime}} {{BGM|title=oto_26_2|filename=oto_26_2.wav|label=Nighttime}} {{BGM|title=oto_35|filename=oto_35.wav|label=Black Cat Flight}}",
+      "Map ID": "0096, 0097, 0098, 0099, 0100, 0101",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dirt Field is an area accessible from the dark doorway in the Plank World."
+  },
+  "97": {
+    "name": "Dirt Field",
+    "wiki": "https://yume.wiki/mikan/Dirt_Field",
+    "mapIds": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#3D2E2B",
+      "headerfontcolor": "#435141",
+      "image": "Screenshot-Dirt Field.png",
+      "JapaneseName": "針の大地",
+      "Name": "Hari no Daichi, Land of Needles, 巨塔, Kyotō, Giant Tower",
+      "Events": "Black Cat Flight",
+      "Connections": "{{Connection|Plank World}}, {{Connection|Rooms of Nothingness}}, {{Connection|Misty Wetlands}}",
+      "BGM": "{{BGM|title=oto_26_1|filename=oto_26_1.wav|label=Daytime}} {{BGM|title=oto_26_2|filename=oto_26_2.wav|label=Nighttime}} {{BGM|title=oto_35|filename=oto_35.wav|label=Black Cat Flight}}",
+      "Map ID": "0096, 0097, 0098, 0099, 0100, 0101",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dirt Field is an area accessible from the dark doorway in the Plank World."
+  },
+  "98": {
+    "name": "Dirt Field",
+    "wiki": "https://yume.wiki/mikan/Dirt_Field",
+    "mapIds": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#3D2E2B",
+      "headerfontcolor": "#435141",
+      "image": "Screenshot-Dirt Field.png",
+      "JapaneseName": "針の大地",
+      "Name": "Hari no Daichi, Land of Needles, 巨塔, Kyotō, Giant Tower",
+      "Events": "Black Cat Flight",
+      "Connections": "{{Connection|Plank World}}, {{Connection|Rooms of Nothingness}}, {{Connection|Misty Wetlands}}",
+      "BGM": "{{BGM|title=oto_26_1|filename=oto_26_1.wav|label=Daytime}} {{BGM|title=oto_26_2|filename=oto_26_2.wav|label=Nighttime}} {{BGM|title=oto_35|filename=oto_35.wav|label=Black Cat Flight}}",
+      "Map ID": "0096, 0097, 0098, 0099, 0100, 0101",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dirt Field is an area accessible from the dark doorway in the Plank World."
+  },
+  "99": {
+    "name": "Dirt Field",
+    "wiki": "https://yume.wiki/mikan/Dirt_Field",
+    "mapIds": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#3D2E2B",
+      "headerfontcolor": "#435141",
+      "image": "Screenshot-Dirt Field.png",
+      "JapaneseName": "針の大地",
+      "Name": "Hari no Daichi, Land of Needles, 巨塔, Kyotō, Giant Tower",
+      "Events": "Black Cat Flight",
+      "Connections": "{{Connection|Plank World}}, {{Connection|Rooms of Nothingness}}, {{Connection|Misty Wetlands}}",
+      "BGM": "{{BGM|title=oto_26_1|filename=oto_26_1.wav|label=Daytime}} {{BGM|title=oto_26_2|filename=oto_26_2.wav|label=Nighttime}} {{BGM|title=oto_35|filename=oto_35.wav|label=Black Cat Flight}}",
+      "Map ID": "0096, 0097, 0098, 0099, 0100, 0101",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dirt Field is an area accessible from the dark doorway in the Plank World."
+  },
+  "100": {
+    "name": "Dirt Field",
+    "wiki": "https://yume.wiki/mikan/Dirt_Field",
+    "mapIds": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#3D2E2B",
+      "headerfontcolor": "#435141",
+      "image": "Screenshot-Dirt Field.png",
+      "JapaneseName": "針の大地",
+      "Name": "Hari no Daichi, Land of Needles, 巨塔, Kyotō, Giant Tower",
+      "Events": "Black Cat Flight",
+      "Connections": "{{Connection|Plank World}}, {{Connection|Rooms of Nothingness}}, {{Connection|Misty Wetlands}}",
+      "BGM": "{{BGM|title=oto_26_1|filename=oto_26_1.wav|label=Daytime}} {{BGM|title=oto_26_2|filename=oto_26_2.wav|label=Nighttime}} {{BGM|title=oto_35|filename=oto_35.wav|label=Black Cat Flight}}",
+      "Map ID": "0096, 0097, 0098, 0099, 0100, 0101",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dirt Field is an area accessible from the dark doorway in the Plank World."
+  },
+  "101": {
+    "name": "Dirt Field",
+    "wiki": "https://yume.wiki/mikan/Dirt_Field",
+    "mapIds": [
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#3D2E2B",
+      "headerfontcolor": "#435141",
+      "image": "Screenshot-Dirt Field.png",
+      "JapaneseName": "針の大地",
+      "Name": "Hari no Daichi, Land of Needles, 巨塔, Kyotō, Giant Tower",
+      "Events": "Black Cat Flight",
+      "Connections": "{{Connection|Plank World}}, {{Connection|Rooms of Nothingness}}, {{Connection|Misty Wetlands}}",
+      "BGM": "{{BGM|title=oto_26_1|filename=oto_26_1.wav|label=Daytime}} {{BGM|title=oto_26_2|filename=oto_26_2.wav|label=Nighttime}} {{BGM|title=oto_35|filename=oto_35.wav|label=Black Cat Flight}}",
+      "Map ID": "0096, 0097, 0098, 0099, 0100, 0101",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dirt Field is an area accessible from the dark doorway in the Plank World."
+  },
+  "102": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "103": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "104": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "105": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "106": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "107": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "108": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "109": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "110": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "111": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "112": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "113": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "114": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "115": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "116": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "117": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "118": {
+    "name": "Green Staircase",
+    "wiki": "https://yume.wiki/mikan/Green_Staircase",
+    "mapIds": [
+      118
+    ],
+    "metadata": {
+      "headercolor": "#669966",
+      "headerfontcolor": "#39564B",
+      "image": "MM-GreenStaircase-LocImg.png",
+      "JapaneseName": "緑階段",
+      "Name": "Midori no Kaidan, Green Staircase",
+      "Connections": "{{Connection|Assembly Line}}, {{Connection|Colorful Settlement}}, {{Connection|Dark Corridor|effects_needed=Knuckledusters or Pair of Hands}}",
+      "BGM": "{{BGM|title=oto_33|filename=|label=80% speed}}",
+      "Map ID": "0118",
+      "VersionAdded": "}}"
+    },
+    "description": "The Green Staircase is an area accessible by going through the hole in the wall in the Assembly Line, or by punching the crack next to it open using the Knuckledusters or Pair of Hands effect."
+  },
+  "119": {
+    "name": "Colorful Settlement",
+    "wiki": "https://yume.wiki/mikan/Colorful_Settlement",
+    "mapIds": [
+      119
+    ],
+    "metadata": {
+      "headercolor": "#395443",
+      "headerfontcolor": "white",
+      "image": "Screenshot-Colorful Settlement.png",
+      "JapaneseName": "カラー集落",
+      "Name": "Karā Shūraku, Color Settlement",
+      "Connections": "{{Connection|Park|one_way_type=NoReturn|unlock_condition=Requires a Mental State of at least 10.}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_27|filename=oto_27.wav}}",
+      "Map ID": "0119",
+      "VersionAdded": "}}"
+    },
+    "description": "The Colorful Settlement is an area accessible by climbing the Green Staircase."
+  },
+  "120": {
+    "name": "Snow World",
+    "wiki": "https://yume.wiki/mikan/Snow_World",
+    "mapIds": [
+      120,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#C8C8CA",
+      "headerfontcolor": "#828282",
+      "image": "MMSnowWorld.png",
+      "JapaneseName": "雪山",
+      "Name": "Yukiyama, Snowy Mountain",
+      "Effects": "Chains",
+      "Connections": "{{Connection|Dark Corridor}}",
+      "BGM": "{{BGM|title=huann|filename=huann.wav}} {{BGM|title=syoudou|filename=syoudou.wav|label=Chains effect area}}",
+      "Map ID": "0120, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "The Snow World is an area accessible by going through the white doorway in the Dark Corridor."
+  },
+  "121": {
+    "name": "Dark Corridor",
+    "wiki": "https://yume.wiki/mikan/Dark_Corridor",
+    "mapIds": [
+      121
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FFFFFF",
+      "image": "MM-DarkCorridor-LocImg.png",
+      "JapaneseName": "雪山：出口",
+      "Name": "Yukiyama: Deguchi, Snowy Mountain: Exit",
+      "Connections": "{{Connection|Green Staircase}}, {{Connection|Snow World}}",
+      "BGM": "None",
+      "Map ID": "0121",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dark Corridor is an area accessible by going west on the lower path of the Green Staircase."
+  },
+  "122": {
+    "name": "Snow World",
+    "wiki": "https://yume.wiki/mikan/Snow_World",
+    "mapIds": [
+      120,
+      122
+    ],
+    "metadata": {
+      "headercolor": "#C8C8CA",
+      "headerfontcolor": "#828282",
+      "image": "MMSnowWorld.png",
+      "JapaneseName": "雪山",
+      "Name": "Yukiyama, Snowy Mountain",
+      "Effects": "Chains",
+      "Connections": "{{Connection|Dark Corridor}}",
+      "BGM": "{{BGM|title=huann|filename=huann.wav}} {{BGM|title=syoudou|filename=syoudou.wav|label=Chains effect area}}",
+      "Map ID": "0120, 0122",
+      "VersionAdded": "}}"
+    },
+    "description": "The Snow World is an area accessible by going through the white doorway in the Dark Corridor."
+  },
+  "123": {
+    "name": "Assembly Line",
+    "wiki": "https://yume.wiki/mikan/Assembly_Line",
+    "mapIds": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#484743",
+      "headerfontcolor": "#9A9A9A",
+      "image": "MM-AssemblyLine.png",
+      "JapaneseName": "路",
+      "Name": "Ro, Route",
+      "Connections": "{{Connection|Black Stone World}}, {{Connection|Prison}}, {{Connection|Green Staircase}}",
+      "BGM": "{{BGM|title=oto_28|filename=oto_28.wav|label=Main area}},{{BGM|title=oto_29|filename=oto_29.wav|label=Monochrome Pixel Room}}",
+      "Map ID": "0102, 0103, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0116, 0117, 0123",
+      "VersionAdded": "}}"
+    },
+    "description": "The Assembly Line is an area accessible by interacting with the blue slime creature in Black Stone World."
+  },
+  "124": {
+    "name": "Prison",
+    "wiki": "https://yume.wiki/mikan/Prison",
+    "mapIds": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#354541",
+      "headerfontcolor": "#152225",
+      "image": "Ynoproject mikan screenshot 2023-11-8-19-19-51.png",
+      "JapaneseName": "監獄",
+      "Name": "Kangoku, Prison",
+      "Connections": "{{Connection|Assembly Line}}, {{Connection|Gray Route}}, {{Connection|Toxic Sewers|effects_needed=Black Cat or Down Jacket}}",
+      "BGM": "{{BGM|title=oto_30|filename=Oto_30.wav}}",
+      "Map ID": "0124, 0125, 0126, 0127, 0128, 0129, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Prison is an area accessible by going through the large doorway north of the Assembly Line."
+  },
+  "125": {
+    "name": "Prison",
+    "wiki": "https://yume.wiki/mikan/Prison",
+    "mapIds": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#354541",
+      "headerfontcolor": "#152225",
+      "image": "Ynoproject mikan screenshot 2023-11-8-19-19-51.png",
+      "JapaneseName": "監獄",
+      "Name": "Kangoku, Prison",
+      "Connections": "{{Connection|Assembly Line}}, {{Connection|Gray Route}}, {{Connection|Toxic Sewers|effects_needed=Black Cat or Down Jacket}}",
+      "BGM": "{{BGM|title=oto_30|filename=Oto_30.wav}}",
+      "Map ID": "0124, 0125, 0126, 0127, 0128, 0129, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Prison is an area accessible by going through the large doorway north of the Assembly Line."
+  },
+  "126": {
+    "name": "Prison",
+    "wiki": "https://yume.wiki/mikan/Prison",
+    "mapIds": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#354541",
+      "headerfontcolor": "#152225",
+      "image": "Ynoproject mikan screenshot 2023-11-8-19-19-51.png",
+      "JapaneseName": "監獄",
+      "Name": "Kangoku, Prison",
+      "Connections": "{{Connection|Assembly Line}}, {{Connection|Gray Route}}, {{Connection|Toxic Sewers|effects_needed=Black Cat or Down Jacket}}",
+      "BGM": "{{BGM|title=oto_30|filename=Oto_30.wav}}",
+      "Map ID": "0124, 0125, 0126, 0127, 0128, 0129, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Prison is an area accessible by going through the large doorway north of the Assembly Line."
+  },
+  "127": {
+    "name": "Prison",
+    "wiki": "https://yume.wiki/mikan/Prison",
+    "mapIds": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#354541",
+      "headerfontcolor": "#152225",
+      "image": "Ynoproject mikan screenshot 2023-11-8-19-19-51.png",
+      "JapaneseName": "監獄",
+      "Name": "Kangoku, Prison",
+      "Connections": "{{Connection|Assembly Line}}, {{Connection|Gray Route}}, {{Connection|Toxic Sewers|effects_needed=Black Cat or Down Jacket}}",
+      "BGM": "{{BGM|title=oto_30|filename=Oto_30.wav}}",
+      "Map ID": "0124, 0125, 0126, 0127, 0128, 0129, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Prison is an area accessible by going through the large doorway north of the Assembly Line."
+  },
+  "128": {
+    "name": "Prison",
+    "wiki": "https://yume.wiki/mikan/Prison",
+    "mapIds": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#354541",
+      "headerfontcolor": "#152225",
+      "image": "Ynoproject mikan screenshot 2023-11-8-19-19-51.png",
+      "JapaneseName": "監獄",
+      "Name": "Kangoku, Prison",
+      "Connections": "{{Connection|Assembly Line}}, {{Connection|Gray Route}}, {{Connection|Toxic Sewers|effects_needed=Black Cat or Down Jacket}}",
+      "BGM": "{{BGM|title=oto_30|filename=Oto_30.wav}}",
+      "Map ID": "0124, 0125, 0126, 0127, 0128, 0129, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Prison is an area accessible by going through the large doorway north of the Assembly Line."
+  },
+  "129": {
+    "name": "Prison",
+    "wiki": "https://yume.wiki/mikan/Prison",
+    "mapIds": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#354541",
+      "headerfontcolor": "#152225",
+      "image": "Ynoproject mikan screenshot 2023-11-8-19-19-51.png",
+      "JapaneseName": "監獄",
+      "Name": "Kangoku, Prison",
+      "Connections": "{{Connection|Assembly Line}}, {{Connection|Gray Route}}, {{Connection|Toxic Sewers|effects_needed=Black Cat or Down Jacket}}",
+      "BGM": "{{BGM|title=oto_30|filename=Oto_30.wav}}",
+      "Map ID": "0124, 0125, 0126, 0127, 0128, 0129, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Prison is an area accessible by going through the large doorway north of the Assembly Line."
+  },
+  "130": {
+    "name": "Prison",
+    "wiki": "https://yume.wiki/mikan/Prison",
+    "mapIds": [
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#354541",
+      "headerfontcolor": "#152225",
+      "image": "Ynoproject mikan screenshot 2023-11-8-19-19-51.png",
+      "JapaneseName": "監獄",
+      "Name": "Kangoku, Prison",
+      "Connections": "{{Connection|Assembly Line}}, {{Connection|Gray Route}}, {{Connection|Toxic Sewers|effects_needed=Black Cat or Down Jacket}}",
+      "BGM": "{{BGM|title=oto_30|filename=Oto_30.wav}}",
+      "Map ID": "0124, 0125, 0126, 0127, 0128, 0129, 0130",
+      "VersionAdded": "}}"
+    },
+    "description": "The Prison is an area accessible by going through the large doorway north of the Assembly Line."
+  },
+  "131": {
+    "name": "Toxic Sewers",
+    "wiki": "https://yume.wiki/mikan/Toxic_Sewers",
+    "mapIds": [
+      131,
+      132,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#2E3F3D",
+      "headerfontcolor": "#242829",
+      "image": "Ynoproject mikan screenshot 2023-11-9-21-56-49.png",
+      "JapaneseName": "反吐路",
+      "Name": "Hedoro, Vomitway",
+      "Events": "Sewer Monster",
+      "Connections": "{{Connection|Prison}}",
+      "BGM": "{{BGM|title=oto_33|filename=oto_33.wav|label=Speed 50%}} {{BGM|title=dusk|filename=dusk.wav|label=Sunset}}",
+      "Map ID": "0131, 0132, 0173",
+      "VersionAdded": "}}"
+    },
+    "description": "The Toxic Sewers is an area accessible from a hole in one of the cells of the Prison."
+  },
+  "132": {
+    "name": "Toxic Sewers",
+    "wiki": "https://yume.wiki/mikan/Toxic_Sewers",
+    "mapIds": [
+      131,
+      132,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#2E3F3D",
+      "headerfontcolor": "#242829",
+      "image": "Ynoproject mikan screenshot 2023-11-9-21-56-49.png",
+      "JapaneseName": "反吐路",
+      "Name": "Hedoro, Vomitway",
+      "Events": "Sewer Monster",
+      "Connections": "{{Connection|Prison}}",
+      "BGM": "{{BGM|title=oto_33|filename=oto_33.wav|label=Speed 50%}} {{BGM|title=dusk|filename=dusk.wav|label=Sunset}}",
+      "Map ID": "0131, 0132, 0173",
+      "VersionAdded": "}}"
+    },
+    "description": "The Toxic Sewers is an area accessible from a hole in one of the cells of the Prison."
+  },
+  "133": {
+    "name": "Maid Mansion",
+    "wiki": "https://yume.wiki/mikan/Maid_Mansion",
+    "mapIds": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#262727",
+      "headerfontcolor": "#BEC3C6",
+      "image": "Maid Mansion.png",
+      "JapaneseName": "屋敷",
+      "Name": "Yashiki, Mansion",
+      "Effects": "Frame",
+      "Events": "The Manor's Secret",
+      "Connections": "{{Connection|Rain Puddle World}}",
+      "BGM": "{{BGM|title=oto_34|filename=oto_34.wav}}",
+      "Map ID": "0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "The Maid Mansion is an area accessible through a door in the underground section of the Rain Puddle World."
+  },
+  "134": {
+    "name": "Maid Mansion",
+    "wiki": "https://yume.wiki/mikan/Maid_Mansion",
+    "mapIds": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#262727",
+      "headerfontcolor": "#BEC3C6",
+      "image": "Maid Mansion.png",
+      "JapaneseName": "屋敷",
+      "Name": "Yashiki, Mansion",
+      "Effects": "Frame",
+      "Events": "The Manor's Secret",
+      "Connections": "{{Connection|Rain Puddle World}}",
+      "BGM": "{{BGM|title=oto_34|filename=oto_34.wav}}",
+      "Map ID": "0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "The Maid Mansion is an area accessible through a door in the underground section of the Rain Puddle World."
+  },
+  "135": {
+    "name": "Maid Mansion",
+    "wiki": "https://yume.wiki/mikan/Maid_Mansion",
+    "mapIds": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#262727",
+      "headerfontcolor": "#BEC3C6",
+      "image": "Maid Mansion.png",
+      "JapaneseName": "屋敷",
+      "Name": "Yashiki, Mansion",
+      "Effects": "Frame",
+      "Events": "The Manor's Secret",
+      "Connections": "{{Connection|Rain Puddle World}}",
+      "BGM": "{{BGM|title=oto_34|filename=oto_34.wav}}",
+      "Map ID": "0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "The Maid Mansion is an area accessible through a door in the underground section of the Rain Puddle World."
+  },
+  "136": {
+    "name": "Maid Mansion",
+    "wiki": "https://yume.wiki/mikan/Maid_Mansion",
+    "mapIds": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#262727",
+      "headerfontcolor": "#BEC3C6",
+      "image": "Maid Mansion.png",
+      "JapaneseName": "屋敷",
+      "Name": "Yashiki, Mansion",
+      "Effects": "Frame",
+      "Events": "The Manor's Secret",
+      "Connections": "{{Connection|Rain Puddle World}}",
+      "BGM": "{{BGM|title=oto_34|filename=oto_34.wav}}",
+      "Map ID": "0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "The Maid Mansion is an area accessible through a door in the underground section of the Rain Puddle World."
+  },
+  "137": {
+    "name": "Maid Mansion",
+    "wiki": "https://yume.wiki/mikan/Maid_Mansion",
+    "mapIds": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#262727",
+      "headerfontcolor": "#BEC3C6",
+      "image": "Maid Mansion.png",
+      "JapaneseName": "屋敷",
+      "Name": "Yashiki, Mansion",
+      "Effects": "Frame",
+      "Events": "The Manor's Secret",
+      "Connections": "{{Connection|Rain Puddle World}}",
+      "BGM": "{{BGM|title=oto_34|filename=oto_34.wav}}",
+      "Map ID": "0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "The Maid Mansion is an area accessible through a door in the underground section of the Rain Puddle World."
+  },
+  "138": {
+    "name": "Maid Mansion",
+    "wiki": "https://yume.wiki/mikan/Maid_Mansion",
+    "mapIds": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#262727",
+      "headerfontcolor": "#BEC3C6",
+      "image": "Maid Mansion.png",
+      "JapaneseName": "屋敷",
+      "Name": "Yashiki, Mansion",
+      "Effects": "Frame",
+      "Events": "The Manor's Secret",
+      "Connections": "{{Connection|Rain Puddle World}}",
+      "BGM": "{{BGM|title=oto_34|filename=oto_34.wav}}",
+      "Map ID": "0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "The Maid Mansion is an area accessible through a door in the underground section of the Rain Puddle World."
+  },
+  "139": {
+    "name": "Maid Mansion",
+    "wiki": "https://yume.wiki/mikan/Maid_Mansion",
+    "mapIds": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#262727",
+      "headerfontcolor": "#BEC3C6",
+      "image": "Maid Mansion.png",
+      "JapaneseName": "屋敷",
+      "Name": "Yashiki, Mansion",
+      "Effects": "Frame",
+      "Events": "The Manor's Secret",
+      "Connections": "{{Connection|Rain Puddle World}}",
+      "BGM": "{{BGM|title=oto_34|filename=oto_34.wav}}",
+      "Map ID": "0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "The Maid Mansion is an area accessible through a door in the underground section of the Rain Puddle World."
+  },
+  "140": {
+    "name": "Maid Mansion",
+    "wiki": "https://yume.wiki/mikan/Maid_Mansion",
+    "mapIds": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#262727",
+      "headerfontcolor": "#BEC3C6",
+      "image": "Maid Mansion.png",
+      "JapaneseName": "屋敷",
+      "Name": "Yashiki, Mansion",
+      "Effects": "Frame",
+      "Events": "The Manor's Secret",
+      "Connections": "{{Connection|Rain Puddle World}}",
+      "BGM": "{{BGM|title=oto_34|filename=oto_34.wav}}",
+      "Map ID": "0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "The Maid Mansion is an area accessible through a door in the underground section of the Rain Puddle World."
+  },
+  "141": {
+    "name": "Maid Mansion",
+    "wiki": "https://yume.wiki/mikan/Maid_Mansion",
+    "mapIds": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#262727",
+      "headerfontcolor": "#BEC3C6",
+      "image": "Maid Mansion.png",
+      "JapaneseName": "屋敷",
+      "Name": "Yashiki, Mansion",
+      "Effects": "Frame",
+      "Events": "The Manor's Secret",
+      "Connections": "{{Connection|Rain Puddle World}}",
+      "BGM": "{{BGM|title=oto_34|filename=oto_34.wav}}",
+      "Map ID": "0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "The Maid Mansion is an area accessible through a door in the underground section of the Rain Puddle World."
+  },
+  "142": {
+    "name": "Maid Mansion",
+    "wiki": "https://yume.wiki/mikan/Maid_Mansion",
+    "mapIds": [
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#262727",
+      "headerfontcolor": "#BEC3C6",
+      "image": "Maid Mansion.png",
+      "JapaneseName": "屋敷",
+      "Name": "Yashiki, Mansion",
+      "Effects": "Frame",
+      "Events": "The Manor's Secret",
+      "Connections": "{{Connection|Rain Puddle World}}",
+      "BGM": "{{BGM|title=oto_34|filename=oto_34.wav}}",
+      "Map ID": "0133, 0134, 0135, 0136, 0137, 0138, 0139, 0140, 0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "The Maid Mansion is an area accessible through a door in the underground section of the Rain Puddle World."
+  },
+  "143": {
+    "name": "Soutarou's Room",
+    "wiki": "https://yume.wiki/mikan/Soutarou%27s_Room",
+    "mapIds": [
+      3,
+      4,
+      9,
+      10,
+      81,
+      95,
+      143,
+      184,
+      190,
+      191
+    ],
+    "metadata": {
+      "headercolor": "#102029",
+      "headerfontcolor": "#636163",
+      "image": "MmRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Reality Room, 部屋, Heya, Room, 夢部屋, Yume Heya, Dream Room, ベランダ, Beranda, Veranda, 夢ベランダ, Yume Beranda, Dream Veranda",
+      "Events": "Hazy Memory, Suppressed Thoughts, White Building",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dream In Dream|chance_description=1/10 (10%) chance|chance_percentage=10%|one_way_type=NoReturn}}, {{Connection|Scarecrow Doll Void|chance_description=1/365 (0.27%) chance|chance_percentage=0.27%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=save|filename=MmSave.wav|speed=80|label=While saving in the Document}}, {{BGM|title=oto_02|filename=Oto_02.wav|speed=50|label=Dream Balcony and Dream Room }}",
+      "Map ID": "0003, 0004, 0009, 0010, 0081, 0095, 0143, 0184, 0190, 0191",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Soutarou's Room''' is where the game starts and ends. This room and its balcony are the only locations Soutarou can access outside of his dreams."
+  },
+  "144": {
+    "name": "Projector Room",
+    "wiki": "https://yume.wiki/mikan/Projector_Room",
+    "mapIds": [
+      144
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#888888",
+      "image": "Mikan Projector Room.png",
+      "JapaneseName": "投影",
+      "Name": "Tōei, Projection",
+      "Connections": "{{Connection|Cliffside Train Tracks}}, {{Connection|Jellyfish Exhibition}}",
+      "BGM": "{{BGM|title=oto_41|filename=oto_41.wav}}",
+      "Map ID": "0144",
+      "VersionAdded": "}}"
+    },
+    "description": "The Projector Room is an area accessible from the small cave in Cliffside Train Tracks."
+  },
+  "146": {
+    "name": "Jellyfish Exhibition",
+    "wiki": "https://yume.wiki/mikan/Jellyfish_Exhibition",
+    "mapIds": [
+      146,
+      147,
+      148
+    ],
+    "metadata": {
+      "headercolor": "#B1B2B2",
+      "headerfontcolor": "#595959",
+      "image": "JE Entrance.png",
+      "JapaneseName": "くらげ美術館",
+      "Name": "Kurage Bijutsukan, Jellyfish Art Museum",
+      "Connections": "{{Connection|Projector Room}}, {{Connection|Archaic Temple}}",
+      "BGM": "{{BGM|title=oto_45|filename=oto_45.wav}}",
+      "Map ID": "0146, 0147, 0148",
+      "VersionAdded": "}}"
+    },
+    "description": "The Jellyfish Exhibition is an area accessible from the Projector Room."
+  },
+  "147": {
+    "name": "Jellyfish Exhibition",
+    "wiki": "https://yume.wiki/mikan/Jellyfish_Exhibition",
+    "mapIds": [
+      146,
+      147,
+      148
+    ],
+    "metadata": {
+      "headercolor": "#B1B2B2",
+      "headerfontcolor": "#595959",
+      "image": "JE Entrance.png",
+      "JapaneseName": "くらげ美術館",
+      "Name": "Kurage Bijutsukan, Jellyfish Art Museum",
+      "Connections": "{{Connection|Projector Room}}, {{Connection|Archaic Temple}}",
+      "BGM": "{{BGM|title=oto_45|filename=oto_45.wav}}",
+      "Map ID": "0146, 0147, 0148",
+      "VersionAdded": "}}"
+    },
+    "description": "The Jellyfish Exhibition is an area accessible from the Projector Room."
+  },
+  "148": {
+    "name": "Jellyfish Exhibition",
+    "wiki": "https://yume.wiki/mikan/Jellyfish_Exhibition",
+    "mapIds": [
+      146,
+      147,
+      148
+    ],
+    "metadata": {
+      "headercolor": "#B1B2B2",
+      "headerfontcolor": "#595959",
+      "image": "JE Entrance.png",
+      "JapaneseName": "くらげ美術館",
+      "Name": "Kurage Bijutsukan, Jellyfish Art Museum",
+      "Connections": "{{Connection|Projector Room}}, {{Connection|Archaic Temple}}",
+      "BGM": "{{BGM|title=oto_45|filename=oto_45.wav}}",
+      "Map ID": "0146, 0147, 0148",
+      "VersionAdded": "}}"
+    },
+    "description": "The Jellyfish Exhibition is an area accessible from the Projector Room."
+  },
+  "149": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "150": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "151": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "152": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "153": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "154": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "155": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "156": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "157": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "158": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "159": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "160": {
+    "name": "Migraine Hallways",
+    "wiki": "https://yume.wiki/mikan/Migraine_Hallways",
+    "mapIds": [
+      149,
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160
+    ],
+    "metadata": {
+      "headercolor": "#5E5E5E",
+      "headerfontcolor": "#3E3B38",
+      "image": "Ynoproject mikan screenshot 2023-11-8-1-2-39.png",
+      "JapaneseName": "貼紙施設",
+      "Name": "Harigami Shisetsu, Poster Facility",
+      "Effects": "Clot",
+      "Events": "Cursed Room, Room of Bad Memories",
+      "Connections": "{{Connection|Dark Pillar Waters}}, {{Connection|Dark Sewers}}",
+      "BGM": "{{BGM|title=oto_40|filename=oto_40.wav|label=}}, oto_38 (Cursed Room) {{BGM|title=oto_44|filename=oto_44.wav|label=Speed 120%}} (Room of Bad Memories event)",
+      "Map ID": "0149, 0150, 0151, 0152, 0153, 0154, 0155, 0156, 0157, 0158, 0159, 0160",
+      "VersionAdded": "}}"
+    },
+    "description": "The Migraine Hallways is an area accessible through the Dark Pillar Waters."
+  },
+  "161": {
+    "name": "Rooms of Nothingness",
+    "wiki": "https://yume.wiki/mikan/Rooms_of_Nothingness",
+    "mapIds": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "Ynoproject mikan screenshot 2023-11-9-3-59-43.png",
+      "JapaneseName": "白黒部屋",
+      "Name": "Shirokuro Heya, Monochrome Room",
+      "Connections": "{{Connection|Dirt Field}}",
+      "BGM": "{{BGM|title=oto_23|filename=oto_23.wav|label=Speed 70%}} {{BGM|title=gaa|filename=gaa.wav|label=Secret Room - Speed 60%}}",
+      "Map ID": "0161, 0162, 0163, 0164, 0165, 0166",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rooms of Nothingness is an area accessible from a white door in the Dirt Field."
+  },
+  "162": {
+    "name": "Rooms of Nothingness",
+    "wiki": "https://yume.wiki/mikan/Rooms_of_Nothingness",
+    "mapIds": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "Ynoproject mikan screenshot 2023-11-9-3-59-43.png",
+      "JapaneseName": "白黒部屋",
+      "Name": "Shirokuro Heya, Monochrome Room",
+      "Connections": "{{Connection|Dirt Field}}",
+      "BGM": "{{BGM|title=oto_23|filename=oto_23.wav|label=Speed 70%}} {{BGM|title=gaa|filename=gaa.wav|label=Secret Room - Speed 60%}}",
+      "Map ID": "0161, 0162, 0163, 0164, 0165, 0166",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rooms of Nothingness is an area accessible from a white door in the Dirt Field."
+  },
+  "163": {
+    "name": "Rooms of Nothingness",
+    "wiki": "https://yume.wiki/mikan/Rooms_of_Nothingness",
+    "mapIds": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "Ynoproject mikan screenshot 2023-11-9-3-59-43.png",
+      "JapaneseName": "白黒部屋",
+      "Name": "Shirokuro Heya, Monochrome Room",
+      "Connections": "{{Connection|Dirt Field}}",
+      "BGM": "{{BGM|title=oto_23|filename=oto_23.wav|label=Speed 70%}} {{BGM|title=gaa|filename=gaa.wav|label=Secret Room - Speed 60%}}",
+      "Map ID": "0161, 0162, 0163, 0164, 0165, 0166",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rooms of Nothingness is an area accessible from a white door in the Dirt Field."
+  },
+  "164": {
+    "name": "Rooms of Nothingness",
+    "wiki": "https://yume.wiki/mikan/Rooms_of_Nothingness",
+    "mapIds": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "Ynoproject mikan screenshot 2023-11-9-3-59-43.png",
+      "JapaneseName": "白黒部屋",
+      "Name": "Shirokuro Heya, Monochrome Room",
+      "Connections": "{{Connection|Dirt Field}}",
+      "BGM": "{{BGM|title=oto_23|filename=oto_23.wav|label=Speed 70%}} {{BGM|title=gaa|filename=gaa.wav|label=Secret Room - Speed 60%}}",
+      "Map ID": "0161, 0162, 0163, 0164, 0165, 0166",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rooms of Nothingness is an area accessible from a white door in the Dirt Field."
+  },
+  "165": {
+    "name": "Rooms of Nothingness",
+    "wiki": "https://yume.wiki/mikan/Rooms_of_Nothingness",
+    "mapIds": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "Ynoproject mikan screenshot 2023-11-9-3-59-43.png",
+      "JapaneseName": "白黒部屋",
+      "Name": "Shirokuro Heya, Monochrome Room",
+      "Connections": "{{Connection|Dirt Field}}",
+      "BGM": "{{BGM|title=oto_23|filename=oto_23.wav|label=Speed 70%}} {{BGM|title=gaa|filename=gaa.wav|label=Secret Room - Speed 60%}}",
+      "Map ID": "0161, 0162, 0163, 0164, 0165, 0166",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rooms of Nothingness is an area accessible from a white door in the Dirt Field."
+  },
+  "166": {
+    "name": "Rooms of Nothingness",
+    "wiki": "https://yume.wiki/mikan/Rooms_of_Nothingness",
+    "mapIds": [
+      161,
+      162,
+      163,
+      164,
+      165,
+      166
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "Ynoproject mikan screenshot 2023-11-9-3-59-43.png",
+      "JapaneseName": "白黒部屋",
+      "Name": "Shirokuro Heya, Monochrome Room",
+      "Connections": "{{Connection|Dirt Field}}",
+      "BGM": "{{BGM|title=oto_23|filename=oto_23.wav|label=Speed 70%}} {{BGM|title=gaa|filename=gaa.wav|label=Secret Room - Speed 60%}}",
+      "Map ID": "0161, 0162, 0163, 0164, 0165, 0166",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rooms of Nothingness is an area accessible from a white door in the Dirt Field."
+  },
+  "167": {
+    "name": "Dark Sewers",
+    "wiki": "https://yume.wiki/mikan/Dark_Sewers",
+    "mapIds": [
+      167,
+      168,
+      169
+    ],
+    "metadata": {
+      "headercolor": "#151414",
+      "headerfontcolor": "#3D3D3D",
+      "image": "Screenshot-Dark Sewers.png",
+      "JapaneseName": "黒い血",
+      "Name": "Kuroi Chi, Black Blood",
+      "Connections": "{{Connection|Migraine Hallways}}",
+      "BGM": "{{BGM|title=oto_46|filename=oto_46.wav|label=Speed 80% - Speed 70% in TV room}}",
+      "Map ID": "0167, 0168, 0169",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dark Sewers is an area accessible through one of the doors at the back of the Migraine Hallways."
+  },
+  "168": {
+    "name": "Dark Sewers",
+    "wiki": "https://yume.wiki/mikan/Dark_Sewers",
+    "mapIds": [
+      167,
+      168,
+      169
+    ],
+    "metadata": {
+      "headercolor": "#151414",
+      "headerfontcolor": "#3D3D3D",
+      "image": "Screenshot-Dark Sewers.png",
+      "JapaneseName": "黒い血",
+      "Name": "Kuroi Chi, Black Blood",
+      "Connections": "{{Connection|Migraine Hallways}}",
+      "BGM": "{{BGM|title=oto_46|filename=oto_46.wav|label=Speed 80% - Speed 70% in TV room}}",
+      "Map ID": "0167, 0168, 0169",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dark Sewers is an area accessible through one of the doors at the back of the Migraine Hallways."
+  },
+  "169": {
+    "name": "Dark Sewers",
+    "wiki": "https://yume.wiki/mikan/Dark_Sewers",
+    "mapIds": [
+      167,
+      168,
+      169
+    ],
+    "metadata": {
+      "headercolor": "#151414",
+      "headerfontcolor": "#3D3D3D",
+      "image": "Screenshot-Dark Sewers.png",
+      "JapaneseName": "黒い血",
+      "Name": "Kuroi Chi, Black Blood",
+      "Connections": "{{Connection|Migraine Hallways}}",
+      "BGM": "{{BGM|title=oto_46|filename=oto_46.wav|label=Speed 80% - Speed 70% in TV room}}",
+      "Map ID": "0167, 0168, 0169",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dark Sewers is an area accessible through one of the doors at the back of the Migraine Hallways."
+  },
+  "170": {
+    "name": "Misty Wetlands",
+    "wiki": "https://yume.wiki/mikan/Misty_Wetlands",
+    "mapIds": [
+      170
+    ],
+    "metadata": {
+      "headercolor": "#31413D",
+      "headerfontcolor": "#4E4C4D",
+      "image": "Misty Wetlands.png",
+      "JapaneseName": "青塗",
+      "Name": "Ao Nuri, Blue Paint",
+      "Connections": "{{Connection|Dirt Field}}, {{Connection|Swaying Bird Passage}}",
+      "BGM": "{{BGM|title=oto_33|speed=120}}",
+      "Map ID": "0170",
+      "VersionAdded": "}}"
+    },
+    "description": "The Misty Wetlands is an area accessible by going between two gray pillars in the Dirt Field."
+  },
+  "171": {
+    "name": "Swaying Bird Passage",
+    "wiki": "https://yume.wiki/mikan/Swaying_Bird_Passage",
+    "mapIds": [
+      171
+    ],
+    "metadata": {
+      "headercolor": "#4F6668",
+      "headerfontcolor": "#99CCFF",
+      "image": "Ynoproject mikan screenshot 2023-11-9-21-52-36.png",
+      "JapaneseName": "十字庭：小鳥の道",
+      "Name": "Jūji Niwa: Kotori no Michi, Cross Garden: Path of the Little Birds",
+      "Connections": "{{Connection|Misty Wetlands}}, {{Connection|Dim Garden}}",
+      "BGM": "{{BGM|title=oto_44|filename=oto_44.wav|label=Speed 50%}}",
+      "Map ID": "0171",
+      "VersionAdded": "}}"
+    },
+    "description": "The Swaying Bird Passage is an area accessible by going between two blue birds in the Misty Wetlands or in the Dim Garden."
+  },
+  "172": {
+    "name": "Dim Garden",
+    "wiki": "https://yume.wiki/mikan/Dim_Garden",
+    "mapIds": [
+      172
+    ],
+    "metadata": {
+      "headercolor": "#596E6E",
+      "headerfontcolor": "#41312B",
+      "image": "Screenshot-Dim Garden.png",
+      "JapaneseName": "十字庭",
+      "Name": "Jūji Niwa, Cross Garden",
+      "Effects": "Window",
+      "Connections": "{{Connection|Sandy Sprout World}}, {{Connection|Swaying Bird Passage}}",
+      "BGM": "{{BGM|title=oto_39|filename=oto_39.wav}}",
+      "Map ID": "0172",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dim Garden is an area accessible by interacting with the small blue and white flower in the Sandy Sprout World."
+  },
+  "173": {
+    "name": "Toxic Sewers",
+    "wiki": "https://yume.wiki/mikan/Toxic_Sewers",
+    "mapIds": [
+      131,
+      132,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#2E3F3D",
+      "headerfontcolor": "#242829",
+      "image": "Ynoproject mikan screenshot 2023-11-9-21-56-49.png",
+      "JapaneseName": "反吐路",
+      "Name": "Hedoro, Vomitway",
+      "Events": "Sewer Monster",
+      "Connections": "{{Connection|Prison}}",
+      "BGM": "{{BGM|title=oto_33|filename=oto_33.wav|label=Speed 50%}} {{BGM|title=dusk|filename=dusk.wav|label=Sunset}}",
+      "Map ID": "0131, 0132, 0173",
+      "VersionAdded": "}}"
+    },
+    "description": "The Toxic Sewers is an area accessible from a hole in one of the cells of the Prison."
+  },
+  "174": {
+    "name": "Archaic Temple",
+    "wiki": "https://yume.wiki/mikan/Archaic_Temple",
+    "mapIds": [
+      174,
+      175,
+      176,
+      177,
+      178
+    ],
+    "metadata": {
+      "headercolor": "#DDCE9D",
+      "headerfontcolor": "#B3A563",
+      "image": "Archaic Temple.png",
+      "JapaneseName": "厭世",
+      "Name": "Ensei, Pessimism",
+      "Events": "White Cat",
+      "Connections": "{{Connection|Jellyfish Exhibition}}",
+      "BGM": "{{BGM|title=oto_47|filename=oto_47.wav|label=Speed 80%}}",
+      "Map ID": "0174, 0175, 0176, 0177, 0178",
+      "VersionAdded": "}}"
+    },
+    "description": "The Archaic Temple is an area accessible from the Jellyfish Exhibition."
+  },
+  "175": {
+    "name": "Archaic Temple",
+    "wiki": "https://yume.wiki/mikan/Archaic_Temple",
+    "mapIds": [
+      174,
+      175,
+      176,
+      177,
+      178
+    ],
+    "metadata": {
+      "headercolor": "#DDCE9D",
+      "headerfontcolor": "#B3A563",
+      "image": "Archaic Temple.png",
+      "JapaneseName": "厭世",
+      "Name": "Ensei, Pessimism",
+      "Events": "White Cat",
+      "Connections": "{{Connection|Jellyfish Exhibition}}",
+      "BGM": "{{BGM|title=oto_47|filename=oto_47.wav|label=Speed 80%}}",
+      "Map ID": "0174, 0175, 0176, 0177, 0178",
+      "VersionAdded": "}}"
+    },
+    "description": "The Archaic Temple is an area accessible from the Jellyfish Exhibition."
+  },
+  "176": {
+    "name": "Archaic Temple",
+    "wiki": "https://yume.wiki/mikan/Archaic_Temple",
+    "mapIds": [
+      174,
+      175,
+      176,
+      177,
+      178
+    ],
+    "metadata": {
+      "headercolor": "#DDCE9D",
+      "headerfontcolor": "#B3A563",
+      "image": "Archaic Temple.png",
+      "JapaneseName": "厭世",
+      "Name": "Ensei, Pessimism",
+      "Events": "White Cat",
+      "Connections": "{{Connection|Jellyfish Exhibition}}",
+      "BGM": "{{BGM|title=oto_47|filename=oto_47.wav|label=Speed 80%}}",
+      "Map ID": "0174, 0175, 0176, 0177, 0178",
+      "VersionAdded": "}}"
+    },
+    "description": "The Archaic Temple is an area accessible from the Jellyfish Exhibition."
+  },
+  "177": {
+    "name": "Archaic Temple",
+    "wiki": "https://yume.wiki/mikan/Archaic_Temple",
+    "mapIds": [
+      174,
+      175,
+      176,
+      177,
+      178
+    ],
+    "metadata": {
+      "headercolor": "#DDCE9D",
+      "headerfontcolor": "#B3A563",
+      "image": "Archaic Temple.png",
+      "JapaneseName": "厭世",
+      "Name": "Ensei, Pessimism",
+      "Events": "White Cat",
+      "Connections": "{{Connection|Jellyfish Exhibition}}",
+      "BGM": "{{BGM|title=oto_47|filename=oto_47.wav|label=Speed 80%}}",
+      "Map ID": "0174, 0175, 0176, 0177, 0178",
+      "VersionAdded": "}}"
+    },
+    "description": "The Archaic Temple is an area accessible from the Jellyfish Exhibition."
+  },
+  "178": {
+    "name": "Archaic Temple",
+    "wiki": "https://yume.wiki/mikan/Archaic_Temple",
+    "mapIds": [
+      174,
+      175,
+      176,
+      177,
+      178
+    ],
+    "metadata": {
+      "headercolor": "#DDCE9D",
+      "headerfontcolor": "#B3A563",
+      "image": "Archaic Temple.png",
+      "JapaneseName": "厭世",
+      "Name": "Ensei, Pessimism",
+      "Events": "White Cat",
+      "Connections": "{{Connection|Jellyfish Exhibition}}",
+      "BGM": "{{BGM|title=oto_47|filename=oto_47.wav|label=Speed 80%}}",
+      "Map ID": "0174, 0175, 0176, 0177, 0178",
+      "VersionAdded": "}}"
+    },
+    "description": "The Archaic Temple is an area accessible from the Jellyfish Exhibition."
+  },
+  "179": {
+    "name": "Old Arcade",
+    "wiki": "https://yume.wiki/Mikan_Muzou:Old_Arcade",
+    "mapIds": [
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "metadata": {
+      "headercolor": "#858585",
+      "headerfontcolor": "#643F46",
+      "image": "Ynoproject mikan screenshot 2023-11-8-2-8-4.png",
+      "JapaneseName": "ゲームセンター",
+      "Name": "Gēmu Sentā, Arcade",
+      "Events": "Arcade Chaser",
+      "Connections": "{{Connection|Inorganic World}}, {{Connection|Static Corridor}}",
+      "BGM": "{{BGM|title=oto_30|filename=oto_30.wav|label=Speed 120% - First room}} {{BGM|title=Genmu Center01|filename=Genmu Center01.wav|label=Main area}} {{BGM|title=Genmu Center02|filename=Genmu Center02.wav|label=Room to Static Corridor}} {{BGM|title=oto_42|filename=oto_42.wav|label=White Hospital}}",
+      "Map ID": "0179, 0180, 0181, 0182, 0183",
+      "VersionAdded": "}}"
+    },
+    "description": "The Old Arcade is an area accessible by interacting with a ball-like object lying in the Inorganic World."
+  },
+  "180": {
+    "name": "Old Arcade",
+    "wiki": "https://yume.wiki/Mikan_Muzou:Old_Arcade",
+    "mapIds": [
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "metadata": {
+      "headercolor": "#858585",
+      "headerfontcolor": "#643F46",
+      "image": "Ynoproject mikan screenshot 2023-11-8-2-8-4.png",
+      "JapaneseName": "ゲームセンター",
+      "Name": "Gēmu Sentā, Arcade",
+      "Events": "Arcade Chaser",
+      "Connections": "{{Connection|Inorganic World}}, {{Connection|Static Corridor}}",
+      "BGM": "{{BGM|title=oto_30|filename=oto_30.wav|label=Speed 120% - First room}} {{BGM|title=Genmu Center01|filename=Genmu Center01.wav|label=Main area}} {{BGM|title=Genmu Center02|filename=Genmu Center02.wav|label=Room to Static Corridor}} {{BGM|title=oto_42|filename=oto_42.wav|label=White Hospital}}",
+      "Map ID": "0179, 0180, 0181, 0182, 0183",
+      "VersionAdded": "}}"
+    },
+    "description": "The Old Arcade is an area accessible by interacting with a ball-like object lying in the Inorganic World."
+  },
+  "181": {
+    "name": "Old Arcade",
+    "wiki": "https://yume.wiki/Mikan_Muzou:Old_Arcade",
+    "mapIds": [
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "metadata": {
+      "headercolor": "#858585",
+      "headerfontcolor": "#643F46",
+      "image": "Ynoproject mikan screenshot 2023-11-8-2-8-4.png",
+      "JapaneseName": "ゲームセンター",
+      "Name": "Gēmu Sentā, Arcade",
+      "Events": "Arcade Chaser",
+      "Connections": "{{Connection|Inorganic World}}, {{Connection|Static Corridor}}",
+      "BGM": "{{BGM|title=oto_30|filename=oto_30.wav|label=Speed 120% - First room}} {{BGM|title=Genmu Center01|filename=Genmu Center01.wav|label=Main area}} {{BGM|title=Genmu Center02|filename=Genmu Center02.wav|label=Room to Static Corridor}} {{BGM|title=oto_42|filename=oto_42.wav|label=White Hospital}}",
+      "Map ID": "0179, 0180, 0181, 0182, 0183",
+      "VersionAdded": "}}"
+    },
+    "description": "The Old Arcade is an area accessible by interacting with a ball-like object lying in the Inorganic World."
+  },
+  "182": {
+    "name": "Old Arcade",
+    "wiki": "https://yume.wiki/Mikan_Muzou:Old_Arcade",
+    "mapIds": [
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "metadata": {
+      "headercolor": "#858585",
+      "headerfontcolor": "#643F46",
+      "image": "Ynoproject mikan screenshot 2023-11-8-2-8-4.png",
+      "JapaneseName": "ゲームセンター",
+      "Name": "Gēmu Sentā, Arcade",
+      "Events": "Arcade Chaser",
+      "Connections": "{{Connection|Inorganic World}}, {{Connection|Static Corridor}}",
+      "BGM": "{{BGM|title=oto_30|filename=oto_30.wav|label=Speed 120% - First room}} {{BGM|title=Genmu Center01|filename=Genmu Center01.wav|label=Main area}} {{BGM|title=Genmu Center02|filename=Genmu Center02.wav|label=Room to Static Corridor}} {{BGM|title=oto_42|filename=oto_42.wav|label=White Hospital}}",
+      "Map ID": "0179, 0180, 0181, 0182, 0183",
+      "VersionAdded": "}}"
+    },
+    "description": "The Old Arcade is an area accessible by interacting with a ball-like object lying in the Inorganic World."
+  },
+  "183": {
+    "name": "Old Arcade",
+    "wiki": "https://yume.wiki/Mikan_Muzou:Old_Arcade",
+    "mapIds": [
+      179,
+      180,
+      181,
+      182,
+      183
+    ],
+    "metadata": {
+      "headercolor": "#858585",
+      "headerfontcolor": "#643F46",
+      "image": "Ynoproject mikan screenshot 2023-11-8-2-8-4.png",
+      "JapaneseName": "ゲームセンター",
+      "Name": "Gēmu Sentā, Arcade",
+      "Events": "Arcade Chaser",
+      "Connections": "{{Connection|Inorganic World}}, {{Connection|Static Corridor}}",
+      "BGM": "{{BGM|title=oto_30|filename=oto_30.wav|label=Speed 120% - First room}} {{BGM|title=Genmu Center01|filename=Genmu Center01.wav|label=Main area}} {{BGM|title=Genmu Center02|filename=Genmu Center02.wav|label=Room to Static Corridor}} {{BGM|title=oto_42|filename=oto_42.wav|label=White Hospital}}",
+      "Map ID": "0179, 0180, 0181, 0182, 0183",
+      "VersionAdded": "}}"
+    },
+    "description": "The Old Arcade is an area accessible by interacting with a ball-like object lying in the Inorganic World."
+  },
+  "184": {
+    "name": "Soutarou's Room",
+    "wiki": "https://yume.wiki/mikan/Soutarou%27s_Room",
+    "mapIds": [
+      3,
+      4,
+      9,
+      10,
+      81,
+      95,
+      143,
+      184,
+      190,
+      191
+    ],
+    "metadata": {
+      "headercolor": "#102029",
+      "headerfontcolor": "#636163",
+      "image": "MmRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Reality Room, 部屋, Heya, Room, 夢部屋, Yume Heya, Dream Room, ベランダ, Beranda, Veranda, 夢ベランダ, Yume Beranda, Dream Veranda",
+      "Events": "Hazy Memory, Suppressed Thoughts, White Building",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dream In Dream|chance_description=1/10 (10%) chance|chance_percentage=10%|one_way_type=NoReturn}}, {{Connection|Scarecrow Doll Void|chance_description=1/365 (0.27%) chance|chance_percentage=0.27%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=save|filename=MmSave.wav|speed=80|label=While saving in the Document}}, {{BGM|title=oto_02|filename=Oto_02.wav|speed=50|label=Dream Balcony and Dream Room }}",
+      "Map ID": "0003, 0004, 0009, 0010, 0081, 0095, 0143, 0184, 0190, 0191",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Soutarou's Room''' is where the game starts and ends. This room and its balcony are the only locations Soutarou can access outside of his dreams."
+  },
+  "185": {
+    "name": "Static Corridor",
+    "wiki": "https://yume.wiki/Mikan_Muzou:Static_Corridor",
+    "mapIds": [
+      185
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#4F4A40",
+      "image": "Ynoproject mikan screenshot 2023-11-9-21-49-7.png",
+      "JapaneseName": "ゲームセンター：ノイズ通路",
+      "Name": "Gēmu Sentā: Noizu Tsūro, Arcade: Static Corridor",
+      "Connections": "{{Connection|Old Arcade}}, {{Connection|FC World}}",
+      "BGM": "{{BGM|title=None}}",
+      "Map ID": "0185",
+      "VersionAdded": "}}"
+    },
+    "description": "The Static Corridor is an area accessible from the game console in the Old Arcade."
+  },
+  "186": {
+    "name": "FC World",
+    "wiki": "https://yume.wiki/Mikan_Muzou:FC_World",
+    "mapIds": [
+      186,
+      187,
+      188,
+      189
+    ],
+    "metadata": {
+      "headercolor": "#425E66",
+      "headerfontcolor": "#DDD",
+      "image": "Ynoproject mikan screenshot 2023-11-5-17-26-24.png",
+      "JapaneseName": "FC町",
+      "Name": "FC Machi, FC Town",
+      "Effects": "Distortion",
+      "Events": "Glitching the Dream",
+      "Connections": "{{Connection|Static Corridor}}",
+      "BGM": "{{BGM|title=oto_48|filename=oto_48.wav|label=Indoors}} {{BGM|title=oto_49|filename=oto_49.wav|label=Outdoors}} {{BGM|title=oto_49|filename=oto_49.wav|label=Speed 80% - Subarea}}",
+      "Map ID": "0186, 0187, 0188, 0189",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "187": {
+    "name": "FC World",
+    "wiki": "https://yume.wiki/Mikan_Muzou:FC_World",
+    "mapIds": [
+      186,
+      187,
+      188,
+      189
+    ],
+    "metadata": {
+      "headercolor": "#425E66",
+      "headerfontcolor": "#DDD",
+      "image": "Ynoproject mikan screenshot 2023-11-5-17-26-24.png",
+      "JapaneseName": "FC町",
+      "Name": "FC Machi, FC Town",
+      "Effects": "Distortion",
+      "Events": "Glitching the Dream",
+      "Connections": "{{Connection|Static Corridor}}",
+      "BGM": "{{BGM|title=oto_48|filename=oto_48.wav|label=Indoors}} {{BGM|title=oto_49|filename=oto_49.wav|label=Outdoors}} {{BGM|title=oto_49|filename=oto_49.wav|label=Speed 80% - Subarea}}",
+      "Map ID": "0186, 0187, 0188, 0189",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "188": {
+    "name": "FC World",
+    "wiki": "https://yume.wiki/Mikan_Muzou:FC_World",
+    "mapIds": [
+      186,
+      187,
+      188,
+      189
+    ],
+    "metadata": {
+      "headercolor": "#425E66",
+      "headerfontcolor": "#DDD",
+      "image": "Ynoproject mikan screenshot 2023-11-5-17-26-24.png",
+      "JapaneseName": "FC町",
+      "Name": "FC Machi, FC Town",
+      "Effects": "Distortion",
+      "Events": "Glitching the Dream",
+      "Connections": "{{Connection|Static Corridor}}",
+      "BGM": "{{BGM|title=oto_48|filename=oto_48.wav|label=Indoors}} {{BGM|title=oto_49|filename=oto_49.wav|label=Outdoors}} {{BGM|title=oto_49|filename=oto_49.wav|label=Speed 80% - Subarea}}",
+      "Map ID": "0186, 0187, 0188, 0189",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "189": {
+    "name": "FC World",
+    "wiki": "https://yume.wiki/Mikan_Muzou:FC_World",
+    "mapIds": [
+      186,
+      187,
+      188,
+      189
+    ],
+    "metadata": {
+      "headercolor": "#425E66",
+      "headerfontcolor": "#DDD",
+      "image": "Ynoproject mikan screenshot 2023-11-5-17-26-24.png",
+      "JapaneseName": "FC町",
+      "Name": "FC Machi, FC Town",
+      "Effects": "Distortion",
+      "Events": "Glitching the Dream",
+      "Connections": "{{Connection|Static Corridor}}",
+      "BGM": "{{BGM|title=oto_48|filename=oto_48.wav|label=Indoors}} {{BGM|title=oto_49|filename=oto_49.wav|label=Outdoors}} {{BGM|title=oto_49|filename=oto_49.wav|label=Speed 80% - Subarea}}",
+      "Map ID": "0186, 0187, 0188, 0189",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "190": {
+    "name": "Soutarou's Room",
+    "wiki": "https://yume.wiki/mikan/Soutarou%27s_Room",
+    "mapIds": [
+      3,
+      4,
+      9,
+      10,
+      81,
+      95,
+      143,
+      184,
+      190,
+      191
+    ],
+    "metadata": {
+      "headercolor": "#102029",
+      "headerfontcolor": "#636163",
+      "image": "MmRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Reality Room, 部屋, Heya, Room, 夢部屋, Yume Heya, Dream Room, ベランダ, Beranda, Veranda, 夢ベランダ, Yume Beranda, Dream Veranda",
+      "Events": "Hazy Memory, Suppressed Thoughts, White Building",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dream In Dream|chance_description=1/10 (10%) chance|chance_percentage=10%|one_way_type=NoReturn}}, {{Connection|Scarecrow Doll Void|chance_description=1/365 (0.27%) chance|chance_percentage=0.27%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=save|filename=MmSave.wav|speed=80|label=While saving in the Document}}, {{BGM|title=oto_02|filename=Oto_02.wav|speed=50|label=Dream Balcony and Dream Room }}",
+      "Map ID": "0003, 0004, 0009, 0010, 0081, 0095, 0143, 0184, 0190, 0191",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Soutarou's Room''' is where the game starts and ends. This room and its balcony are the only locations Soutarou can access outside of his dreams."
+  },
+  "191": {
+    "name": "Soutarou's Room",
+    "wiki": "https://yume.wiki/mikan/Soutarou%27s_Room",
+    "mapIds": [
+      3,
+      4,
+      9,
+      10,
+      81,
+      95,
+      143,
+      184,
+      190,
+      191
+    ],
+    "metadata": {
+      "headercolor": "#102029",
+      "headerfontcolor": "#636163",
+      "image": "MmRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Reality Room, 部屋, Heya, Room, 夢部屋, Yume Heya, Dream Room, ベランダ, Beranda, Veranda, 夢ベランダ, Yume Beranda, Dream Veranda",
+      "Events": "Hazy Memory, Suppressed Thoughts, White Building",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dream In Dream|chance_description=1/10 (10%) chance|chance_percentage=10%|one_way_type=NoReturn}}, {{Connection|Scarecrow Doll Void|chance_description=1/365 (0.27%) chance|chance_percentage=0.27%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=save|filename=MmSave.wav|speed=80|label=While saving in the Document}}, {{BGM|title=oto_02|filename=Oto_02.wav|speed=50|label=Dream Balcony and Dream Room }}",
+      "Map ID": "0003, 0004, 0009, 0010, 0081, 0095, 0143, 0184, 0190, 0191",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Soutarou's Room''' is where the game starts and ends. This room and its balcony are the only locations Soutarou can access outside of his dreams."
+  }
+}

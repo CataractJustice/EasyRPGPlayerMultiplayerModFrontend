@@ -1,0 +1,2465 @@
+{
+  "2": {
+    "name": "Irving's Room",
+    "wiki": "https://yume.wiki/oversomnia/Irving%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#4a3029",
+      "headerfontcolor": "#f7d7c6",
+      "image": "IrvingsRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-004|filename=Oversomnia bgm-004 100.ogg|label=Dream Room|speed=100}}, {{BGM|title=rtp_rain|filename=Oversomnia rtp rain 80.ogg|label=Outside|speed=80}}",
+      "Map ID": "0002, 0003, 0004, 0005, 0006, 0007, 0025",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Irving's Room''' is where the game begins, and where Irving lives."
+  },
+  "3": {
+    "name": "Irving's Room",
+    "wiki": "https://yume.wiki/oversomnia/Irving%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#4a3029",
+      "headerfontcolor": "#f7d7c6",
+      "image": "IrvingsRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-004|filename=Oversomnia bgm-004 100.ogg|label=Dream Room|speed=100}}, {{BGM|title=rtp_rain|filename=Oversomnia rtp rain 80.ogg|label=Outside|speed=80}}",
+      "Map ID": "0002, 0003, 0004, 0005, 0006, 0007, 0025",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Irving's Room''' is where the game begins, and where Irving lives."
+  },
+  "4": {
+    "name": "Irving's Room",
+    "wiki": "https://yume.wiki/oversomnia/Irving%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#4a3029",
+      "headerfontcolor": "#f7d7c6",
+      "image": "IrvingsRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-004|filename=Oversomnia bgm-004 100.ogg|label=Dream Room|speed=100}}, {{BGM|title=rtp_rain|filename=Oversomnia rtp rain 80.ogg|label=Outside|speed=80}}",
+      "Map ID": "0002, 0003, 0004, 0005, 0006, 0007, 0025",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Irving's Room''' is where the game begins, and where Irving lives."
+  },
+  "5": {
+    "name": "Irving's Room",
+    "wiki": "https://yume.wiki/oversomnia/Irving%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#4a3029",
+      "headerfontcolor": "#f7d7c6",
+      "image": "IrvingsRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-004|filename=Oversomnia bgm-004 100.ogg|label=Dream Room|speed=100}}, {{BGM|title=rtp_rain|filename=Oversomnia rtp rain 80.ogg|label=Outside|speed=80}}",
+      "Map ID": "0002, 0003, 0004, 0005, 0006, 0007, 0025",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Irving's Room''' is where the game begins, and where Irving lives."
+  },
+  "6": {
+    "name": "Irving's Room",
+    "wiki": "https://yume.wiki/oversomnia/Irving%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#4a3029",
+      "headerfontcolor": "#f7d7c6",
+      "image": "IrvingsRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-004|filename=Oversomnia bgm-004 100.ogg|label=Dream Room|speed=100}}, {{BGM|title=rtp_rain|filename=Oversomnia rtp rain 80.ogg|label=Outside|speed=80}}",
+      "Map ID": "0002, 0003, 0004, 0005, 0006, 0007, 0025",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Irving's Room''' is where the game begins, and where Irving lives."
+  },
+  "7": {
+    "name": "Irving's Room",
+    "wiki": "https://yume.wiki/oversomnia/Irving%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#4a3029",
+      "headerfontcolor": "#f7d7c6",
+      "image": "IrvingsRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-004|filename=Oversomnia bgm-004 100.ogg|label=Dream Room|speed=100}}, {{BGM|title=rtp_rain|filename=Oversomnia rtp rain 80.ogg|label=Outside|speed=80}}",
+      "Map ID": "0002, 0003, 0004, 0005, 0006, 0007, 0025",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Irving's Room''' is where the game begins, and where Irving lives."
+  },
+  "9": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/oversomnia/Nexus",
+    "mapIds": [
+      9
+    ],
+    "metadata": {
+      "headercolor": "#212c21",
+      "headerfontcolor": "#5b852e",
+      "image": "OversomniaNexus.png",
+      "JapaneseName": "扉部屋",
+      "Name": "Tobira Beya, Doors Room",
+      "Collectibles": "Bestiary Entry #1",
+      "NPCS": "Lucky",
+      "Connections": "{{Connection|Irving's Room}}, {{Connection|Waterway Town}}, {{Connection|Road Sign World}}, {{Connection|Aquarium World}}, {{Connection|Twilight Apartments}}, {{Connection|Cloud Cuckoo World}}, {{Connection|Attic World}}, {{Connection|Dreaming Serpents World|unlock_conditions=Collect all 15 effects.}}, {{Connection|Junction Space|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=rtp_bird|filename=Oversomnia_rtp_bird_90.ogg|speed=90}}",
+      "Map ID": "0009",
+      "VersionAdded": "}}"
+    },
+    "description": "The Nexus is the dream world's entry point."
+  },
+  "10": {
+    "name": "Aquarium World",
+    "wiki": "https://yume.wiki/oversomnia/Aquarium_World",
+    "mapIds": [
+      10,
+      11,
+      12
+    ],
+    "metadata": {
+      "headercolor": "#101839",
+      "headerfontcolor": "#73c7b5",
+      "image": "AquariumWorld.png",
+      "JapaneseName": "水族館",
+      "Name": "Suizokukan, Aquarium",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Underwater A}}, {{Connection|Underwater B}},{{Connection|Boiling Water World}}",
+      "BGM": "{{BGM|filename=Oversomnia_bgm-001_80.ogg}},{{BGM|filename=Oversomnia_bgm-001_50.ogg|label=Abyssal Passage}}",
+      "Map ID": "0010, 0011, 0012",
+      "VersionAdded": "}}"
+    },
+    "description": "The Aquarium World is an area accessible from the Nexus through the fishbowl."
+  },
+  "11": {
+    "name": "Aquarium World",
+    "wiki": "https://yume.wiki/oversomnia/Aquarium_World",
+    "mapIds": [
+      10,
+      11,
+      12
+    ],
+    "metadata": {
+      "headercolor": "#101839",
+      "headerfontcolor": "#73c7b5",
+      "image": "AquariumWorld.png",
+      "JapaneseName": "水族館",
+      "Name": "Suizokukan, Aquarium",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Underwater A}}, {{Connection|Underwater B}},{{Connection|Boiling Water World}}",
+      "BGM": "{{BGM|filename=Oversomnia_bgm-001_80.ogg}},{{BGM|filename=Oversomnia_bgm-001_50.ogg|label=Abyssal Passage}}",
+      "Map ID": "0010, 0011, 0012",
+      "VersionAdded": "}}"
+    },
+    "description": "The Aquarium World is an area accessible from the Nexus through the fishbowl."
+  },
+  "12": {
+    "name": "Aquarium World",
+    "wiki": "https://yume.wiki/oversomnia/Aquarium_World",
+    "mapIds": [
+      10,
+      11,
+      12
+    ],
+    "metadata": {
+      "headercolor": "#101839",
+      "headerfontcolor": "#73c7b5",
+      "image": "AquariumWorld.png",
+      "JapaneseName": "水族館",
+      "Name": "Suizokukan, Aquarium",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Underwater A}}, {{Connection|Underwater B}},{{Connection|Boiling Water World}}",
+      "BGM": "{{BGM|filename=Oversomnia_bgm-001_80.ogg}},{{BGM|filename=Oversomnia_bgm-001_50.ogg|label=Abyssal Passage}}",
+      "Map ID": "0010, 0011, 0012",
+      "VersionAdded": "}}"
+    },
+    "description": "The Aquarium World is an area accessible from the Nexus through the fishbowl."
+  },
+  "13": {
+    "name": "Twilight Apartments",
+    "wiki": "https://yume.wiki/oversomnia/Twilight_Apartments",
+    "mapIds": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      30,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#ff9e8c",
+      "headerfontcolor": "#522839",
+      "image": "TwilightApartments.png",
+      "JapaneseName": "薄明アパート",
+      "Name": "Hakumei Apāto, Twilight Apartments",
+      "Collectibles": "Bestiary Entry #19",
+      "NPCS": "Noise Room NPC",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Basement World}}, {{Connection|Metro Zone}}, {{Connection|Emergency Room|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Mycotoxin Marsh|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Deluge|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Boiling Water World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Music Symbol World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Stormy Towers|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Sunset Hell|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-002|filename=Oversomnia bgm-002 100.ogg|speed=100}}, {{BGM|title=bgm-004|filename=Oversomnia bgm-004 150.ogg|label=Noise Room|speed=150}}, {{BGM|title=bgm-011|filename=Oversomnia bgm-011 50.ogg|label=Random Space|speed=50}}",
+      "Map ID": "0013, 0014, 0015, 0016, 0017, 0018, 0030, 0045",
+      "VersionAdded": "}}"
+    },
+    "description": "The Twilight Apartments is an area accessible from the light-purple door in the Nexus."
+  },
+  "14": {
+    "name": "Twilight Apartments",
+    "wiki": "https://yume.wiki/oversomnia/Twilight_Apartments",
+    "mapIds": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      30,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#ff9e8c",
+      "headerfontcolor": "#522839",
+      "image": "TwilightApartments.png",
+      "JapaneseName": "薄明アパート",
+      "Name": "Hakumei Apāto, Twilight Apartments",
+      "Collectibles": "Bestiary Entry #19",
+      "NPCS": "Noise Room NPC",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Basement World}}, {{Connection|Metro Zone}}, {{Connection|Emergency Room|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Mycotoxin Marsh|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Deluge|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Boiling Water World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Music Symbol World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Stormy Towers|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Sunset Hell|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-002|filename=Oversomnia bgm-002 100.ogg|speed=100}}, {{BGM|title=bgm-004|filename=Oversomnia bgm-004 150.ogg|label=Noise Room|speed=150}}, {{BGM|title=bgm-011|filename=Oversomnia bgm-011 50.ogg|label=Random Space|speed=50}}",
+      "Map ID": "0013, 0014, 0015, 0016, 0017, 0018, 0030, 0045",
+      "VersionAdded": "}}"
+    },
+    "description": "The Twilight Apartments is an area accessible from the light-purple door in the Nexus."
+  },
+  "15": {
+    "name": "Twilight Apartments",
+    "wiki": "https://yume.wiki/oversomnia/Twilight_Apartments",
+    "mapIds": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      30,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#ff9e8c",
+      "headerfontcolor": "#522839",
+      "image": "TwilightApartments.png",
+      "JapaneseName": "薄明アパート",
+      "Name": "Hakumei Apāto, Twilight Apartments",
+      "Collectibles": "Bestiary Entry #19",
+      "NPCS": "Noise Room NPC",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Basement World}}, {{Connection|Metro Zone}}, {{Connection|Emergency Room|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Mycotoxin Marsh|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Deluge|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Boiling Water World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Music Symbol World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Stormy Towers|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Sunset Hell|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-002|filename=Oversomnia bgm-002 100.ogg|speed=100}}, {{BGM|title=bgm-004|filename=Oversomnia bgm-004 150.ogg|label=Noise Room|speed=150}}, {{BGM|title=bgm-011|filename=Oversomnia bgm-011 50.ogg|label=Random Space|speed=50}}",
+      "Map ID": "0013, 0014, 0015, 0016, 0017, 0018, 0030, 0045",
+      "VersionAdded": "}}"
+    },
+    "description": "The Twilight Apartments is an area accessible from the light-purple door in the Nexus."
+  },
+  "16": {
+    "name": "Twilight Apartments",
+    "wiki": "https://yume.wiki/oversomnia/Twilight_Apartments",
+    "mapIds": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      30,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#ff9e8c",
+      "headerfontcolor": "#522839",
+      "image": "TwilightApartments.png",
+      "JapaneseName": "薄明アパート",
+      "Name": "Hakumei Apāto, Twilight Apartments",
+      "Collectibles": "Bestiary Entry #19",
+      "NPCS": "Noise Room NPC",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Basement World}}, {{Connection|Metro Zone}}, {{Connection|Emergency Room|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Mycotoxin Marsh|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Deluge|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Boiling Water World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Music Symbol World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Stormy Towers|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Sunset Hell|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-002|filename=Oversomnia bgm-002 100.ogg|speed=100}}, {{BGM|title=bgm-004|filename=Oversomnia bgm-004 150.ogg|label=Noise Room|speed=150}}, {{BGM|title=bgm-011|filename=Oversomnia bgm-011 50.ogg|label=Random Space|speed=50}}",
+      "Map ID": "0013, 0014, 0015, 0016, 0017, 0018, 0030, 0045",
+      "VersionAdded": "}}"
+    },
+    "description": "The Twilight Apartments is an area accessible from the light-purple door in the Nexus."
+  },
+  "17": {
+    "name": "Twilight Apartments",
+    "wiki": "https://yume.wiki/oversomnia/Twilight_Apartments",
+    "mapIds": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      30,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#ff9e8c",
+      "headerfontcolor": "#522839",
+      "image": "TwilightApartments.png",
+      "JapaneseName": "薄明アパート",
+      "Name": "Hakumei Apāto, Twilight Apartments",
+      "Collectibles": "Bestiary Entry #19",
+      "NPCS": "Noise Room NPC",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Basement World}}, {{Connection|Metro Zone}}, {{Connection|Emergency Room|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Mycotoxin Marsh|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Deluge|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Boiling Water World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Music Symbol World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Stormy Towers|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Sunset Hell|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-002|filename=Oversomnia bgm-002 100.ogg|speed=100}}, {{BGM|title=bgm-004|filename=Oversomnia bgm-004 150.ogg|label=Noise Room|speed=150}}, {{BGM|title=bgm-011|filename=Oversomnia bgm-011 50.ogg|label=Random Space|speed=50}}",
+      "Map ID": "0013, 0014, 0015, 0016, 0017, 0018, 0030, 0045",
+      "VersionAdded": "}}"
+    },
+    "description": "The Twilight Apartments is an area accessible from the light-purple door in the Nexus."
+  },
+  "18": {
+    "name": "Twilight Apartments",
+    "wiki": "https://yume.wiki/oversomnia/Twilight_Apartments",
+    "mapIds": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      30,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#ff9e8c",
+      "headerfontcolor": "#522839",
+      "image": "TwilightApartments.png",
+      "JapaneseName": "薄明アパート",
+      "Name": "Hakumei Apāto, Twilight Apartments",
+      "Collectibles": "Bestiary Entry #19",
+      "NPCS": "Noise Room NPC",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Basement World}}, {{Connection|Metro Zone}}, {{Connection|Emergency Room|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Mycotoxin Marsh|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Deluge|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Boiling Water World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Music Symbol World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Stormy Towers|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Sunset Hell|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-002|filename=Oversomnia bgm-002 100.ogg|speed=100}}, {{BGM|title=bgm-004|filename=Oversomnia bgm-004 150.ogg|label=Noise Room|speed=150}}, {{BGM|title=bgm-011|filename=Oversomnia bgm-011 50.ogg|label=Random Space|speed=50}}",
+      "Map ID": "0013, 0014, 0015, 0016, 0017, 0018, 0030, 0045",
+      "VersionAdded": "}}"
+    },
+    "description": "The Twilight Apartments is an area accessible from the light-purple door in the Nexus."
+  },
+  "19": {
+    "name": "Cloud Cuckoo World",
+    "wiki": "https://yume.wiki/oversomnia/Cloud_Cuckoo_World",
+    "mapIds": [
+      19,
+      37
+    ],
+    "metadata": {
+      "headercolor": "#101c18",
+      "headerfontcolor": "#cedfe7",
+      "image": "CloudCuckooWorld.png",
+      "JapaneseName": "風見鳥世界",
+      "Name": "Kazamidori Sekai, Weathervanes World",
+      "Collectibles": "Bestiary Entry #26",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Descent}}, {{Connection|Stormy Towers}}, {{Connection|Blue Passage B}}",
+      "BGM": "{{BGM|filename=Oversomnia_bgm-003_100.ogg}}",
+      "Map ID": "0019, 0037",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cloud Cuckoo World is an area accessible from the weather vane in the Nexus."
+  },
+  "20": {
+    "name": "Waterway Town",
+    "wiki": "https://yume.wiki/oversomnia/Waterway_Town",
+    "mapIds": [
+      20,
+      47
+    ],
+    "metadata": {
+      "headercolor": "#3a2d2a",
+      "headerfontcolor": "#4cc2c0",
+      "image": "WaterwayTown.png",
+      "JapaneseName": "運河の町",
+      "Name": "Unga no Machi, Waterway Town",
+      "Collectibles": "Bestiary Entry #7Bestiary Entry #34Menu Theme #6",
+      "NPCS": "Demon Shop Owner",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Waterworks Office}}, {{Connection|Music Symbol World}}, {{Connection|Oil World}}, {{Connection|Sunset Hell|effects_needed=Vampirism}}",
+      "BGM": "{{BGM|filename=os_bgm-024_100.ogg}}",
+      "Map ID": "0020, 0047",
+      "VersionAdded": "}}"
+    },
+    "description": "The Waterway Town is an area accessible from the faucet in the Nexus."
+  },
+  "21": {
+    "name": "Attic World",
+    "wiki": "https://yume.wiki/oversomnia/Attic_World",
+    "mapIds": [
+      21,
+      23
+    ],
+    "metadata": {
+      "headercolor": "#312021",
+      "headerfontcolor": "#e69a98",
+      "image": "AtticWorld.png",
+      "JapaneseName": "屋根裏迷路",
+      "Name": "Yaneura Meiro, Attic Maze",
+      "Effects": "Dust Bunny",
+      "Collectibles": "Bestiary Entry #5",
+      "Connections": "{{Connection|Outback Roads}}, {{Connection|Nexus}}",
+      "BGM": "{{BGM|filename=Oversomnia_bgmt3_60.ogg}}",
+      "Map ID": "0021, 0023",
+      "VersionAdded": "}}"
+    },
+    "description": "The Attic World is an area accessible from the crate in the Nexus."
+  },
+  "22": {
+    "name": "Road Sign World",
+    "wiki": "https://yume.wiki/oversomnia/Road_Sign_World",
+    "mapIds": [
+      22
+    ],
+    "metadata": {
+      "headercolor": "#411030",
+      "headerfontcolor": "#dba7ce",
+      "image": "RoadStopWorldimg.png",
+      "JapaneseName": "標識の世界",
+      "Name": "Hyōshiki no Sekai, Sign World",
+      "Collectibles": "Bestiary Entry #41",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Pool World}}, {{Connection|Noble Gas District}}",
+      "BGM": "{{BGM|title=bgm-021|speed=60}}",
+      "Map ID": "0022",
+      "VersionAdded": "}}"
+    },
+    "description": "The Road Sign World is an area accessible from the road sign in the Nexus."
+  },
+  "23": {
+    "name": "Attic World",
+    "wiki": "https://yume.wiki/oversomnia/Attic_World",
+    "mapIds": [
+      21,
+      23
+    ],
+    "metadata": {
+      "headercolor": "#312021",
+      "headerfontcolor": "#e69a98",
+      "image": "AtticWorld.png",
+      "JapaneseName": "屋根裏迷路",
+      "Name": "Yaneura Meiro, Attic Maze",
+      "Effects": "Dust Bunny",
+      "Collectibles": "Bestiary Entry #5",
+      "Connections": "{{Connection|Outback Roads}}, {{Connection|Nexus}}",
+      "BGM": "{{BGM|filename=Oversomnia_bgmt3_60.ogg}}",
+      "Map ID": "0021, 0023",
+      "VersionAdded": "}}"
+    },
+    "description": "The Attic World is an area accessible from the crate in the Nexus."
+  },
+  "24": {
+    "name": "Underwater A",
+    "wiki": "https://yume.wiki/oversomnia/Underwater_A",
+    "mapIds": [
+      24
+    ],
+    "metadata": {
+      "headercolor": "#18414a",
+      "headerfontcolor": "#528ab5",
+      "image": "UnderwaterA.png",
+      "JapaneseName": "海底：北側",
+      "Name": "Kaitei: Kita Gawa, Seabed: Northern Area",
+      "Connections": "{{Connection|Aquarium World}}, {{Connection|Mycotoxin Marsh}}, {{Connection|Swamp World|unlock_type=Locked}}, {{Connection|Sea Manor}}, {{Connection|Deluge}}",
+      "BGM": "{{BGM|title=bgm-001|filename=Oversomnia bgm-001 60.ogg|speed=60}}",
+      "Map ID": "0024",
+      "VersionAdded": "}}"
+    },
+    "description": "Underwater A is an area accessible from the Abyssal Passage in Aquarium World."
+  },
+  "25": {
+    "name": "Irving's Room",
+    "wiki": "https://yume.wiki/oversomnia/Irving%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#4a3029",
+      "headerfontcolor": "#f7d7c6",
+      "image": "IrvingsRoom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-004|filename=Oversomnia bgm-004 100.ogg|label=Dream Room|speed=100}}, {{BGM|title=rtp_rain|filename=Oversomnia rtp rain 80.ogg|label=Outside|speed=80}}",
+      "Map ID": "0002, 0003, 0004, 0005, 0006, 0007, 0025",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Irving's Room''' is where the game begins, and where Irving lives."
+  },
+  "26": {
+    "name": "Sea Manor",
+    "wiki": "https://yume.wiki/oversomnia/Sea_Manor",
+    "mapIds": [
+      26
+    ],
+    "metadata": {
+      "headercolor": "#081129",
+      "headerfontcolor": "#5283b7",
+      "image": "SeaManor.png",
+      "JapaneseName": "海底遺跡",
+      "Name": "Kaitei Ishiki, Seafloor Ruins",
+      "Effects": "Tuning Fork",
+      "Connections": "{{Connection|Underwater A}}, {{Connection|Deluge|effects_needed=Tuning Fork}}",
+      "BGM": "{{BGM|title=bgm-004|filename=Oversomnia bgm-004 50.ogg|speed=50}}",
+      "Map ID": "0026",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sea Manor is an area accessible from Underwater A."
+  },
+  "27": {
+    "name": "Underwater B",
+    "wiki": "https://yume.wiki/oversomnia/Underwater_B",
+    "mapIds": [
+      27,
+      105
+    ],
+    "metadata": {
+      "headercolor": "#18414a",
+      "headerfontcolor": "#528ab5",
+      "image": "UnderwaterB.png",
+      "caption": "The entrance to Aquarium World.",
+      "JapaneseName": "海底：南側",
+      "Name": "Kaitei: Minami Gawa, Seabed: Southern Area",
+      "Connections": "{{Connection|Benthic World|effects_needed=Tuning Fork, Wendigo|effect_conjunction=or}}, {{Connection|Aquarium World}}",
+      "BGM": "{{BGM|title=bgm-001|filename=Oversomnia bgm-001 60.ogg|speed=60}}",
+      "Map ID": "0027, 0105",
+      "VersionAdded": "}}"
+    },
+    "description": "Underwater B is an area accessible from the stairs by the gift shop in Aquarium World."
+  },
+  "28": {
+    "name": "Deluge",
+    "wiki": "https://yume.wiki/oversomnia/Deluge",
+    "mapIds": [
+      28
+    ],
+    "metadata": {
+      "headercolor": "#102431",
+      "headerfontcolor": "#92be6f",
+      "image": "Deluge.png",
+      "JapaneseName": "海の墓場",
+      "Name": "Umi no Hakaba, Ocean Cemetery",
+      "Connections": "{{Connection|Sea Manor|effects_needed=Tuning Fork}}, {{Connection|Underwater A}}, {{Connection|Twilight Apartments|one_way_type=NoEntry}}",
+      "BGM": "None",
+      "Map ID": "0028",
+      "VersionAdded": "}}"
+    },
+    "description": "The Deluge is an area accessible from either Underwater A or the Sea Manor."
+  },
+  "29": {
+    "name": "Metro Zone",
+    "wiki": "https://yume.wiki/oversomnia/Metro_Zone",
+    "mapIds": [
+      29,
+      33
+    ],
+    "metadata": {
+      "headercolor": "#281636",
+      "headerfontcolor": "#7bffff",
+      "image": "MetroZone.png",
+      "JapaneseName": "大都市",
+      "Name": "Daitoshi, Metropolis",
+      "Collectibles": "Bestiary Entry #21",
+      "Connections": "{{Connection|Electro Tower}}, {{Connection|Crystal World}}, {{Connection|Aeroplane World}}, {{Connection|Twilight Apartments}}",
+      "BGM": "{{BGM|title=bgm-006|filename=Oversomnia_bgm-006_100.ogg|speed=100}}",
+      "Map ID": "0029, 0033",
+      "VersionAdded": "}}"
+    },
+    "description": "The Metro Zone is an area accessible from the Twilight Apartments upon exiting it at night."
+  },
+  "30": {
+    "name": "Twilight Apartments",
+    "wiki": "https://yume.wiki/oversomnia/Twilight_Apartments",
+    "mapIds": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      30,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#ff9e8c",
+      "headerfontcolor": "#522839",
+      "image": "TwilightApartments.png",
+      "JapaneseName": "薄明アパート",
+      "Name": "Hakumei Apāto, Twilight Apartments",
+      "Collectibles": "Bestiary Entry #19",
+      "NPCS": "Noise Room NPC",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Basement World}}, {{Connection|Metro Zone}}, {{Connection|Emergency Room|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Mycotoxin Marsh|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Deluge|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Boiling Water World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Music Symbol World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Stormy Towers|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Sunset Hell|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-002|filename=Oversomnia bgm-002 100.ogg|speed=100}}, {{BGM|title=bgm-004|filename=Oversomnia bgm-004 150.ogg|label=Noise Room|speed=150}}, {{BGM|title=bgm-011|filename=Oversomnia bgm-011 50.ogg|label=Random Space|speed=50}}",
+      "Map ID": "0013, 0014, 0015, 0016, 0017, 0018, 0030, 0045",
+      "VersionAdded": "}}"
+    },
+    "description": "The Twilight Apartments is an area accessible from the light-purple door in the Nexus."
+  },
+  "31": {
+    "name": "Electro Tower",
+    "wiki": "https://yume.wiki/oversomnia/Electro_Tower",
+    "mapIds": [
+      31
+    ],
+    "metadata": {
+      "headercolor": "#311439",
+      "headerfontcolor": "#7bffff",
+      "image": "ElectroTower.png",
+      "JapaneseName": "ネオンタワー",
+      "Name": "Neon Tawā, Neon Tower",
+      "Effects": "Formal",
+      "Collectibles": "Bestiary Entry #8",
+      "Connections": "{{Connection|Metro Zone}}",
+      "BGM": "{{BGM|title=bgm-008|filename=Oversomnia_bgm-008_60.ogg|speed=60}}",
+      "Map ID": "0031",
+      "VersionAdded": "}}"
+    },
+    "description": "The Electro Tower is an area accessible from the Metro Zone."
+  },
+  "32": {
+    "name": "Stormy Towers",
+    "wiki": "https://yume.wiki/oversomnia/Stormy_Towers",
+    "mapIds": [
+      32,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#213031",
+      "headerfontcolor": "#5fa59c",
+      "image": "StormyTowers.png",
+      "JapaneseName": "嵐の塔",
+      "Name": "Arashi no Tō, Stormy Tower",
+      "Collectibles": "Bestiary Entry #27Bestiary Entry #28",
+      "Connections": "{{Connection|Weather Station|effects_needed=Angler}}, {{Connection|Cloud Cuckoo World}}",
+      "BGM": "{{BGM|title=bgm-003-c|filename=Oversomnia bgm-003-c 100.ogg|speed=100}}",
+      "Map ID": "0032, 0066",
+      "VersionAdded": "}}"
+    },
+    "description": "The Stormy Towers is an area accessible from the Cloud Cuckoo World."
+  },
+  "33": {
+    "name": "Metro Zone",
+    "wiki": "https://yume.wiki/oversomnia/Metro_Zone",
+    "mapIds": [
+      29,
+      33
+    ],
+    "metadata": {
+      "headercolor": "#281636",
+      "headerfontcolor": "#7bffff",
+      "image": "MetroZone.png",
+      "JapaneseName": "大都市",
+      "Name": "Daitoshi, Metropolis",
+      "Collectibles": "Bestiary Entry #21",
+      "Connections": "{{Connection|Electro Tower}}, {{Connection|Crystal World}}, {{Connection|Aeroplane World}}, {{Connection|Twilight Apartments}}",
+      "BGM": "{{BGM|title=bgm-006|filename=Oversomnia_bgm-006_100.ogg|speed=100}}",
+      "Map ID": "0029, 0033",
+      "VersionAdded": "}}"
+    },
+    "description": "The Metro Zone is an area accessible from the Twilight Apartments upon exiting it at night."
+  },
+  "35": {
+    "name": "Waterworks Office",
+    "wiki": "https://yume.wiki/oversomnia/Waterworks_Office",
+    "mapIds": [
+      35
+    ],
+    "metadata": {
+      "headercolor": "#31345a",
+      "headerfontcolor": "#81a8df",
+      "image": "WaterworksOffice.png",
+      "JapaneseName": "地下水道",
+      "Name": "Chikasui Michi, Groundwater Pathways",
+      "Collectibles": "Bestiary Entry #35",
+      "Connections": "{{Connection|Waterway Town}}",
+      "BGM": "{{BGM|title=bgm-009|filename=Oversomnia bgm-009 90.ogg|speed=90}}",
+      "Map ID": "0035",
+      "VersionAdded": "}}"
+    },
+    "description": "The Waterworks Office is an area accessible from a building west of the market in the Waterway Town."
+  },
+  "36": {
+    "name": "Rainy Village",
+    "wiki": "https://yume.wiki/oversomnia/Rainy_Village",
+    "mapIds": [
+      36,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#244c31",
+      "headerfontcolor": "#987561",
+      "image": "RainyVillage.png",
+      "JapaneseName": "雨の町",
+      "Name": "Ame no Machi, Rainy Town",
+      "Collectibles": "Bestiary Entry #29",
+      "Connections": "{{Connection|Descent}}, {{Connection|Emergency Room}}, {{Connection|Foggy Road}}, {{Connection|Gloomy Wetlands|effects_needed=Skeleton Key|isolation_type=Return}}",
+      "BGM": "{{BGM|title=bgm-009|filename=Oversomnia bgm-009 90.ogg|speed=90}}",
+      "Map ID": "0036, 0040",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rainy Village is an area accessible from the lowest exit of the Descent."
+  },
+  "37": {
+    "name": "Cloud Cuckoo World",
+    "wiki": "https://yume.wiki/oversomnia/Cloud_Cuckoo_World",
+    "mapIds": [
+      19,
+      37
+    ],
+    "metadata": {
+      "headercolor": "#101c18",
+      "headerfontcolor": "#cedfe7",
+      "image": "CloudCuckooWorld.png",
+      "JapaneseName": "風見鳥世界",
+      "Name": "Kazamidori Sekai, Weathervanes World",
+      "Collectibles": "Bestiary Entry #26",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Descent}}, {{Connection|Stormy Towers}}, {{Connection|Blue Passage B}}",
+      "BGM": "{{BGM|filename=Oversomnia_bgm-003_100.ogg}}",
+      "Map ID": "0019, 0037",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cloud Cuckoo World is an area accessible from the weather vane in the Nexus."
+  },
+  "38": {
+    "name": "Descent",
+    "wiki": "https://yume.wiki/oversomnia/Descent",
+    "mapIds": [
+      38
+    ],
+    "metadata": {
+      "headercolor": "#291018",
+      "headerfontcolor": "#fff7bd",
+      "image": "Descentimg.png",
+      "JapaneseName": "雨の町：雲の中",
+      "Name": "Ame no Machi: Kumo no Naka, Rainy Town: Among the Clouds",
+      "Connections": "{{Connection|Cloud Cuckoo World}}, {{Connection|Rainy Village}}",
+      "BGM": "{{BGM|title=bgm-009|filename=Oversomnia_bgm-009_50.ogg|speed=50}}",
+      "Map ID": "0038",
+      "VersionAdded": "}}"
+    },
+    "description": "The Descent is an area accessible from the Clock House in the Cloud Cuckoo World upon interacting with the cat there."
+  },
+  "39": {
+    "name": "Emergency Room",
+    "wiki": "https://yume.wiki/oversomnia/Emergency_Room",
+    "mapIds": [
+      39
+    ],
+    "metadata": {
+      "headercolor": "#313039",
+      "headerfontcolor": "#cebeb5",
+      "image": "EmergencyRoomimg.png",
+      "JapaneseName": "病院",
+      "Name": "Byōin, Hospital",
+      "Collectibles": "Bestiary Entry #31",
+      "Connections": "{{Connection|Transmission Tower World}}, {{Connection|Pink Beach|effects_needed=Tuning Fork}}, {{Connection|Rainy Village}}, {{Connection|Twilight Apartments|one_way_type=NoEntry}}, {{Connection|Outback Roads|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=bgm-010|filename=Oversomnia bgm-010 100.ogg|speed=100}}",
+      "Map ID": "0039",
+      "VersionAdded": "}}"
+    },
+    "description": "The Emergency Room is an area accessible from the Rainy Village."
+  },
+  "40": {
+    "name": "Rainy Village",
+    "wiki": "https://yume.wiki/oversomnia/Rainy_Village",
+    "mapIds": [
+      36,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#244c31",
+      "headerfontcolor": "#987561",
+      "image": "RainyVillage.png",
+      "JapaneseName": "雨の町",
+      "Name": "Ame no Machi, Rainy Town",
+      "Collectibles": "Bestiary Entry #29",
+      "Connections": "{{Connection|Descent}}, {{Connection|Emergency Room}}, {{Connection|Foggy Road}}, {{Connection|Gloomy Wetlands|effects_needed=Skeleton Key|isolation_type=Return}}",
+      "BGM": "{{BGM|title=bgm-009|filename=Oversomnia bgm-009 90.ogg|speed=90}}",
+      "Map ID": "0036, 0040",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rainy Village is an area accessible from the lowest exit of the Descent."
+  },
+  "41": {
+    "name": "Transmission Tower World",
+    "wiki": "https://yume.wiki/oversomnia/Transmission_Tower_World",
+    "mapIds": [
+      41
+    ],
+    "metadata": {
+      "headercolor": "#5a3831",
+      "headerfontcolor": "#bc7c5c",
+      "image": "TransmissionTowerWorldimg.png",
+      "JapaneseName": "鉄塔世界",
+      "Name": "Tettō Sekai, Transmission Tower World",
+      "Effects": "Mobile Phone",
+      "Collectibles": "Bestiary Entry #32Menu Theme #4",
+      "Connections": "{{Connection|Emergency Room}}, {{Connection|Sunset Hell|one_way_type=NoEntry|isolation_type=DeadEnd}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgmt3c|speed=50}}",
+      "Map ID": "0041",
+      "VersionAdded": "}}"
+    },
+    "description": "The Transmission Tower World is an area accessible from the Emergency Room."
+  },
+  "42": {
+    "name": "Basement World",
+    "wiki": "https://yume.wiki/oversomnia/Basement_World",
+    "mapIds": [
+      42
+    ],
+    "metadata": {
+      "headercolor": "#322320",
+      "headerfontcolor": "#ac9372",
+      "image": "BasementWorld.png",
+      "JapaneseName": "地下室",
+      "Name": "Chikashitsu, Basement",
+      "Connections": "{{Connection|Gloomy Wetlands}}, {{Connection|Twilight Apartments}}",
+      "BGM": "{{BGM|title=bgm-002|filename=Oversomnia_bgm-002_50.ogg|speed=50}}",
+      "Map ID": "0042",
+      "VersionAdded": "}}"
+    },
+    "description": "The Basement World is an area accessible from the Twilight Apartments."
+  },
+  "43": {
+    "name": "Gloomy Wetlands",
+    "wiki": "https://yume.wiki/oversomnia/Gloomy_Wetlands",
+    "mapIds": [
+      43,
+      110
+    ],
+    "metadata": {
+      "headercolor": "#492418",
+      "headerfontcolor": "#75b8c7",
+      "image": "GloomyWetlands.png",
+      "JapaneseName": "湿地の遺跡",
+      "Name": "Shitchi no Iseki, Wetland Ruins",
+      "Effects": "Vampirism",
+      "Collectibles": "Bestiary Entry #6Bestiary Entry #22",
+      "Events": "Incomprehensible",
+      "Connections": "{{Connection|Basement World}}, {{Connection|Emerald Shrubland}}, {{Connection|Rainy Village|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-005|filename=Oversomnia bgm-005 100.ogg|speed=100}}",
+      "Map ID": "0043, 0110",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gloomy Wetlands is an area accessible from Basement World."
+  },
+  "44": {
+    "name": "Oil World",
+    "wiki": "https://yume.wiki/oversomnia/Oil_World",
+    "mapIds": [
+      44,
+      111
+    ],
+    "metadata": {
+      "headercolor": "#311c18",
+      "headerfontcolor": "#ac8e6c",
+      "image": "OilWorld.png",
+      "JapaneseName": "油工場",
+      "Name": "Abura Kōjō, Oil Factory",
+      "Connections": "{{Connection|Garden Centre}}, {{Connection|Waterway Town}}",
+      "BGM": "{{BGM|title=bgm-011|speed=100}}, {{BGM|title=bgm-b|speed=50|label=Overlook}}",
+      "Map ID": "0044, 0111",
+      "VersionAdded": "}}"
+    },
+    "description": "The Oil World is an area accessible from Waterway Town."
+  },
+  "45": {
+    "name": "Twilight Apartments",
+    "wiki": "https://yume.wiki/oversomnia/Twilight_Apartments",
+    "mapIds": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      30,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#ff9e8c",
+      "headerfontcolor": "#522839",
+      "image": "TwilightApartments.png",
+      "JapaneseName": "薄明アパート",
+      "Name": "Hakumei Apāto, Twilight Apartments",
+      "Collectibles": "Bestiary Entry #19",
+      "NPCS": "Noise Room NPC",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Basement World}}, {{Connection|Metro Zone}}, {{Connection|Emergency Room|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Mycotoxin Marsh|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Deluge|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Boiling Water World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}, {{Connection|Music Symbol World|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Stormy Towers|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}} {{Connection|Sunset Hell|chance_description=Connection only available sometimes (16% chance)|chance_percentage=16%|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-002|filename=Oversomnia bgm-002 100.ogg|speed=100}}, {{BGM|title=bgm-004|filename=Oversomnia bgm-004 150.ogg|label=Noise Room|speed=150}}, {{BGM|title=bgm-011|filename=Oversomnia bgm-011 50.ogg|label=Random Space|speed=50}}",
+      "Map ID": "0013, 0014, 0015, 0016, 0017, 0018, 0030, 0045",
+      "VersionAdded": "}}"
+    },
+    "description": "The Twilight Apartments is an area accessible from the light-purple door in the Nexus."
+  },
+  "46": {
+    "name": "Sunset Hell",
+    "wiki": "https://yume.wiki/oversomnia/Sunset_Hell",
+    "mapIds": [
+      46
+    ],
+    "metadata": {
+      "headercolor": "#2c112b",
+      "headerfontcolor": "#eb785c",
+      "image": "SunsetHell.png",
+      "JapaneseName": "黄昏の森",
+      "Name": "Tasogare no Mori, Dusk Forest",
+      "Connections": "{{Connection|Waterway Town}}, {{Connection|Transmission Tower World|isolation_type=Return|one_way_type=NoReturn}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-014|speed=90}}",
+      "Map ID": "0046",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sunset Hell is an area accessible from the Demon's Shop in Waterway Town."
+  },
+  "47": {
+    "name": "Waterway Town",
+    "wiki": "https://yume.wiki/oversomnia/Waterway_Town",
+    "mapIds": [
+      20,
+      47
+    ],
+    "metadata": {
+      "headercolor": "#3a2d2a",
+      "headerfontcolor": "#4cc2c0",
+      "image": "WaterwayTown.png",
+      "JapaneseName": "運河の町",
+      "Name": "Unga no Machi, Waterway Town",
+      "Collectibles": "Bestiary Entry #7Bestiary Entry #34Menu Theme #6",
+      "NPCS": "Demon Shop Owner",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Waterworks Office}}, {{Connection|Music Symbol World}}, {{Connection|Oil World}}, {{Connection|Sunset Hell|effects_needed=Vampirism}}",
+      "BGM": "{{BGM|filename=os_bgm-024_100.ogg}}",
+      "Map ID": "0020, 0047",
+      "VersionAdded": "}}"
+    },
+    "description": "The Waterway Town is an area accessible from the faucet in the Nexus."
+  },
+  "48": {
+    "name": "Music Symbol World",
+    "wiki": "https://yume.wiki/oversomnia/Music_Symbol_World",
+    "mapIds": [
+      48
+    ],
+    "metadata": {
+      "headercolor": "#291c5a",
+      "headerfontcolor": "#fcc56d",
+      "image": "MusicSymbolWorldimg.png",
+      "JapaneseName": "音符世界",
+      "Name": "Onpu Sekai, Musical Notes World",
+      "Collectibles": "Bestiary Entry #38",
+      "Connections": "{{Connection|Waterway Town}}, {{Connection|Curtain Den}}, {{Connection|Twilight Apartments|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=bgm-015|speed=100}}",
+      "Map ID": "0048",
+      "VersionAdded": "}}"
+    },
+    "description": "The Music Symbol World is an area accessible from Waterway Town."
+  },
+  "49": {
+    "name": "Garden Centre",
+    "wiki": "https://yume.wiki/oversomnia/Garden_Centre",
+    "mapIds": [
+      49,
+      67
+    ],
+    "metadata": {
+      "headercolor": "#213821",
+      "headerfontcolor": "#9aa966",
+      "image": "GardenCenter.png",
+      "JapaneseName": "園芸店",
+      "Name": "Engeiten, Garden Centre",
+      "Collectibles": "Bestiary Entry #36Bestiary Entry #37",
+      "Events": "Gardener's Secret",
+      "Connections": "{{Connection|Oil World}}, {{Connection|Emerald Shrubland|isolation_type=Return}}",
+      "BGM": "{{BGM|title=bgm-012|speed=100}}",
+      "Map ID": "0049, 0067",
+      "VersionAdded": "}}"
+    },
+    "description": "The Garden Centre is an area accessible from Oil World."
+  },
+  "50": {
+    "name": "Emerald Shrubland",
+    "wiki": "https://yume.wiki/oversomnia/Emerald_Shrubland",
+    "mapIds": [
+      50
+    ],
+    "metadata": {
+      "headercolor": "#081418",
+      "headerfontcolor": "#9cba63",
+      "image": "EmeraldShrubland.png",
+      "JapaneseName": "緑湿地",
+      "Name": "Midori Shitchi, Green Wetland",
+      "Collectibles": "Bestiary Entry #39",
+      "Events": "Emerald Shrimpland",
+      "Connections": "{{Connection|Garden Centre|chaser_type=Trap}}, {{Connection|Gloomy Wetlands}}, {{Connection|Vile Tunnels|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-015|speed=60}}",
+      "Map ID": "0050",
+      "VersionAdded": "}}"
+    },
+    "description": "The Emerald Shrubland is an area accessible from the Gloomy Wetlands."
+  },
+  "51": {
+    "name": "Winter Hills",
+    "wiki": "https://yume.wiki/oversomnia/Winter_Hills",
+    "mapIds": [
+      51,
+      52,
+      53,
+      90
+    ],
+    "metadata": {
+      "headercolor": "#c6e3e7",
+      "headerfontcolor": "#082429",
+      "image": "WinterHills.png",
+      "JapaneseName": "雪の丘",
+      "Name": "Yuki no Oka, Snowy Hills",
+      "Effects": "Brimstone",
+      "Collectibles": "Bestiary Entry #16Bestiary Entry #23",
+      "Connections": "{{Connection|Cold Storage|unlock_type=Unlock}}, {{Connection|Crystal World}}",
+      "BGM": "{{BGM|title=bgm-016|speed=90}}, {{BGM|title=bgm-017|speed=100|label=Meteorite Cave}}",
+      "Map ID": "0051, 0052, 0053, 0090",
+      "VersionAdded": "}}"
+    },
+    "description": "The Winter Hills is an area accessible from either Crystal World or Cold Storage."
+  },
+  "52": {
+    "name": "Winter Hills",
+    "wiki": "https://yume.wiki/oversomnia/Winter_Hills",
+    "mapIds": [
+      51,
+      52,
+      53,
+      90
+    ],
+    "metadata": {
+      "headercolor": "#c6e3e7",
+      "headerfontcolor": "#082429",
+      "image": "WinterHills.png",
+      "JapaneseName": "雪の丘",
+      "Name": "Yuki no Oka, Snowy Hills",
+      "Effects": "Brimstone",
+      "Collectibles": "Bestiary Entry #16Bestiary Entry #23",
+      "Connections": "{{Connection|Cold Storage|unlock_type=Unlock}}, {{Connection|Crystal World}}",
+      "BGM": "{{BGM|title=bgm-016|speed=90}}, {{BGM|title=bgm-017|speed=100|label=Meteorite Cave}}",
+      "Map ID": "0051, 0052, 0053, 0090",
+      "VersionAdded": "}}"
+    },
+    "description": "The Winter Hills is an area accessible from either Crystal World or Cold Storage."
+  },
+  "53": {
+    "name": "Winter Hills",
+    "wiki": "https://yume.wiki/oversomnia/Winter_Hills",
+    "mapIds": [
+      51,
+      52,
+      53,
+      90
+    ],
+    "metadata": {
+      "headercolor": "#c6e3e7",
+      "headerfontcolor": "#082429",
+      "image": "WinterHills.png",
+      "JapaneseName": "雪の丘",
+      "Name": "Yuki no Oka, Snowy Hills",
+      "Effects": "Brimstone",
+      "Collectibles": "Bestiary Entry #16Bestiary Entry #23",
+      "Connections": "{{Connection|Cold Storage|unlock_type=Unlock}}, {{Connection|Crystal World}}",
+      "BGM": "{{BGM|title=bgm-016|speed=90}}, {{BGM|title=bgm-017|speed=100|label=Meteorite Cave}}",
+      "Map ID": "0051, 0052, 0053, 0090",
+      "VersionAdded": "}}"
+    },
+    "description": "The Winter Hills is an area accessible from either Crystal World or Cold Storage."
+  },
+  "54": {
+    "name": "Mycotoxin Marsh",
+    "wiki": "https://yume.wiki/oversomnia/Mycotoxin_Marsh",
+    "mapIds": [
+      54,
+      96
+    ],
+    "metadata": {
+      "headercolor": "#391839",
+      "headerfontcolor": "#d48d8c",
+      "image": "MycotoxinMarsh.png",
+      "JapaneseName": "桃色沼地",
+      "Name": "Momoiro Numachi, Pink Marsh",
+      "Connections": "{{Connection|Underwater A}}, {{Connection|Vile Tunnels}}, {{Connection|Twilight Apartments|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=bgm-028|speed=50}}",
+      "Map ID": "0054, 0096",
+      "VersionAdded": "}}"
+    },
+    "description": "The Mycotoxin Marsh is an area accessible from Underwater A."
+  },
+  "55": {
+    "name": "Benthic World",
+    "wiki": "https://yume.wiki/oversomnia/Benthic_World",
+    "mapIds": [
+      55,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#204d63",
+      "headerfontcolor": "#83c3ad",
+      "image": "BenthicWorld.png",
+      "JapaneseName": "漸深海",
+      "Name": "Zenshinkai, Bathypelagic Zone",
+      "Effects": "Angler",
+      "Collectibles": "Bestiary Entry #11",
+      "Connections": "{{Connection|Underwater B}}, {{Connection|Lowest Point}}",
+      "BGM": "{{BGM|title=bgm-004|filename=Oversomnia bgm-004 60.ogg|speed=60}}",
+      "Map ID": "0055, 0092",
+      "VersionAdded": "}}"
+    },
+    "description": "The Benthic World is an area accessible from Underwater B."
+  },
+  "56": {
+    "name": "Pink Beach",
+    "wiki": "https://yume.wiki/oversomnia/Pink_Beach",
+    "mapIds": [
+      56
+    ],
+    "metadata": {
+      "headercolor": "#ffc7d2",
+      "headerfontcolor": "#291031",
+      "image": "PinkBeach.png",
+      "JapaneseName": "桃色砂浜",
+      "Name": "Momoiro Sunahama, Pink Beach",
+      "Effects": "Skeleton Key",
+      "Collectibles": "Bestiary Entry #9",
+      "Connections": "{{Connection|Emergency Room}}",
+      "BGM": "{{BGM|title=bgm-013|speed=100}}",
+      "Map ID": "0056",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pink Beach is an area accessible from a ghost door in the Emergency Room."
+  },
+  "57": {
+    "name": "Aeroplane World",
+    "wiki": "https://yume.wiki/oversomnia/Aeroplane_World",
+    "mapIds": [
+      57,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#421018",
+      "headerfontcolor": "#c79a7f",
+      "image": "AeroplaneWorldimg.png",
+      "JapaneseName": "飛行機の世界",
+      "Name": "Hikōki no Sekai, Aeroplane World",
+      "Collectibles": "Bestiary Entry #24",
+      "Connections": "{{Connection|Metro Zone}}",
+      "BGM": "{{BGM|title=bgm-021|filename=Oversomnia_bgm-021_70.ogg|speed=70|label=Main}}, {{BGM|title=bgm-004|filename=Oversomnia_bgm-004_50.ogg|speed=50|label=Aeroplane Interior}}",
+      "Map ID": "0057, 0058",
+      "VersionAdded": "}}"
+    },
+    "description": "The Aeroplane World is an area accessible from the cyan-colored taxi in the Metro Zone."
+  },
+  "58": {
+    "name": "Aeroplane World",
+    "wiki": "https://yume.wiki/oversomnia/Aeroplane_World",
+    "mapIds": [
+      57,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#421018",
+      "headerfontcolor": "#c79a7f",
+      "image": "AeroplaneWorldimg.png",
+      "JapaneseName": "飛行機の世界",
+      "Name": "Hikōki no Sekai, Aeroplane World",
+      "Collectibles": "Bestiary Entry #24",
+      "Connections": "{{Connection|Metro Zone}}",
+      "BGM": "{{BGM|title=bgm-021|filename=Oversomnia_bgm-021_70.ogg|speed=70|label=Main}}, {{BGM|title=bgm-004|filename=Oversomnia_bgm-004_50.ogg|speed=50|label=Aeroplane Interior}}",
+      "Map ID": "0057, 0058",
+      "VersionAdded": "}}"
+    },
+    "description": "The Aeroplane World is an area accessible from the cyan-colored taxi in the Metro Zone."
+  },
+  "59": {
+    "name": "Vile Tunnels",
+    "wiki": "https://yume.wiki/oversomnia/Vile_Tunnels",
+    "mapIds": [
+      59
+    ],
+    "metadata": {
+      "headercolor": "#001515",
+      "headerfontcolor": "#e0be9e",
+      "image": "VileTunnels.png",
+      "JapaneseName": "桃色下水",
+      "Name": "Momoiro Gesui, Pink Sewer",
+      "Connections": "{{Connection|Mycotoxin Marsh}}, {{Connection|Boiling Water World|effects_needed=Deer|isolation_type=Return}}, {{Connection|Emerald Shrubland|effects_needed=Vampirism|isolation_type=Return}}",
+      "BGM": "bgm-030",
+      "Map ID": "0059",
+      "VersionAdded": "}}"
+    },
+    "description": "The Vile Tunnels is an area accessible through the Mycotoxin Marsh."
+  },
+  "60": {
+    "name": "Moth Temple",
+    "wiki": "https://yume.wiki/oversomnia/Moth_Temple",
+    "mapIds": [
+      60,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#5a1818",
+      "headerfontcolor": "#ffa24a",
+      "image": "MothTemple.png",
+      "JapaneseName": "橙屋敷",
+      "Name": "Daidai Yashiki, Orange Estate",
+      "Collectibles": "Bestiary Entry #25",
+      "Events": "Eclipse",
+      "Connections": "{{Connection|Crystal World}}",
+      "BGM": "{{BGM|title=bgm-018|speed=50}}, {{BGM|title=bgm-night-b|speed=50|label=Eclipse event}}",
+      "Map ID": "0060, 0103",
+      "VersionAdded": "}}"
+    },
+    "description": "The Moth Temple is an area accessible from Crystal World."
+  },
+  "61": {
+    "name": "Curtain Den",
+    "wiki": "https://yume.wiki/oversomnia/Curtain_Den",
+    "mapIds": [
+      61,
+      98
+    ],
+    "metadata": {
+      "headercolor": "#0f2e4d",
+      "headerfontcolor": "#cdaf9d",
+      "image": "CurtainDen.png",
+      "JapaneseName": "劇場",
+      "Name": "Gekijō, Theatre",
+      "Collectibles": "Bestiary Entry #30",
+      "Events": "Spinning Digital Cat",
+      "Connections": "{{Connection|Foggy Road}}, {{Connection|Neon Crustacean Zone}}, {{Connection|Music Symbol World}}",
+      "BGM": "{{BGM|title=bgm-018|filename=Oversomnia_bgm-018_80.ogg|speed=80}}, {{BGM|title=bgm-020|filename=Oversomnia_bgm-020_100.ogg|speed=100|label=Spinning Cat Head (Contained)}}, {{BGM|title=bgm-020|filename=Oversomnia_bgm-020_140.ogg|speed=140|label=Spinning Cat Head (Escaped)}},",
+      "Map ID": "0061, 0098",
+      "VersionAdded": "}}"
+    },
+    "description": "The Curtain Den is an area accessible from the rose-colored gem in Music Symbol World."
+  },
+  "62": {
+    "name": "Foggy Road",
+    "wiki": "https://yume.wiki/oversomnia/Foggy_Road",
+    "mapIds": [
+      62
+    ],
+    "metadata": {
+      "headercolor": "#8381a2",
+      "headerfontcolor": "#393442",
+      "image": "FoggyRoad.png",
+      "JapaneseName": "雨の町：霧の道",
+      "Name": "Ame no Machi: Kiri no Michi, Rainy Town: Foggy Road",
+      "Events": "Shadow Irving in Foggy Roads",
+      "Connections": "{{Connection|Curtain Den}}, {{Connection|Rainy Village}}",
+      "BGM": "{{BGM|title=bgm-006-b|filename=Oversomnia bgm-006-b 50.ogg|speed=50}}",
+      "Map ID": "0062",
+      "VersionAdded": "}}"
+    },
+    "description": "The Foggy Road is an area accessible from the northern exit of the Rainy Village or from the opening in the Curtain Den."
+  },
+  "63": {
+    "name": "Crystal World",
+    "wiki": "https://yume.wiki/oversomnia/Crystal_World",
+    "mapIds": [
+      63
+    ],
+    "metadata": {
+      "headercolor": "#111954",
+      "headerfontcolor": "#9cffad",
+      "image": "CrystalWorld.png",
+      "JapaneseName": "宝石の世界",
+      "Name": "Hōseki no Sekai, Gemstones World",
+      "Connections": "{{Connection|Moth Temple}}, {{Connection|Winter Hills}}, {{Connection|Metro Zone}}",
+      "BGM": "{{BGM|title=bgm-007|filename=Oversomnia_bgm-007_70.ogg|speed=70}}",
+      "Map ID": "0063",
+      "VersionAdded": "}}"
+    },
+    "description": "The Crystal World is an area accessible from the Metro Zone."
+  },
+  "64": {
+    "name": "Weather Station",
+    "wiki": "https://yume.wiki/oversomnia/Weather_Station",
+    "mapIds": [
+      64,
+      65
+    ],
+    "metadata": {
+      "headercolor": "#183031",
+      "headerfontcolor": "#efe7a5",
+      "image": "Oversomnia Weather Station interior.png",
+      "JapaneseName": "空の鉄道",
+      "Name": "Sora no Tetsudō, Sky Railways",
+      "Effects": "Bed Hair",
+      "Collectibles": "Bestiary Entry #10",
+      "Events": "Storm's Revenge",
+      "NPCS": "Mr. Sunshine, Drizzle, Weathervane Girl",
+      "Connections": "{{Connection|Stormy Towers}}",
+      "BGM": "{{BGM|title=bgm-008|filename=Oversomnia bgm-008 70.ogg|label=Station|speed=70}}, {{BGM|title=bgm-wind|filename=Oversomnia bgm-wind 50.ogg|label=Cliffside|speed=50}}",
+      "Map ID": "0064, 0065",
+      "VersionAdded": "}}"
+    },
+    "description": "The Weather Station is an area accessible from Stormy Towers, after using the Angler effect to lure the lightning NPC closer to be interacted with."
+  },
+  "65": {
+    "name": "Weather Station",
+    "wiki": "https://yume.wiki/oversomnia/Weather_Station",
+    "mapIds": [
+      64,
+      65
+    ],
+    "metadata": {
+      "headercolor": "#183031",
+      "headerfontcolor": "#efe7a5",
+      "image": "Oversomnia Weather Station interior.png",
+      "JapaneseName": "空の鉄道",
+      "Name": "Sora no Tetsudō, Sky Railways",
+      "Effects": "Bed Hair",
+      "Collectibles": "Bestiary Entry #10",
+      "Events": "Storm's Revenge",
+      "NPCS": "Mr. Sunshine, Drizzle, Weathervane Girl",
+      "Connections": "{{Connection|Stormy Towers}}",
+      "BGM": "{{BGM|title=bgm-008|filename=Oversomnia bgm-008 70.ogg|label=Station|speed=70}}, {{BGM|title=bgm-wind|filename=Oversomnia bgm-wind 50.ogg|label=Cliffside|speed=50}}",
+      "Map ID": "0064, 0065",
+      "VersionAdded": "}}"
+    },
+    "description": "The Weather Station is an area accessible from Stormy Towers, after using the Angler effect to lure the lightning NPC closer to be interacted with."
+  },
+  "66": {
+    "name": "Stormy Towers",
+    "wiki": "https://yume.wiki/oversomnia/Stormy_Towers",
+    "mapIds": [
+      32,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#213031",
+      "headerfontcolor": "#5fa59c",
+      "image": "StormyTowers.png",
+      "JapaneseName": "嵐の塔",
+      "Name": "Arashi no Tō, Stormy Tower",
+      "Collectibles": "Bestiary Entry #27Bestiary Entry #28",
+      "Connections": "{{Connection|Weather Station|effects_needed=Angler}}, {{Connection|Cloud Cuckoo World}}",
+      "BGM": "{{BGM|title=bgm-003-c|filename=Oversomnia bgm-003-c 100.ogg|speed=100}}",
+      "Map ID": "0032, 0066",
+      "VersionAdded": "}}"
+    },
+    "description": "The Stormy Towers is an area accessible from the Cloud Cuckoo World."
+  },
+  "67": {
+    "name": "Garden Centre",
+    "wiki": "https://yume.wiki/oversomnia/Garden_Centre",
+    "mapIds": [
+      49,
+      67
+    ],
+    "metadata": {
+      "headercolor": "#213821",
+      "headerfontcolor": "#9aa966",
+      "image": "GardenCenter.png",
+      "JapaneseName": "園芸店",
+      "Name": "Engeiten, Garden Centre",
+      "Collectibles": "Bestiary Entry #36Bestiary Entry #37",
+      "Events": "Gardener's Secret",
+      "Connections": "{{Connection|Oil World}}, {{Connection|Emerald Shrubland|isolation_type=Return}}",
+      "BGM": "{{BGM|title=bgm-012|speed=100}}",
+      "Map ID": "0049, 0067",
+      "VersionAdded": "}}"
+    },
+    "description": "The Garden Centre is an area accessible from Oil World."
+  },
+  "68": {
+    "name": "Pool World",
+    "wiki": "https://yume.wiki/oversomnia/Pool_World",
+    "mapIds": [
+      68,
+      69,
+      95
+    ],
+    "metadata": {
+      "headercolor": "#151f37",
+      "headerfontcolor": "#50bea5",
+      "image": "PoolWorld.png",
+      "JapaneseName": "プールの世界",
+      "Name": "Pūru no Sekai, Pool World",
+      "Events": "Magic 8 Ball",
+      "Connections": "{{Connection|Swamp World}}, {{Connection|Road Sign World}}, {{Connection|Printer Ink World}}, {{Connection|Boiling Water World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=bgm-019|filename=Oversomnia bgm-019 50.ogg|speed=50}}, {{BGM|title=bgm-027|filename=Oversomnia bgm-027 50.ogg|label=Magic 8 Ball Room|speed=50}}",
+      "Map ID": "0068, 0069, 0095",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pool World is an area accessible from the Road Sign World.   ==Features== Pool World is an indoor pool filled with various billiards equipment, such as cue sticks, billiard balls, and chalk cubes. It is separated into two distinct areas."
+  },
+  "69": {
+    "name": "Pool World",
+    "wiki": "https://yume.wiki/oversomnia/Pool_World",
+    "mapIds": [
+      68,
+      69,
+      95
+    ],
+    "metadata": {
+      "headercolor": "#151f37",
+      "headerfontcolor": "#50bea5",
+      "image": "PoolWorld.png",
+      "JapaneseName": "プールの世界",
+      "Name": "Pūru no Sekai, Pool World",
+      "Events": "Magic 8 Ball",
+      "Connections": "{{Connection|Swamp World}}, {{Connection|Road Sign World}}, {{Connection|Printer Ink World}}, {{Connection|Boiling Water World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=bgm-019|filename=Oversomnia bgm-019 50.ogg|speed=50}}, {{BGM|title=bgm-027|filename=Oversomnia bgm-027 50.ogg|label=Magic 8 Ball Room|speed=50}}",
+      "Map ID": "0068, 0069, 0095",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pool World is an area accessible from the Road Sign World.   ==Features== Pool World is an indoor pool filled with various billiards equipment, such as cue sticks, billiard balls, and chalk cubes. It is separated into two distinct areas."
+  },
+  "70": {
+    "name": "Noble Gas District",
+    "wiki": "https://yume.wiki/oversomnia/Noble_Gas_District",
+    "mapIds": [
+      70,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#100831",
+      "headerfontcolor": "#ce85fe",
+      "image": "NobleGasDistrictimg.png",
+      "JapaneseName": "ネオン管",
+      "Name": "Neon Kuda, Neon Tubes",
+      "Effects": "Scooter",
+      "Connections": "{{Connection|Road Sign World}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-022|speed=100}}",
+      "Map ID": "0070, 0109",
+      "VersionAdded": "}}"
+    },
+    "description": "The Noble Gas District is an area accessible from the Road Sign World."
+  },
+  "71": {
+    "name": "Outback Roads",
+    "wiki": "https://yume.wiki/oversomnia/Outback_Roads",
+    "mapIds": [
+      71,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#b55531",
+      "headerfontcolor": "#291010",
+      "image": "OutbackRoads.png",
+      "JapaneseName": "辺境の道",
+      "Name": "Henkyō no Michi, Outlying Roads",
+      "Collectibles": "Bestiary Entry #3",
+      "Connections": "{{Connection|Death Row}}, {{Connection|Boiling Water World}}, {{Connection|Junction Space|effects_needed=Skeleton Key|one_way_type=NoReturn}}, {{Connection|Attic World}}, {{Connection|Blue Passage A}}, {{Connection|Emergency Room|chaser_type=Catch}}",
+      "BGM": "bgm-017",
+      "Map ID": "0071, 0072",
+      "VersionAdded": "}}"
+    },
+    "description": "The Outback Roads is an area accessible from a doorway in Attic World."
+  },
+  "72": {
+    "name": "Outback Roads",
+    "wiki": "https://yume.wiki/oversomnia/Outback_Roads",
+    "mapIds": [
+      71,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#b55531",
+      "headerfontcolor": "#291010",
+      "image": "OutbackRoads.png",
+      "JapaneseName": "辺境の道",
+      "Name": "Henkyō no Michi, Outlying Roads",
+      "Collectibles": "Bestiary Entry #3",
+      "Connections": "{{Connection|Death Row}}, {{Connection|Boiling Water World}}, {{Connection|Junction Space|effects_needed=Skeleton Key|one_way_type=NoReturn}}, {{Connection|Attic World}}, {{Connection|Blue Passage A}}, {{Connection|Emergency Room|chaser_type=Catch}}",
+      "BGM": "bgm-017",
+      "Map ID": "0071, 0072",
+      "VersionAdded": "}}"
+    },
+    "description": "The Outback Roads is an area accessible from a doorway in Attic World."
+  },
+  "73": {
+    "name": "Museum",
+    "wiki": "https://yume.wiki/oversomnia/Museum",
+    "mapIds": [
+      73
+    ],
+    "metadata": {
+      "headercolor": "#182831",
+      "headerfontcolor": "#958a83",
+      "image": "YetAnotherMuseum.png",
+      "JapaneseName": "博物館",
+      "Name": "Hakubutsukan, Museum",
+      "Collectibles": "Bestiary Entry #2",
+      "Events": "Museum Thief",
+      "Connections": "{{Connection|Ramparts}}, {{Connection|Blue Passage A}}",
+      "BGM": "bgm-b",
+      "Map ID": "0073",
+      "VersionAdded": "}}"
+    },
+    "description": "The Museum is an area accessible from Blue Passage A."
+  },
+  "74": {
+    "name": "Ramparts",
+    "wiki": "https://yume.wiki/oversomnia/Ramparts",
+    "mapIds": [
+      74,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#2e2744",
+      "headerfontcolor": "#bb689e",
+      "image": "Ramparts Entrance.png",
+      "caption": "Entrance from the Museum.",
+      "JapaneseName": "湖岸の砦",
+      "Name": "Kogan no Toride, Lakeside Fortress",
+      "Effects": "Gargoyle",
+      "Collectibles": "Bestiary Entry #13Menu Theme #7",
+      "Events": "Stargazing",
+      "Connections": "{{Connection|Museum}}, {{Connection|Scarlet World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=rtp_rain|speed=90}}, {{BGM|title=bgm-025|speed=50|label=Stargazing event}}",
+      "Map ID": "0074, 0097",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ramparts is an area accessible from the Museum."
+  },
+  "75": {
+    "name": "Scarlet World",
+    "wiki": "https://yume.wiki/oversomnia/Scarlet_World",
+    "mapIds": [
+      75
+    ],
+    "metadata": {
+      "headercolor": "#390810",
+      "headerfontcolor": "#da4b49",
+      "image": "ScarletWorldimg.png",
+      "JapaneseName": "深紅の森",
+      "Name": "Shinku no Mori, Crimson Forest",
+      "Effects": "Wendigo",
+      "Collectibles": "Bestiary Entry #2Bestiary Entry #14",
+      "Connections": "{{Connection|Vermilion Rooftops}}, {{Connection|Death Row}}, {{Connection|Ramparts|one_way_type=NoReturn}}",
+      "BGM": "bgm-020",
+      "Map ID": "0075",
+      "VersionAdded": "}}"
+    },
+    "description": "The Scarlet World is an area accessible from the Death Row."
+  },
+  "76": {
+    "name": "Swamp World",
+    "wiki": "https://yume.wiki/oversomnia/Swamp_World",
+    "mapIds": [
+      76,
+      81,
+      85
+    ],
+    "metadata": {
+      "headercolor": "#000e29",
+      "headerfontcolor": "#5f724f",
+      "image": "SwampWorld.png",
+      "JapaneseName": "沼地の集落",
+      "Name": "Numachi no Shūraku, Swamp Settlement",
+      "Collectibles": "Bestiary Entry #42, Menu Theme #5",
+      "Events": "Fishing Hole",
+      "Connections": "{{Connection|Pool World}}, {{Connection|Underwater A|unlock_type=Unlock}}, {{Connection|Ventilation Passage|isolation_type=DeadEnd}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-022-b|speed=80}}, {{BGM|title=bgm-023-c|speed=100|label=Fishing Hole}}",
+      "Map ID": "0076, 0081, 0085",
+      "VersionAdded": "}}"
+    },
+    "description": "The Swamp World is an area accessible from the watery section of the Pool World."
+  },
+  "77": {
+    "name": "Death Row",
+    "wiki": "https://yume.wiki/oversomnia/Death_Row",
+    "mapIds": [
+      77
+    ],
+    "metadata": {
+      "headercolor": "#281f1f",
+      "headerfontcolor": "#e01f3f",
+      "image": "Deathrowimg.png",
+      "JapaneseName": "死の牢獄",
+      "Name": "Shi no Rōgoku, Prison of Death",
+      "Connections": "{{Connection|Outback Roads}}, {{Connection|Scarlet World}}, {{Connection|Ventilation Passage|one_way_type=NoEntry}}",
+      "BGM": "bgm-030",
+      "Map ID": "0077",
+      "VersionAdded": "}}"
+    },
+    "description": "The Death Row is an area accessible from the Outback Roads."
+  },
+  "78": {
+    "name": "Printer Ink World",
+    "wiki": "https://yume.wiki/oversomnia/Printer_Ink_World",
+    "mapIds": [
+      78
+    ],
+    "metadata": {
+      "headercolor": "#232234",
+      "headerfontcolor": "#ffffff",
+      "image": "PrinterInkWorld.png",
+      "JapaneseName": "プリンターインクの世界",
+      "Name": "Purintā Inku no Sekai, Printer Ink World",
+      "Connections": "{{Connection|Pool World}}, {{Connection|Poker Chip World}}",
+      "BGM": "{{BGM|title=bgmt3b|filename=Oversomnia bgmt3b 60.ogg|speed=60}}",
+      "Map ID": "0078",
+      "VersionAdded": "}}"
+    },
+    "description": "Printer Ink World is an area accessible from the ink-colored plant in the Pool World B section of Pool World."
+  },
+  "79": {
+    "name": "Ventilation Passage",
+    "wiki": "https://yume.wiki/oversomnia/Ventilation_Passage",
+    "mapIds": [
+      79,
+      82,
+      83
+    ],
+    "metadata": {
+      "headercolor": "#103851",
+      "headerfontcolor": "#7b9cad",
+      "image": "VentilationPassage.png",
+      "JapaneseName": "換気通路",
+      "Name": "Kanki Tsūro, Ventilation Passage",
+      "Collectibles": "Bestiary Entry #43Bestiary Entry #44",
+      "Events": "Ventilation Void",
+      "Connections": "{{Connection|Cold Storage}}, {{Connection|Hotel Room|effects_needed=Deer}}, {{Connection|Swamp World|effects_needed=Deer|isolation_type=Return}}, {{Connection|Death Row|effects_needed=Deer|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-022-b|speed=50}}",
+      "Map ID": "0079, 0082, 0083",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ventilation Passage is an area accessible from the Cold Storage."
+  },
+  "80": {
+    "name": "Hotel Room",
+    "wiki": "https://yume.wiki/oversomnia/Hotel_Room",
+    "mapIds": [
+      80
+    ],
+    "metadata": {
+      "headercolor": "#291810",
+      "headerfontcolor": "#b6795d",
+      "image": "HotelRoom.png",
+      "JapaneseName": "換気通路：ホテルの一室",
+      "Name": "Kanki Tsūro: Hoteru no Isshitsu, Ventilation Passage: Hotel Room",
+      "Connections": "{{Connection|Ventilation Passage}}, {{Connection|Vermilion Rooftops|isolation_type=Return}}",
+      "BGM": "{{BGM|title=bgm-022-b|speed=50}}",
+      "Map ID": "0080",
+      "VersionAdded": "}}"
+    },
+    "description": "The Hotel Room is an area accessible from the Ventilation Passage."
+  },
+  "81": {
+    "name": "Swamp World",
+    "wiki": "https://yume.wiki/oversomnia/Swamp_World",
+    "mapIds": [
+      76,
+      81,
+      85
+    ],
+    "metadata": {
+      "headercolor": "#000e29",
+      "headerfontcolor": "#5f724f",
+      "image": "SwampWorld.png",
+      "JapaneseName": "沼地の集落",
+      "Name": "Numachi no Shūraku, Swamp Settlement",
+      "Collectibles": "Bestiary Entry #42, Menu Theme #5",
+      "Events": "Fishing Hole",
+      "Connections": "{{Connection|Pool World}}, {{Connection|Underwater A|unlock_type=Unlock}}, {{Connection|Ventilation Passage|isolation_type=DeadEnd}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-022-b|speed=80}}, {{BGM|title=bgm-023-c|speed=100|label=Fishing Hole}}",
+      "Map ID": "0076, 0081, 0085",
+      "VersionAdded": "}}"
+    },
+    "description": "The Swamp World is an area accessible from the watery section of the Pool World."
+  },
+  "82": {
+    "name": "Ventilation Passage",
+    "wiki": "https://yume.wiki/oversomnia/Ventilation_Passage",
+    "mapIds": [
+      79,
+      82,
+      83
+    ],
+    "metadata": {
+      "headercolor": "#103851",
+      "headerfontcolor": "#7b9cad",
+      "image": "VentilationPassage.png",
+      "JapaneseName": "換気通路",
+      "Name": "Kanki Tsūro, Ventilation Passage",
+      "Collectibles": "Bestiary Entry #43Bestiary Entry #44",
+      "Events": "Ventilation Void",
+      "Connections": "{{Connection|Cold Storage}}, {{Connection|Hotel Room|effects_needed=Deer}}, {{Connection|Swamp World|effects_needed=Deer|isolation_type=Return}}, {{Connection|Death Row|effects_needed=Deer|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-022-b|speed=50}}",
+      "Map ID": "0079, 0082, 0083",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ventilation Passage is an area accessible from the Cold Storage."
+  },
+  "83": {
+    "name": "Ventilation Passage",
+    "wiki": "https://yume.wiki/oversomnia/Ventilation_Passage",
+    "mapIds": [
+      79,
+      82,
+      83
+    ],
+    "metadata": {
+      "headercolor": "#103851",
+      "headerfontcolor": "#7b9cad",
+      "image": "VentilationPassage.png",
+      "JapaneseName": "換気通路",
+      "Name": "Kanki Tsūro, Ventilation Passage",
+      "Collectibles": "Bestiary Entry #43Bestiary Entry #44",
+      "Events": "Ventilation Void",
+      "Connections": "{{Connection|Cold Storage}}, {{Connection|Hotel Room|effects_needed=Deer}}, {{Connection|Swamp World|effects_needed=Deer|isolation_type=Return}}, {{Connection|Death Row|effects_needed=Deer|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm-022-b|speed=50}}",
+      "Map ID": "0079, 0082, 0083",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ventilation Passage is an area accessible from the Cold Storage."
+  },
+  "84": {
+    "name": "Poker Chip World",
+    "wiki": "https://yume.wiki/oversomnia/Poker_Chip_World",
+    "mapIds": [
+      84
+    ],
+    "metadata": {
+      "headercolor": "#082818",
+      "headerfontcolor": "#ff9666",
+      "image": "PokerChipWorld.png",
+      "JapaneseName": "ポーカーチップ",
+      "Name": "Pōkā Chippu, Poker Chips",
+      "Connections": "{{Connection|Printer Ink World}}, {{Connection|Neon Crustacean Zone}}",
+      "BGM": "{{BGM|title=bgm-c|filename=Oversomnia bgm-c 100.ogg|speed=100}}",
+      "Map ID": "0084",
+      "VersionAdded": "}}"
+    },
+    "description": "Poker Chip World is an area accessible from the doorway on the stack of poker chips in Printer Ink World."
+  },
+  "85": {
+    "name": "Swamp World",
+    "wiki": "https://yume.wiki/oversomnia/Swamp_World",
+    "mapIds": [
+      76,
+      81,
+      85
+    ],
+    "metadata": {
+      "headercolor": "#000e29",
+      "headerfontcolor": "#5f724f",
+      "image": "SwampWorld.png",
+      "JapaneseName": "沼地の集落",
+      "Name": "Numachi no Shūraku, Swamp Settlement",
+      "Collectibles": "Bestiary Entry #42, Menu Theme #5",
+      "Events": "Fishing Hole",
+      "Connections": "{{Connection|Pool World}}, {{Connection|Underwater A|unlock_type=Unlock}}, {{Connection|Ventilation Passage|isolation_type=DeadEnd}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-022-b|speed=80}}, {{BGM|title=bgm-023-c|speed=100|label=Fishing Hole}}",
+      "Map ID": "0076, 0081, 0085",
+      "VersionAdded": "}}"
+    },
+    "description": "The Swamp World is an area accessible from the watery section of the Pool World."
+  },
+  "86": {
+    "name": "Vermilion Rooftops",
+    "wiki": "https://yume.wiki/Oversomnia:Vermilion_Rooftops",
+    "mapIds": [
+      86,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#4a1410",
+      "headerfontcolor": "#b37961",
+      "image": "VermilionRooftops.png",
+      "JapaneseName": "屋上",
+      "Name": "Okujō, Rooftop",
+      "Effects": "Bellhop",
+      "Collectibles": "Bestiary Entry #15Bestiary Entry #40Menu Theme #9",
+      "Connections": "{{Connection|Hotel Room|isolation_type=DeadEnd}}, {{Connection|Scarlet World}}",
+      "BGM": "{{BGM|title=bgm-wind|speed=100}}, {{BGM|title=bgm-029|speed=60|label=Hoarder's Room}}",
+      "Map ID": "0086, 0104",
+      "VersionAdded": "}}"
+    },
+    "description": "The Vermilion Rooftops is an area accessible through Scarlet World."
+  },
+  "87": {
+    "name": "Blue Passage A",
+    "wiki": "https://yume.wiki/Oversomnia:Blue_Passage_A",
+    "mapIds": [
+      87
+    ],
+    "metadata": {
+      "headercolor": "#18204a",
+      "headerfontcolor": "#81d3df",
+      "image": "BluePassageA.png",
+      "JapaneseName": "青い通路：辺境の道側",
+      "Name": "Aoi Tsūro: Henkyō no Michi Gawa, Blue Passage: Remote Road Side",
+      "Connections": "{{Connection|Outback Roads}}, {{Connection|Museum}}",
+      "BGM": "None",
+      "Map ID": "0087",
+      "VersionAdded": "}}"
+    },
+    "description": "The Blue Passage A is an area accessible through Outback Roads."
+  },
+  "88": {
+    "name": "Cold Storage",
+    "wiki": "https://yume.wiki/Oversomnia:Cold_Storage",
+    "mapIds": [
+      88,
+      89
+    ],
+    "metadata": {
+      "headercolor": "#0e1d39",
+      "headerfontcolor": "#89e8e4",
+      "image": "ColdStorage.png",
+      "JapaneseName": "冷凍庫",
+      "Name": "Reitōko, Freezer",
+      "Effects": "Ice Sculpture",
+      "Connections": "{{Connection|Ventilation Passage}}, {{Connection|Winter Hills|unlock_type=Locked|effects_needed=Brimstone}}, {{Connection|Blue Passage B}}",
+      "BGM": "{{BGM|title=bgm-windfan|speed=90}}",
+      "Map ID": "0088, 0089",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cold Storage is an area accessible from Blue Passage B."
+  },
+  "89": {
+    "name": "Cold Storage",
+    "wiki": "https://yume.wiki/Oversomnia:Cold_Storage",
+    "mapIds": [
+      88,
+      89
+    ],
+    "metadata": {
+      "headercolor": "#0e1d39",
+      "headerfontcolor": "#89e8e4",
+      "image": "ColdStorage.png",
+      "JapaneseName": "冷凍庫",
+      "Name": "Reitōko, Freezer",
+      "Effects": "Ice Sculpture",
+      "Connections": "{{Connection|Ventilation Passage}}, {{Connection|Winter Hills|unlock_type=Locked|effects_needed=Brimstone}}, {{Connection|Blue Passage B}}",
+      "BGM": "{{BGM|title=bgm-windfan|speed=90}}",
+      "Map ID": "0088, 0089",
+      "VersionAdded": "}}"
+    },
+    "description": "The Cold Storage is an area accessible from Blue Passage B."
+  },
+  "90": {
+    "name": "Winter Hills",
+    "wiki": "https://yume.wiki/oversomnia/Winter_Hills",
+    "mapIds": [
+      51,
+      52,
+      53,
+      90
+    ],
+    "metadata": {
+      "headercolor": "#c6e3e7",
+      "headerfontcolor": "#082429",
+      "image": "WinterHills.png",
+      "JapaneseName": "雪の丘",
+      "Name": "Yuki no Oka, Snowy Hills",
+      "Effects": "Brimstone",
+      "Collectibles": "Bestiary Entry #16Bestiary Entry #23",
+      "Connections": "{{Connection|Cold Storage|unlock_type=Unlock}}, {{Connection|Crystal World}}",
+      "BGM": "{{BGM|title=bgm-016|speed=90}}, {{BGM|title=bgm-017|speed=100|label=Meteorite Cave}}",
+      "Map ID": "0051, 0052, 0053, 0090",
+      "VersionAdded": "}}"
+    },
+    "description": "The Winter Hills is an area accessible from either Crystal World or Cold Storage."
+  },
+  "91": {
+    "name": "Boiling Water World",
+    "wiki": "https://yume.wiki/Oversomnia:Boiling_Water_World",
+    "mapIds": [
+      91
+    ],
+    "metadata": {
+      "headercolor": "#ddc5d3",
+      "headerfontcolor": "#392021",
+      "image": "BoiledWater.png",
+      "JapaneseName": "沸騰の世界",
+      "Name": "Futtō no Sekai, Boiling World",
+      "caption": "The entrance to Outback Roads.",
+      "Effects": "Deer",
+      "Collectibles": "Bestiary Entry #2Bestiary Entry #12",
+      "Events": "Abduction",
+      "NPCS": "Pan Flutist, Chaser",
+      "Connections": "{{Connection|Outback Roads}}, {{Connection|Aquarium World}}, {{Connection|Vile Tunnels|isolation_type=DeadEnd}}, {{Connection|Twilight Apartments|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=bgm-006-b|filename=Oversomnia_bgm-006-b_50.ogg|speed=50|label=Day}}, {{BGM|title=bgm-night|filename=Oversomnia_bgm-night_100.ogg|speed=100|label=Night}}",
+      "Map ID": "0091",
+      "VersionAdded": "}}"
+    },
+    "description": "Boiling Water World is an area accessible from the electric kettle in Aquarium World."
+  },
+  "92": {
+    "name": "Benthic World",
+    "wiki": "https://yume.wiki/oversomnia/Benthic_World",
+    "mapIds": [
+      55,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#204d63",
+      "headerfontcolor": "#83c3ad",
+      "image": "BenthicWorld.png",
+      "JapaneseName": "漸深海",
+      "Name": "Zenshinkai, Bathypelagic Zone",
+      "Effects": "Angler",
+      "Collectibles": "Bestiary Entry #11",
+      "Connections": "{{Connection|Underwater B}}, {{Connection|Lowest Point}}",
+      "BGM": "{{BGM|title=bgm-004|filename=Oversomnia bgm-004 60.ogg|speed=60}}",
+      "Map ID": "0055, 0092",
+      "VersionAdded": "}}"
+    },
+    "description": "The Benthic World is an area accessible from Underwater B."
+  },
+  "93": {
+    "name": "Lowest Point",
+    "wiki": "https://yume.wiki/Oversomnia:Lowest_Point",
+    "mapIds": [
+      93,
+      100,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#715879",
+      "headerfontcolor": "#e3cdee",
+      "image": "LowestPoint.png",
+      "JapaneseName": "最下層",
+      "Name": "Saikasō, Bottom Layer",
+      "Events": "Familiar Territory",
+      "Connections": "{{Connection|Benthic World}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-wind|speed=110}}, {{BGM|title=bgm-025|speed=50|label=Familiar Street}}, {{BGM|title=bgmt6|speed=50|label=Familiar Room}}",
+      "Map ID": "0093, 0100, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "The Lowest Point is an area accessible from the elevator in Benthic World."
+  },
+  "94": {
+    "name": "Neon Crustacean Zone",
+    "wiki": "https://yume.wiki/Oversomnia:Neon_Crustacean_Zone",
+    "mapIds": [
+      94,
+      99
+    ],
+    "metadata": {
+      "headercolor": "#310c18",
+      "headerfontcolor": "#4788ff",
+      "image": "NeonCrustaceanZone.png",
+      "JapaneseName": "ネオン甲殻類",
+      "Name": "Neon Kōkakurui, Neon Crustaceans",
+      "Collectibles": "Bestiary Entry #33",
+      "Connections": "{{Connection|Poker Chip World}}, {{Connection|Curtain Den}}",
+      "BGM": "{{BGM|title=bgm-023|speed=100}}, {{BGM|title=bgm-023-b|speed=50|label=Radio Station}}",
+      "Map ID": "0094, 0099",
+      "VersionAdded": "}}"
+    },
+    "description": "The Neon Crustacean Zone is an area accessible from the Curtain Den."
+  },
+  "95": {
+    "name": "Pool World",
+    "wiki": "https://yume.wiki/oversomnia/Pool_World",
+    "mapIds": [
+      68,
+      69,
+      95
+    ],
+    "metadata": {
+      "headercolor": "#151f37",
+      "headerfontcolor": "#50bea5",
+      "image": "PoolWorld.png",
+      "JapaneseName": "プールの世界",
+      "Name": "Pūru no Sekai, Pool World",
+      "Events": "Magic 8 Ball",
+      "Connections": "{{Connection|Swamp World}}, {{Connection|Road Sign World}}, {{Connection|Printer Ink World}}, {{Connection|Boiling Water World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=bgm-019|filename=Oversomnia bgm-019 50.ogg|speed=50}}, {{BGM|title=bgm-027|filename=Oversomnia bgm-027 50.ogg|label=Magic 8 Ball Room|speed=50}}",
+      "Map ID": "0068, 0069, 0095",
+      "VersionAdded": "}}"
+    },
+    "description": "The Pool World is an area accessible from the Road Sign World.   ==Features== Pool World is an indoor pool filled with various billiards equipment, such as cue sticks, billiard balls, and chalk cubes. It is separated into two distinct areas."
+  },
+  "96": {
+    "name": "Mycotoxin Marsh",
+    "wiki": "https://yume.wiki/oversomnia/Mycotoxin_Marsh",
+    "mapIds": [
+      54,
+      96
+    ],
+    "metadata": {
+      "headercolor": "#391839",
+      "headerfontcolor": "#d48d8c",
+      "image": "MycotoxinMarsh.png",
+      "JapaneseName": "桃色沼地",
+      "Name": "Momoiro Numachi, Pink Marsh",
+      "Connections": "{{Connection|Underwater A}}, {{Connection|Vile Tunnels}}, {{Connection|Twilight Apartments|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=bgm-028|speed=50}}",
+      "Map ID": "0054, 0096",
+      "VersionAdded": "}}"
+    },
+    "description": "The Mycotoxin Marsh is an area accessible from Underwater A."
+  },
+  "97": {
+    "name": "Ramparts",
+    "wiki": "https://yume.wiki/oversomnia/Ramparts",
+    "mapIds": [
+      74,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#2e2744",
+      "headerfontcolor": "#bb689e",
+      "image": "Ramparts Entrance.png",
+      "caption": "Entrance from the Museum.",
+      "JapaneseName": "湖岸の砦",
+      "Name": "Kogan no Toride, Lakeside Fortress",
+      "Effects": "Gargoyle",
+      "Collectibles": "Bestiary Entry #13Menu Theme #7",
+      "Events": "Stargazing",
+      "Connections": "{{Connection|Museum}}, {{Connection|Scarlet World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=rtp_rain|speed=90}}, {{BGM|title=bgm-025|speed=50|label=Stargazing event}}",
+      "Map ID": "0074, 0097",
+      "VersionAdded": "}}"
+    },
+    "description": "The Ramparts is an area accessible from the Museum."
+  },
+  "98": {
+    "name": "Curtain Den",
+    "wiki": "https://yume.wiki/oversomnia/Curtain_Den",
+    "mapIds": [
+      61,
+      98
+    ],
+    "metadata": {
+      "headercolor": "#0f2e4d",
+      "headerfontcolor": "#cdaf9d",
+      "image": "CurtainDen.png",
+      "JapaneseName": "劇場",
+      "Name": "Gekijō, Theatre",
+      "Collectibles": "Bestiary Entry #30",
+      "Events": "Spinning Digital Cat",
+      "Connections": "{{Connection|Foggy Road}}, {{Connection|Neon Crustacean Zone}}, {{Connection|Music Symbol World}}",
+      "BGM": "{{BGM|title=bgm-018|filename=Oversomnia_bgm-018_80.ogg|speed=80}}, {{BGM|title=bgm-020|filename=Oversomnia_bgm-020_100.ogg|speed=100|label=Spinning Cat Head (Contained)}}, {{BGM|title=bgm-020|filename=Oversomnia_bgm-020_140.ogg|speed=140|label=Spinning Cat Head (Escaped)}},",
+      "Map ID": "0061, 0098",
+      "VersionAdded": "}}"
+    },
+    "description": "The Curtain Den is an area accessible from the rose-colored gem in Music Symbol World."
+  },
+  "99": {
+    "name": "Neon Crustacean Zone",
+    "wiki": "https://yume.wiki/Oversomnia:Neon_Crustacean_Zone",
+    "mapIds": [
+      94,
+      99
+    ],
+    "metadata": {
+      "headercolor": "#310c18",
+      "headerfontcolor": "#4788ff",
+      "image": "NeonCrustaceanZone.png",
+      "JapaneseName": "ネオン甲殻類",
+      "Name": "Neon Kōkakurui, Neon Crustaceans",
+      "Collectibles": "Bestiary Entry #33",
+      "Connections": "{{Connection|Poker Chip World}}, {{Connection|Curtain Den}}",
+      "BGM": "{{BGM|title=bgm-023|speed=100}}, {{BGM|title=bgm-023-b|speed=50|label=Radio Station}}",
+      "Map ID": "0094, 0099",
+      "VersionAdded": "}}"
+    },
+    "description": "The Neon Crustacean Zone is an area accessible from the Curtain Den."
+  },
+  "100": {
+    "name": "Lowest Point",
+    "wiki": "https://yume.wiki/Oversomnia:Lowest_Point",
+    "mapIds": [
+      93,
+      100,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#715879",
+      "headerfontcolor": "#e3cdee",
+      "image": "LowestPoint.png",
+      "JapaneseName": "最下層",
+      "Name": "Saikasō, Bottom Layer",
+      "Events": "Familiar Territory",
+      "Connections": "{{Connection|Benthic World}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-wind|speed=110}}, {{BGM|title=bgm-025|speed=50|label=Familiar Street}}, {{BGM|title=bgmt6|speed=50|label=Familiar Room}}",
+      "Map ID": "0093, 0100, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "The Lowest Point is an area accessible from the elevator in Benthic World."
+  },
+  "101": {
+    "name": "Lowest Point",
+    "wiki": "https://yume.wiki/Oversomnia:Lowest_Point",
+    "mapIds": [
+      93,
+      100,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#715879",
+      "headerfontcolor": "#e3cdee",
+      "image": "LowestPoint.png",
+      "JapaneseName": "最下層",
+      "Name": "Saikasō, Bottom Layer",
+      "Events": "Familiar Territory",
+      "Connections": "{{Connection|Benthic World}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-wind|speed=110}}, {{BGM|title=bgm-025|speed=50|label=Familiar Street}}, {{BGM|title=bgmt6|speed=50|label=Familiar Room}}",
+      "Map ID": "0093, 0100, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "The Lowest Point is an area accessible from the elevator in Benthic World."
+  },
+  "102": {
+    "name": "Lowest Point",
+    "wiki": "https://yume.wiki/Oversomnia:Lowest_Point",
+    "mapIds": [
+      93,
+      100,
+      101,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#715879",
+      "headerfontcolor": "#e3cdee",
+      "image": "LowestPoint.png",
+      "JapaneseName": "最下層",
+      "Name": "Saikasō, Bottom Layer",
+      "Events": "Familiar Territory",
+      "Connections": "{{Connection|Benthic World}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-wind|speed=110}}, {{BGM|title=bgm-025|speed=50|label=Familiar Street}}, {{BGM|title=bgmt6|speed=50|label=Familiar Room}}",
+      "Map ID": "0093, 0100, 0101, 0102",
+      "VersionAdded": "}}"
+    },
+    "description": "The Lowest Point is an area accessible from the elevator in Benthic World."
+  },
+  "103": {
+    "name": "Moth Temple",
+    "wiki": "https://yume.wiki/oversomnia/Moth_Temple",
+    "mapIds": [
+      60,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#5a1818",
+      "headerfontcolor": "#ffa24a",
+      "image": "MothTemple.png",
+      "JapaneseName": "橙屋敷",
+      "Name": "Daidai Yashiki, Orange Estate",
+      "Collectibles": "Bestiary Entry #25",
+      "Events": "Eclipse",
+      "Connections": "{{Connection|Crystal World}}",
+      "BGM": "{{BGM|title=bgm-018|speed=50}}, {{BGM|title=bgm-night-b|speed=50|label=Eclipse event}}",
+      "Map ID": "0060, 0103",
+      "VersionAdded": "}}"
+    },
+    "description": "The Moth Temple is an area accessible from Crystal World."
+  },
+  "104": {
+    "name": "Vermilion Rooftops",
+    "wiki": "https://yume.wiki/Oversomnia:Vermilion_Rooftops",
+    "mapIds": [
+      86,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#4a1410",
+      "headerfontcolor": "#b37961",
+      "image": "VermilionRooftops.png",
+      "JapaneseName": "屋上",
+      "Name": "Okujō, Rooftop",
+      "Effects": "Bellhop",
+      "Collectibles": "Bestiary Entry #15Bestiary Entry #40Menu Theme #9",
+      "Connections": "{{Connection|Hotel Room|isolation_type=DeadEnd}}, {{Connection|Scarlet World}}",
+      "BGM": "{{BGM|title=bgm-wind|speed=100}}, {{BGM|title=bgm-029|speed=60|label=Hoarder's Room}}",
+      "Map ID": "0086, 0104",
+      "VersionAdded": "}}"
+    },
+    "description": "The Vermilion Rooftops is an area accessible through Scarlet World."
+  },
+  "105": {
+    "name": "Underwater B",
+    "wiki": "https://yume.wiki/oversomnia/Underwater_B",
+    "mapIds": [
+      27,
+      105
+    ],
+    "metadata": {
+      "headercolor": "#18414a",
+      "headerfontcolor": "#528ab5",
+      "image": "UnderwaterB.png",
+      "caption": "The entrance to Aquarium World.",
+      "JapaneseName": "海底：南側",
+      "Name": "Kaitei: Minami Gawa, Seabed: Southern Area",
+      "Connections": "{{Connection|Benthic World|effects_needed=Tuning Fork, Wendigo|effect_conjunction=or}}, {{Connection|Aquarium World}}",
+      "BGM": "{{BGM|title=bgm-001|filename=Oversomnia bgm-001 60.ogg|speed=60}}",
+      "Map ID": "0027, 0105",
+      "VersionAdded": "}}"
+    },
+    "description": "Underwater B is an area accessible from the stairs by the gift shop in Aquarium World."
+  },
+  "106": {
+    "name": "Junction Space",
+    "wiki": "https://yume.wiki/Oversomnia:Junction_Space",
+    "mapIds": [
+      106,
+      107
+    ],
+    "metadata": {
+      "headercolor": "#11123f",
+      "headerfontcolor": "#9ba4b5",
+      "image": "Junction Space.png",
+      "JapaneseName": "交差する夢",
+      "Name": "Kōsasuru Yume, Intersecting Dream",
+      "Collectibles": "Bestiary Entry #4",
+      "Events": "Chance Encounter",
+      "Connections": "{{Connection|Nexus|one_way_type=NoReturn}}, {{Connection|Outback Roads|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=bgm-026|speed=50}}",
+      "Map ID": "0106, 0107",
+      "VersionAdded": "}}"
+    },
+    "description": "The Junction Space is an area accessible from Outback Roads."
+  },
+  "107": {
+    "name": "Junction Space",
+    "wiki": "https://yume.wiki/Oversomnia:Junction_Space",
+    "mapIds": [
+      106,
+      107
+    ],
+    "metadata": {
+      "headercolor": "#11123f",
+      "headerfontcolor": "#9ba4b5",
+      "image": "Junction Space.png",
+      "JapaneseName": "交差する夢",
+      "Name": "Kōsasuru Yume, Intersecting Dream",
+      "Collectibles": "Bestiary Entry #4",
+      "Events": "Chance Encounter",
+      "Connections": "{{Connection|Nexus|one_way_type=NoReturn}}, {{Connection|Outback Roads|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=bgm-026|speed=50}}",
+      "Map ID": "0106, 0107",
+      "VersionAdded": "}}"
+    },
+    "description": "The Junction Space is an area accessible from Outback Roads."
+  },
+  "108": {
+    "name": "Dreaming Serpents World",
+    "wiki": "https://yume.wiki/Oversomnia:Dreaming_Serpents_World",
+    "mapIds": [
+      108,
+      112,
+      113,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#220c10",
+      "headerfontcolor": "#b54d31",
+      "image": "DreamingSerpentsWorld.png",
+      "JapaneseName": "夢幻の蛇",
+      "Name": "Mugen no Hebi, Dream Serpents",
+      "Collectibles": "Menu Theme #8",
+      "Events": "Ending #1",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Sunset Hell|isolation_type=Return}}, {{Connection|Noble Gas District|isolation_type=Return}}, {{Connection|Transmission Tower World|isolation_type=Return}}, {{Connection|Swamp World|isolation_type=Return}}, {{Connection|Irving's Room|isolation_type=Return}}, {{Connection|Lowest Point|isolation_type=Return}}",
+      "BGM": "{{BGM|filename=os_bgm-029_60.ogg}}",
+      "Map ID": "0108, 0112, 0113, 0114",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dreaming Serpents World is an area accessible through a green-and-black door that appears in the Nexus after collecting all of the effects."
+  },
+  "109": {
+    "name": "Noble Gas District",
+    "wiki": "https://yume.wiki/oversomnia/Noble_Gas_District",
+    "mapIds": [
+      70,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#100831",
+      "headerfontcolor": "#ce85fe",
+      "image": "NobleGasDistrictimg.png",
+      "JapaneseName": "ネオン管",
+      "Name": "Neon Kuda, Neon Tubes",
+      "Effects": "Scooter",
+      "Connections": "{{Connection|Road Sign World}}, {{Connection|Dreaming Serpents World|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-022|speed=100}}",
+      "Map ID": "0070, 0109",
+      "VersionAdded": "}}"
+    },
+    "description": "The Noble Gas District is an area accessible from the Road Sign World."
+  },
+  "110": {
+    "name": "Gloomy Wetlands",
+    "wiki": "https://yume.wiki/oversomnia/Gloomy_Wetlands",
+    "mapIds": [
+      43,
+      110
+    ],
+    "metadata": {
+      "headercolor": "#492418",
+      "headerfontcolor": "#75b8c7",
+      "image": "GloomyWetlands.png",
+      "JapaneseName": "湿地の遺跡",
+      "Name": "Shitchi no Iseki, Wetland Ruins",
+      "Effects": "Vampirism",
+      "Collectibles": "Bestiary Entry #6Bestiary Entry #22",
+      "Events": "Incomprehensible",
+      "Connections": "{{Connection|Basement World}}, {{Connection|Emerald Shrubland}}, {{Connection|Rainy Village|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=bgm-005|filename=Oversomnia bgm-005 100.ogg|speed=100}}",
+      "Map ID": "0043, 0110",
+      "VersionAdded": "}}"
+    },
+    "description": "The Gloomy Wetlands is an area accessible from Basement World."
+  },
+  "111": {
+    "name": "Oil World",
+    "wiki": "https://yume.wiki/oversomnia/Oil_World",
+    "mapIds": [
+      44,
+      111
+    ],
+    "metadata": {
+      "headercolor": "#311c18",
+      "headerfontcolor": "#ac8e6c",
+      "image": "OilWorld.png",
+      "JapaneseName": "油工場",
+      "Name": "Abura Kōjō, Oil Factory",
+      "Connections": "{{Connection|Garden Centre}}, {{Connection|Waterway Town}}",
+      "BGM": "{{BGM|title=bgm-011|speed=100}}, {{BGM|title=bgm-b|speed=50|label=Overlook}}",
+      "Map ID": "0044, 0111",
+      "VersionAdded": "}}"
+    },
+    "description": "The Oil World is an area accessible from Waterway Town."
+  },
+  "112": {
+    "name": "Dreaming Serpents World",
+    "wiki": "https://yume.wiki/Oversomnia:Dreaming_Serpents_World",
+    "mapIds": [
+      108,
+      112,
+      113,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#220c10",
+      "headerfontcolor": "#b54d31",
+      "image": "DreamingSerpentsWorld.png",
+      "JapaneseName": "夢幻の蛇",
+      "Name": "Mugen no Hebi, Dream Serpents",
+      "Collectibles": "Menu Theme #8",
+      "Events": "Ending #1",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Sunset Hell|isolation_type=Return}}, {{Connection|Noble Gas District|isolation_type=Return}}, {{Connection|Transmission Tower World|isolation_type=Return}}, {{Connection|Swamp World|isolation_type=Return}}, {{Connection|Irving's Room|isolation_type=Return}}, {{Connection|Lowest Point|isolation_type=Return}}",
+      "BGM": "{{BGM|filename=os_bgm-029_60.ogg}}",
+      "Map ID": "0108, 0112, 0113, 0114",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dreaming Serpents World is an area accessible through a green-and-black door that appears in the Nexus after collecting all of the effects."
+  },
+  "113": {
+    "name": "Dreaming Serpents World",
+    "wiki": "https://yume.wiki/Oversomnia:Dreaming_Serpents_World",
+    "mapIds": [
+      108,
+      112,
+      113,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#220c10",
+      "headerfontcolor": "#b54d31",
+      "image": "DreamingSerpentsWorld.png",
+      "JapaneseName": "夢幻の蛇",
+      "Name": "Mugen no Hebi, Dream Serpents",
+      "Collectibles": "Menu Theme #8",
+      "Events": "Ending #1",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Sunset Hell|isolation_type=Return}}, {{Connection|Noble Gas District|isolation_type=Return}}, {{Connection|Transmission Tower World|isolation_type=Return}}, {{Connection|Swamp World|isolation_type=Return}}, {{Connection|Irving's Room|isolation_type=Return}}, {{Connection|Lowest Point|isolation_type=Return}}",
+      "BGM": "{{BGM|filename=os_bgm-029_60.ogg}}",
+      "Map ID": "0108, 0112, 0113, 0114",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dreaming Serpents World is an area accessible through a green-and-black door that appears in the Nexus after collecting all of the effects."
+  },
+  "114": {
+    "name": "Dreaming Serpents World",
+    "wiki": "https://yume.wiki/Oversomnia:Dreaming_Serpents_World",
+    "mapIds": [
+      108,
+      112,
+      113,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#220c10",
+      "headerfontcolor": "#b54d31",
+      "image": "DreamingSerpentsWorld.png",
+      "JapaneseName": "夢幻の蛇",
+      "Name": "Mugen no Hebi, Dream Serpents",
+      "Collectibles": "Menu Theme #8",
+      "Events": "Ending #1",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Sunset Hell|isolation_type=Return}}, {{Connection|Noble Gas District|isolation_type=Return}}, {{Connection|Transmission Tower World|isolation_type=Return}}, {{Connection|Swamp World|isolation_type=Return}}, {{Connection|Irving's Room|isolation_type=Return}}, {{Connection|Lowest Point|isolation_type=Return}}",
+      "BGM": "{{BGM|filename=os_bgm-029_60.ogg}}",
+      "Map ID": "0108, 0112, 0113, 0114",
+      "VersionAdded": "}}"
+    },
+    "description": "The Dreaming Serpents World is an area accessible through a green-and-black door that appears in the Nexus after collecting all of the effects."
+  }
+}

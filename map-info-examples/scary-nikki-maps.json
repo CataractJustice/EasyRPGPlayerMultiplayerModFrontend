@@ -1,0 +1,1556 @@
+{
+  "1": {
+    "name": "Vaporwave Passage",
+    "wiki": "https://yume.wiki/scarynikki/Vaporwave_Passage",
+    "mapIds": [
+      1,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#E600D2",
+      "headerfontcolor": "#1E0C3B",
+      "image": "scaryNikki_Vaporwave.png",
+      "JapaneseName": "ヴェイパー通路",
+      "Name": "Veipā Tsūro, Vaporwave Passage",
+      "Effects": "Sunglasses",
+      "NPCS": "Sunglasses",
+      "Connections": "{{Connection|Dark Forest}}",
+      "Map ID": "0001 (Main Area), 0009 (Beach) }}"
+    },
+    "description": "Vaporwave Passage is a world accessible from a set of arrows in Dark Forest."
+  },
+  "2": {
+    "name": "FC World",
+    "wiki": "https://yume.wiki/scarynikki/FC_World",
+    "mapIds": [
+      2,
+      7,
+      15
+    ],
+    "metadata": {
+      "headercolor": "#008C00",
+      "headerfontcolor": "#000000",
+      "image": "scaryNikki_FCWorld.png",
+      "JapaneseName": "FC世界",
+      "Name": "Efushī Sekai, FC World",
+      "NPCS": "FC Sea Monster, FC Birds, FC Monster",
+      "Connections": "{{Connection|Blood World}}, {{Connection|Deep Sea}}, {{Connection|Monochrome World}}",
+      "Map ID": "0002 (To Monochrome World), 0007 (Dungeon), 0015 (Main Area) }}"
+    },
+    "description": "FC World is a world accessible from a staircase in Blood World."
+  },
+  "3": {
+    "name": "Blood World",
+    "wiki": "https://yume.wiki/scarynikki/Blood_World",
+    "mapIds": [
+      3,
+      14,
+      37,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#B50000",
+      "headerfontcolor": "#F1C8C1",
+      "image": "scaryNikki_BloodWorld.png",
+      "JapaneseName": "血まみれ世界",
+      "Name": "Chimamire Sekai, Bloody World",
+      "Effects": "Omega Sword",
+      "NPCS": "Bully Student, Stickman Body, Drawertsuki, Arms, Floating Brick",
+      "Connections": "{{Connection|Nexus}}, {{Connection|FC World}}, {{Connection|Snow World|chaser_type=Catch|isolation_type=DeadEnd|misc_label=both an isolated section connection and a chaser one are present}}, {{Connection|Monochrome Neon Maze}}",
+      "Map ID": "0003 (Main Area), 0014 (Noise), 0037 (Orange Bricks Path), 0038 (Sword Room) }}"
+    },
+    "description": "Blood World is a world accessible from the red door with an eye in the Nexus."
+  },
+  "4": {
+    "name": "Forest World",
+    "wiki": "https://yume.wiki/scarynikki/Forest_World",
+    "mapIds": [
+      4
+    ],
+    "metadata": {
+      "headercolor": "#158947",
+      "headerfontcolor": "#000000",
+      "image": "scaryNikki_ForestWorld.png",
+      "JapaneseName": "森の世界",
+      "Name": "Mori no Sekai, Forest World",
+      "NPCS": "Talking Tree",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Desert}}, {{Connection|Guys World}}",
+      "Map ID": "0004 }}"
+    },
+    "description": "Forest World is a world accessible from the green door in the Nexus."
+  },
+  "5": {
+    "name": "Dudes World",
+    "wiki": "https://yume.wiki/scarynikki/Dudes_World",
+    "mapIds": [
+      5,
+      10
+    ],
+    "metadata": {
+      "headercolor": "#0B0300",
+      "headerfontcolor": "#0271F7",
+      "image": "scaryNikki_DudesWorld.png",
+      "JapaneseName": "ネオン棒人間",
+      "Name": "Neon Bō Ningen, Neon Stick Figures",
+      "Events": "Bonb",
+      "NPCS": "Cup Passage Heads",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Monochrome Neon Maze}}",
+      "Map ID": "0005 (Main Area), 0010 (Cup Passage) }}"
+    },
+    "description": "Dudes World is a world accessible from the dark blue door in the Nexus."
+  },
+  "6": {
+    "name": "Rainbow Tiles World",
+    "wiki": "https://yume.wiki/scarynikki/Rainbow_Tiles_World",
+    "mapIds": [
+      6,
+      28,
+      29
+    ],
+    "metadata": {
+      "headercolor": "#000500",
+      "headerfontcolor": "#00FC00",
+      "image": "scaryNikki_RainbowTilesWorld.png",
+      "JapaneseName": "落書きの世界",
+      "Name": "Rakugaki no Sekai, Doodles World",
+      "Effects": "Rocket",
+      "NPCS": "Flying Rocket, Shadow Creature, Bully Student",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Green Cubes World}}, {{Connection|Snow World|chaser_type=Catch}}",
+      "Map ID": "0006 (Main Area), 0028 (Main Area Dark), 0029 (Spikes Plaza) }}"
+    },
+    "description": "Rainbow Tiles World is a world accessible from the pink door in the Nexus."
+  },
+  "7": {
+    "name": "FC World",
+    "wiki": "https://yume.wiki/scarynikki/FC_World",
+    "mapIds": [
+      2,
+      7,
+      15
+    ],
+    "metadata": {
+      "headercolor": "#008C00",
+      "headerfontcolor": "#000000",
+      "image": "scaryNikki_FCWorld.png",
+      "JapaneseName": "FC世界",
+      "Name": "Efushī Sekai, FC World",
+      "NPCS": "FC Sea Monster, FC Birds, FC Monster",
+      "Connections": "{{Connection|Blood World}}, {{Connection|Deep Sea}}, {{Connection|Monochrome World}}",
+      "Map ID": "0002 (To Monochrome World), 0007 (Dungeon), 0015 (Main Area) }}"
+    },
+    "description": "FC World is a world accessible from a staircase in Blood World."
+  },
+  "8": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/scarynikki/Nexus",
+    "mapIds": [
+      8
+    ],
+    "metadata": {
+      "headercolor": "#77FEFF",
+      "headerfontcolor": "#000179",
+      "image": "scaryNikki_Nexus.png",
+      "JapaneseName": "扉部屋",
+      "Name": "Tobira Beya, Doors Room",
+      "Connections": "{{Connection|Bedroom}}, {{Connection|Blood World}}, {{Connection|Forest World}}, {{Connection|Rainbow Tiles World}}, {{Connection|Dudes World}}",
+      "Map ID": "0008 }}"
+    },
+    "description": "The Nexus is the main hub of Sanpurutsuki's dream world."
+  },
+  "9": {
+    "name": "Vaporwave Passage",
+    "wiki": "https://yume.wiki/scarynikki/Vaporwave_Passage",
+    "mapIds": [
+      1,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#E600D2",
+      "headerfontcolor": "#1E0C3B",
+      "image": "scaryNikki_Vaporwave.png",
+      "JapaneseName": "ヴェイパー通路",
+      "Name": "Veipā Tsūro, Vaporwave Passage",
+      "Effects": "Sunglasses",
+      "NPCS": "Sunglasses",
+      "Connections": "{{Connection|Dark Forest}}",
+      "Map ID": "0001 (Main Area), 0009 (Beach) }}"
+    },
+    "description": "Vaporwave Passage is a world accessible from a set of arrows in Dark Forest."
+  },
+  "10": {
+    "name": "Dudes World",
+    "wiki": "https://yume.wiki/scarynikki/Dudes_World",
+    "mapIds": [
+      5,
+      10
+    ],
+    "metadata": {
+      "headercolor": "#0B0300",
+      "headerfontcolor": "#0271F7",
+      "image": "scaryNikki_DudesWorld.png",
+      "JapaneseName": "ネオン棒人間",
+      "Name": "Neon Bō Ningen, Neon Stick Figures",
+      "Events": "Bonb",
+      "NPCS": "Cup Passage Heads",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Monochrome Neon Maze}}",
+      "Map ID": "0005 (Main Area), 0010 (Cup Passage) }}"
+    },
+    "description": "Dudes World is a world accessible from the dark blue door in the Nexus."
+  },
+  "11": {
+    "name": "Monochrome Neon Maze",
+    "wiki": "https://yume.wiki/scarynikki/Monochrome_Neon_Maze",
+    "mapIds": [
+      11
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#C4C4C4",
+      "image": "scaryNikki_MonoNeonMaze.png",
+      "caption": "Entrance from Dudes World.",
+      "JapaneseName": "白黒ネオン通路",
+      "Name": "Shirokuro Neon Tsūro, Monochrome Neon Passages",
+      "Connections": "{{Connection|Dudes World}}, {{Connection|Blood World}}, {{Connection|School}}",
+      "Map ID": "0011 }}"
+    },
+    "description": "Monochrome Neon Maze is a world accessible from symbols in either the Cup Passage in Dudes World or the Orange Bricks Path in Blood World."
+  },
+  "12": {
+    "name": "Sewers",
+    "wiki": "https://yume.wiki/scarynikki/Sewers",
+    "mapIds": [
+      12,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#193A3A",
+      "headerfontcolor": "#32B380",
+      "image": "scaryNikki_Sewers.png",
+      "JapaneseName": "下水道",
+      "Name": "Gesuidō, Sewer System",
+      "NPCS": "Monochrome Titan",
+      "Connections": "{{Connection|Green Cubes World}}, {{Connection|Rain World}}, {{Connection|Monochrome World|one_way_type=NoReturn}}",
+      "Map ID": "0012 (Main Area), 0058 (To Monochrome World) }}"
+    },
+    "description": "Sewers is a world accessible from a vent in Green Cubes World."
+  },
+  "13": {
+    "name": "School",
+    "wiki": "https://yume.wiki/scarynikki/School",
+    "mapIds": [
+      13,
+      17,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#424252",
+      "headerfontcolor": "#79C47D",
+      "image": "scaryNikki_School.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Events": "Flight",
+      "NPCS": "Students, Flesh Monster, Yufgvi Dcpmnnr",
+      "Connections": "{{Connection|Monochrome Neon Maze}}, {{Connection|Dark Forest}}, {{Connection|WIP|unlock_conditions=Reach the end of the Dragon Flight event.|one_way_type=NoReturn}}",
+      "Map ID": "0013 (Main Area), 0017 (Roof), 0066 (Flight Event) }}"
+    },
+    "description": "School is a world accessible from a white door in Monochrome Neon Maze."
+  },
+  "14": {
+    "name": "Blood World",
+    "wiki": "https://yume.wiki/scarynikki/Blood_World",
+    "mapIds": [
+      3,
+      14,
+      37,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#B50000",
+      "headerfontcolor": "#F1C8C1",
+      "image": "scaryNikki_BloodWorld.png",
+      "JapaneseName": "血まみれ世界",
+      "Name": "Chimamire Sekai, Bloody World",
+      "Effects": "Omega Sword",
+      "NPCS": "Bully Student, Stickman Body, Drawertsuki, Arms, Floating Brick",
+      "Connections": "{{Connection|Nexus}}, {{Connection|FC World}}, {{Connection|Snow World|chaser_type=Catch|isolation_type=DeadEnd|misc_label=both an isolated section connection and a chaser one are present}}, {{Connection|Monochrome Neon Maze}}",
+      "Map ID": "0003 (Main Area), 0014 (Noise), 0037 (Orange Bricks Path), 0038 (Sword Room) }}"
+    },
+    "description": "Blood World is a world accessible from the red door with an eye in the Nexus."
+  },
+  "15": {
+    "name": "FC World",
+    "wiki": "https://yume.wiki/scarynikki/FC_World",
+    "mapIds": [
+      2,
+      7,
+      15
+    ],
+    "metadata": {
+      "headercolor": "#008C00",
+      "headerfontcolor": "#000000",
+      "image": "scaryNikki_FCWorld.png",
+      "JapaneseName": "FC世界",
+      "Name": "Efushī Sekai, FC World",
+      "NPCS": "FC Sea Monster, FC Birds, FC Monster",
+      "Connections": "{{Connection|Blood World}}, {{Connection|Deep Sea}}, {{Connection|Monochrome World}}",
+      "Map ID": "0002 (To Monochrome World), 0007 (Dungeon), 0015 (Main Area) }}"
+    },
+    "description": "FC World is a world accessible from a staircase in Blood World."
+  },
+  "16": {
+    "name": "Green Cubes World",
+    "wiki": "https://yume.wiki/scarynikki/Green_Cubes_World",
+    "mapIds": [
+      16,
+      20
+    ],
+    "metadata": {
+      "headercolor": "#219419",
+      "headerfontcolor": "#380000",
+      "image": "scaryNikki_GreenCubesWorld.png",
+      "JapaneseName": "ブロック世界",
+      "Name": "Burokku Sekai, Block World",
+      "Events": "Sus Mogus",
+      "NPCS": "Suspicious Guy, Hollow Titan",
+      "Connections": "{{Connection|Rainbow Tiles World}}, {{Connection|Sewers}}",
+      "Map ID": "0016 (Main Area), 0020 (Room) }}"
+    },
+    "description": "Green Cubes World is a world accessible from the Spikes Plaza in Rainbow Tiles World."
+  },
+  "17": {
+    "name": "School",
+    "wiki": "https://yume.wiki/scarynikki/School",
+    "mapIds": [
+      13,
+      17,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#424252",
+      "headerfontcolor": "#79C47D",
+      "image": "scaryNikki_School.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Events": "Flight",
+      "NPCS": "Students, Flesh Monster, Yufgvi Dcpmnnr",
+      "Connections": "{{Connection|Monochrome Neon Maze}}, {{Connection|Dark Forest}}, {{Connection|WIP|unlock_conditions=Reach the end of the Dragon Flight event.|one_way_type=NoReturn}}",
+      "Map ID": "0013 (Main Area), 0017 (Roof), 0066 (Flight Event) }}"
+    },
+    "description": "School is a world accessible from a white door in Monochrome Neon Maze."
+  },
+  "18": {
+    "name": "Neon World",
+    "wiki": "https://yume.wiki/scarynikki/Neon_World",
+    "mapIds": [
+      18,
+      19
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#06F1FC",
+      "image": "scaryNikki_NeonWorld.png",
+      "JapaneseName": "ネオン世界",
+      "Name": "Neon Sekai, Neon World",
+      "Effects": "Pixel",
+      "NPCS": "Colorful Pixel, Neon Partygoers",
+      "Connections": "{{Connection|Rain World}}",
+      "Map ID": "0018 (Pixel), 0019 (Main Area) }}"
+    },
+    "description": "Neon World is a world accessible from a tunnel entrance in Rain World."
+  },
+  "19": {
+    "name": "Neon World",
+    "wiki": "https://yume.wiki/scarynikki/Neon_World",
+    "mapIds": [
+      18,
+      19
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#06F1FC",
+      "image": "scaryNikki_NeonWorld.png",
+      "JapaneseName": "ネオン世界",
+      "Name": "Neon Sekai, Neon World",
+      "Effects": "Pixel",
+      "NPCS": "Colorful Pixel, Neon Partygoers",
+      "Connections": "{{Connection|Rain World}}",
+      "Map ID": "0018 (Pixel), 0019 (Main Area) }}"
+    },
+    "description": "Neon World is a world accessible from a tunnel entrance in Rain World."
+  },
+  "20": {
+    "name": "Green Cubes World",
+    "wiki": "https://yume.wiki/scarynikki/Green_Cubes_World",
+    "mapIds": [
+      16,
+      20
+    ],
+    "metadata": {
+      "headercolor": "#219419",
+      "headerfontcolor": "#380000",
+      "image": "scaryNikki_GreenCubesWorld.png",
+      "JapaneseName": "ブロック世界",
+      "Name": "Burokku Sekai, Block World",
+      "Events": "Sus Mogus",
+      "NPCS": "Suspicious Guy, Hollow Titan",
+      "Connections": "{{Connection|Rainbow Tiles World}}, {{Connection|Sewers}}",
+      "Map ID": "0016 (Main Area), 0020 (Room) }}"
+    },
+    "description": "Green Cubes World is a world accessible from the Spikes Plaza in Rainbow Tiles World."
+  },
+  "21": {
+    "name": "Snow World",
+    "wiki": "https://yume.wiki/scarynikki/Snow_World",
+    "mapIds": [
+      21,
+      26,
+      59,
+      60,
+      61,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#DEF7F7",
+      "headerfontcolor": "#1F7893",
+      "image": "scaryNikki_SnowWorld.png",
+      "caption": "Left to the entrance from Cthulhu.",
+      "JapaneseName": "雪の世界",
+      "Name": "Yuki no Sekai, Snow World",
+      "Effects": "Flame Hair",
+      "NPCS": "Burning Snowman, Frozen Student, Chill snowman",
+      "Connections": "{{Connection|Cthulhu|one_way_type=NoEntry}}, {{Connection|Blood World|chaser_type=Trap|isolation_type=Return|misc_label=both an isolated section connection and a chaser one are present}}, {{Connection|Rainbow Tiles World|chaser_type=Trap}}, {{Connection|Minecrap|effects_needed=Flame Hair|one_way_type=NoReturn}}",
+      "Map ID": "0021 (Main Area), 0026 (don't go there), 0059, 0060, 0061, 0062 (Igloo x4) }}"
+    },
+    "description": "Snow World is a world accessible from a butterfly with an eye in Cthulhu."
+  },
+  "22": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/scarynikki/Bedroom",
+    "mapIds": [
+      22,
+      23,
+      35,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#FCCFD5",
+      "headerfontcolor": "#5E286B",
+      "image": "scaryNikki_Bedroom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 怖い部屋, Kowai Heya, Scary Room",
+      "Events": "End 1, Green Computer",
+      "NPCS": "Red Sun",
+      "Connections": "{{Connection|Nexus}}",
+      "Map ID": "0022 (Bedroom), 0023 (Balcony), 0035 (Dream Room), 0036 (Dream Balcony) }}"
+    },
+    "description": "Bedroom is the game's starting point, and where Sanpurutsuki resides."
+  },
+  "23": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/scarynikki/Bedroom",
+    "mapIds": [
+      22,
+      23,
+      35,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#FCCFD5",
+      "headerfontcolor": "#5E286B",
+      "image": "scaryNikki_Bedroom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 怖い部屋, Kowai Heya, Scary Room",
+      "Events": "End 1, Green Computer",
+      "NPCS": "Red Sun",
+      "Connections": "{{Connection|Nexus}}",
+      "Map ID": "0022 (Bedroom), 0023 (Balcony), 0035 (Dream Room), 0036 (Dream Balcony) }}"
+    },
+    "description": "Bedroom is the game's starting point, and where Sanpurutsuki resides."
+  },
+  "24": {
+    "name": "Dark Forest",
+    "wiki": "https://yume.wiki/scarynikki/Dark_Forest",
+    "mapIds": [
+      24,
+      25,
+      78
+    ],
+    "metadata": {
+      "headercolor": "#162115",
+      "headerfontcolor": "#349393",
+      "image": "scaryNikki_DarkForest.png",
+      "JapaneseName": "暗い森",
+      "Name": "Kurai Mori, Dark Forest",
+      "Events": "Forest Fire",
+      "NPCS": "Forest Spirits",
+      "Connections": "{{Connection|School}}, {{Connection|Cthulhu}}, {{Connection|Vaporwave Passage}}, {{Connection|Green Sea|unlock_conditions=Reach the end of the Forest Fire event.|one_way_type=NoReturn}}",
+      "Map ID": "0024 (Entrance), 0025 (Main Area), 0078 (Burnt Forest) }}"
+    },
+    "description": "Dark Forest is a world accessible from the entrance on the bottom right of School."
+  },
+  "25": {
+    "name": "Dark Forest",
+    "wiki": "https://yume.wiki/scarynikki/Dark_Forest",
+    "mapIds": [
+      24,
+      25,
+      78
+    ],
+    "metadata": {
+      "headercolor": "#162115",
+      "headerfontcolor": "#349393",
+      "image": "scaryNikki_DarkForest.png",
+      "JapaneseName": "暗い森",
+      "Name": "Kurai Mori, Dark Forest",
+      "Events": "Forest Fire",
+      "NPCS": "Forest Spirits",
+      "Connections": "{{Connection|School}}, {{Connection|Cthulhu}}, {{Connection|Vaporwave Passage}}, {{Connection|Green Sea|unlock_conditions=Reach the end of the Forest Fire event.|one_way_type=NoReturn}}",
+      "Map ID": "0024 (Entrance), 0025 (Main Area), 0078 (Burnt Forest) }}"
+    },
+    "description": "Dark Forest is a world accessible from the entrance on the bottom right of School."
+  },
+  "26": {
+    "name": "Snow World",
+    "wiki": "https://yume.wiki/scarynikki/Snow_World",
+    "mapIds": [
+      21,
+      26,
+      59,
+      60,
+      61,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#DEF7F7",
+      "headerfontcolor": "#1F7893",
+      "image": "scaryNikki_SnowWorld.png",
+      "caption": "Left to the entrance from Cthulhu.",
+      "JapaneseName": "雪の世界",
+      "Name": "Yuki no Sekai, Snow World",
+      "Effects": "Flame Hair",
+      "NPCS": "Burning Snowman, Frozen Student, Chill snowman",
+      "Connections": "{{Connection|Cthulhu|one_way_type=NoEntry}}, {{Connection|Blood World|chaser_type=Trap|isolation_type=Return|misc_label=both an isolated section connection and a chaser one are present}}, {{Connection|Rainbow Tiles World|chaser_type=Trap}}, {{Connection|Minecrap|effects_needed=Flame Hair|one_way_type=NoReturn}}",
+      "Map ID": "0021 (Main Area), 0026 (don't go there), 0059, 0060, 0061, 0062 (Igloo x4) }}"
+    },
+    "description": "Snow World is a world accessible from a butterfly with an eye in Cthulhu."
+  },
+  "27": {
+    "name": "Rain World",
+    "wiki": "https://yume.wiki/scarynikki/Rain_World",
+    "mapIds": [
+      27
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#0D7666",
+      "image": "scaryNikki_RainWorld.png",
+      "JapaneseName": "水たまりと街灯",
+      "Name": "Mizutamari to Gaitō, Puddles and Streetlights",
+      "Connections": "{{Connection|Sewers}}, {{Connection|Neon World}}, {{Connection|Birthday World}}",
+      "Map ID": "0027 }}"
+    },
+    "description": "Rain World is a world accessible from a light in Sewers."
+  },
+  "28": {
+    "name": "Rainbow Tiles World",
+    "wiki": "https://yume.wiki/scarynikki/Rainbow_Tiles_World",
+    "mapIds": [
+      6,
+      28,
+      29
+    ],
+    "metadata": {
+      "headercolor": "#000500",
+      "headerfontcolor": "#00FC00",
+      "image": "scaryNikki_RainbowTilesWorld.png",
+      "JapaneseName": "落書きの世界",
+      "Name": "Rakugaki no Sekai, Doodles World",
+      "Effects": "Rocket",
+      "NPCS": "Flying Rocket, Shadow Creature, Bully Student",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Green Cubes World}}, {{Connection|Snow World|chaser_type=Catch}}",
+      "Map ID": "0006 (Main Area), 0028 (Main Area Dark), 0029 (Spikes Plaza) }}"
+    },
+    "description": "Rainbow Tiles World is a world accessible from the pink door in the Nexus."
+  },
+  "29": {
+    "name": "Rainbow Tiles World",
+    "wiki": "https://yume.wiki/scarynikki/Rainbow_Tiles_World",
+    "mapIds": [
+      6,
+      28,
+      29
+    ],
+    "metadata": {
+      "headercolor": "#000500",
+      "headerfontcolor": "#00FC00",
+      "image": "scaryNikki_RainbowTilesWorld.png",
+      "JapaneseName": "落書きの世界",
+      "Name": "Rakugaki no Sekai, Doodles World",
+      "Effects": "Rocket",
+      "NPCS": "Flying Rocket, Shadow Creature, Bully Student",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Green Cubes World}}, {{Connection|Snow World|chaser_type=Catch}}",
+      "Map ID": "0006 (Main Area), 0028 (Main Area Dark), 0029 (Spikes Plaza) }}"
+    },
+    "description": "Rainbow Tiles World is a world accessible from the pink door in the Nexus."
+  },
+  "31": {
+    "name": "Monochrome World",
+    "wiki": "https://yume.wiki/scarynikki/Monochrome_World",
+    "mapIds": [
+      31,
+      32
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000000",
+      "image": "scaryNikki_MonochromeWorld.png",
+      "caption": "Entrance from FC World.",
+      "JapaneseName": "白黒世界",
+      "Name": "Shirokuro Sekai, Monochrome World",
+      "NPCS": "White Cat",
+      "Connections": "{{Connection|FC World}}, {{Connection|Twilight Lake}}, {{Connection|Sewers|one_way_type=NoEntry}}",
+      "Map ID": "0031 (Main Area), 0032 (To FC World) }}"
+    },
+    "description": "Monochrome World is a world accessible from the dungeon in FC World."
+  },
+  "32": {
+    "name": "Monochrome World",
+    "wiki": "https://yume.wiki/scarynikki/Monochrome_World",
+    "mapIds": [
+      31,
+      32
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000000",
+      "image": "scaryNikki_MonochromeWorld.png",
+      "caption": "Entrance from FC World.",
+      "JapaneseName": "白黒世界",
+      "Name": "Shirokuro Sekai, Monochrome World",
+      "NPCS": "White Cat",
+      "Connections": "{{Connection|FC World}}, {{Connection|Twilight Lake}}, {{Connection|Sewers|one_way_type=NoEntry}}",
+      "Map ID": "0031 (Main Area), 0032 (To FC World) }}"
+    },
+    "description": "Monochrome World is a world accessible from the dungeon in FC World."
+  },
+  "33": {
+    "name": "Twilight Lake",
+    "wiki": "https://yume.wiki/scarynikki/Twilight_Lake",
+    "mapIds": [
+      33,
+      67
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#865BE1",
+      "image": "scaryNikki_TwilightLake.png",
+      "JapaneseName": "暗がり水辺",
+      "Name": "Kuragari Mizube, Waterside Darkness",
+      "Effects": "Antlion",
+      "NPCS": "Antlion",
+      "Connections": "{{Connection|Monochrome World}}",
+      "Map ID": "0033 (Main Area), 0067 (Antlion) }}"
+    },
+    "description": "Twilight Lake is a world accessible from an entryway in Monochrome World."
+  },
+  "34": {
+    "name": "Cthulhu",
+    "wiki": "https://yume.wiki/scarynikki/Cthulhu",
+    "mapIds": [
+      34
+    ],
+    "metadata": {
+      "headercolor": "#4F4F4F",
+      "headerfontcolor": "#08EF73",
+      "image": "scaryNikki_Cthulhu.png",
+      "JapaneseName": "クトゥルフ",
+      "Name": "Kuturufu, Cthulhu",
+      "NPCS": "Butterfl-eye, Eldritch Creatures",
+      "Connections": "{{Connection|Dark Forest}}, {{Connection|Snow World|one_way_type=NoReturn}}",
+      "Map ID": "0034 }}"
+    },
+    "description": "Cthulhu is a world accessible from a pentagram in Dark Forest."
+  },
+  "35": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/scarynikki/Bedroom",
+    "mapIds": [
+      22,
+      23,
+      35,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#FCCFD5",
+      "headerfontcolor": "#5E286B",
+      "image": "scaryNikki_Bedroom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 怖い部屋, Kowai Heya, Scary Room",
+      "Events": "End 1, Green Computer",
+      "NPCS": "Red Sun",
+      "Connections": "{{Connection|Nexus}}",
+      "Map ID": "0022 (Bedroom), 0023 (Balcony), 0035 (Dream Room), 0036 (Dream Balcony) }}"
+    },
+    "description": "Bedroom is the game's starting point, and where Sanpurutsuki resides."
+  },
+  "36": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/scarynikki/Bedroom",
+    "mapIds": [
+      22,
+      23,
+      35,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#FCCFD5",
+      "headerfontcolor": "#5E286B",
+      "image": "scaryNikki_Bedroom.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 怖い部屋, Kowai Heya, Scary Room",
+      "Events": "End 1, Green Computer",
+      "NPCS": "Red Sun",
+      "Connections": "{{Connection|Nexus}}",
+      "Map ID": "0022 (Bedroom), 0023 (Balcony), 0035 (Dream Room), 0036 (Dream Balcony) }}"
+    },
+    "description": "Bedroom is the game's starting point, and where Sanpurutsuki resides."
+  },
+  "37": {
+    "name": "Blood World",
+    "wiki": "https://yume.wiki/scarynikki/Blood_World",
+    "mapIds": [
+      3,
+      14,
+      37,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#B50000",
+      "headerfontcolor": "#F1C8C1",
+      "image": "scaryNikki_BloodWorld.png",
+      "JapaneseName": "血まみれ世界",
+      "Name": "Chimamire Sekai, Bloody World",
+      "Effects": "Omega Sword",
+      "NPCS": "Bully Student, Stickman Body, Drawertsuki, Arms, Floating Brick",
+      "Connections": "{{Connection|Nexus}}, {{Connection|FC World}}, {{Connection|Snow World|chaser_type=Catch|isolation_type=DeadEnd|misc_label=both an isolated section connection and a chaser one are present}}, {{Connection|Monochrome Neon Maze}}",
+      "Map ID": "0003 (Main Area), 0014 (Noise), 0037 (Orange Bricks Path), 0038 (Sword Room) }}"
+    },
+    "description": "Blood World is a world accessible from the red door with an eye in the Nexus."
+  },
+  "38": {
+    "name": "Blood World",
+    "wiki": "https://yume.wiki/scarynikki/Blood_World",
+    "mapIds": [
+      3,
+      14,
+      37,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#B50000",
+      "headerfontcolor": "#F1C8C1",
+      "image": "scaryNikki_BloodWorld.png",
+      "JapaneseName": "血まみれ世界",
+      "Name": "Chimamire Sekai, Bloody World",
+      "Effects": "Omega Sword",
+      "NPCS": "Bully Student, Stickman Body, Drawertsuki, Arms, Floating Brick",
+      "Connections": "{{Connection|Nexus}}, {{Connection|FC World}}, {{Connection|Snow World|chaser_type=Catch|isolation_type=DeadEnd|misc_label=both an isolated section connection and a chaser one are present}}, {{Connection|Monochrome Neon Maze}}",
+      "Map ID": "0003 (Main Area), 0014 (Noise), 0037 (Orange Bricks Path), 0038 (Sword Room) }}"
+    },
+    "description": "Blood World is a world accessible from the red door with an eye in the Nexus."
+  },
+  "39": {
+    "name": "Deep Sea",
+    "wiki": "https://yume.wiki/scarynikki/Deep_Sea",
+    "mapIds": [
+      39
+    ],
+    "metadata": {
+      "headercolor": "#000058",
+      "headerfontcolor": "#449957",
+      "image": "scaryNikki_DeepSea.png",
+      "JapaneseName": "深海",
+      "Name": "Shinkai, Deep Sea",
+      "Connections": "{{Connection|FC World}}, {{Connection|Hospital}}",
+      "Map ID": "0039 }}"
+    },
+    "description": "Deep Sea is a world accessible from the Sea Monster in FC World."
+  },
+  "41": {
+    "name": "Hospital",
+    "wiki": "https://yume.wiki/scarynikki/Hospital",
+    "mapIds": [
+      41,
+      1,
+      42,
+      43,
+      2,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#CCF4FF",
+      "headerfontcolor": "#397189",
+      "image": "scaryNikki_Hospital.png",
+      "JapaneseName": "病院",
+      "Name": "Byōin, Hospital",
+      "NPCS": "Ghostly Patient, Hospital Starfish",
+      "Connections": "{{Connection|Deep Sea}}, {{Connection|Green Teleport Area}}",
+      "Map ID": "0041 (Floor 1), 0042 (Room), 0043 (Floor 2), 0051 (To Green Teleport Area) }}"
+    },
+    "description": "Hospital is a world accessible from a lightblue building in Deep Sea."
+  },
+  "42": {
+    "name": "Hospital",
+    "wiki": "https://yume.wiki/scarynikki/Hospital",
+    "mapIds": [
+      41,
+      1,
+      42,
+      43,
+      2,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#CCF4FF",
+      "headerfontcolor": "#397189",
+      "image": "scaryNikki_Hospital.png",
+      "JapaneseName": "病院",
+      "Name": "Byōin, Hospital",
+      "NPCS": "Ghostly Patient, Hospital Starfish",
+      "Connections": "{{Connection|Deep Sea}}, {{Connection|Green Teleport Area}}",
+      "Map ID": "0041 (Floor 1), 0042 (Room), 0043 (Floor 2), 0051 (To Green Teleport Area) }}"
+    },
+    "description": "Hospital is a world accessible from a lightblue building in Deep Sea."
+  },
+  "43": {
+    "name": "Hospital",
+    "wiki": "https://yume.wiki/scarynikki/Hospital",
+    "mapIds": [
+      41,
+      1,
+      42,
+      43,
+      2,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#CCF4FF",
+      "headerfontcolor": "#397189",
+      "image": "scaryNikki_Hospital.png",
+      "JapaneseName": "病院",
+      "Name": "Byōin, Hospital",
+      "NPCS": "Ghostly Patient, Hospital Starfish",
+      "Connections": "{{Connection|Deep Sea}}, {{Connection|Green Teleport Area}}",
+      "Map ID": "0041 (Floor 1), 0042 (Room), 0043 (Floor 2), 0051 (To Green Teleport Area) }}"
+    },
+    "description": "Hospital is a world accessible from a lightblue building in Deep Sea."
+  },
+  "45": {
+    "name": "Desert",
+    "wiki": "https://yume.wiki/scarynikki/Desert",
+    "mapIds": [
+      45,
+      46,
+      48,
+      84
+    ],
+    "metadata": {
+      "headercolor": "#EDF17E",
+      "headerfontcolor": "#915D1D",
+      "image": "scaryNikki_Desert.png",
+      "JapaneseName": "砂漠",
+      "Name": "Sabaku, Desert",
+      "NPCS": "Lone Cactus, Party Cacti",
+      "Connections": "{{Connection|Forest World}}, {{Connection|Lava Docks}}",
+      "Map ID": "0045 (Main Area), 0046 (Beginning of Ladder), 0048 (Ladder), 0084 (Party) }}"
+    },
+    "description": "Desert is a world accessible from a black entrance with vines in Forest World."
+  },
+  "46": {
+    "name": "Desert",
+    "wiki": "https://yume.wiki/scarynikki/Desert",
+    "mapIds": [
+      45,
+      46,
+      48,
+      84
+    ],
+    "metadata": {
+      "headercolor": "#EDF17E",
+      "headerfontcolor": "#915D1D",
+      "image": "scaryNikki_Desert.png",
+      "JapaneseName": "砂漠",
+      "Name": "Sabaku, Desert",
+      "NPCS": "Lone Cactus, Party Cacti",
+      "Connections": "{{Connection|Forest World}}, {{Connection|Lava Docks}}",
+      "Map ID": "0045 (Main Area), 0046 (Beginning of Ladder), 0048 (Ladder), 0084 (Party) }}"
+    },
+    "description": "Desert is a world accessible from a black entrance with vines in Forest World."
+  },
+  "48": {
+    "name": "Desert",
+    "wiki": "https://yume.wiki/scarynikki/Desert",
+    "mapIds": [
+      45,
+      46,
+      48,
+      84
+    ],
+    "metadata": {
+      "headercolor": "#EDF17E",
+      "headerfontcolor": "#915D1D",
+      "image": "scaryNikki_Desert.png",
+      "JapaneseName": "砂漠",
+      "Name": "Sabaku, Desert",
+      "NPCS": "Lone Cactus, Party Cacti",
+      "Connections": "{{Connection|Forest World}}, {{Connection|Lava Docks}}",
+      "Map ID": "0045 (Main Area), 0046 (Beginning of Ladder), 0048 (Ladder), 0084 (Party) }}"
+    },
+    "description": "Desert is a world accessible from a black entrance with vines in Forest World."
+  },
+  "49": {
+    "name": "Lava Docks",
+    "wiki": "https://yume.wiki/scarynikki/Lava_Docks",
+    "mapIds": [
+      49,
+      50,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#600000",
+      "headerfontcolor": "#FFD000",
+      "image": "scaryNikki_LavaDocks.png",
+      "JapaneseName": "まばゆい地底",
+      "Name": "Mabayui Chitei, Dazzling Underground",
+      "Effects": "Dragon",
+      "NPCS": "Lone Volcanologist, Volcanologist Couples, Dragon, Beholder, Cool Fish",
+      "Connections": "{{Connection|Desert}}",
+      "Map ID": "0049 (Main Area), 0050 (People Holding Hands), 0052 (The Dragon) }}"
+    },
+    "description": "Lava Docks is a world accessible by going down a ladder in Desert."
+  },
+  "50": {
+    "name": "Lava Docks",
+    "wiki": "https://yume.wiki/scarynikki/Lava_Docks",
+    "mapIds": [
+      49,
+      50,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#600000",
+      "headerfontcolor": "#FFD000",
+      "image": "scaryNikki_LavaDocks.png",
+      "JapaneseName": "まばゆい地底",
+      "Name": "Mabayui Chitei, Dazzling Underground",
+      "Effects": "Dragon",
+      "NPCS": "Lone Volcanologist, Volcanologist Couples, Dragon, Beholder, Cool Fish",
+      "Connections": "{{Connection|Desert}}",
+      "Map ID": "0049 (Main Area), 0050 (People Holding Hands), 0052 (The Dragon) }}"
+    },
+    "description": "Lava Docks is a world accessible by going down a ladder in Desert."
+  },
+  "51": {
+    "name": "Hospital",
+    "wiki": "https://yume.wiki/scarynikki/Hospital",
+    "mapIds": [
+      41,
+      1,
+      42,
+      43,
+      2,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#CCF4FF",
+      "headerfontcolor": "#397189",
+      "image": "scaryNikki_Hospital.png",
+      "JapaneseName": "病院",
+      "Name": "Byōin, Hospital",
+      "NPCS": "Ghostly Patient, Hospital Starfish",
+      "Connections": "{{Connection|Deep Sea}}, {{Connection|Green Teleport Area}}",
+      "Map ID": "0041 (Floor 1), 0042 (Room), 0043 (Floor 2), 0051 (To Green Teleport Area) }}"
+    },
+    "description": "Hospital is a world accessible from a lightblue building in Deep Sea."
+  },
+  "52": {
+    "name": "Lava Docks",
+    "wiki": "https://yume.wiki/scarynikki/Lava_Docks",
+    "mapIds": [
+      49,
+      50,
+      52
+    ],
+    "metadata": {
+      "headercolor": "#600000",
+      "headerfontcolor": "#FFD000",
+      "image": "scaryNikki_LavaDocks.png",
+      "JapaneseName": "まばゆい地底",
+      "Name": "Mabayui Chitei, Dazzling Underground",
+      "Effects": "Dragon",
+      "NPCS": "Lone Volcanologist, Volcanologist Couples, Dragon, Beholder, Cool Fish",
+      "Connections": "{{Connection|Desert}}",
+      "Map ID": "0049 (Main Area), 0050 (People Holding Hands), 0052 (The Dragon) }}"
+    },
+    "description": "Lava Docks is a world accessible by going down a ladder in Desert."
+  },
+  "54": {
+    "name": "Guys World",
+    "wiki": "https://yume.wiki/scarynikki/Guys_World",
+    "mapIds": [
+      54,
+      55,
+      56,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#311D47",
+      "headerfontcolor": "#F76BA5",
+      "image": "scaryNikki_GuysWorld.png",
+      "JapaneseName": "二本足水路",
+      "Name": "Nihon Ashi Suiro, Two-legged Waterway",
+      "Events": "FALL DOWN ON GROUND",
+      "NPCS": "Collared Snake, SAND, Sleeper",
+      "Connections": "{{Connection|Forest World}}, {{Connection|aaaaa|effects_needed=Pixel, Omega Sword|chaser_type=Trap|misc_label=both a normal connection and a chaser one are present}}, {{Connection|Green Sea|effects_required=Dragon|one_way_type=NoReturn}}",
+      "Map ID": "0054 (Main Area), 0055 (The Stair), 0056 (Guys Room), 0081 (Connection to Green Sea) }}"
+    },
+    "description": "Guys World is a world accessible by going between 2 guys in Forest World. It is a parody of the Number World from Yume Nikki."
+  },
+  "55": {
+    "name": "Guys World",
+    "wiki": "https://yume.wiki/scarynikki/Guys_World",
+    "mapIds": [
+      54,
+      55,
+      56,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#311D47",
+      "headerfontcolor": "#F76BA5",
+      "image": "scaryNikki_GuysWorld.png",
+      "JapaneseName": "二本足水路",
+      "Name": "Nihon Ashi Suiro, Two-legged Waterway",
+      "Events": "FALL DOWN ON GROUND",
+      "NPCS": "Collared Snake, SAND, Sleeper",
+      "Connections": "{{Connection|Forest World}}, {{Connection|aaaaa|effects_needed=Pixel, Omega Sword|chaser_type=Trap|misc_label=both a normal connection and a chaser one are present}}, {{Connection|Green Sea|effects_required=Dragon|one_way_type=NoReturn}}",
+      "Map ID": "0054 (Main Area), 0055 (The Stair), 0056 (Guys Room), 0081 (Connection to Green Sea) }}"
+    },
+    "description": "Guys World is a world accessible by going between 2 guys in Forest World. It is a parody of the Number World from Yume Nikki."
+  },
+  "56": {
+    "name": "Guys World",
+    "wiki": "https://yume.wiki/scarynikki/Guys_World",
+    "mapIds": [
+      54,
+      55,
+      56,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#311D47",
+      "headerfontcolor": "#F76BA5",
+      "image": "scaryNikki_GuysWorld.png",
+      "JapaneseName": "二本足水路",
+      "Name": "Nihon Ashi Suiro, Two-legged Waterway",
+      "Events": "FALL DOWN ON GROUND",
+      "NPCS": "Collared Snake, SAND, Sleeper",
+      "Connections": "{{Connection|Forest World}}, {{Connection|aaaaa|effects_needed=Pixel, Omega Sword|chaser_type=Trap|misc_label=both a normal connection and a chaser one are present}}, {{Connection|Green Sea|effects_required=Dragon|one_way_type=NoReturn}}",
+      "Map ID": "0054 (Main Area), 0055 (The Stair), 0056 (Guys Room), 0081 (Connection to Green Sea) }}"
+    },
+    "description": "Guys World is a world accessible by going between 2 guys in Forest World. It is a parody of the Number World from Yume Nikki."
+  },
+  "57": {
+    "name": "Aaaaa",
+    "wiki": "https://yume.wiki/scarynikki/Aaaaa",
+    "mapIds": [
+      57,
+      87
+    ],
+    "metadata": {
+      "headercolor": "#040038",
+      "headerfontcolor": "#F50000",
+      "image": "scaryNikki_aaaaa.png",
+      "JapaneseName": "二本足水路：荒野",
+      "Name": "Nihon Ashi Suiro: Kōya, Two-legged Waterway: Wilderness",
+      "NPCS": "Bully Students, Drawer Mimics",
+      "Connections": "{{Connection|Guys World|chaser_type=Catch|misc_label=both a normal connection and a chaser one are present}}",
+      "Map ID": "0057 (Main Area), 0087 (Amogus) }}"
+    },
+    "description": "aaaaa is a world accessible by attacking the Sleeper in Guys World."
+  },
+  "58": {
+    "name": "Sewers",
+    "wiki": "https://yume.wiki/scarynikki/Sewers",
+    "mapIds": [
+      12,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#193A3A",
+      "headerfontcolor": "#32B380",
+      "image": "scaryNikki_Sewers.png",
+      "JapaneseName": "下水道",
+      "Name": "Gesuidō, Sewer System",
+      "NPCS": "Monochrome Titan",
+      "Connections": "{{Connection|Green Cubes World}}, {{Connection|Rain World}}, {{Connection|Monochrome World|one_way_type=NoReturn}}",
+      "Map ID": "0012 (Main Area), 0058 (To Monochrome World) }}"
+    },
+    "description": "Sewers is a world accessible from a vent in Green Cubes World."
+  },
+  "59": {
+    "name": "Snow World",
+    "wiki": "https://yume.wiki/scarynikki/Snow_World",
+    "mapIds": [
+      21,
+      26,
+      59,
+      60,
+      61,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#DEF7F7",
+      "headerfontcolor": "#1F7893",
+      "image": "scaryNikki_SnowWorld.png",
+      "caption": "Left to the entrance from Cthulhu.",
+      "JapaneseName": "雪の世界",
+      "Name": "Yuki no Sekai, Snow World",
+      "Effects": "Flame Hair",
+      "NPCS": "Burning Snowman, Frozen Student, Chill snowman",
+      "Connections": "{{Connection|Cthulhu|one_way_type=NoEntry}}, {{Connection|Blood World|chaser_type=Trap|isolation_type=Return|misc_label=both an isolated section connection and a chaser one are present}}, {{Connection|Rainbow Tiles World|chaser_type=Trap}}, {{Connection|Minecrap|effects_needed=Flame Hair|one_way_type=NoReturn}}",
+      "Map ID": "0021 (Main Area), 0026 (don't go there), 0059, 0060, 0061, 0062 (Igloo x4) }}"
+    },
+    "description": "Snow World is a world accessible from a butterfly with an eye in Cthulhu."
+  },
+  "60": {
+    "name": "Snow World",
+    "wiki": "https://yume.wiki/scarynikki/Snow_World",
+    "mapIds": [
+      21,
+      26,
+      59,
+      60,
+      61,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#DEF7F7",
+      "headerfontcolor": "#1F7893",
+      "image": "scaryNikki_SnowWorld.png",
+      "caption": "Left to the entrance from Cthulhu.",
+      "JapaneseName": "雪の世界",
+      "Name": "Yuki no Sekai, Snow World",
+      "Effects": "Flame Hair",
+      "NPCS": "Burning Snowman, Frozen Student, Chill snowman",
+      "Connections": "{{Connection|Cthulhu|one_way_type=NoEntry}}, {{Connection|Blood World|chaser_type=Trap|isolation_type=Return|misc_label=both an isolated section connection and a chaser one are present}}, {{Connection|Rainbow Tiles World|chaser_type=Trap}}, {{Connection|Minecrap|effects_needed=Flame Hair|one_way_type=NoReturn}}",
+      "Map ID": "0021 (Main Area), 0026 (don't go there), 0059, 0060, 0061, 0062 (Igloo x4) }}"
+    },
+    "description": "Snow World is a world accessible from a butterfly with an eye in Cthulhu."
+  },
+  "61": {
+    "name": "Snow World",
+    "wiki": "https://yume.wiki/scarynikki/Snow_World",
+    "mapIds": [
+      21,
+      26,
+      59,
+      60,
+      61,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#DEF7F7",
+      "headerfontcolor": "#1F7893",
+      "image": "scaryNikki_SnowWorld.png",
+      "caption": "Left to the entrance from Cthulhu.",
+      "JapaneseName": "雪の世界",
+      "Name": "Yuki no Sekai, Snow World",
+      "Effects": "Flame Hair",
+      "NPCS": "Burning Snowman, Frozen Student, Chill snowman",
+      "Connections": "{{Connection|Cthulhu|one_way_type=NoEntry}}, {{Connection|Blood World|chaser_type=Trap|isolation_type=Return|misc_label=both an isolated section connection and a chaser one are present}}, {{Connection|Rainbow Tiles World|chaser_type=Trap}}, {{Connection|Minecrap|effects_needed=Flame Hair|one_way_type=NoReturn}}",
+      "Map ID": "0021 (Main Area), 0026 (don't go there), 0059, 0060, 0061, 0062 (Igloo x4) }}"
+    },
+    "description": "Snow World is a world accessible from a butterfly with an eye in Cthulhu."
+  },
+  "62": {
+    "name": "Snow World",
+    "wiki": "https://yume.wiki/scarynikki/Snow_World",
+    "mapIds": [
+      21,
+      26,
+      59,
+      60,
+      61,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#DEF7F7",
+      "headerfontcolor": "#1F7893",
+      "image": "scaryNikki_SnowWorld.png",
+      "caption": "Left to the entrance from Cthulhu.",
+      "JapaneseName": "雪の世界",
+      "Name": "Yuki no Sekai, Snow World",
+      "Effects": "Flame Hair",
+      "NPCS": "Burning Snowman, Frozen Student, Chill snowman",
+      "Connections": "{{Connection|Cthulhu|one_way_type=NoEntry}}, {{Connection|Blood World|chaser_type=Trap|isolation_type=Return|misc_label=both an isolated section connection and a chaser one are present}}, {{Connection|Rainbow Tiles World|chaser_type=Trap}}, {{Connection|Minecrap|effects_needed=Flame Hair|one_way_type=NoReturn}}",
+      "Map ID": "0021 (Main Area), 0026 (don't go there), 0059, 0060, 0061, 0062 (Igloo x4) }}"
+    },
+    "description": "Snow World is a world accessible from a butterfly with an eye in Cthulhu."
+  },
+  "63": {
+    "name": "Green Teleport Area",
+    "wiki": "https://yume.wiki/scarynikki/Green_Teleport_Area",
+    "mapIds": [
+      63,
+      64
+    ],
+    "metadata": {
+      "headercolor": "#C5F2E2",
+      "headerfontcolor": "#00756A",
+      "image": "scaryNikki_GreenTeleport.png",
+      "JapaneseName": "緑浮遊遺跡",
+      "Name": "Midori Fuyū Iseki, Green Floating Ruins",
+      "Connections": "{{Connection|Hospital}}, {{Connection|Venus|unlock_conditions=Use teleporters 20 times without leaving the area.|one_way_type=NoReturn}}",
+      "Map ID": "0063 (To Hospital), 0064 (Main Area) }}"
+    },
+    "description": "Green Teleport Area is a world accessible from the top of Hospital."
+  },
+  "64": {
+    "name": "Green Teleport Area",
+    "wiki": "https://yume.wiki/scarynikki/Green_Teleport_Area",
+    "mapIds": [
+      63,
+      64
+    ],
+    "metadata": {
+      "headercolor": "#C5F2E2",
+      "headerfontcolor": "#00756A",
+      "image": "scaryNikki_GreenTeleport.png",
+      "JapaneseName": "緑浮遊遺跡",
+      "Name": "Midori Fuyū Iseki, Green Floating Ruins",
+      "Connections": "{{Connection|Hospital}}, {{Connection|Venus|unlock_conditions=Use teleporters 20 times without leaving the area.|one_way_type=NoReturn}}",
+      "Map ID": "0063 (To Hospital), 0064 (Main Area) }}"
+    },
+    "description": "Green Teleport Area is a world accessible from the top of Hospital."
+  },
+  "65": {
+    "name": "Venus",
+    "wiki": "https://yume.wiki/scarynikki/Venus",
+    "mapIds": [
+      65
+    ],
+    "metadata": {
+      "headercolor": "#E2CD72",
+      "headerfontcolor": "#4C3B23",
+      "image": "scaryNikki_Venus.png",
+      "JapaneseName": "緑浮遊遺跡：金星",
+      "Name": "Midori Fuyū Iseki: Kinsei, Green Floating Ruins: Venus",
+      "Effects": "Fractal",
+      "NPCS": "Alien",
+      "Connections": "{{Connection|Green Teleport Area|one_way_type=NoEntry}}",
+      "Map ID": "0065 }}"
+    },
+    "description": "Venus is a world accessible from using teleporters 20 times in Green Teleport Area."
+  },
+  "66": {
+    "name": "School",
+    "wiki": "https://yume.wiki/scarynikki/School",
+    "mapIds": [
+      13,
+      17,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#424252",
+      "headerfontcolor": "#79C47D",
+      "image": "scaryNikki_School.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Events": "Flight",
+      "NPCS": "Students, Flesh Monster, Yufgvi Dcpmnnr",
+      "Connections": "{{Connection|Monochrome Neon Maze}}, {{Connection|Dark Forest}}, {{Connection|WIP|unlock_conditions=Reach the end of the Dragon Flight event.|one_way_type=NoReturn}}",
+      "Map ID": "0013 (Main Area), 0017 (Roof), 0066 (Flight Event) }}"
+    },
+    "description": "School is a world accessible from a white door in Monochrome Neon Maze."
+  },
+  "67": {
+    "name": "Twilight Lake",
+    "wiki": "https://yume.wiki/scarynikki/Twilight_Lake",
+    "mapIds": [
+      33,
+      67
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#865BE1",
+      "image": "scaryNikki_TwilightLake.png",
+      "JapaneseName": "暗がり水辺",
+      "Name": "Kuragari Mizube, Waterside Darkness",
+      "Effects": "Antlion",
+      "NPCS": "Antlion",
+      "Connections": "{{Connection|Monochrome World}}",
+      "Map ID": "0033 (Main Area), 0067 (Antlion) }}"
+    },
+    "description": "Twilight Lake is a world accessible from an entryway in Monochrome World."
+  },
+  "68": {
+    "name": "WIP",
+    "wiki": "https://yume.wiki/scarynikki/WIP",
+    "mapIds": [
+      68
+    ],
+    "metadata": {
+      "headercolor": "#7B7B7B",
+      "headerfontcolor": "#010007",
+      "image": "scaryNikki_WIP.png",
+      "JapaneseName": "作業中",
+      "Name": "Sagyōchū, Work in Progress",
+      "Effects": "Pear",
+      "NPCS": "Big pear, Construction Workers",
+      "Connections": "{{Connection|School|one_way_type=NoEntry}}",
+      "Map ID": "0068 }}"
+    },
+    "description": "WIP is a world accessible by doing the Flight event in School."
+  },
+  "75": {
+    "name": "Minecrap",
+    "wiki": "https://yume.wiki/scarynikki/Minecrap",
+    "mapIds": [
+      75,
+      76,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#3BCE56",
+      "headerfontcolor": "#454545",
+      "image": "scaryNikki_Minecrap.png",
+      "JapaneseName": "怖いクラフト",
+      "Name": "Kowai Kurafuto, Scary Craft, Scary Minecraft",
+      "Events": "Herobrine",
+      "NPCS": "Minecrap Sheep, SanpuruBrine, Frozen Student",
+      "Connections": "{{Connection|Snow World|one_way_type=NoEntry}}, {{Connection|Green Sea|unlock_conditions=Complete the Herobrine event and return to where it took place.|one_way_type=NoReturn}}",
+      "Map ID": "0075 (Main Area), 0076 (Caves), 0079 (House) }}"
+    },
+    "description": "Minecrap is a world accessible from unfreezing the Frozen Man in Snow World."
+  },
+  "76": {
+    "name": "Minecrap",
+    "wiki": "https://yume.wiki/scarynikki/Minecrap",
+    "mapIds": [
+      75,
+      76,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#3BCE56",
+      "headerfontcolor": "#454545",
+      "image": "scaryNikki_Minecrap.png",
+      "JapaneseName": "怖いクラフト",
+      "Name": "Kowai Kurafuto, Scary Craft, Scary Minecraft",
+      "Events": "Herobrine",
+      "NPCS": "Minecrap Sheep, SanpuruBrine, Frozen Student",
+      "Connections": "{{Connection|Snow World|one_way_type=NoEntry}}, {{Connection|Green Sea|unlock_conditions=Complete the Herobrine event and return to where it took place.|one_way_type=NoReturn}}",
+      "Map ID": "0075 (Main Area), 0076 (Caves), 0079 (House) }}"
+    },
+    "description": "Minecrap is a world accessible from unfreezing the Frozen Man in Snow World."
+  },
+  "78": {
+    "name": "Dark Forest",
+    "wiki": "https://yume.wiki/scarynikki/Dark_Forest",
+    "mapIds": [
+      24,
+      25,
+      78
+    ],
+    "metadata": {
+      "headercolor": "#162115",
+      "headerfontcolor": "#349393",
+      "image": "scaryNikki_DarkForest.png",
+      "JapaneseName": "暗い森",
+      "Name": "Kurai Mori, Dark Forest",
+      "Events": "Forest Fire",
+      "NPCS": "Forest Spirits",
+      "Connections": "{{Connection|School}}, {{Connection|Cthulhu}}, {{Connection|Vaporwave Passage}}, {{Connection|Green Sea|unlock_conditions=Reach the end of the Forest Fire event.|one_way_type=NoReturn}}",
+      "Map ID": "0024 (Entrance), 0025 (Main Area), 0078 (Burnt Forest) }}"
+    },
+    "description": "Dark Forest is a world accessible from the entrance on the bottom right of School."
+  },
+  "79": {
+    "name": "Minecrap",
+    "wiki": "https://yume.wiki/scarynikki/Minecrap",
+    "mapIds": [
+      75,
+      76,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#3BCE56",
+      "headerfontcolor": "#454545",
+      "image": "scaryNikki_Minecrap.png",
+      "JapaneseName": "怖いクラフト",
+      "Name": "Kowai Kurafuto, Scary Craft, Scary Minecraft",
+      "Events": "Herobrine",
+      "NPCS": "Minecrap Sheep, SanpuruBrine, Frozen Student",
+      "Connections": "{{Connection|Snow World|one_way_type=NoEntry}}, {{Connection|Green Sea|unlock_conditions=Complete the Herobrine event and return to where it took place.|one_way_type=NoReturn}}",
+      "Map ID": "0075 (Main Area), 0076 (Caves), 0079 (House) }}"
+    },
+    "description": "Minecrap is a world accessible from unfreezing the Frozen Man in Snow World."
+  },
+  "80": {
+    "name": "Lightningtsuki's Room",
+    "wiki": "https://yume.wiki/scarynikki/Lightningtsuki%27s_Room",
+    "mapIds": [
+      80,
+      90
+    ],
+    "metadata": {
+      "headercolor": "#4ABEC9",
+      "headerfontcolor": "#154651",
+      "image": "scaryNikki_LightningtsukiRoom.png",
+      "JapaneseName": "誕生日：彼の部屋",
+      "Name": "Tanjōbi: Kare no Heya, Birthday: His Room",
+      "Events": "Eyes",
+      "NPCS": "Lightningtsuki",
+      "Connections": "{{Connection|Birthday World}}",
+      "Map ID": "0080 (The room), 0090 (Dark Place) }}"
+    },
+    "description": "'''Lightningtsuki's Room''' is a world accessible from a purple pinecone house in Birthday World."
+  },
+  "81": {
+    "name": "Guys World",
+    "wiki": "https://yume.wiki/scarynikki/Guys_World",
+    "mapIds": [
+      54,
+      55,
+      56,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#311D47",
+      "headerfontcolor": "#F76BA5",
+      "image": "scaryNikki_GuysWorld.png",
+      "JapaneseName": "二本足水路",
+      "Name": "Nihon Ashi Suiro, Two-legged Waterway",
+      "Events": "FALL DOWN ON GROUND",
+      "NPCS": "Collared Snake, SAND, Sleeper",
+      "Connections": "{{Connection|Forest World}}, {{Connection|aaaaa|effects_needed=Pixel, Omega Sword|chaser_type=Trap|misc_label=both a normal connection and a chaser one are present}}, {{Connection|Green Sea|effects_required=Dragon|one_way_type=NoReturn}}",
+      "Map ID": "0054 (Main Area), 0055 (The Stair), 0056 (Guys Room), 0081 (Connection to Green Sea) }}"
+    },
+    "description": "Guys World is a world accessible by going between 2 guys in Forest World. It is a parody of the Number World from Yume Nikki."
+  },
+  "84": {
+    "name": "Desert",
+    "wiki": "https://yume.wiki/scarynikki/Desert",
+    "mapIds": [
+      45,
+      46,
+      48,
+      84
+    ],
+    "metadata": {
+      "headercolor": "#EDF17E",
+      "headerfontcolor": "#915D1D",
+      "image": "scaryNikki_Desert.png",
+      "JapaneseName": "砂漠",
+      "Name": "Sabaku, Desert",
+      "NPCS": "Lone Cactus, Party Cacti",
+      "Connections": "{{Connection|Forest World}}, {{Connection|Lava Docks}}",
+      "Map ID": "0045 (Main Area), 0046 (Beginning of Ladder), 0048 (Ladder), 0084 (Party) }}"
+    },
+    "description": "Desert is a world accessible from a black entrance with vines in Forest World."
+  },
+  "85": {
+    "name": "Green Sea",
+    "wiki": "https://yume.wiki/scarynikki/Green_Sea",
+    "mapIds": [
+      85
+    ],
+    "metadata": {
+      "headercolor": "#8BEFA7",
+      "headerfontcolor": "#336B33",
+      "image": "scaryNikki_GreenSea_EntryGuys.png",
+      "caption": "Entrance from Guys World.",
+      "JapaneseName": "緑浅瀬",
+      "Name": "Midori Asase, Green Shoal",
+      "Connections": "{{Connection|Guys World|one_way_type=NoEntry}}, {{Connection|Minecrap|one_way_type=NoEntry}}, {{Connection|Dark Forest|one_way_type=NoEntry}}, {{Connection|Terfin's Room}}",
+      "Map ID": "0085 }}"
+    },
+    "description": "Green Sea is a world accessible from either the river in Guys World, the end of the Forest Fire event in Dark Forest or doing the Herobrine event and returning to Minecrap."
+  },
+  "87": {
+    "name": "Aaaaa",
+    "wiki": "https://yume.wiki/scarynikki/Aaaaa",
+    "mapIds": [
+      57,
+      87
+    ],
+    "metadata": {
+      "headercolor": "#040038",
+      "headerfontcolor": "#F50000",
+      "image": "scaryNikki_aaaaa.png",
+      "JapaneseName": "二本足水路：荒野",
+      "Name": "Nihon Ashi Suiro: Kōya, Two-legged Waterway: Wilderness",
+      "NPCS": "Bully Students, Drawer Mimics",
+      "Connections": "{{Connection|Guys World|chaser_type=Catch|misc_label=both a normal connection and a chaser one are present}}",
+      "Map ID": "0057 (Main Area), 0087 (Amogus) }}"
+    },
+    "description": "aaaaa is a world accessible by attacking the Sleeper in Guys World."
+  },
+  "88": {
+    "name": "Terfin's Room",
+    "wiki": "https://yume.wiki/scarynikki/Terfin%27s_Room",
+    "mapIds": [
+      88
+    ],
+    "metadata": {
+      "headercolor": "#4BAF87",
+      "headerfontcolor": "#1C3B33",
+      "image": "scaryNikki_TerfinRoom.png",
+      "JapaneseName": "緑浅瀬：緑の部屋",
+      "Name": "Midori Asase: Midori no Heya, Green Shoal: Green Room",
+      "Effects": "Derelict",
+      "NPCS": "Terfin",
+      "Connections": "{{Connection|Green Sea}}",
+      "Map ID": "0088 }}"
+    },
+    "description": "'''Terfin's Room''' is a world accessible from a house near trashcans in Green Sea."
+  },
+  "90": {
+    "name": "Lightningtsuki's Room",
+    "wiki": "https://yume.wiki/scarynikki/Lightningtsuki%27s_Room",
+    "mapIds": [
+      80,
+      90
+    ],
+    "metadata": {
+      "headercolor": "#4ABEC9",
+      "headerfontcolor": "#154651",
+      "image": "scaryNikki_LightningtsukiRoom.png",
+      "JapaneseName": "誕生日：彼の部屋",
+      "Name": "Tanjōbi: Kare no Heya, Birthday: His Room",
+      "Events": "Eyes",
+      "NPCS": "Lightningtsuki",
+      "Connections": "{{Connection|Birthday World}}",
+      "Map ID": "0080 (The room), 0090 (Dark Place) }}"
+    },
+    "description": "'''Lightningtsuki's Room''' is a world accessible from a purple pinecone house in Birthday World."
+  },
+  "91": {
+    "name": "Birthday World",
+    "wiki": "https://yume.wiki/scarynikki/Birthday_World",
+    "mapIds": [
+      91
+    ],
+    "metadata": {
+      "headercolor": "#FFE2FF",
+      "headerfontcolor": "#BE2787",
+      "image": "scaryNikki_BirthdayWorld.png",
+      "JapaneseName": "誕生日",
+      "Name": "Tanjōbi, Birthday",
+      "Connections": "{{Connection|Rain World}}, {{Connection|Lightningtsuki's Room}}",
+      "Map ID": "0091 }}"
+    },
+    "description": "Birthday World is a world accessible from two birthday candles in Rain World."
+  }
+}

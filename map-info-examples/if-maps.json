@@ -1,0 +1,3905 @@
+{
+  "2": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "3": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "4": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "5": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/if/Nexus",
+    "mapIds": [
+      5
+    ],
+    "metadata": {
+      "headercolor": "#445244",
+      "headerfontcolor": "#8877bb",
+      "image": "IfNexus.png",
+      "Connections": "{{Connection|Shimitsuki's Room}}, {{Connection|Fenced Meadow}}, {{Connection|Circuit World}}, {{Connection|Dark World}}, {{Connection|Bizarre Fish World}}, {{Connection|Nocturnal Rivers}}, {{Connection|Staircase Suburbs|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Strange Library|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Rainbow World|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Psychedelic Glyph World|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Mural World|unlock_conditions=Collect at least 15 effects.}}",
+      "BGM": "None",
+      "Map ID": "0005",
+      "VersionAdded": "}}"
+    },
+    "description": "The Nexus is the main hub of Shimitsuki's dream world."
+  },
+  "6": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "7": {
+    "name": "Dark World",
+    "wiki": "https://yume.wiki/if/Dark_World",
+    "mapIds": [
+      7
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#3efe9e",
+      "image": "ifdarkworldreal.png",
+      "NPCS": "Blue Creature",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Train Station}}",
+      "Map ID": "0007",
+      "VersionAdded": "}}"
+    },
+    "description": "Dark World is an area accessible from the gray-and-purple door in the Nexus."
+  },
+  "9": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/if/Train_Station",
+    "mapIds": [
+      9,
+      12,
+      16,
+      19,
+      37,
+      90,
+      91,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#7a9262",
+      "headerfontcolor": "#591a59",
+      "image": "If Train Station.png",
+      "caption": "To Dark World",
+      "Connections": "{{Connection|Dark World}}, {{Connection|Apple Tree Forest}}, {{Connection|Magenta Roads}}, {{Connection|Effect Egg Swamp|unlock_conditions=Only accessible in Act 2 before the Lively effect is obtained}}, {{Connection|Steel Wilds|isolation_type=DeadEnd}}, {{Connection|Prison Chambers|one_way_type=NoReturn|unlock_conditions=Only accessible through the isolated area from Steel Wilds}}",
+      "Map ID": "0009, 0012, 0016, 0019, 0037, 0090, 0091, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "Train Station is an area accessible from the gray subway entrance in Dark World."
+  },
+  "10": {
+    "name": "Green Cube Passage",
+    "wiki": "https://yume.wiki/if/Green_Cube_Passage",
+    "mapIds": [
+      10,
+      30
+    ],
+    "metadata": {
+      "headercolor": "#042604",
+      "headerfontcolor": "#00e600",
+      "image": "Green Cube Passage to PW.png",
+      "caption": "To Program World",
+      "Connections": "{{Connection|Human Figure World}}, {{Connection|Program World}}, {{Connection|Apple Tree Forest|one_way_type=NoEntry}}",
+      "Map ID": "0010, 0030",
+      "VersionAdded": "}}"
+    },
+    "description": "Green Cube Passage is an area accessible from a cyan silhouette in Program World."
+  },
+  "11": {
+    "name": "Magenta Roads",
+    "wiki": "https://yume.wiki/if/Magenta_Roads",
+    "mapIds": [
+      11,
+      85
+    ],
+    "metadata": {
+      "headercolor": "#a22fa2",
+      "headerfontcolor": "#2f3f47",
+      "image": "magentaroads.png",
+      "Effects": "Squirrel",
+      "Connections": "{{Connection|Train Station}}, {{Connection|Fashion Market|unlock_type=Locked}}",
+      "Map ID": "0011, 0085",
+      "VersionAdded": "}}"
+    },
+    "description": "Magenta Roads is an area accessible from Train Station."
+  },
+  "12": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/if/Train_Station",
+    "mapIds": [
+      9,
+      12,
+      16,
+      19,
+      37,
+      90,
+      91,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#7a9262",
+      "headerfontcolor": "#591a59",
+      "image": "If Train Station.png",
+      "caption": "To Dark World",
+      "Connections": "{{Connection|Dark World}}, {{Connection|Apple Tree Forest}}, {{Connection|Magenta Roads}}, {{Connection|Effect Egg Swamp|unlock_conditions=Only accessible in Act 2 before the Lively effect is obtained}}, {{Connection|Steel Wilds|isolation_type=DeadEnd}}, {{Connection|Prison Chambers|one_way_type=NoReturn|unlock_conditions=Only accessible through the isolated area from Steel Wilds}}",
+      "Map ID": "0009, 0012, 0016, 0019, 0037, 0090, 0091, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "Train Station is an area accessible from the gray subway entrance in Dark World."
+  },
+  "13": {
+    "name": "Program World B",
+    "wiki": "https://yume.wiki/if/Program_World_B",
+    "mapIds": [
+      13,
+      81,
+      105
+    ],
+    "metadata": {
+      "headercolor": "#c10000",
+      "headerfontcolor": "#dadada",
+      "image": "If-ProgramWorldB.png",
+      "Connections": "{{Connection|Cyber City}}, {{Connection|Digital Brain Maze}}, {{Connection|Program World|isolation_type=DeadEnd}}",
+      "Map ID": "0013 0081, 0105",
+      "VersionAdded": "}}"
+    },
+    "description": "Program World B is an area accessible from the magenta dots on the cross-shaped structure with four fruit on it in Cyber City."
+  },
+  "14": {
+    "name": "Bizarre Fish World",
+    "wiki": "https://yume.wiki/if/Bizarre_Fish_World",
+    "mapIds": [
+      14,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#000400",
+      "headerfontcolor": "#9c5717",
+      "image": "bizarrefishworld.png",
+      "Effects": "Standing Lamp",
+      "Map Type": "Large, Looping",
+      "NPCS": "Bizarre Fish, Yellow Eyeball Worms, Pink Teeth Monsters",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Frigid Candy Forest}}",
+      "Map ID": "0014, 0040 }}"
+    },
+    "description": "Bizarre Fish World is one of the five original locations accessible through the red-and-yellow door from the Nexus."
+  },
+  "15": {
+    "name": "Nocturnal Rivers",
+    "wiki": "https://yume.wiki/if/Nocturnal_Rivers",
+    "mapIds": [
+      15
+    ],
+    "metadata": {
+      "headercolor": "#04024c",
+      "headerfontcolor": "#84824c",
+      "image": "If Nocturnal Rivers.png",
+      "Name": "電流, \"Denryū\", Electric Current",
+      "Effects": "Shadow",
+      "NPCS": "Eye Guy, Primaries",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Paint World}}, {{Connection|Mechanical Animal World}}",
+      "BGM": "{{BGM|title=bokun1|filename=If-Music-01-80.ogg|speed=80}}",
+      "Map ID": "0015",
+      "Map Type": "Large, Looping",
+      "VersionAdded": "Unknown",
+      "VersionsUpdated": "0.04 }}"
+    },
+    "description": "Nocturnal Rivers is an area accessible through the magenta door in the Nexus and is one of the five original doors there."
+  },
+  "16": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/if/Train_Station",
+    "mapIds": [
+      9,
+      12,
+      16,
+      19,
+      37,
+      90,
+      91,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#7a9262",
+      "headerfontcolor": "#591a59",
+      "image": "If Train Station.png",
+      "caption": "To Dark World",
+      "Connections": "{{Connection|Dark World}}, {{Connection|Apple Tree Forest}}, {{Connection|Magenta Roads}}, {{Connection|Effect Egg Swamp|unlock_conditions=Only accessible in Act 2 before the Lively effect is obtained}}, {{Connection|Steel Wilds|isolation_type=DeadEnd}}, {{Connection|Prison Chambers|one_way_type=NoReturn|unlock_conditions=Only accessible through the isolated area from Steel Wilds}}",
+      "Map ID": "0009, 0012, 0016, 0019, 0037, 0090, 0091, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "Train Station is an area accessible from the gray subway entrance in Dark World."
+  },
+  "17": {
+    "name": "Circuit World",
+    "wiki": "https://yume.wiki/if/Circuit_World",
+    "mapIds": [
+      17
+    ],
+    "metadata": {
+      "headercolor": "#424242",
+      "headerfontcolor": "#cbcb00",
+      "image": "Circuit World.png",
+      "caption": "To the Nexus",
+      "Effects": "Naginata",
+      "Connections": "{{Connection|Program World}}, {{Connection|Nexus}}",
+      "BGM": "{{BGM|title=bokun7|speed=150}}",
+      "Map ID": "0017",
+      "VersionAdded": "}}"
+    },
+    "description": "Circuit World is an area accessible through the blue door in the Nexus."
+  },
+  "18": {
+    "name": "Program World",
+    "wiki": "https://yume.wiki/if/Program_World",
+    "mapIds": [
+      18
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00ac00",
+      "image": "Program World.png",
+      "caption": "To Circuit World",
+      "Connections": "{{Connection|Digital Brain Maze}}, {{Connection|Circuit World}}, {{Connection|Green Cube Passage}}, {{Connection|Program World B|isolation_type=Return}}",
+      "Map ID": "0018",
+      "VersionAdded": "}}"
+    },
+    "description": "Program World is an area accessible from the red-and-black cube in Circuit World."
+  },
+  "19": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/if/Train_Station",
+    "mapIds": [
+      9,
+      12,
+      16,
+      19,
+      37,
+      90,
+      91,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#7a9262",
+      "headerfontcolor": "#591a59",
+      "image": "If Train Station.png",
+      "caption": "To Dark World",
+      "Connections": "{{Connection|Dark World}}, {{Connection|Apple Tree Forest}}, {{Connection|Magenta Roads}}, {{Connection|Effect Egg Swamp|unlock_conditions=Only accessible in Act 2 before the Lively effect is obtained}}, {{Connection|Steel Wilds|isolation_type=DeadEnd}}, {{Connection|Prison Chambers|one_way_type=NoReturn|unlock_conditions=Only accessible through the isolated area from Steel Wilds}}",
+      "Map ID": "0009, 0012, 0016, 0019, 0037, 0090, 0091, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "Train Station is an area accessible from the gray subway entrance in Dark World."
+  },
+  "20": {
+    "name": "Frigid Candy Forest",
+    "wiki": "https://yume.wiki/if/Frigid_Candy_Forest",
+    "mapIds": [
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#e0e0e0",
+      "headerfontcolor": "#009b9b",
+      "image": "Frigid Candy Forest.png",
+      "caption": "To Bizarre Fish World",
+      "Connections": "{{Connection|Pointing Forest|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Ice Temple|unlock_conditions=Has a chance to be available each dream session.}}, {{Connection|Blue Tile Passage}}, {{Connection|Bizarre Fish World}}, {{Connection|Red and Blue Passage|chaser_type=Catch}}, {{Connection|Apple Tree Forest|chaser_type=Trap}}",
+      "Map ID": "0020, 0021, 0024, 0025, 0026, 0027, 0028, 0170",
+      "VersionAdded": "}}"
+    },
+    "description": "Frigid Candy Forest is an area accessible from the tent-like opening of a structure in Bizarre Fish World."
+  },
+  "21": {
+    "name": "Frigid Candy Forest",
+    "wiki": "https://yume.wiki/if/Frigid_Candy_Forest",
+    "mapIds": [
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#e0e0e0",
+      "headerfontcolor": "#009b9b",
+      "image": "Frigid Candy Forest.png",
+      "caption": "To Bizarre Fish World",
+      "Connections": "{{Connection|Pointing Forest|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Ice Temple|unlock_conditions=Has a chance to be available each dream session.}}, {{Connection|Blue Tile Passage}}, {{Connection|Bizarre Fish World}}, {{Connection|Red and Blue Passage|chaser_type=Catch}}, {{Connection|Apple Tree Forest|chaser_type=Trap}}",
+      "Map ID": "0020, 0021, 0024, 0025, 0026, 0027, 0028, 0170",
+      "VersionAdded": "}}"
+    },
+    "description": "Frigid Candy Forest is an area accessible from the tent-like opening of a structure in Bizarre Fish World."
+  },
+  "22": {
+    "name": "Digital Brain Maze",
+    "wiki": "https://yume.wiki/if/Digital_Brain_Maze",
+    "mapIds": [
+      22,
+      106
+    ],
+    "metadata": {
+      "headercolor": "#5d7c9f",
+      "headerfontcolor": "#a6a6a6",
+      "image": "If-DigitalBrainMaze.png",
+      "Effects": "Twin",
+      "Connections": "{{Connection|Program World B}}",
+      "Map ID": "0022, 0106",
+      "VersionAdded": "}}"
+    },
+    "description": "Digital Brain Maze follows the teleport maze of Program World B."
+  },
+  "23": {
+    "name": "Blue Tile Passage",
+    "wiki": "https://yume.wiki/if/Blue_Tile_Passage",
+    "mapIds": [
+      23
+    ],
+    "metadata": {
+      "headercolor": "#040234",
+      "headerfontcolor": "#4c4ccc",
+      "image": "Blue Tile Passage.png",
+      "caption": "To Frigid Candy Forest",
+      "Connections": "{{Connection|Monochrome Islands|one_way_type=NoReturn}}, {{Connection|Frigid Candy Forest}}",
+      "BGM": "{{BGM|title=bokun11|speed=50}}",
+      "Map ID": "0023",
+      "VersionAdded": "}}"
+    },
+    "description": "Blue Tile Passage is an area accessible from the Pouch Settlement beneath Frigid Candy Forest."
+  },
+  "24": {
+    "name": "Frigid Candy Forest",
+    "wiki": "https://yume.wiki/if/Frigid_Candy_Forest",
+    "mapIds": [
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#e0e0e0",
+      "headerfontcolor": "#009b9b",
+      "image": "Frigid Candy Forest.png",
+      "caption": "To Bizarre Fish World",
+      "Connections": "{{Connection|Pointing Forest|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Ice Temple|unlock_conditions=Has a chance to be available each dream session.}}, {{Connection|Blue Tile Passage}}, {{Connection|Bizarre Fish World}}, {{Connection|Red and Blue Passage|chaser_type=Catch}}, {{Connection|Apple Tree Forest|chaser_type=Trap}}",
+      "Map ID": "0020, 0021, 0024, 0025, 0026, 0027, 0028, 0170",
+      "VersionAdded": "}}"
+    },
+    "description": "Frigid Candy Forest is an area accessible from the tent-like opening of a structure in Bizarre Fish World."
+  },
+  "25": {
+    "name": "Frigid Candy Forest",
+    "wiki": "https://yume.wiki/if/Frigid_Candy_Forest",
+    "mapIds": [
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#e0e0e0",
+      "headerfontcolor": "#009b9b",
+      "image": "Frigid Candy Forest.png",
+      "caption": "To Bizarre Fish World",
+      "Connections": "{{Connection|Pointing Forest|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Ice Temple|unlock_conditions=Has a chance to be available each dream session.}}, {{Connection|Blue Tile Passage}}, {{Connection|Bizarre Fish World}}, {{Connection|Red and Blue Passage|chaser_type=Catch}}, {{Connection|Apple Tree Forest|chaser_type=Trap}}",
+      "Map ID": "0020, 0021, 0024, 0025, 0026, 0027, 0028, 0170",
+      "VersionAdded": "}}"
+    },
+    "description": "Frigid Candy Forest is an area accessible from the tent-like opening of a structure in Bizarre Fish World."
+  },
+  "26": {
+    "name": "Frigid Candy Forest",
+    "wiki": "https://yume.wiki/if/Frigid_Candy_Forest",
+    "mapIds": [
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#e0e0e0",
+      "headerfontcolor": "#009b9b",
+      "image": "Frigid Candy Forest.png",
+      "caption": "To Bizarre Fish World",
+      "Connections": "{{Connection|Pointing Forest|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Ice Temple|unlock_conditions=Has a chance to be available each dream session.}}, {{Connection|Blue Tile Passage}}, {{Connection|Bizarre Fish World}}, {{Connection|Red and Blue Passage|chaser_type=Catch}}, {{Connection|Apple Tree Forest|chaser_type=Trap}}",
+      "Map ID": "0020, 0021, 0024, 0025, 0026, 0027, 0028, 0170",
+      "VersionAdded": "}}"
+    },
+    "description": "Frigid Candy Forest is an area accessible from the tent-like opening of a structure in Bizarre Fish World."
+  },
+  "27": {
+    "name": "Frigid Candy Forest",
+    "wiki": "https://yume.wiki/if/Frigid_Candy_Forest",
+    "mapIds": [
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#e0e0e0",
+      "headerfontcolor": "#009b9b",
+      "image": "Frigid Candy Forest.png",
+      "caption": "To Bizarre Fish World",
+      "Connections": "{{Connection|Pointing Forest|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Ice Temple|unlock_conditions=Has a chance to be available each dream session.}}, {{Connection|Blue Tile Passage}}, {{Connection|Bizarre Fish World}}, {{Connection|Red and Blue Passage|chaser_type=Catch}}, {{Connection|Apple Tree Forest|chaser_type=Trap}}",
+      "Map ID": "0020, 0021, 0024, 0025, 0026, 0027, 0028, 0170",
+      "VersionAdded": "}}"
+    },
+    "description": "Frigid Candy Forest is an area accessible from the tent-like opening of a structure in Bizarre Fish World."
+  },
+  "28": {
+    "name": "Frigid Candy Forest",
+    "wiki": "https://yume.wiki/if/Frigid_Candy_Forest",
+    "mapIds": [
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#e0e0e0",
+      "headerfontcolor": "#009b9b",
+      "image": "Frigid Candy Forest.png",
+      "caption": "To Bizarre Fish World",
+      "Connections": "{{Connection|Pointing Forest|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Ice Temple|unlock_conditions=Has a chance to be available each dream session.}}, {{Connection|Blue Tile Passage}}, {{Connection|Bizarre Fish World}}, {{Connection|Red and Blue Passage|chaser_type=Catch}}, {{Connection|Apple Tree Forest|chaser_type=Trap}}",
+      "Map ID": "0020, 0021, 0024, 0025, 0026, 0027, 0028, 0170",
+      "VersionAdded": "}}"
+    },
+    "description": "Frigid Candy Forest is an area accessible from the tent-like opening of a structure in Bizarre Fish World."
+  },
+  "29": {
+    "name": "Red Tile Passage",
+    "wiki": "https://yume.wiki/if/Red_Tile_Passage",
+    "mapIds": [
+      29
+    ],
+    "metadata": {
+      "headercolor": "#2c0204",
+      "headerfontcolor": "#e60000",
+      "image": "If-RedTilePassage.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Red and Blue Passage}}",
+      "Map ID": "0029",
+      "VersionAdded": "}}"
+    },
+    "description": "Red Tile Passage is an area accessible from Red and Blue Passage."
+  },
+  "30": {
+    "name": "Green Cube Passage",
+    "wiki": "https://yume.wiki/if/Green_Cube_Passage",
+    "mapIds": [
+      10,
+      30
+    ],
+    "metadata": {
+      "headercolor": "#042604",
+      "headerfontcolor": "#00e600",
+      "image": "Green Cube Passage to PW.png",
+      "caption": "To Program World",
+      "Connections": "{{Connection|Human Figure World}}, {{Connection|Program World}}, {{Connection|Apple Tree Forest|one_way_type=NoEntry}}",
+      "Map ID": "0010, 0030",
+      "VersionAdded": "}}"
+    },
+    "description": "Green Cube Passage is an area accessible from a cyan silhouette in Program World."
+  },
+  "31": {
+    "name": "Yellow Tile Passage",
+    "wiki": "https://yume.wiki/if/Yellow_Tile_Passage",
+    "mapIds": [
+      31
+    ],
+    "metadata": {
+      "headercolor": "#242204",
+      "headerfontcolor": "#e6e600",
+      "image": "If-YellowTilePassage.png",
+      "Connections": "{{Connection|Crayon Drawing Passage}}, {{Connection|Maze of Fear}}",
+      "Map ID": "0031",
+      "VersionAdded": "}}"
+    },
+    "description": "Yellow Tile Passage is an area accessible from Crayon Drawing Passage."
+  },
+  "33": {
+    "name": "Flashing Waveform Maze",
+    "wiki": "https://yume.wiki/if/Flashing_Waveform_Maze",
+    "mapIds": [
+      33,
+      39,
+      57,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#2a2a2a",
+      "headerfontcolor": "#15a815",
+      "image": "Flashing Waveform Maze to MI.png",
+      "caption": "To Monochrome Islands",
+      "Effects": "Screen",
+      "Events": "16:03",
+      "Connections": "{{Connection|Red Tile Passage}}, {{Connection|Monochrome Islands}}, {{Connection|Cyber City}}",
+      "Map ID": "0033, 0039, 0057, 0058",
+      "VersionAdded": "}}"
+    },
+    "description": "Flashing Waveform Maze is an area accessible from Red Tile Passage."
+  },
+  "34": {
+    "name": "Paint World",
+    "wiki": "https://yume.wiki/if/Paint_World",
+    "mapIds": [
+      34,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#b2b232",
+      "headerfontcolor": "#670067",
+      "image": "If Paint World.png",
+      "caption": "\"Don't worry- it's just paint!\"",
+      "Name": "おもちゃ, \"Omocha\", Toy",
+      "Connections": "{{Connection|Nocturnal Rivers}}, {{Connection|Lycoris World|effects_needed=Squirrel}}",
+      "BGM": "{{BGM|title=bokun1|filename=If-Music-01-80.ogg|speed=80|label=Main World}}, {{BGM|title=inst1|filename=If-Music-20-90.ogg|speed=90|label=Toybox}}",
+      "Map ID": "0034, 0041",
+      "Map Type": "Medium, Looping",
+      "VersionAdded": "Unknown }}"
+    },
+    "description": "Paint World is an area accessible from the colored pencil in Nocturnal Rivers."
+  },
+  "35": {
+    "name": "Ice Temple",
+    "wiki": "https://yume.wiki/if/Ice_Temple",
+    "mapIds": [
+      35,
+      36,
+      52,
+      84,
+      116,
+      179
+    ],
+    "metadata": {
+      "headercolor": "#c8e0e8",
+      "headerfontcolor": "#7f72c4",
+      "image": "Ice Temple.png",
+      "caption": "To Frigid Candy Forest",
+      "Effects": "Ice, Perfume",
+      "Events": "Icy Voodoo Curse, Witch's Flight",
+      "Connections": "{{Connection|Frigid Candy Forest}}, {{Connection|Shimitsuki's Room}}",
+      "Map ID": "0035, 0036, 0052, 0084, 0116, 0179",
+      "VersionAdded": "}}"
+    },
+    "description": "Ice Temple is an area accessible from the Pouch Settlement beneath Frigid Candy Forest."
+  },
+  "36": {
+    "name": "Ice Temple",
+    "wiki": "https://yume.wiki/if/Ice_Temple",
+    "mapIds": [
+      35,
+      36,
+      52,
+      84,
+      116,
+      179
+    ],
+    "metadata": {
+      "headercolor": "#c8e0e8",
+      "headerfontcolor": "#7f72c4",
+      "image": "Ice Temple.png",
+      "caption": "To Frigid Candy Forest",
+      "Effects": "Ice, Perfume",
+      "Events": "Icy Voodoo Curse, Witch's Flight",
+      "Connections": "{{Connection|Frigid Candy Forest}}, {{Connection|Shimitsuki's Room}}",
+      "Map ID": "0035, 0036, 0052, 0084, 0116, 0179",
+      "VersionAdded": "}}"
+    },
+    "description": "Ice Temple is an area accessible from the Pouch Settlement beneath Frigid Candy Forest."
+  },
+  "37": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/if/Train_Station",
+    "mapIds": [
+      9,
+      12,
+      16,
+      19,
+      37,
+      90,
+      91,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#7a9262",
+      "headerfontcolor": "#591a59",
+      "image": "If Train Station.png",
+      "caption": "To Dark World",
+      "Connections": "{{Connection|Dark World}}, {{Connection|Apple Tree Forest}}, {{Connection|Magenta Roads}}, {{Connection|Effect Egg Swamp|unlock_conditions=Only accessible in Act 2 before the Lively effect is obtained}}, {{Connection|Steel Wilds|isolation_type=DeadEnd}}, {{Connection|Prison Chambers|one_way_type=NoReturn|unlock_conditions=Only accessible through the isolated area from Steel Wilds}}",
+      "Map ID": "0009, 0012, 0016, 0019, 0037, 0090, 0091, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "Train Station is an area accessible from the gray subway entrance in Dark World."
+  },
+  "38": {
+    "name": "Fenced Meadow",
+    "wiki": "https://yume.wiki/if/Fenced_Meadow",
+    "mapIds": [
+      38,
+      42
+    ],
+    "metadata": {
+      "headercolor": "#8dbb00",
+      "headerfontcolor": "#444444",
+      "image": "If-FencedMeadowEntrance.png",
+      "JapaneseName": "尊捗",
+      "Name": "\"Tōto hakado\", Revered Progress",
+      "Effects": "Gears",
+      "Connections": "{{Connection|Red and Blue Passage}}, {{Connection|Nexus}}",
+      "Map ID": "0038, 0042",
+      "Map Type": "Medium, Looping",
+      "VersionAdded": "}}"
+    },
+    "description": "Fenced Meadow is an area accessible through the green-and-red door in the Nexus."
+  },
+  "39": {
+    "name": "Flashing Waveform Maze",
+    "wiki": "https://yume.wiki/if/Flashing_Waveform_Maze",
+    "mapIds": [
+      33,
+      39,
+      57,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#2a2a2a",
+      "headerfontcolor": "#15a815",
+      "image": "Flashing Waveform Maze to MI.png",
+      "caption": "To Monochrome Islands",
+      "Effects": "Screen",
+      "Events": "16:03",
+      "Connections": "{{Connection|Red Tile Passage}}, {{Connection|Monochrome Islands}}, {{Connection|Cyber City}}",
+      "Map ID": "0033, 0039, 0057, 0058",
+      "VersionAdded": "}}"
+    },
+    "description": "Flashing Waveform Maze is an area accessible from Red Tile Passage."
+  },
+  "40": {
+    "name": "Bizarre Fish World",
+    "wiki": "https://yume.wiki/if/Bizarre_Fish_World",
+    "mapIds": [
+      14,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#000400",
+      "headerfontcolor": "#9c5717",
+      "image": "bizarrefishworld.png",
+      "Effects": "Standing Lamp",
+      "Map Type": "Large, Looping",
+      "NPCS": "Bizarre Fish, Yellow Eyeball Worms, Pink Teeth Monsters",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Frigid Candy Forest}}",
+      "Map ID": "0014, 0040 }}"
+    },
+    "description": "Bizarre Fish World is one of the five original locations accessible through the red-and-yellow door from the Nexus."
+  },
+  "41": {
+    "name": "Paint World",
+    "wiki": "https://yume.wiki/if/Paint_World",
+    "mapIds": [
+      34,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#b2b232",
+      "headerfontcolor": "#670067",
+      "image": "If Paint World.png",
+      "caption": "\"Don't worry- it's just paint!\"",
+      "Name": "おもちゃ, \"Omocha\", Toy",
+      "Connections": "{{Connection|Nocturnal Rivers}}, {{Connection|Lycoris World|effects_needed=Squirrel}}",
+      "BGM": "{{BGM|title=bokun1|filename=If-Music-01-80.ogg|speed=80|label=Main World}}, {{BGM|title=inst1|filename=If-Music-20-90.ogg|speed=90|label=Toybox}}",
+      "Map ID": "0034, 0041",
+      "Map Type": "Medium, Looping",
+      "VersionAdded": "Unknown }}"
+    },
+    "description": "Paint World is an area accessible from the colored pencil in Nocturnal Rivers."
+  },
+  "42": {
+    "name": "Fenced Meadow",
+    "wiki": "https://yume.wiki/if/Fenced_Meadow",
+    "mapIds": [
+      38,
+      42
+    ],
+    "metadata": {
+      "headercolor": "#8dbb00",
+      "headerfontcolor": "#444444",
+      "image": "If-FencedMeadowEntrance.png",
+      "JapaneseName": "尊捗",
+      "Name": "\"Tōto hakado\", Revered Progress",
+      "Effects": "Gears",
+      "Connections": "{{Connection|Red and Blue Passage}}, {{Connection|Nexus}}",
+      "Map ID": "0038, 0042",
+      "Map Type": "Medium, Looping",
+      "VersionAdded": "}}"
+    },
+    "description": "Fenced Meadow is an area accessible through the green-and-red door in the Nexus."
+  },
+  "43": {
+    "name": "Red and Blue Passage",
+    "wiki": "https://yume.wiki/if/Red_and_Blue_Passage",
+    "mapIds": [
+      43
+    ],
+    "metadata": {
+      "headercolor": "#002653",
+      "headerfontcolor": "#fc0204",
+      "image": "If-RedBluePassage.png",
+      "Connections": "{{Connection|Fenced Meadow}}, {{Connection|Red Tile Passage}}, {{Connection|Frigid Candy Forest|one_way_type=NoEntry}}",
+      "Map ID": "0043",
+      "VersionAdded": "}}"
+    },
+    "description": "Red and Blue Passage is an area accessible from Fenced Meadow."
+  },
+  "44": {
+    "name": "Mechanical Animal World",
+    "wiki": "https://yume.wiki/if/Mechanical_Animal_World",
+    "mapIds": [
+      44
+    ],
+    "metadata": {
+      "headercolor": "#1a1a1a",
+      "headerfontcolor": "#a0a01a",
+      "image": "Mechanical Animal World1.png",
+      "caption": "If androids dream of electric sheep, what do mechanical animals dream of?",
+      "Name": "電気動物, Denki Dōbutsu, Electric Animals",
+      "NPCS": "Mechanimals, weird alien things(?)",
+      "Connections": "{{Connection|Nocturnal Rivers}}, {{Connection|Hologram Space}}",
+      "BGM": "{{BGM|title=bokun1|filename=If-Music-01-80.ogg|speed=80}}",
+      "Map ID": "0044",
+      "Map Type": "Medium, Looping",
+      "VersionAdded": "Unknown }}"
+    },
+    "description": "Mechanical Animal World is an area accessible from the monkey in Nocturnal Rivers."
+  },
+  "46": {
+    "name": "Lycoris World",
+    "wiki": "https://yume.wiki/if/Lycoris_World",
+    "mapIds": [
+      46,
+      49,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#930000",
+      "headerfontcolor": "#e69f1f",
+      "image": "If-LycorisWorld.png",
+      "Connections": "{{Connection|Paint World}}, {{Connection|Japanese Castle}}",
+      "Map ID": "0046, 0049, 0050",
+      "VersionAdded": "}}"
+    },
+    "description": "Lycoris World is an area accessible from the Toy Box in Paint World."
+  },
+  "47": {
+    "name": "Japanese Castle",
+    "wiki": "https://yume.wiki/if/Japanese_Castle",
+    "mapIds": [
+      47,
+      48,
+      51,
+      86
+    ],
+    "metadata": {
+      "headercolor": "#46566f",
+      "headerfontcolor": "#13181b",
+      "image": "If-JapaneseCastleRoof.png",
+      "Effects": "Ninja",
+      "Connections": "{{Connection|Staircase Suburbs}}, {{Connection|Lycoris World}}",
+      "Map ID": "0047, 0048, 0051, 0086",
+      "VersionAdded": "}}"
+    },
+    "description": "Japanese Castle is an area accessible from Lycoris World or Staircase Suburbs."
+  },
+  "48": {
+    "name": "Japanese Castle",
+    "wiki": "https://yume.wiki/if/Japanese_Castle",
+    "mapIds": [
+      47,
+      48,
+      51,
+      86
+    ],
+    "metadata": {
+      "headercolor": "#46566f",
+      "headerfontcolor": "#13181b",
+      "image": "If-JapaneseCastleRoof.png",
+      "Effects": "Ninja",
+      "Connections": "{{Connection|Staircase Suburbs}}, {{Connection|Lycoris World}}",
+      "Map ID": "0047, 0048, 0051, 0086",
+      "VersionAdded": "}}"
+    },
+    "description": "Japanese Castle is an area accessible from Lycoris World or Staircase Suburbs."
+  },
+  "49": {
+    "name": "Lycoris World",
+    "wiki": "https://yume.wiki/if/Lycoris_World",
+    "mapIds": [
+      46,
+      49,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#930000",
+      "headerfontcolor": "#e69f1f",
+      "image": "If-LycorisWorld.png",
+      "Connections": "{{Connection|Paint World}}, {{Connection|Japanese Castle}}",
+      "Map ID": "0046, 0049, 0050",
+      "VersionAdded": "}}"
+    },
+    "description": "Lycoris World is an area accessible from the Toy Box in Paint World."
+  },
+  "50": {
+    "name": "Lycoris World",
+    "wiki": "https://yume.wiki/if/Lycoris_World",
+    "mapIds": [
+      46,
+      49,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#930000",
+      "headerfontcolor": "#e69f1f",
+      "image": "If-LycorisWorld.png",
+      "Connections": "{{Connection|Paint World}}, {{Connection|Japanese Castle}}",
+      "Map ID": "0046, 0049, 0050",
+      "VersionAdded": "}}"
+    },
+    "description": "Lycoris World is an area accessible from the Toy Box in Paint World."
+  },
+  "51": {
+    "name": "Japanese Castle",
+    "wiki": "https://yume.wiki/if/Japanese_Castle",
+    "mapIds": [
+      47,
+      48,
+      51,
+      86
+    ],
+    "metadata": {
+      "headercolor": "#46566f",
+      "headerfontcolor": "#13181b",
+      "image": "If-JapaneseCastleRoof.png",
+      "Effects": "Ninja",
+      "Connections": "{{Connection|Staircase Suburbs}}, {{Connection|Lycoris World}}",
+      "Map ID": "0047, 0048, 0051, 0086",
+      "VersionAdded": "}}"
+    },
+    "description": "Japanese Castle is an area accessible from Lycoris World or Staircase Suburbs."
+  },
+  "52": {
+    "name": "Ice Temple",
+    "wiki": "https://yume.wiki/if/Ice_Temple",
+    "mapIds": [
+      35,
+      36,
+      52,
+      84,
+      116,
+      179
+    ],
+    "metadata": {
+      "headercolor": "#c8e0e8",
+      "headerfontcolor": "#7f72c4",
+      "image": "Ice Temple.png",
+      "caption": "To Frigid Candy Forest",
+      "Effects": "Ice, Perfume",
+      "Events": "Icy Voodoo Curse, Witch's Flight",
+      "Connections": "{{Connection|Frigid Candy Forest}}, {{Connection|Shimitsuki's Room}}",
+      "Map ID": "0035, 0036, 0052, 0084, 0116, 0179",
+      "VersionAdded": "}}"
+    },
+    "description": "Ice Temple is an area accessible from the Pouch Settlement beneath Frigid Candy Forest."
+  },
+  "53": {
+    "name": "Hologram Space",
+    "wiki": "https://yume.wiki/if/Hologram_Space",
+    "mapIds": [
+      53,
+      67,
+      68,
+      69,
+      70,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#2d4253",
+      "headerfontcolor": "#00a000",
+      "image": "Hologram Space.png",
+      "caption": "To Mechanical Animal World",
+      "NPCS": "Rakugaki",
+      "Connections": "{{Connection|Space Coaster World}}, {{Connection|Mechanical Animal World}}, {{Connection|Flat Townscape|unlock_conditions=Reach the Second act.}}",
+      "Map ID": "0053, 0067, 0068, 0069, 0070, 0079",
+      "VersionAdded": "}}"
+    },
+    "description": "Hologram Space is an area accessible from Mechanical Animal World."
+  },
+  "54": {
+    "name": "Monochrome Islands",
+    "wiki": "https://yume.wiki/if/Monochrome_Islands",
+    "mapIds": [
+      54,
+      55,
+      56,
+      59,
+      64
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#ff0000",
+      "image": "Monochrome Islands to Lunar Isle.png",
+      "caption": "Lunar Isle's entrance from the main area",
+      "Effects": "Noise",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Human Figure World}}, {{Connection|FC World}}, {{Connection|FC Dungeon|isolation_type=DeadEnd}}, {{Connection|Isolated House|unlock_conditions=Only accessible through the isolated area from FC Dungeon}}, {{Connection|Monochrome City|unlock_conditions=Reach the Second act}}, {{Connection|Blue Tile Passage|one_way_type=NoEntry}}",
+      "Map ID": "0054, 0055, 0056, 0059, 0064",
+      "VersionAdded": "}}"
+    },
+    "description": "Monochrome Islands is an area accessible from Blue Tile Passage or Flashing Waveform Maze."
+  },
+  "55": {
+    "name": "Monochrome Islands",
+    "wiki": "https://yume.wiki/if/Monochrome_Islands",
+    "mapIds": [
+      54,
+      55,
+      56,
+      59,
+      64
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#ff0000",
+      "image": "Monochrome Islands to Lunar Isle.png",
+      "caption": "Lunar Isle's entrance from the main area",
+      "Effects": "Noise",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Human Figure World}}, {{Connection|FC World}}, {{Connection|FC Dungeon|isolation_type=DeadEnd}}, {{Connection|Isolated House|unlock_conditions=Only accessible through the isolated area from FC Dungeon}}, {{Connection|Monochrome City|unlock_conditions=Reach the Second act}}, {{Connection|Blue Tile Passage|one_way_type=NoEntry}}",
+      "Map ID": "0054, 0055, 0056, 0059, 0064",
+      "VersionAdded": "}}"
+    },
+    "description": "Monochrome Islands is an area accessible from Blue Tile Passage or Flashing Waveform Maze."
+  },
+  "56": {
+    "name": "Monochrome Islands",
+    "wiki": "https://yume.wiki/if/Monochrome_Islands",
+    "mapIds": [
+      54,
+      55,
+      56,
+      59,
+      64
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#ff0000",
+      "image": "Monochrome Islands to Lunar Isle.png",
+      "caption": "Lunar Isle's entrance from the main area",
+      "Effects": "Noise",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Human Figure World}}, {{Connection|FC World}}, {{Connection|FC Dungeon|isolation_type=DeadEnd}}, {{Connection|Isolated House|unlock_conditions=Only accessible through the isolated area from FC Dungeon}}, {{Connection|Monochrome City|unlock_conditions=Reach the Second act}}, {{Connection|Blue Tile Passage|one_way_type=NoEntry}}",
+      "Map ID": "0054, 0055, 0056, 0059, 0064",
+      "VersionAdded": "}}"
+    },
+    "description": "Monochrome Islands is an area accessible from Blue Tile Passage or Flashing Waveform Maze."
+  },
+  "57": {
+    "name": "Flashing Waveform Maze",
+    "wiki": "https://yume.wiki/if/Flashing_Waveform_Maze",
+    "mapIds": [
+      33,
+      39,
+      57,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#2a2a2a",
+      "headerfontcolor": "#15a815",
+      "image": "Flashing Waveform Maze to MI.png",
+      "caption": "To Monochrome Islands",
+      "Effects": "Screen",
+      "Events": "16:03",
+      "Connections": "{{Connection|Red Tile Passage}}, {{Connection|Monochrome Islands}}, {{Connection|Cyber City}}",
+      "Map ID": "0033, 0039, 0057, 0058",
+      "VersionAdded": "}}"
+    },
+    "description": "Flashing Waveform Maze is an area accessible from Red Tile Passage."
+  },
+  "58": {
+    "name": "Flashing Waveform Maze",
+    "wiki": "https://yume.wiki/if/Flashing_Waveform_Maze",
+    "mapIds": [
+      33,
+      39,
+      57,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#2a2a2a",
+      "headerfontcolor": "#15a815",
+      "image": "Flashing Waveform Maze to MI.png",
+      "caption": "To Monochrome Islands",
+      "Effects": "Screen",
+      "Events": "16:03",
+      "Connections": "{{Connection|Red Tile Passage}}, {{Connection|Monochrome Islands}}, {{Connection|Cyber City}}",
+      "Map ID": "0033, 0039, 0057, 0058",
+      "VersionAdded": "}}"
+    },
+    "description": "Flashing Waveform Maze is an area accessible from Red Tile Passage."
+  },
+  "59": {
+    "name": "Monochrome Islands",
+    "wiki": "https://yume.wiki/if/Monochrome_Islands",
+    "mapIds": [
+      54,
+      55,
+      56,
+      59,
+      64
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#ff0000",
+      "image": "Monochrome Islands to Lunar Isle.png",
+      "caption": "Lunar Isle's entrance from the main area",
+      "Effects": "Noise",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Human Figure World}}, {{Connection|FC World}}, {{Connection|FC Dungeon|isolation_type=DeadEnd}}, {{Connection|Isolated House|unlock_conditions=Only accessible through the isolated area from FC Dungeon}}, {{Connection|Monochrome City|unlock_conditions=Reach the Second act}}, {{Connection|Blue Tile Passage|one_way_type=NoEntry}}",
+      "Map ID": "0054, 0055, 0056, 0059, 0064",
+      "VersionAdded": "}}"
+    },
+    "description": "Monochrome Islands is an area accessible from Blue Tile Passage or Flashing Waveform Maze."
+  },
+  "61": {
+    "name": "FC World",
+    "wiki": "https://yume.wiki/if/FC_World",
+    "mapIds": [
+      61,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#686034",
+      "headerfontcolor": "#a4a080",
+      "image": "FC World.png",
+      "caption": "To Monochrome Islands",
+      "Connections": "{{Connection|Monochrome Islands}}, {{Connection|FC Dungeon|one_way_type=NoReturn}}",
+      "Map ID": "0061, 0062",
+      "VersionAdded": "}}"
+    },
+    "description": "FC World is an area accessible by walking between a vertical formation of wildlife and interacting with a disembodied, grasping hand in Monochrome Islands."
+  },
+  "62": {
+    "name": "FC World",
+    "wiki": "https://yume.wiki/if/FC_World",
+    "mapIds": [
+      61,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#686034",
+      "headerfontcolor": "#a4a080",
+      "image": "FC World.png",
+      "caption": "To Monochrome Islands",
+      "Connections": "{{Connection|Monochrome Islands}}, {{Connection|FC Dungeon|one_way_type=NoReturn}}",
+      "Map ID": "0061, 0062",
+      "VersionAdded": "}}"
+    },
+    "description": "FC World is an area accessible by walking between a vertical formation of wildlife and interacting with a disembodied, grasping hand in Monochrome Islands."
+  },
+  "63": {
+    "name": "FC Dungeon",
+    "wiki": "https://yume.wiki/if/FC_Dungeon",
+    "mapIds": [
+      63
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#909090",
+      "image": "FC Dungeon.png",
+      "caption": "From FC World",
+      "Connections": "{{Connection|FC World|one_way_type=NoEntry}}, {{Connection|Monochrome Islands|isolation_type=Return}}, {{Connection|Prison Chambers}}",
+      "Map ID": "0063",
+      "VersionAdded": "}}"
+    },
+    "description": "FC Dungeon is an area accessible by descending the stairs in the house in FC World."
+  },
+  "64": {
+    "name": "Monochrome Islands",
+    "wiki": "https://yume.wiki/if/Monochrome_Islands",
+    "mapIds": [
+      54,
+      55,
+      56,
+      59,
+      64
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#ff0000",
+      "image": "Monochrome Islands to Lunar Isle.png",
+      "caption": "Lunar Isle's entrance from the main area",
+      "Effects": "Noise",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Human Figure World}}, {{Connection|FC World}}, {{Connection|FC Dungeon|isolation_type=DeadEnd}}, {{Connection|Isolated House|unlock_conditions=Only accessible through the isolated area from FC Dungeon}}, {{Connection|Monochrome City|unlock_conditions=Reach the Second act}}, {{Connection|Blue Tile Passage|one_way_type=NoEntry}}",
+      "Map ID": "0054, 0055, 0056, 0059, 0064",
+      "VersionAdded": "}}"
+    },
+    "description": "Monochrome Islands is an area accessible from Blue Tile Passage or Flashing Waveform Maze."
+  },
+  "65": {
+    "name": "Human Figure World",
+    "wiki": "https://yume.wiki/if/Human_Figure_World",
+    "mapIds": [
+      65,
+      66,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ff8080",
+      "image": "Human Figure World to GCP.png",
+      "caption": "To Green Cube Passage",
+      "Connections": "{{Connection|Steel Wilds}}, {{Connection|Monochrome Islands}}, {{Connection|Green Cube Passage}}, {{Connection|Maze of Fear|one_way_type=NoReturn}}",
+      "BGM": "bokun10",
+      "Map ID": "0065, 0066, 0074",
+      "VersionAdded": "}}"
+    },
+    "description": "Human Figure World is an area accessible from the lurching crooked creature in Green Cube Passage."
+  },
+  "66": {
+    "name": "Human Figure World",
+    "wiki": "https://yume.wiki/if/Human_Figure_World",
+    "mapIds": [
+      65,
+      66,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ff8080",
+      "image": "Human Figure World to GCP.png",
+      "caption": "To Green Cube Passage",
+      "Connections": "{{Connection|Steel Wilds}}, {{Connection|Monochrome Islands}}, {{Connection|Green Cube Passage}}, {{Connection|Maze of Fear|one_way_type=NoReturn}}",
+      "BGM": "bokun10",
+      "Map ID": "0065, 0066, 0074",
+      "VersionAdded": "}}"
+    },
+    "description": "Human Figure World is an area accessible from the lurching crooked creature in Green Cube Passage."
+  },
+  "67": {
+    "name": "Hologram Space",
+    "wiki": "https://yume.wiki/if/Hologram_Space",
+    "mapIds": [
+      53,
+      67,
+      68,
+      69,
+      70,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#2d4253",
+      "headerfontcolor": "#00a000",
+      "image": "Hologram Space.png",
+      "caption": "To Mechanical Animal World",
+      "NPCS": "Rakugaki",
+      "Connections": "{{Connection|Space Coaster World}}, {{Connection|Mechanical Animal World}}, {{Connection|Flat Townscape|unlock_conditions=Reach the Second act.}}",
+      "Map ID": "0053, 0067, 0068, 0069, 0070, 0079",
+      "VersionAdded": "}}"
+    },
+    "description": "Hologram Space is an area accessible from Mechanical Animal World."
+  },
+  "68": {
+    "name": "Hologram Space",
+    "wiki": "https://yume.wiki/if/Hologram_Space",
+    "mapIds": [
+      53,
+      67,
+      68,
+      69,
+      70,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#2d4253",
+      "headerfontcolor": "#00a000",
+      "image": "Hologram Space.png",
+      "caption": "To Mechanical Animal World",
+      "NPCS": "Rakugaki",
+      "Connections": "{{Connection|Space Coaster World}}, {{Connection|Mechanical Animal World}}, {{Connection|Flat Townscape|unlock_conditions=Reach the Second act.}}",
+      "Map ID": "0053, 0067, 0068, 0069, 0070, 0079",
+      "VersionAdded": "}}"
+    },
+    "description": "Hologram Space is an area accessible from Mechanical Animal World."
+  },
+  "69": {
+    "name": "Hologram Space",
+    "wiki": "https://yume.wiki/if/Hologram_Space",
+    "mapIds": [
+      53,
+      67,
+      68,
+      69,
+      70,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#2d4253",
+      "headerfontcolor": "#00a000",
+      "image": "Hologram Space.png",
+      "caption": "To Mechanical Animal World",
+      "NPCS": "Rakugaki",
+      "Connections": "{{Connection|Space Coaster World}}, {{Connection|Mechanical Animal World}}, {{Connection|Flat Townscape|unlock_conditions=Reach the Second act.}}",
+      "Map ID": "0053, 0067, 0068, 0069, 0070, 0079",
+      "VersionAdded": "}}"
+    },
+    "description": "Hologram Space is an area accessible from Mechanical Animal World."
+  },
+  "70": {
+    "name": "Hologram Space",
+    "wiki": "https://yume.wiki/if/Hologram_Space",
+    "mapIds": [
+      53,
+      67,
+      68,
+      69,
+      70,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#2d4253",
+      "headerfontcolor": "#00a000",
+      "image": "Hologram Space.png",
+      "caption": "To Mechanical Animal World",
+      "NPCS": "Rakugaki",
+      "Connections": "{{Connection|Space Coaster World}}, {{Connection|Mechanical Animal World}}, {{Connection|Flat Townscape|unlock_conditions=Reach the Second act.}}",
+      "Map ID": "0053, 0067, 0068, 0069, 0070, 0079",
+      "VersionAdded": "}}"
+    },
+    "description": "Hologram Space is an area accessible from Mechanical Animal World."
+  },
+  "71": {
+    "name": "Isolated House",
+    "wiki": "https://yume.wiki/if/Isolated_House",
+    "mapIds": [
+      71,
+      109,
+      149,
+      183
+    ],
+    "metadata": {
+      "headercolor": "#6868db",
+      "headerfontcolor": "#dcc4ac",
+      "image": "Isolated House.png",
+      "Effects": "Kikyou, Name",
+      "NPCS": "Osoro",
+      "Connections": "{{Connection|Monochrome Islands}}",
+      "Map ID": "0071, 0109, 0149, 0183",
+      "VersionAdded": "}}"
+    },
+    "description": "Isolated House is an area accessible from an isolated section of Monochrome Islands through FC Dungeon."
+  },
+  "74": {
+    "name": "Human Figure World",
+    "wiki": "https://yume.wiki/if/Human_Figure_World",
+    "mapIds": [
+      65,
+      66,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ff8080",
+      "image": "Human Figure World to GCP.png",
+      "caption": "To Green Cube Passage",
+      "Connections": "{{Connection|Steel Wilds}}, {{Connection|Monochrome Islands}}, {{Connection|Green Cube Passage}}, {{Connection|Maze of Fear|one_way_type=NoReturn}}",
+      "BGM": "bokun10",
+      "Map ID": "0065, 0066, 0074",
+      "VersionAdded": "}}"
+    },
+    "description": "Human Figure World is an area accessible from the lurching crooked creature in Green Cube Passage."
+  },
+  "75": {
+    "name": "Steel Wilds",
+    "wiki": "https://yume.wiki/if/Steel_Wilds",
+    "mapIds": [
+      75,
+      80,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#e5e5e5",
+      "headerfontcolor": "#6c6c6c",
+      "image": "Steel Wilds.png",
+      "caption": "To Human Figure World",
+      "Effects": "Ink Wash",
+      "Connections": "{{Connection|Human Figure World}}, {{Connection|Train Station|isolation_type=Return}}",
+      "Map ID": "0075, 0080, 0147",
+      "VersionAdded": "}}"
+    },
+    "description": "Steel Wilds is an area accessible from the Giant Staring Area in Human Figure World."
+  },
+  "77": {
+    "name": "Apple Tree Forest",
+    "wiki": "https://yume.wiki/if/Apple_Tree_Forest",
+    "mapIds": [
+      77,
+      78,
+      180
+    ],
+    "metadata": {
+      "headercolor": "#5b7069",
+      "headerfontcolor": "#b0005a",
+      "image": "If-AppleForest.png",
+      "Effects": "Matching",
+      "Connections": "{{Connection|Green Cube Passage|one_way_type=NoReturn}}, {{Connection|Frigid Candy Forest|one_way_type=NoReturn}}, {{Connection|Train Station}}",
+      "BGM": "{{BGM|title=bokun5|speed=50}}, {{BGM|title=bokun8f|speed=100|label=Psychedelic Apple Tree Farm}}",
+      "Map ID": "0077, 0078, 0180",
+      "VersionAdded": "}}"
+    },
+    "description": "Apple Tree Forest is an area accessible from Train Station."
+  },
+  "78": {
+    "name": "Apple Tree Forest",
+    "wiki": "https://yume.wiki/if/Apple_Tree_Forest",
+    "mapIds": [
+      77,
+      78,
+      180
+    ],
+    "metadata": {
+      "headercolor": "#5b7069",
+      "headerfontcolor": "#b0005a",
+      "image": "If-AppleForest.png",
+      "Effects": "Matching",
+      "Connections": "{{Connection|Green Cube Passage|one_way_type=NoReturn}}, {{Connection|Frigid Candy Forest|one_way_type=NoReturn}}, {{Connection|Train Station}}",
+      "BGM": "{{BGM|title=bokun5|speed=50}}, {{BGM|title=bokun8f|speed=100|label=Psychedelic Apple Tree Farm}}",
+      "Map ID": "0077, 0078, 0180",
+      "VersionAdded": "}}"
+    },
+    "description": "Apple Tree Forest is an area accessible from Train Station."
+  },
+  "79": {
+    "name": "Hologram Space",
+    "wiki": "https://yume.wiki/if/Hologram_Space",
+    "mapIds": [
+      53,
+      67,
+      68,
+      69,
+      70,
+      79
+    ],
+    "metadata": {
+      "headercolor": "#2d4253",
+      "headerfontcolor": "#00a000",
+      "image": "Hologram Space.png",
+      "caption": "To Mechanical Animal World",
+      "NPCS": "Rakugaki",
+      "Connections": "{{Connection|Space Coaster World}}, {{Connection|Mechanical Animal World}}, {{Connection|Flat Townscape|unlock_conditions=Reach the Second act.}}",
+      "Map ID": "0053, 0067, 0068, 0069, 0070, 0079",
+      "VersionAdded": "}}"
+    },
+    "description": "Hologram Space is an area accessible from Mechanical Animal World."
+  },
+  "80": {
+    "name": "Steel Wilds",
+    "wiki": "https://yume.wiki/if/Steel_Wilds",
+    "mapIds": [
+      75,
+      80,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#e5e5e5",
+      "headerfontcolor": "#6c6c6c",
+      "image": "Steel Wilds.png",
+      "caption": "To Human Figure World",
+      "Effects": "Ink Wash",
+      "Connections": "{{Connection|Human Figure World}}, {{Connection|Train Station|isolation_type=Return}}",
+      "Map ID": "0075, 0080, 0147",
+      "VersionAdded": "}}"
+    },
+    "description": "Steel Wilds is an area accessible from the Giant Staring Area in Human Figure World."
+  },
+  "81": {
+    "name": "Program World B",
+    "wiki": "https://yume.wiki/if/Program_World_B",
+    "mapIds": [
+      13,
+      81,
+      105
+    ],
+    "metadata": {
+      "headercolor": "#c10000",
+      "headerfontcolor": "#dadada",
+      "image": "If-ProgramWorldB.png",
+      "Connections": "{{Connection|Cyber City}}, {{Connection|Digital Brain Maze}}, {{Connection|Program World|isolation_type=DeadEnd}}",
+      "Map ID": "0013 0081, 0105",
+      "VersionAdded": "}}"
+    },
+    "description": "Program World B is an area accessible from the magenta dots on the cross-shaped structure with four fruit on it in Cyber City."
+  },
+  "82": {
+    "name": "Prison Chambers",
+    "wiki": "https://yume.wiki/if/Prison_Chambers",
+    "mapIds": [
+      82
+    ],
+    "metadata": {
+      "headercolor": "#808082",
+      "headerfontcolor": "#000029",
+      "image": "Prison Chambers.png",
+      "Effects": "Junk",
+      "Connections": "{{Connection|FC Dungeon}}, {{Connection|Train Station|one_way_type=NoEntry}}",
+      "Map ID": "0082",
+      "VersionAdded": "}}"
+    },
+    "description": "Prison Chambers is an area accessible from FC Dungeon or an isolated section of Train Station through Steel Wilds."
+  },
+  "83": {
+    "name": "Space Coaster World",
+    "wiki": "https://yume.wiki/if/Space_Coaster_World",
+    "mapIds": [
+      83
+    ],
+    "metadata": {
+      "headercolor": "#293127",
+      "headerfontcolor": "#00d400",
+      "image": "Space Coaster World.png",
+      "caption": "To Hologram Space",
+      "Effects": "UFO",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0083",
+      "VersionAdded": "}}"
+    },
+    "description": "Space Coaster World is an area accessible from Hologram Space."
+  },
+  "84": {
+    "name": "Ice Temple",
+    "wiki": "https://yume.wiki/if/Ice_Temple",
+    "mapIds": [
+      35,
+      36,
+      52,
+      84,
+      116,
+      179
+    ],
+    "metadata": {
+      "headercolor": "#c8e0e8",
+      "headerfontcolor": "#7f72c4",
+      "image": "Ice Temple.png",
+      "caption": "To Frigid Candy Forest",
+      "Effects": "Ice, Perfume",
+      "Events": "Icy Voodoo Curse, Witch's Flight",
+      "Connections": "{{Connection|Frigid Candy Forest}}, {{Connection|Shimitsuki's Room}}",
+      "Map ID": "0035, 0036, 0052, 0084, 0116, 0179",
+      "VersionAdded": "}}"
+    },
+    "description": "Ice Temple is an area accessible from the Pouch Settlement beneath Frigid Candy Forest."
+  },
+  "85": {
+    "name": "Magenta Roads",
+    "wiki": "https://yume.wiki/if/Magenta_Roads",
+    "mapIds": [
+      11,
+      85
+    ],
+    "metadata": {
+      "headercolor": "#a22fa2",
+      "headerfontcolor": "#2f3f47",
+      "image": "magentaroads.png",
+      "Effects": "Squirrel",
+      "Connections": "{{Connection|Train Station}}, {{Connection|Fashion Market|unlock_type=Locked}}",
+      "Map ID": "0011, 0085",
+      "VersionAdded": "}}"
+    },
+    "description": "Magenta Roads is an area accessible from Train Station."
+  },
+  "86": {
+    "name": "Japanese Castle",
+    "wiki": "https://yume.wiki/if/Japanese_Castle",
+    "mapIds": [
+      47,
+      48,
+      51,
+      86
+    ],
+    "metadata": {
+      "headercolor": "#46566f",
+      "headerfontcolor": "#13181b",
+      "image": "If-JapaneseCastleRoof.png",
+      "Effects": "Ninja",
+      "Connections": "{{Connection|Staircase Suburbs}}, {{Connection|Lycoris World}}",
+      "Map ID": "0047, 0048, 0051, 0086",
+      "VersionAdded": "}}"
+    },
+    "description": "Japanese Castle is an area accessible from Lycoris World or Staircase Suburbs."
+  },
+  "87": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "88": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "89": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "90": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/if/Train_Station",
+    "mapIds": [
+      9,
+      12,
+      16,
+      19,
+      37,
+      90,
+      91,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#7a9262",
+      "headerfontcolor": "#591a59",
+      "image": "If Train Station.png",
+      "caption": "To Dark World",
+      "Connections": "{{Connection|Dark World}}, {{Connection|Apple Tree Forest}}, {{Connection|Magenta Roads}}, {{Connection|Effect Egg Swamp|unlock_conditions=Only accessible in Act 2 before the Lively effect is obtained}}, {{Connection|Steel Wilds|isolation_type=DeadEnd}}, {{Connection|Prison Chambers|one_way_type=NoReturn|unlock_conditions=Only accessible through the isolated area from Steel Wilds}}",
+      "Map ID": "0009, 0012, 0016, 0019, 0037, 0090, 0091, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "Train Station is an area accessible from the gray subway entrance in Dark World."
+  },
+  "91": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/if/Train_Station",
+    "mapIds": [
+      9,
+      12,
+      16,
+      19,
+      37,
+      90,
+      91,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#7a9262",
+      "headerfontcolor": "#591a59",
+      "image": "If Train Station.png",
+      "caption": "To Dark World",
+      "Connections": "{{Connection|Dark World}}, {{Connection|Apple Tree Forest}}, {{Connection|Magenta Roads}}, {{Connection|Effect Egg Swamp|unlock_conditions=Only accessible in Act 2 before the Lively effect is obtained}}, {{Connection|Steel Wilds|isolation_type=DeadEnd}}, {{Connection|Prison Chambers|one_way_type=NoReturn|unlock_conditions=Only accessible through the isolated area from Steel Wilds}}",
+      "Map ID": "0009, 0012, 0016, 0019, 0037, 0090, 0091, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "Train Station is an area accessible from the gray subway entrance in Dark World."
+  },
+  "92": {
+    "name": "Spelling Crypt",
+    "wiki": "https://yume.wiki/if/Spelling_Crypt",
+    "mapIds": [
+      92,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#2d6e56",
+      "headerfontcolor": "#ffffff",
+      "image": "If-SpellingCrypt.png",
+      "Name": "Oija",
+      "NPCS": "Letter Dwellers",
+      "Connections": "{{Connection|Strange Library}}",
+      "BGM": "{{BGM|title=bokun1|filename=If-Music-01-Various.ogg|label=Main Area}}, {{BGM|title=inst6|filename=If-Music-25-60.ogg|label=Fangame Spelling Room}}",
+      "Map ID": "0092, 0093",
+      "VersionAdded": "}}"
+    },
+    "description": "Spelling Crypt is an area accessible from Strange Library."
+  },
+  "93": {
+    "name": "Spelling Crypt",
+    "wiki": "https://yume.wiki/if/Spelling_Crypt",
+    "mapIds": [
+      92,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#2d6e56",
+      "headerfontcolor": "#ffffff",
+      "image": "If-SpellingCrypt.png",
+      "Name": "Oija",
+      "NPCS": "Letter Dwellers",
+      "Connections": "{{Connection|Strange Library}}",
+      "BGM": "{{BGM|title=bokun1|filename=If-Music-01-Various.ogg|label=Main Area}}, {{BGM|title=inst6|filename=If-Music-25-60.ogg|label=Fangame Spelling Room}}",
+      "Map ID": "0092, 0093",
+      "VersionAdded": "}}"
+    },
+    "description": "Spelling Crypt is an area accessible from Strange Library."
+  },
+  "94": {
+    "name": "Train Station",
+    "wiki": "https://yume.wiki/if/Train_Station",
+    "mapIds": [
+      9,
+      12,
+      16,
+      19,
+      37,
+      90,
+      91,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#7a9262",
+      "headerfontcolor": "#591a59",
+      "image": "If Train Station.png",
+      "caption": "To Dark World",
+      "Connections": "{{Connection|Dark World}}, {{Connection|Apple Tree Forest}}, {{Connection|Magenta Roads}}, {{Connection|Effect Egg Swamp|unlock_conditions=Only accessible in Act 2 before the Lively effect is obtained}}, {{Connection|Steel Wilds|isolation_type=DeadEnd}}, {{Connection|Prison Chambers|one_way_type=NoReturn|unlock_conditions=Only accessible through the isolated area from Steel Wilds}}",
+      "Map ID": "0009, 0012, 0016, 0019, 0037, 0090, 0091, 0094",
+      "VersionAdded": "}}"
+    },
+    "description": "Train Station is an area accessible from the gray subway entrance in Dark World."
+  },
+  "95": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "97": {
+    "name": "Strange Library",
+    "wiki": "https://yume.wiki/if/Strange_Library",
+    "mapIds": [
+      97
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#30a586",
+      "image": "If-StrangeLibrary.png",
+      "JapaneseName": "本",
+      "Name": "\"Hon\", Books",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Streetlamp World}}, {{Connection|Spelling Crypt}}",
+      "BGM": "{{BGM|title=bokun7|filename=If-Music-07-80.ogg|speed=80}}",
+      "Map ID": "0097",
+      "Map Type": "Medium, Looping",
+      "VersionAdded": "Unknown }}"
+    },
+    "description": "Strange Library is an area accessible from the jade door that appears in the Nexus after collecting 15 effects."
+  },
+  "98": {
+    "name": "Mural World",
+    "wiki": "https://yume.wiki/if/Mural_World",
+    "mapIds": [
+      98,
+      112
+    ],
+    "metadata": {
+      "headercolor": "#ba4c4c",
+      "headerfontcolor": "#104a77",
+      "image": "if_Mural_World.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Pointing Forest|one_way_type=NoReturn}}",
+      "Map ID": "0098, 0112",
+      "VersionAdded": "}}"
+    },
+    "description": "Mural World is an area accessible from the red-and-black door that appears in the Nexus after collecting 15 effects."
+  },
+  "99": {
+    "name": "Psychedelic Glyph World",
+    "wiki": "https://yume.wiki/if/Psychedelic_Glyph_World",
+    "mapIds": [
+      99
+    ],
+    "metadata": {
+      "headercolor": "#6e2d53",
+      "headerfontcolor": "#80ff00",
+      "image": "If-PsychadelicGlyphWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Crayon Drawing Passage}}",
+      "Map ID": "0099",
+      "VersionAdded": "}}"
+    },
+    "description": "Psychedelic Glyph World is an area accessible from the flashing purple-and-white door that appears in the Nexus after collecting 15 effects."
+  },
+  "100": {
+    "name": "Rainbow World",
+    "wiki": "https://yume.wiki/if/Rainbow_World",
+    "mapIds": [
+      100,
+      103,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#6d006d",
+      "headerfontcolor": "#dada00",
+      "image": "If-RainbowWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Cyber City|one_way_type=NoReturn}}",
+      "Map ID": "0100, 0103, 0104",
+      "VersionAdded": "}}"
+    },
+    "description": "Rainbow World is an area accessible from the rainbow-striped door that appears in the Nexus after collecting 15 effects."
+  },
+  "101": {
+    "name": "Staircase Suburbs",
+    "wiki": "https://yume.wiki/if/Staircase_Suburbs",
+    "mapIds": [
+      101,
+      168,
+      169
+    ],
+    "metadata": {
+      "headercolor": "#b0acac",
+      "headerfontcolor": "#007373",
+      "image": "If Staircase Suburbs.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Japanese Castle}}",
+      "Map ID": "0101, 0168, 0169",
+      "VersionAdded": "}}"
+    },
+    "description": "Staircase Suburbs is an area accessible from the white door with the intersecting staircase design that appears in the Nexus after collecting 15 effects."
+  },
+  "102": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "103": {
+    "name": "Rainbow World",
+    "wiki": "https://yume.wiki/if/Rainbow_World",
+    "mapIds": [
+      100,
+      103,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#6d006d",
+      "headerfontcolor": "#dada00",
+      "image": "If-RainbowWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Cyber City|one_way_type=NoReturn}}",
+      "Map ID": "0100, 0103, 0104",
+      "VersionAdded": "}}"
+    },
+    "description": "Rainbow World is an area accessible from the rainbow-striped door that appears in the Nexus after collecting 15 effects."
+  },
+  "104": {
+    "name": "Rainbow World",
+    "wiki": "https://yume.wiki/if/Rainbow_World",
+    "mapIds": [
+      100,
+      103,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#6d006d",
+      "headerfontcolor": "#dada00",
+      "image": "If-RainbowWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Cyber City|one_way_type=NoReturn}}",
+      "Map ID": "0100, 0103, 0104",
+      "VersionAdded": "}}"
+    },
+    "description": "Rainbow World is an area accessible from the rainbow-striped door that appears in the Nexus after collecting 15 effects."
+  },
+  "105": {
+    "name": "Program World B",
+    "wiki": "https://yume.wiki/if/Program_World_B",
+    "mapIds": [
+      13,
+      81,
+      105
+    ],
+    "metadata": {
+      "headercolor": "#c10000",
+      "headerfontcolor": "#dadada",
+      "image": "If-ProgramWorldB.png",
+      "Connections": "{{Connection|Cyber City}}, {{Connection|Digital Brain Maze}}, {{Connection|Program World|isolation_type=DeadEnd}}",
+      "Map ID": "0013 0081, 0105",
+      "VersionAdded": "}}"
+    },
+    "description": "Program World B is an area accessible from the magenta dots on the cross-shaped structure with four fruit on it in Cyber City."
+  },
+  "106": {
+    "name": "Digital Brain Maze",
+    "wiki": "https://yume.wiki/if/Digital_Brain_Maze",
+    "mapIds": [
+      22,
+      106
+    ],
+    "metadata": {
+      "headercolor": "#5d7c9f",
+      "headerfontcolor": "#a6a6a6",
+      "image": "If-DigitalBrainMaze.png",
+      "Effects": "Twin",
+      "Connections": "{{Connection|Program World B}}",
+      "Map ID": "0022, 0106",
+      "VersionAdded": "}}"
+    },
+    "description": "Digital Brain Maze follows the teleport maze of Program World B."
+  },
+  "107": {
+    "name": "Effect Egg Swamp",
+    "wiki": "https://yume.wiki/if/Effect_Egg_Swamp",
+    "mapIds": [
+      107,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#152911",
+      "headerfontcolor": "#009f8d",
+      "image": "If-EffectEggSwamp.png",
+      "Effects": "Lively",
+      "Connections": "{{Connection|Train Station}}",
+      "Map ID": "0107, 0108",
+      "VersionAdded": "}}"
+    },
+    "description": "Effect Egg Swamp is an area accessible from riding the train in the Train Station."
+  },
+  "108": {
+    "name": "Effect Egg Swamp",
+    "wiki": "https://yume.wiki/if/Effect_Egg_Swamp",
+    "mapIds": [
+      107,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#152911",
+      "headerfontcolor": "#009f8d",
+      "image": "If-EffectEggSwamp.png",
+      "Effects": "Lively",
+      "Connections": "{{Connection|Train Station}}",
+      "Map ID": "0107, 0108",
+      "VersionAdded": "}}"
+    },
+    "description": "Effect Egg Swamp is an area accessible from riding the train in the Train Station."
+  },
+  "109": {
+    "name": "Isolated House",
+    "wiki": "https://yume.wiki/if/Isolated_House",
+    "mapIds": [
+      71,
+      109,
+      149,
+      183
+    ],
+    "metadata": {
+      "headercolor": "#6868db",
+      "headerfontcolor": "#dcc4ac",
+      "image": "Isolated House.png",
+      "Effects": "Kikyou, Name",
+      "NPCS": "Osoro",
+      "Connections": "{{Connection|Monochrome Islands}}",
+      "Map ID": "0071, 0109, 0149, 0183",
+      "VersionAdded": "}}"
+    },
+    "description": "Isolated House is an area accessible from an isolated section of Monochrome Islands through FC Dungeon."
+  },
+  "110": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "111": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "112": {
+    "name": "Mural World",
+    "wiki": "https://yume.wiki/if/Mural_World",
+    "mapIds": [
+      98,
+      112
+    ],
+    "metadata": {
+      "headercolor": "#ba4c4c",
+      "headerfontcolor": "#104a77",
+      "image": "if_Mural_World.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Pointing Forest|one_way_type=NoReturn}}",
+      "Map ID": "0098, 0112",
+      "VersionAdded": "}}"
+    },
+    "description": "Mural World is an area accessible from the red-and-black door that appears in the Nexus after collecting 15 effects."
+  },
+  "113": {
+    "name": "Pointing Forest",
+    "wiki": "https://yume.wiki/if/Pointing_Forest",
+    "mapIds": [
+      113,
+      114,
+      115,
+      130,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#152911",
+      "headerfontcolor": "#ffffff",
+      "image": "If-PointingForest.png",
+      "Connections": "{{Connection|Magicant}}, {{Connection|Frigid Candy Forest}}, {{Connection|Mural World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Bokun-o11f|speed=150}}",
+      "Map ID": "0113, 0114, 0115, 0130, 0136, 0137",
+      "VersionAdded": "}}"
+    },
+    "description": "Pointing Forest is an area accessible from Mural World."
+  },
+  "114": {
+    "name": "Pointing Forest",
+    "wiki": "https://yume.wiki/if/Pointing_Forest",
+    "mapIds": [
+      113,
+      114,
+      115,
+      130,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#152911",
+      "headerfontcolor": "#ffffff",
+      "image": "If-PointingForest.png",
+      "Connections": "{{Connection|Magicant}}, {{Connection|Frigid Candy Forest}}, {{Connection|Mural World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Bokun-o11f|speed=150}}",
+      "Map ID": "0113, 0114, 0115, 0130, 0136, 0137",
+      "VersionAdded": "}}"
+    },
+    "description": "Pointing Forest is an area accessible from Mural World."
+  },
+  "115": {
+    "name": "Pointing Forest",
+    "wiki": "https://yume.wiki/if/Pointing_Forest",
+    "mapIds": [
+      113,
+      114,
+      115,
+      130,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#152911",
+      "headerfontcolor": "#ffffff",
+      "image": "If-PointingForest.png",
+      "Connections": "{{Connection|Magicant}}, {{Connection|Frigid Candy Forest}}, {{Connection|Mural World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Bokun-o11f|speed=150}}",
+      "Map ID": "0113, 0114, 0115, 0130, 0136, 0137",
+      "VersionAdded": "}}"
+    },
+    "description": "Pointing Forest is an area accessible from Mural World."
+  },
+  "116": {
+    "name": "Ice Temple",
+    "wiki": "https://yume.wiki/if/Ice_Temple",
+    "mapIds": [
+      35,
+      36,
+      52,
+      84,
+      116,
+      179
+    ],
+    "metadata": {
+      "headercolor": "#c8e0e8",
+      "headerfontcolor": "#7f72c4",
+      "image": "Ice Temple.png",
+      "caption": "To Frigid Candy Forest",
+      "Effects": "Ice, Perfume",
+      "Events": "Icy Voodoo Curse, Witch's Flight",
+      "Connections": "{{Connection|Frigid Candy Forest}}, {{Connection|Shimitsuki's Room}}",
+      "Map ID": "0035, 0036, 0052, 0084, 0116, 0179",
+      "VersionAdded": "}}"
+    },
+    "description": "Ice Temple is an area accessible from the Pouch Settlement beneath Frigid Candy Forest."
+  },
+  "117": {
+    "name": "Fashion Market",
+    "wiki": "https://yume.wiki/if/Fashion_Market",
+    "mapIds": [
+      117,
+      118,
+      119
+    ],
+    "metadata": {
+      "headercolor": "#6c0054",
+      "headerfontcolor": "#a200a2",
+      "image": "If-FashionMarket.png",
+      "Effects": "Curtain",
+      "Connections": "{{Connection|Monochrome City}}, {{Connection|Magenta Roads|unlock_type=Unlock}}",
+      "Map ID": "0117, 0118, 0119",
+      "VersionAdded": "}}"
+    },
+    "description": "Fashion Market is an area accessible from Monochrome City."
+  },
+  "118": {
+    "name": "Fashion Market",
+    "wiki": "https://yume.wiki/if/Fashion_Market",
+    "mapIds": [
+      117,
+      118,
+      119
+    ],
+    "metadata": {
+      "headercolor": "#6c0054",
+      "headerfontcolor": "#a200a2",
+      "image": "If-FashionMarket.png",
+      "Effects": "Curtain",
+      "Connections": "{{Connection|Monochrome City}}, {{Connection|Magenta Roads|unlock_type=Unlock}}",
+      "Map ID": "0117, 0118, 0119",
+      "VersionAdded": "}}"
+    },
+    "description": "Fashion Market is an area accessible from Monochrome City."
+  },
+  "119": {
+    "name": "Fashion Market",
+    "wiki": "https://yume.wiki/if/Fashion_Market",
+    "mapIds": [
+      117,
+      118,
+      119
+    ],
+    "metadata": {
+      "headercolor": "#6c0054",
+      "headerfontcolor": "#a200a2",
+      "image": "If-FashionMarket.png",
+      "Effects": "Curtain",
+      "Connections": "{{Connection|Monochrome City}}, {{Connection|Magenta Roads|unlock_type=Unlock}}",
+      "Map ID": "0117, 0118, 0119",
+      "VersionAdded": "}}"
+    },
+    "description": "Fashion Market is an area accessible from Monochrome City."
+  },
+  "121": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "122": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "123": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "124": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "126": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "127": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "128": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "129": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "130": {
+    "name": "Pointing Forest",
+    "wiki": "https://yume.wiki/if/Pointing_Forest",
+    "mapIds": [
+      113,
+      114,
+      115,
+      130,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#152911",
+      "headerfontcolor": "#ffffff",
+      "image": "If-PointingForest.png",
+      "Connections": "{{Connection|Magicant}}, {{Connection|Frigid Candy Forest}}, {{Connection|Mural World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Bokun-o11f|speed=150}}",
+      "Map ID": "0113, 0114, 0115, 0130, 0136, 0137",
+      "VersionAdded": "}}"
+    },
+    "description": "Pointing Forest is an area accessible from Mural World."
+  },
+  "131": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "132": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "133": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "134": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "135": {
+    "name": "Magicant",
+    "wiki": "https://yume.wiki/if/Magicant",
+    "mapIds": [
+      121,
+      122,
+      123,
+      124,
+      126,
+      127,
+      128,
+      129,
+      131,
+      132,
+      133,
+      134,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#beb0d0",
+      "headerfontcolor": "#a80063",
+      "image": "If-Magicant.png",
+      "Effects": "Bass",
+      "Connections": "{{Connection|Pointing Forest}}",
+      "BGM": "bokun4",
+      "Map ID": "0121, 0122, 0123, 0124, 0126, 0127, 0128, 0129, 0131, 0132, 0133, 0134, 0135",
+      "VersionAdded": "}}"
+    },
+    "description": "Magicant is an area accessible from Pointing Forest."
+  },
+  "136": {
+    "name": "Pointing Forest",
+    "wiki": "https://yume.wiki/if/Pointing_Forest",
+    "mapIds": [
+      113,
+      114,
+      115,
+      130,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#152911",
+      "headerfontcolor": "#ffffff",
+      "image": "If-PointingForest.png",
+      "Connections": "{{Connection|Magicant}}, {{Connection|Frigid Candy Forest}}, {{Connection|Mural World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Bokun-o11f|speed=150}}",
+      "Map ID": "0113, 0114, 0115, 0130, 0136, 0137",
+      "VersionAdded": "}}"
+    },
+    "description": "Pointing Forest is an area accessible from Mural World."
+  },
+  "137": {
+    "name": "Pointing Forest",
+    "wiki": "https://yume.wiki/if/Pointing_Forest",
+    "mapIds": [
+      113,
+      114,
+      115,
+      130,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#152911",
+      "headerfontcolor": "#ffffff",
+      "image": "If-PointingForest.png",
+      "Connections": "{{Connection|Magicant}}, {{Connection|Frigid Candy Forest}}, {{Connection|Mural World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Bokun-o11f|speed=150}}",
+      "Map ID": "0113, 0114, 0115, 0130, 0136, 0137",
+      "VersionAdded": "}}"
+    },
+    "description": "Pointing Forest is an area accessible from Mural World."
+  },
+  "138": {
+    "name": "Crayon Drawing Passage",
+    "wiki": "https://yume.wiki/if/Crayon_Drawing_Passage",
+    "mapIds": [
+      138
+    ],
+    "metadata": {
+      "headercolor": "#a248a3",
+      "headerfontcolor": "#04a6ed",
+      "image": "If-CrayonDrawingPassage.png",
+      "Connections": "{{Connection|Yellow Tile Passage}}, {{Connection|Psychedelic Glyph World}}",
+      "BGM": "{{BGM|title=wateri|speed=50}}",
+      "Map ID": "0138",
+      "VersionAdded": "}}"
+    },
+    "description": "Crayon Drawing Passage is an area accessible from Psychedelic Glyph World via the two gray cylinder-shaped pillars."
+  },
+  "139": {
+    "name": "Streetlamp World",
+    "wiki": "https://yume.wiki/if/Streetlamp_World",
+    "mapIds": [
+      139,
+      140
+    ],
+    "metadata": {
+      "headercolor": "#303030",
+      "headerfontcolor": "#188064",
+      "image": "If-StreetlightWorld.png",
+      "Effects": "Anchor",
+      "NPCS": "Maid",
+      "Connections": "{{Connection|Strange Library}}",
+      "Map ID": "0139, 0140",
+      "VersionAdded": "}}"
+    },
+    "description": "Streetlamp World is an area accessible from Strange Library."
+  },
+  "140": {
+    "name": "Streetlamp World",
+    "wiki": "https://yume.wiki/if/Streetlamp_World",
+    "mapIds": [
+      139,
+      140
+    ],
+    "metadata": {
+      "headercolor": "#303030",
+      "headerfontcolor": "#188064",
+      "image": "If-StreetlightWorld.png",
+      "Effects": "Anchor",
+      "NPCS": "Maid",
+      "Connections": "{{Connection|Strange Library}}",
+      "Map ID": "0139, 0140",
+      "VersionAdded": "}}"
+    },
+    "description": "Streetlamp World is an area accessible from Strange Library."
+  },
+  "141": {
+    "name": "Colored Block World",
+    "wiki": "https://yume.wiki/if/Colored_Block_World",
+    "mapIds": [
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#ac60cb",
+      "headerfontcolor": "#cae86c",
+      "image": "If-ColoredBlockWorld.png",
+      "Effects": "Parasol",
+      "Connections": "{{Connection|Maze of Fear}}",
+      "Map ID": "0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "Colored Block World is an area accessible from the rotating white cube in Maze of Fear."
+  },
+  "142": {
+    "name": "Colored Block World",
+    "wiki": "https://yume.wiki/if/Colored_Block_World",
+    "mapIds": [
+      141,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#ac60cb",
+      "headerfontcolor": "#cae86c",
+      "image": "If-ColoredBlockWorld.png",
+      "Effects": "Parasol",
+      "Connections": "{{Connection|Maze of Fear}}",
+      "Map ID": "0141, 0142",
+      "VersionAdded": "}}"
+    },
+    "description": "Colored Block World is an area accessible from the rotating white cube in Maze of Fear."
+  },
+  "143": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "144": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "145": {
+    "name": "Monochrome City",
+    "wiki": "https://yume.wiki/if/Monochrome_City",
+    "mapIds": [
+      145,
+      146,
+      177,
+      178
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#0000ff",
+      "image": "If-MonochromeCity.png",
+      "Effects": "Primary Colors",
+      "Connections": "{{Connection|Monochrome Islands}}, {{Connection|Fashion Market}}",
+      "Map ID": "0145, 0146, 0177, 0178",
+      "VersionAdded": "}}"
+    },
+    "description": "Monochrome City is an area accessible from the northern region of Monochrome Islands once Act II has been reached."
+  },
+  "146": {
+    "name": "Monochrome City",
+    "wiki": "https://yume.wiki/if/Monochrome_City",
+    "mapIds": [
+      145,
+      146,
+      177,
+      178
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#0000ff",
+      "image": "If-MonochromeCity.png",
+      "Effects": "Primary Colors",
+      "Connections": "{{Connection|Monochrome Islands}}, {{Connection|Fashion Market}}",
+      "Map ID": "0145, 0146, 0177, 0178",
+      "VersionAdded": "}}"
+    },
+    "description": "Monochrome City is an area accessible from the northern region of Monochrome Islands once Act II has been reached."
+  },
+  "147": {
+    "name": "Steel Wilds",
+    "wiki": "https://yume.wiki/if/Steel_Wilds",
+    "mapIds": [
+      75,
+      80,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#e5e5e5",
+      "headerfontcolor": "#6c6c6c",
+      "image": "Steel Wilds.png",
+      "caption": "To Human Figure World",
+      "Effects": "Ink Wash",
+      "Connections": "{{Connection|Human Figure World}}, {{Connection|Train Station|isolation_type=Return}}",
+      "Map ID": "0075, 0080, 0147",
+      "VersionAdded": "}}"
+    },
+    "description": "Steel Wilds is an area accessible from the Giant Staring Area in Human Figure World."
+  },
+  "148": {
+    "name": "Maze of Fear",
+    "wiki": "https://yume.wiki/if/Maze_of_Fear",
+    "mapIds": [
+      148
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#bd0000",
+      "image": "If-MazeofFear.png",
+      "Connections": "{{Connection|Colored Block World}}, {{Connection|Yellow Tile Passage}}, {{Connection|Human Figure World|one_way_type=NoEntry}}",
+      "Map ID": "0148",
+      "VersionAdded": "}}"
+    },
+    "description": "Maze of Fear is an area accessible from the floating face in Yellow Tile Passage."
+  },
+  "149": {
+    "name": "Isolated House",
+    "wiki": "https://yume.wiki/if/Isolated_House",
+    "mapIds": [
+      71,
+      109,
+      149,
+      183
+    ],
+    "metadata": {
+      "headercolor": "#6868db",
+      "headerfontcolor": "#dcc4ac",
+      "image": "Isolated House.png",
+      "Effects": "Kikyou, Name",
+      "NPCS": "Osoro",
+      "Connections": "{{Connection|Monochrome Islands}}",
+      "Map ID": "0071, 0109, 0149, 0183",
+      "VersionAdded": "}}"
+    },
+    "description": "Isolated House is an area accessible from an isolated section of Monochrome Islands through FC Dungeon."
+  },
+  "150": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "151": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "152": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "153": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "154": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "155": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "156": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "157": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "158": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "159": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "160": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "161": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "162": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "163": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "164": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "165": {
+    "name": "Cyber City",
+    "wiki": "https://yume.wiki/if/Cyber_City",
+    "mapIds": [
+      143,
+      144,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165
+    ],
+    "metadata": {
+      "headercolor": "#000020",
+      "headerfontcolor": "#d0d000",
+      "image": "If-CyberCity.png",
+      "Connections": "{{Connection|Flashing Waveform Maze}}, {{Connection|Program World B|unlock_conditions=Walk into all four colored areas without resetting the world}}, {{Connection|Rainbow World|one_way_type=NoEntry}}",
+      "Map ID": "0143, 0144, 0157, 0158, 0159, 0160, 0161, 0162, 0163, 0164, 0165",
+      "VersionAdded": "}}"
+    },
+    "description": "Cyber City is an area accessible from Rainbow World."
+  },
+  "166": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "168": {
+    "name": "Staircase Suburbs",
+    "wiki": "https://yume.wiki/if/Staircase_Suburbs",
+    "mapIds": [
+      101,
+      168,
+      169
+    ],
+    "metadata": {
+      "headercolor": "#b0acac",
+      "headerfontcolor": "#007373",
+      "image": "If Staircase Suburbs.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Japanese Castle}}",
+      "Map ID": "0101, 0168, 0169",
+      "VersionAdded": "}}"
+    },
+    "description": "Staircase Suburbs is an area accessible from the white door with the intersecting staircase design that appears in the Nexus after collecting 15 effects."
+  },
+  "169": {
+    "name": "Staircase Suburbs",
+    "wiki": "https://yume.wiki/if/Staircase_Suburbs",
+    "mapIds": [
+      101,
+      168,
+      169
+    ],
+    "metadata": {
+      "headercolor": "#b0acac",
+      "headerfontcolor": "#007373",
+      "image": "If Staircase Suburbs.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Japanese Castle}}",
+      "Map ID": "0101, 0168, 0169",
+      "VersionAdded": "}}"
+    },
+    "description": "Staircase Suburbs is an area accessible from the white door with the intersecting staircase design that appears in the Nexus after collecting 15 effects."
+  },
+  "170": {
+    "name": "Frigid Candy Forest",
+    "wiki": "https://yume.wiki/if/Frigid_Candy_Forest",
+    "mapIds": [
+      20,
+      21,
+      24,
+      25,
+      26,
+      27,
+      28,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#e0e0e0",
+      "headerfontcolor": "#009b9b",
+      "image": "Frigid Candy Forest.png",
+      "caption": "To Bizarre Fish World",
+      "Connections": "{{Connection|Pointing Forest|unlock_conditions=Collect at least 15 effects.}}, {{Connection|Ice Temple|unlock_conditions=Has a chance to be available each dream session.}}, {{Connection|Blue Tile Passage}}, {{Connection|Bizarre Fish World}}, {{Connection|Red and Blue Passage|chaser_type=Catch}}, {{Connection|Apple Tree Forest|chaser_type=Trap}}",
+      "Map ID": "0020, 0021, 0024, 0025, 0026, 0027, 0028, 0170",
+      "VersionAdded": "}}"
+    },
+    "description": "Frigid Candy Forest is an area accessible from the tent-like opening of a structure in Bizarre Fish World."
+  },
+  "171": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "172": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "173": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "174": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "175": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "176": {
+    "name": "Flat Townscape",
+    "wiki": "https://yume.wiki/If:Flat_Townscape",
+    "mapIds": [
+      150,
+      151,
+      152,
+      153,
+      154,
+      155,
+      156,
+      166,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176
+    ],
+    "metadata": {
+      "headercolor": "#c1b0fc",
+      "headerfontcolor": "#fceafc",
+      "image": "If-FlatTownscape.png",
+      "Effects": "Faucet",
+      "Connections": "{{Connection|Hologram Space}}",
+      "Map ID": "0150, 0151, 0152, 0153, 0154, 0155, 0156, 0166, 0171, 0172, 0173, 0174, 0175, 0176",
+      "VersionAdded": "}}"
+    },
+    "description": "Flat Townscape is an area accessible from the alleys of Hologram Space, available in Act II."
+  },
+  "177": {
+    "name": "Monochrome City",
+    "wiki": "https://yume.wiki/if/Monochrome_City",
+    "mapIds": [
+      145,
+      146,
+      177,
+      178
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#0000ff",
+      "image": "If-MonochromeCity.png",
+      "Effects": "Primary Colors",
+      "Connections": "{{Connection|Monochrome Islands}}, {{Connection|Fashion Market}}",
+      "Map ID": "0145, 0146, 0177, 0178",
+      "VersionAdded": "}}"
+    },
+    "description": "Monochrome City is an area accessible from the northern region of Monochrome Islands once Act II has been reached."
+  },
+  "178": {
+    "name": "Monochrome City",
+    "wiki": "https://yume.wiki/if/Monochrome_City",
+    "mapIds": [
+      145,
+      146,
+      177,
+      178
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#0000ff",
+      "image": "If-MonochromeCity.png",
+      "Effects": "Primary Colors",
+      "Connections": "{{Connection|Monochrome Islands}}, {{Connection|Fashion Market}}",
+      "Map ID": "0145, 0146, 0177, 0178",
+      "VersionAdded": "}}"
+    },
+    "description": "Monochrome City is an area accessible from the northern region of Monochrome Islands once Act II has been reached."
+  },
+  "179": {
+    "name": "Ice Temple",
+    "wiki": "https://yume.wiki/if/Ice_Temple",
+    "mapIds": [
+      35,
+      36,
+      52,
+      84,
+      116,
+      179
+    ],
+    "metadata": {
+      "headercolor": "#c8e0e8",
+      "headerfontcolor": "#7f72c4",
+      "image": "Ice Temple.png",
+      "caption": "To Frigid Candy Forest",
+      "Effects": "Ice, Perfume",
+      "Events": "Icy Voodoo Curse, Witch's Flight",
+      "Connections": "{{Connection|Frigid Candy Forest}}, {{Connection|Shimitsuki's Room}}",
+      "Map ID": "0035, 0036, 0052, 0084, 0116, 0179",
+      "VersionAdded": "}}"
+    },
+    "description": "Ice Temple is an area accessible from the Pouch Settlement beneath Frigid Candy Forest."
+  },
+  "180": {
+    "name": "Apple Tree Forest",
+    "wiki": "https://yume.wiki/if/Apple_Tree_Forest",
+    "mapIds": [
+      77,
+      78,
+      180
+    ],
+    "metadata": {
+      "headercolor": "#5b7069",
+      "headerfontcolor": "#b0005a",
+      "image": "If-AppleForest.png",
+      "Effects": "Matching",
+      "Connections": "{{Connection|Green Cube Passage|one_way_type=NoReturn}}, {{Connection|Frigid Candy Forest|one_way_type=NoReturn}}, {{Connection|Train Station}}",
+      "BGM": "{{BGM|title=bokun5|speed=50}}, {{BGM|title=bokun8f|speed=100|label=Psychedelic Apple Tree Farm}}",
+      "Map ID": "0077, 0078, 0180",
+      "VersionAdded": "}}"
+    },
+    "description": "Apple Tree Forest is an area accessible from Train Station."
+  },
+  "181": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "182": {
+    "name": "Shimitsuki's Room",
+    "wiki": "https://yume.wiki/if/Shimitsuki%27s_Room",
+    "mapIds": [
+      2,
+      3,
+      4,
+      6,
+      87,
+      88,
+      89,
+      95,
+      102,
+      110,
+      111,
+      181,
+      182
+    ],
+    "metadata": {
+      "headercolor": "#5a7a9a",
+      "headerfontcolor": "#daa46a",
+      "image": "Shimitsuki's Room.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Ice Temple|unlock_conditions=Be in the 2nd act|chance_description=1/4 chance per try|chance_percentage=25%}}",
+      "Map ID": "0002, 0003, 0004, 0006, 0087, 0088, 0089, 0095, 0102, 0110, 0111, 0181, 0182",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Shimitsuki's Room''' is the game's starting point, and where Shimitsuki resides."
+  },
+  "183": {
+    "name": "Isolated House",
+    "wiki": "https://yume.wiki/if/Isolated_House",
+    "mapIds": [
+      71,
+      109,
+      149,
+      183
+    ],
+    "metadata": {
+      "headercolor": "#6868db",
+      "headerfontcolor": "#dcc4ac",
+      "image": "Isolated House.png",
+      "Effects": "Kikyou, Name",
+      "NPCS": "Osoro",
+      "Connections": "{{Connection|Monochrome Islands}}",
+      "Map ID": "0071, 0109, 0149, 0183",
+      "VersionAdded": "}}"
+    },
+    "description": "Isolated House is an area accessible from an isolated section of Monochrome Islands through FC Dungeon."
+  }
+}

@@ -1,0 +1,2818 @@
+{
+  "1": {
+    "name": "Shrine",
+    "wiki": "https://yume.wiki/prayers/Shrine",
+    "mapIds": [
+      1,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#8c554a",
+      "headerfontcolor": "#e7cbce",
+      "image": "Real World Shrine.PNG",
+      "Map Type": "Small, Non-looping",
+      "Connections": "{{Connection|Knoll|one_way_type=NoEntry}}, {{Connection|Nexus|misc_label=From the Spirit Shrine}}",
+      "Map ID": "0001, 0009",
+      "BGM": "{{BGM|title=Rain Indoors with Thunder|filename=BGM 11 AP-Rain indoors-wThunder.ogg}}, {{BGM|title=Cicadas|filename=BGM 17 Cicadas.ogg}} }}"
+    },
+    "description": "The Shrine is a small building where the player can save and enter the Nexus for exploration."
+  },
+  "2": {
+    "name": "Green World",
+    "wiki": "https://yume.wiki/prayers/Green_World",
+    "mapIds": [
+      2,
+      12,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#0f1a09",
+      "headerfontcolor": "#87bc2b",
+      "image": "Macabreworld.jpg",
+      "Effects": "Tall Geta",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Blobmen, Chimiko, Ghostly Mist, Glitched Mist",
+      "Connections": "{{Connection|Nexus|directions=Exit through the green door.}}, {{Connection|Outlands|directions=Go to the end of the Green Hallway.}}, {{Connection|Glitch World|directions=Interact with the teleport node at the end of the long arrow south-east of the entrance.}}, {{Connection|Playground|chaser_type=Catch}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0002, 0012, 0060",
+      "BGM": "{{BGM|title=Empty Choir|filename=BGM_10_AP-emptychoir(slow50).ogg}}, {{BGM|title=Empty Choir (fast)|filename=BGM_10_AP-emptychoir(fast150).ogg|label=Trap}} }}"
+    },
+    "description": "Green World is one of the four main areas accessible from the Nexus and can be entered through the green door."
+  },
+  "3": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/prayers/Nexus",
+    "mapIds": [
+      3
+    ],
+    "metadata": {
+      "headercolor": "#293821",
+      "headerfontcolor": "#b9e059",
+      "image": "prayers_nexus_new.png",
+      "Map Type": "Small, Non-looping",
+      "NPCS": "\"Her\"",
+      "Connections": "{{Connection|Shrine|alias=Spirit Shrine}}, {{Connection|Green World}}, {{Connection|Playground}}, {{Connection|Clock Work World}}, {{Connection|Snowy Streets}}",
+      "RemovedConnections": "{{Connection|Macabre World|is_removed=true}}",
+      "Map ID": "0003",
+      "BGM": "{{BGM|title=Cicadas|filename=BGM 17 Cicadas.ogg}}",
+      "Events": "Her Event }}"
+    },
+    "description": "The Nexus is a field Fluorette can visit after entering the Spirit Realm and leaving through the main door of the Shrine. It is the main hub leading to all other spirit worlds."
+  },
+  "4": {
+    "name": "Knoll",
+    "wiki": "https://yume.wiki/prayers/Knoll",
+    "mapIds": [
+      4
+    ],
+    "metadata": {
+      "headercolor": "#294918",
+      "headerfontcolor": "#e5a679",
+      "image": "Knoll 4.PNG",
+      "caption": "Child... What are you runnning away from?",
+      "Events": "Beginning Answered Prayers",
+      "Map Type": "Medium, Non-looping",
+      "Connections": "{{Connection|Shrine|one_way_type=NoReturn|directions=Enter the shrine.}}",
+      "Map ID": "0004",
+      "BGM": "{{BGM|title=Thunderstorm|filename=BGM 34 ThunderStorm.ogg}} }}"
+    },
+    "description": "The Knoll is one of the two areas set in the real world, the other being the Shrine."
+  },
+  "5": {
+    "name": "Clock Work World",
+    "wiki": "https://yume.wiki/prayers/Clock_Work_World",
+    "mapIds": [
+      5
+    ],
+    "metadata": {
+      "headercolor": "#723c18",
+      "headerfontcolor": "#bcaa00",
+      "image": "Clockw.jpg",
+      "Map Type": "Large, Looping",
+      "NPCS": "Cogs",
+      "Connections": "{{Connection|Nexus|directions=Enter the black door.}}, {{Connection|Gradient World|directions=Enter the pink door west of the entrance.}}, {{Connection|Industrial Maze|directions=Enter the black door southwest of the entrance.}}",
+      "Map ID": "0005",
+      "BGM": "{{BGM|title=Gears|filename=BGM 22 Gears.ogg}} }}"
+    },
+    "description": "Clock Work World is one of the four locations accessed from the Nexus and can be entered through the black door."
+  },
+  "6": {
+    "name": "Debug Room",
+    "wiki": "https://yume.wiki/prayers/Debug_Room",
+    "mapIds": [
+      6
+    ],
+    "metadata": {
+      "headercolor": "#733c29",
+      "headerfontcolor": "#b5b2ad",
+      "image": "Debug_room.png",
+      "caption": "DEBUG ROOM WOOOOOOOOOOO",
+      "Effects": "ALL",
+      "Map Type": "Small, Non-looping",
+      "NPCS": "Prayer teachers, Clone Fluorette, Spider, Shop Chimiko",
+      "Connections": "{{Connection|Shrine|one_way_type=NoReturn}}, {{Connection|Monochrome City|one_way_type=NoReturn}}, {{Connection|Game Boy World|one_way_type=NoReturn}}, {{Connection|Forest World|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Valiha Beat|filename=BGM 38 valiha-beat.ogg}}",
+      "Map ID": "0006 }}"
+    },
+    "description": "The Debug Room is a room to help test the game. It is entirely inaccessible in the latest version. In , it could be entered from the well in the spirit world Shrine while playing in debug mode."
+  },
+  "7": {
+    "name": "Snowy Streets",
+    "wiki": "https://yume.wiki/prayers/Snowy_Streets",
+    "mapIds": [
+      7,
+      8,
+      27,
+      29,
+      39,
+      105,
+      106,
+      110
+    ],
+    "metadata": {
+      "headercolor": "#9c9eff",
+      "headerfontcolor": "#003c9c",
+      "image": "SnowyStreets.png",
+      "Effects": "Halo",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Snow Girls, Frozen Lake Leaders, Snowy Streets Angel, Chimiko",
+      "Connections": "{{Connection|Nexus|directions=Exit through the blue door.}}, {{Connection|Forest World|directions=Go through the portal of two trees.}}, {{Connection|Spirit Town|directions=Exit through the Road in the Sky.|unlock_type=Locked}}, {{Connection|Black Caves|chaser_type=Catch}}, {{Connection|Spirit Town|chaser_type=Trap}}",
+      "Map ID": "0007, 0008, 0027, 0029, 0039, 0105, 0106, 0110",
+      "BGM": "{{BGM|title=Snowy|filename=BGM 32 snowy.ogg}}, {{BGM|title=Snowy (quiet)|filename=BGM_32_snowy(volume20).ogg|label=Bus}}, {{BGM|title=Snowy (slow)|filename=BGM_32_snowy(slow90).ogg|label=Deep Snow Path & Snow Girl Army}}, {{BGM|title=Snowy (slower)|filename=BGM_32_snowy(slow80).ogg|label=Road in the Sky}}, {{BGM|title=Snowy (slowest)|filename=BGM_32_snowy(slow60).ogg|label=Trap}} }}"
+    },
+    "description": "The Snowy Streets is one of the four main areas accessible from the Nexus and can be entered through the blue door."
+  },
+  "8": {
+    "name": "Snowy Streets",
+    "wiki": "https://yume.wiki/prayers/Snowy_Streets",
+    "mapIds": [
+      7,
+      8,
+      27,
+      29,
+      39,
+      105,
+      106,
+      110
+    ],
+    "metadata": {
+      "headercolor": "#9c9eff",
+      "headerfontcolor": "#003c9c",
+      "image": "SnowyStreets.png",
+      "Effects": "Halo",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Snow Girls, Frozen Lake Leaders, Snowy Streets Angel, Chimiko",
+      "Connections": "{{Connection|Nexus|directions=Exit through the blue door.}}, {{Connection|Forest World|directions=Go through the portal of two trees.}}, {{Connection|Spirit Town|directions=Exit through the Road in the Sky.|unlock_type=Locked}}, {{Connection|Black Caves|chaser_type=Catch}}, {{Connection|Spirit Town|chaser_type=Trap}}",
+      "Map ID": "0007, 0008, 0027, 0029, 0039, 0105, 0106, 0110",
+      "BGM": "{{BGM|title=Snowy|filename=BGM 32 snowy.ogg}}, {{BGM|title=Snowy (quiet)|filename=BGM_32_snowy(volume20).ogg|label=Bus}}, {{BGM|title=Snowy (slow)|filename=BGM_32_snowy(slow90).ogg|label=Deep Snow Path & Snow Girl Army}}, {{BGM|title=Snowy (slower)|filename=BGM_32_snowy(slow80).ogg|label=Road in the Sky}}, {{BGM|title=Snowy (slowest)|filename=BGM_32_snowy(slow60).ogg|label=Trap}} }}"
+    },
+    "description": "The Snowy Streets is one of the four main areas accessible from the Nexus and can be entered through the blue door."
+  },
+  "9": {
+    "name": "Shrine",
+    "wiki": "https://yume.wiki/prayers/Shrine",
+    "mapIds": [
+      1,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#8c554a",
+      "headerfontcolor": "#e7cbce",
+      "image": "Real World Shrine.PNG",
+      "Map Type": "Small, Non-looping",
+      "Connections": "{{Connection|Knoll|one_way_type=NoEntry}}, {{Connection|Nexus|misc_label=From the Spirit Shrine}}",
+      "Map ID": "0001, 0009",
+      "BGM": "{{BGM|title=Rain Indoors with Thunder|filename=BGM 11 AP-Rain indoors-wThunder.ogg}}, {{BGM|title=Cicadas|filename=BGM 17 Cicadas.ogg}} }}"
+    },
+    "description": "The Shrine is a small building where the player can save and enter the Nexus for exploration."
+  },
+  "10": {
+    "name": "Glitch World",
+    "wiki": "https://yume.wiki/prayers/Glitch_World",
+    "mapIds": [
+      10,
+      11
+    ],
+    "metadata": {
+      "headercolor": "#484ca8",
+      "headerfontcolor": "#fc36f2",
+      "image": "AP Glitch World.png",
+      "Effects": "Chromakey Dreamcoat",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "Arrows, Glitched Noodle People, Chromakey Dreamcat",
+      "Connections": "{{Connection|Green World}}, {{Connection|Arrow Lane|chance_percentage=20%|chance_description=1/5 chance|directions=Encounter an arrow northeast of the entrance.}}",
+      "RemovedConnections": "{{Connection|Macabre World|is_removed=true}}",
+      "Map ID": "0010, 0011",
+      "BGM": "{{BGM|title=Recollection|filename=BGM_31_Recollection(slow60).ogg}}, {{BGM|title=Recollection (slower)|filename=BGM_31_Recollection(slow50).ogg|label=Second Area}} }}"
+    },
+    "description": "The Glitch World is an area accessible from the Green World through a glitching door."
+  },
+  "11": {
+    "name": "Glitch World",
+    "wiki": "https://yume.wiki/prayers/Glitch_World",
+    "mapIds": [
+      10,
+      11
+    ],
+    "metadata": {
+      "headercolor": "#484ca8",
+      "headerfontcolor": "#fc36f2",
+      "image": "AP Glitch World.png",
+      "Effects": "Chromakey Dreamcoat",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "Arrows, Glitched Noodle People, Chromakey Dreamcat",
+      "Connections": "{{Connection|Green World}}, {{Connection|Arrow Lane|chance_percentage=20%|chance_description=1/5 chance|directions=Encounter an arrow northeast of the entrance.}}",
+      "RemovedConnections": "{{Connection|Macabre World|is_removed=true}}",
+      "Map ID": "0010, 0011",
+      "BGM": "{{BGM|title=Recollection|filename=BGM_31_Recollection(slow60).ogg}}, {{BGM|title=Recollection (slower)|filename=BGM_31_Recollection(slow50).ogg|label=Second Area}} }}"
+    },
+    "description": "The Glitch World is an area accessible from the Green World through a glitching door."
+  },
+  "12": {
+    "name": "Green World",
+    "wiki": "https://yume.wiki/prayers/Green_World",
+    "mapIds": [
+      2,
+      12,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#0f1a09",
+      "headerfontcolor": "#87bc2b",
+      "image": "Macabreworld.jpg",
+      "Effects": "Tall Geta",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Blobmen, Chimiko, Ghostly Mist, Glitched Mist",
+      "Connections": "{{Connection|Nexus|directions=Exit through the green door.}}, {{Connection|Outlands|directions=Go to the end of the Green Hallway.}}, {{Connection|Glitch World|directions=Interact with the teleport node at the end of the long arrow south-east of the entrance.}}, {{Connection|Playground|chaser_type=Catch}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0002, 0012, 0060",
+      "BGM": "{{BGM|title=Empty Choir|filename=BGM_10_AP-emptychoir(slow50).ogg}}, {{BGM|title=Empty Choir (fast)|filename=BGM_10_AP-emptychoir(fast150).ogg|label=Trap}} }}"
+    },
+    "description": "Green World is one of the four main areas accessible from the Nexus and can be entered through the green door."
+  },
+  "14": {
+    "name": "Outlands",
+    "wiki": "https://yume.wiki/prayers/Outlands",
+    "mapIds": [
+      14,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#c9722a",
+      "image": "RPG_RT.png",
+      "Map Type": "Large, Looping",
+      "Connections": "{{Connection|Green World}}, {{Connection|Borderland Corridor|directions=Walk between the candle formation and enter the northern staircase.}}",
+      "RemovedConnections": "{{Connection|Macabre World|is_removed=true}}",
+      "Map ID": "0014, 0040",
+      "BGM": "{{BGM|title=Hollow Place|filename=BGM 23 hollow-place.ogg}} }}"
+    },
+    "description": "The Outlands are accessible from the Green World through the Green Hallway."
+  },
+  "15": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "16": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "17": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "18": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "19": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "20": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "21": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "22": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "24": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "25": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "26": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "27": {
+    "name": "Snowy Streets",
+    "wiki": "https://yume.wiki/prayers/Snowy_Streets",
+    "mapIds": [
+      7,
+      8,
+      27,
+      29,
+      39,
+      105,
+      106,
+      110
+    ],
+    "metadata": {
+      "headercolor": "#9c9eff",
+      "headerfontcolor": "#003c9c",
+      "image": "SnowyStreets.png",
+      "Effects": "Halo",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Snow Girls, Frozen Lake Leaders, Snowy Streets Angel, Chimiko",
+      "Connections": "{{Connection|Nexus|directions=Exit through the blue door.}}, {{Connection|Forest World|directions=Go through the portal of two trees.}}, {{Connection|Spirit Town|directions=Exit through the Road in the Sky.|unlock_type=Locked}}, {{Connection|Black Caves|chaser_type=Catch}}, {{Connection|Spirit Town|chaser_type=Trap}}",
+      "Map ID": "0007, 0008, 0027, 0029, 0039, 0105, 0106, 0110",
+      "BGM": "{{BGM|title=Snowy|filename=BGM 32 snowy.ogg}}, {{BGM|title=Snowy (quiet)|filename=BGM_32_snowy(volume20).ogg|label=Bus}}, {{BGM|title=Snowy (slow)|filename=BGM_32_snowy(slow90).ogg|label=Deep Snow Path & Snow Girl Army}}, {{BGM|title=Snowy (slower)|filename=BGM_32_snowy(slow80).ogg|label=Road in the Sky}}, {{BGM|title=Snowy (slowest)|filename=BGM_32_snowy(slow60).ogg|label=Trap}} }}"
+    },
+    "description": "The Snowy Streets is one of the four main areas accessible from the Nexus and can be entered through the blue door."
+  },
+  "28": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "29": {
+    "name": "Snowy Streets",
+    "wiki": "https://yume.wiki/prayers/Snowy_Streets",
+    "mapIds": [
+      7,
+      8,
+      27,
+      29,
+      39,
+      105,
+      106,
+      110
+    ],
+    "metadata": {
+      "headercolor": "#9c9eff",
+      "headerfontcolor": "#003c9c",
+      "image": "SnowyStreets.png",
+      "Effects": "Halo",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Snow Girls, Frozen Lake Leaders, Snowy Streets Angel, Chimiko",
+      "Connections": "{{Connection|Nexus|directions=Exit through the blue door.}}, {{Connection|Forest World|directions=Go through the portal of two trees.}}, {{Connection|Spirit Town|directions=Exit through the Road in the Sky.|unlock_type=Locked}}, {{Connection|Black Caves|chaser_type=Catch}}, {{Connection|Spirit Town|chaser_type=Trap}}",
+      "Map ID": "0007, 0008, 0027, 0029, 0039, 0105, 0106, 0110",
+      "BGM": "{{BGM|title=Snowy|filename=BGM 32 snowy.ogg}}, {{BGM|title=Snowy (quiet)|filename=BGM_32_snowy(volume20).ogg|label=Bus}}, {{BGM|title=Snowy (slow)|filename=BGM_32_snowy(slow90).ogg|label=Deep Snow Path & Snow Girl Army}}, {{BGM|title=Snowy (slower)|filename=BGM_32_snowy(slow80).ogg|label=Road in the Sky}}, {{BGM|title=Snowy (slowest)|filename=BGM_32_snowy(slow60).ogg|label=Trap}} }}"
+    },
+    "description": "The Snowy Streets is one of the four main areas accessible from the Nexus and can be entered through the blue door."
+  },
+  "30": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "31": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "32": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "33": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "34": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "35": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "36": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "37": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "38": {
+    "name": "Playground",
+    "wiki": "https://yume.wiki/prayers/Playground",
+    "mapIds": [
+      38,
+      41,
+      59
+    ],
+    "metadata": {
+      "headercolor": "#100c6b",
+      "headerfontcolor": "#f7e331",
+      "image": "Playground.png",
+      "Effects": "Phantom",
+      "Map Type": "Small, Looping",
+      "NPCS": "Aby the Phantom",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Symbols Maze|isolation_type=DeadEnd}}, {{Connection|Black Caves}}, {{Connection|Underwater Ship}}, {{Connection|Green World|chaser_type=Trap}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "RemovedConnections": "{{Connection|Macabre World|chaser_type=Trap|is_removed=true}}",
+      "Map ID": "0038, 0041, 0059",
+      "BGM": "{{BGM|title=Bassybass|filename=BGM 13 bassybass.ogg}}, {{BGM|title=Air Conditioner|filename=BGM 3 airconditioner.ogg|label=Elevator}}, {{BGM|title=Bassybass (slow)|filename=BGM_13_bassybass(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Playground is one of the four main areas accessible from the Nexus and can be entered through the red door."
+  },
+  "39": {
+    "name": "Snowy Streets",
+    "wiki": "https://yume.wiki/prayers/Snowy_Streets",
+    "mapIds": [
+      7,
+      8,
+      27,
+      29,
+      39,
+      105,
+      106,
+      110
+    ],
+    "metadata": {
+      "headercolor": "#9c9eff",
+      "headerfontcolor": "#003c9c",
+      "image": "SnowyStreets.png",
+      "Effects": "Halo",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Snow Girls, Frozen Lake Leaders, Snowy Streets Angel, Chimiko",
+      "Connections": "{{Connection|Nexus|directions=Exit through the blue door.}}, {{Connection|Forest World|directions=Go through the portal of two trees.}}, {{Connection|Spirit Town|directions=Exit through the Road in the Sky.|unlock_type=Locked}}, {{Connection|Black Caves|chaser_type=Catch}}, {{Connection|Spirit Town|chaser_type=Trap}}",
+      "Map ID": "0007, 0008, 0027, 0029, 0039, 0105, 0106, 0110",
+      "BGM": "{{BGM|title=Snowy|filename=BGM 32 snowy.ogg}}, {{BGM|title=Snowy (quiet)|filename=BGM_32_snowy(volume20).ogg|label=Bus}}, {{BGM|title=Snowy (slow)|filename=BGM_32_snowy(slow90).ogg|label=Deep Snow Path & Snow Girl Army}}, {{BGM|title=Snowy (slower)|filename=BGM_32_snowy(slow80).ogg|label=Road in the Sky}}, {{BGM|title=Snowy (slowest)|filename=BGM_32_snowy(slow60).ogg|label=Trap}} }}"
+    },
+    "description": "The Snowy Streets is one of the four main areas accessible from the Nexus and can be entered through the blue door."
+  },
+  "40": {
+    "name": "Outlands",
+    "wiki": "https://yume.wiki/prayers/Outlands",
+    "mapIds": [
+      14,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#c9722a",
+      "image": "RPG_RT.png",
+      "Map Type": "Large, Looping",
+      "Connections": "{{Connection|Green World}}, {{Connection|Borderland Corridor|directions=Walk between the candle formation and enter the northern staircase.}}",
+      "RemovedConnections": "{{Connection|Macabre World|is_removed=true}}",
+      "Map ID": "0014, 0040",
+      "BGM": "{{BGM|title=Hollow Place|filename=BGM 23 hollow-place.ogg}} }}"
+    },
+    "description": "The Outlands are accessible from the Green World through the Green Hallway."
+  },
+  "41": {
+    "name": "Playground",
+    "wiki": "https://yume.wiki/prayers/Playground",
+    "mapIds": [
+      38,
+      41,
+      59
+    ],
+    "metadata": {
+      "headercolor": "#100c6b",
+      "headerfontcolor": "#f7e331",
+      "image": "Playground.png",
+      "Effects": "Phantom",
+      "Map Type": "Small, Looping",
+      "NPCS": "Aby the Phantom",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Symbols Maze|isolation_type=DeadEnd}}, {{Connection|Black Caves}}, {{Connection|Underwater Ship}}, {{Connection|Green World|chaser_type=Trap}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "RemovedConnections": "{{Connection|Macabre World|chaser_type=Trap|is_removed=true}}",
+      "Map ID": "0038, 0041, 0059",
+      "BGM": "{{BGM|title=Bassybass|filename=BGM 13 bassybass.ogg}}, {{BGM|title=Air Conditioner|filename=BGM 3 airconditioner.ogg|label=Elevator}}, {{BGM|title=Bassybass (slow)|filename=BGM_13_bassybass(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Playground is one of the four main areas accessible from the Nexus and can be entered through the red door."
+  },
+  "42": {
+    "name": "Underwater Ship",
+    "wiki": "https://yume.wiki/prayers/Underwater_Ship",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      58,
+      92,
+      101,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#1079bd",
+      "headerfontcolor": "#ffffff",
+      "image": "AP_UnderwaterShip.png",
+      "Events": "Cat Eyes Event",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "CatFish SpiritsHalo JellyfishJellyfish",
+      "Connections": "{{Connection|Playground}}, {{Connection|Ocean Floor}}, {{Connection|Symbols Maze}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046, 0058, 0092, 0101, 0109",
+      "BGM": "{{BGM|title=Ocean|filename=BGM 27 ocean.ogg}}, {{BGM|title=Bubbles (slow)|filename=BGM_15_Bubbles(slow50).ogg|label=Rusty Key}}, {{BGM|title=Bubbles (fast)|filename=BGM_15_Bubbles(fast150).ogg|label=Bubble Path}}, {{BGM|title=Underwater Lab|filename=BGM 37 underwaterlab.ogg|label=Lab Room}}, {{BGM|title=Underwater Lab (slow)|filename=BGM_37_underwaterlab.ogg|label=Hall to Bubble Path}}, {{BGM|title=Ocean (slow)|filename=BGM_27_ocean(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Underwater Ship is a world accessed through an elevator found in the Playground."
+  },
+  "43": {
+    "name": "Underwater Ship",
+    "wiki": "https://yume.wiki/prayers/Underwater_Ship",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      58,
+      92,
+      101,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#1079bd",
+      "headerfontcolor": "#ffffff",
+      "image": "AP_UnderwaterShip.png",
+      "Events": "Cat Eyes Event",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "CatFish SpiritsHalo JellyfishJellyfish",
+      "Connections": "{{Connection|Playground}}, {{Connection|Ocean Floor}}, {{Connection|Symbols Maze}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046, 0058, 0092, 0101, 0109",
+      "BGM": "{{BGM|title=Ocean|filename=BGM 27 ocean.ogg}}, {{BGM|title=Bubbles (slow)|filename=BGM_15_Bubbles(slow50).ogg|label=Rusty Key}}, {{BGM|title=Bubbles (fast)|filename=BGM_15_Bubbles(fast150).ogg|label=Bubble Path}}, {{BGM|title=Underwater Lab|filename=BGM 37 underwaterlab.ogg|label=Lab Room}}, {{BGM|title=Underwater Lab (slow)|filename=BGM_37_underwaterlab.ogg|label=Hall to Bubble Path}}, {{BGM|title=Ocean (slow)|filename=BGM_27_ocean(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Underwater Ship is a world accessed through an elevator found in the Playground."
+  },
+  "44": {
+    "name": "Underwater Ship",
+    "wiki": "https://yume.wiki/prayers/Underwater_Ship",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      58,
+      92,
+      101,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#1079bd",
+      "headerfontcolor": "#ffffff",
+      "image": "AP_UnderwaterShip.png",
+      "Events": "Cat Eyes Event",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "CatFish SpiritsHalo JellyfishJellyfish",
+      "Connections": "{{Connection|Playground}}, {{Connection|Ocean Floor}}, {{Connection|Symbols Maze}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046, 0058, 0092, 0101, 0109",
+      "BGM": "{{BGM|title=Ocean|filename=BGM 27 ocean.ogg}}, {{BGM|title=Bubbles (slow)|filename=BGM_15_Bubbles(slow50).ogg|label=Rusty Key}}, {{BGM|title=Bubbles (fast)|filename=BGM_15_Bubbles(fast150).ogg|label=Bubble Path}}, {{BGM|title=Underwater Lab|filename=BGM 37 underwaterlab.ogg|label=Lab Room}}, {{BGM|title=Underwater Lab (slow)|filename=BGM_37_underwaterlab.ogg|label=Hall to Bubble Path}}, {{BGM|title=Ocean (slow)|filename=BGM_27_ocean(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Underwater Ship is a world accessed through an elevator found in the Playground."
+  },
+  "45": {
+    "name": "Underwater Ship",
+    "wiki": "https://yume.wiki/prayers/Underwater_Ship",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      58,
+      92,
+      101,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#1079bd",
+      "headerfontcolor": "#ffffff",
+      "image": "AP_UnderwaterShip.png",
+      "Events": "Cat Eyes Event",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "CatFish SpiritsHalo JellyfishJellyfish",
+      "Connections": "{{Connection|Playground}}, {{Connection|Ocean Floor}}, {{Connection|Symbols Maze}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046, 0058, 0092, 0101, 0109",
+      "BGM": "{{BGM|title=Ocean|filename=BGM 27 ocean.ogg}}, {{BGM|title=Bubbles (slow)|filename=BGM_15_Bubbles(slow50).ogg|label=Rusty Key}}, {{BGM|title=Bubbles (fast)|filename=BGM_15_Bubbles(fast150).ogg|label=Bubble Path}}, {{BGM|title=Underwater Lab|filename=BGM 37 underwaterlab.ogg|label=Lab Room}}, {{BGM|title=Underwater Lab (slow)|filename=BGM_37_underwaterlab.ogg|label=Hall to Bubble Path}}, {{BGM|title=Ocean (slow)|filename=BGM_27_ocean(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Underwater Ship is a world accessed through an elevator found in the Playground."
+  },
+  "46": {
+    "name": "Underwater Ship",
+    "wiki": "https://yume.wiki/prayers/Underwater_Ship",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      58,
+      92,
+      101,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#1079bd",
+      "headerfontcolor": "#ffffff",
+      "image": "AP_UnderwaterShip.png",
+      "Events": "Cat Eyes Event",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "CatFish SpiritsHalo JellyfishJellyfish",
+      "Connections": "{{Connection|Playground}}, {{Connection|Ocean Floor}}, {{Connection|Symbols Maze}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046, 0058, 0092, 0101, 0109",
+      "BGM": "{{BGM|title=Ocean|filename=BGM 27 ocean.ogg}}, {{BGM|title=Bubbles (slow)|filename=BGM_15_Bubbles(slow50).ogg|label=Rusty Key}}, {{BGM|title=Bubbles (fast)|filename=BGM_15_Bubbles(fast150).ogg|label=Bubble Path}}, {{BGM|title=Underwater Lab|filename=BGM 37 underwaterlab.ogg|label=Lab Room}}, {{BGM|title=Underwater Lab (slow)|filename=BGM_37_underwaterlab.ogg|label=Hall to Bubble Path}}, {{BGM|title=Ocean (slow)|filename=BGM_27_ocean(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Underwater Ship is a world accessed through an elevator found in the Playground."
+  },
+  "47": {
+    "name": "Ocean Floor",
+    "wiki": "https://yume.wiki/prayers/Ocean_Floor",
+    "mapIds": [
+      47
+    ],
+    "metadata": {
+      "headercolor": "#1b3f5a",
+      "headerfontcolor": "#ffffff",
+      "image": "FluoretteUndertheSea.png",
+      "Effects": "Tentacles",
+      "NPCS": "Fish SpiritsHalo JellyfishJellyfishLight Blue Jellyfish",
+      "Map Type": "Large, Looping",
+      "Connections": "{{Connection|Underwater Ship}}, {{Connection|Corrupt Beach}}",
+      "Map ID": "0047",
+      "BGM": "{{BGM|title=Ocean|filename=BGM 27 ocean.ogg}} }}"
+    },
+    "description": "The Ocean Floor is a world accessed through a Halo Jellyfish found in the Underwater Ship."
+  },
+  "48": {
+    "name": "Gradient World",
+    "wiki": "https://yume.wiki/prayers/Gradient_World",
+    "mapIds": [
+      48
+    ],
+    "metadata": {
+      "headercolor": "#3179a5",
+      "headerfontcolor": "#ff7ba5",
+      "image": "AP_GradientWorld.png",
+      "Map Type": "Medium, Looping",
+      "NPCS": "Orbs",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the pink door.}}, {{Connection|Broken Clock Park|directions=Interact with the red and blue orb.}}",
+      "Map ID": "0048",
+      "BGM": "{{BGM|title=Tick Tock|filename=BGM 35 ticktock.ogg}}",
+      "VersionAdded": "0.02.5 }}"
+    },
+    "description": "Gradient World is an area accessible through the pink door in Clock Work World."
+  },
+  "49": {
+    "name": "Broken Clock Park",
+    "wiki": "https://yume.wiki/prayers/Broken_Clock_Park",
+    "mapIds": [
+      49,
+      84,
+      95,
+      96,
+      97,
+      98
+    ],
+    "metadata": {
+      "headercolor": "#185163",
+      "headerfontcolor": "#ddd95f",
+      "image": "Broken Clock Park 2.PNG",
+      "NPCS": "Floating Eyeball, Eyeball Monster",
+      "Connections": "{{Connection|Gradient World}}, {{Connection|Symbols Maze|isolation_type=Return|directions=Enter the door below the clock with no hands and interact with the spinning blue cube.}}",
+      "BGM": "{{BGM|title=Ocean Depths|filename=BGM 28 ocean depths.ogg}}, {{BGM|title=Ocean Depths (slow)|filename=BGM_28_ocean-depths(slow50).ogg|label=Subarea}}",
+      "Map ID": "0049, 0084, 0095, 0096, 0097, 0098",
+      "Map Type": "Small, Looping, Multiple maps }}"
+    },
+    "description": "Broken Clock Park is accessible from the red and blue orb in Gradient World."
+  },
+  "50": {
+    "name": "Black Caves",
+    "wiki": "https://yume.wiki/prayers/Black_Caves",
+    "mapIds": [
+      50,
+      68,
+      75
+    ],
+    "metadata": {
+      "headercolor": "#101710",
+      "headerfontcolor": "#7882ad",
+      "image": "Darkmaze.png",
+      "caption": "It's so dark in here...",
+      "Effects": "Light",
+      "Map Type": "Medium, Non-looping, Multiple maps",
+      "NPCS": "Golden Eyes, Purple Eyes",
+      "Connections": "{{Connection|Playground|directions=Return to the entrance.}}, {{Connection|Monochrome City|directions=Enter the white door with a question mark on it.}}, {{Connection|Snowy Streets|chaser_type=Trap}}",
+      "Map ID": "0050, 0068, 0075",
+      "BGM": "{{BGM|title=Spirit Town|filename=BGM_33_SpiritTown(slow50).ogg}} }}"
+    },
+    "description": "The Black Caves (also known as the Dark Maze) is an area accessible from the Playground."
+  },
+  "51": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "52": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "53": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "54": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "55": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "56": {
+    "name": "Monochrome City",
+    "wiki": "https://yume.wiki/prayers/Monochrome_City",
+    "mapIds": [
+      56,
+      69,
+      70,
+      71,
+      73,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#353535",
+      "headerfontcolor": "#b5b2b5",
+      "image": "White_town.png",
+      "Effects": "Monochrome",
+      "Events": "Monochrome City Spirit Murder",
+      "NPCS": "Monoka, Monoka's followers",
+      "Connections": "{{Connection|Black Caves}}",
+      "BGM": "{{BGM|title=Colors|filename=BGM 18 Colors.ogg}}, {{BGM|title=Wind Chimes|filename=BGM 40 WindChimes.ogg|label=Monoka's Garden}}, {{BGM|title=Radio (slow)|filename=BGM_29_radio(slow50).ogg|label=After Monoka's Death}}, {{BGM|title=Rain Indoors with Thunder (slow)|filename=BGM_11_AP-Rain_indoors-wThunder(slow50).ogg|label=\"Shrine\"}}, {{BGM|title=Thunderstorm (slow)|filename=BGM_34_ThunderStorm(slow50).ogg|label=\"Knoll\"}}, {{BGM|title=Abyss (slow)|filename=BGM_2_abyss(slow50).ogg|label=\"Knoll\": Void}}",
+      "Map ID": "0056, 0069, 0070, 0071, 0073, 0103",
+      "Map Type": "Large, Multiple maps }}"
+    },
+    "description": "Monochrome City is an area accessible by making your way to Black Caves' exit: a door bearing a question mark."
+  },
+  "57": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "58": {
+    "name": "Underwater Ship",
+    "wiki": "https://yume.wiki/prayers/Underwater_Ship",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      58,
+      92,
+      101,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#1079bd",
+      "headerfontcolor": "#ffffff",
+      "image": "AP_UnderwaterShip.png",
+      "Events": "Cat Eyes Event",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "CatFish SpiritsHalo JellyfishJellyfish",
+      "Connections": "{{Connection|Playground}}, {{Connection|Ocean Floor}}, {{Connection|Symbols Maze}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046, 0058, 0092, 0101, 0109",
+      "BGM": "{{BGM|title=Ocean|filename=BGM 27 ocean.ogg}}, {{BGM|title=Bubbles (slow)|filename=BGM_15_Bubbles(slow50).ogg|label=Rusty Key}}, {{BGM|title=Bubbles (fast)|filename=BGM_15_Bubbles(fast150).ogg|label=Bubble Path}}, {{BGM|title=Underwater Lab|filename=BGM 37 underwaterlab.ogg|label=Lab Room}}, {{BGM|title=Underwater Lab (slow)|filename=BGM_37_underwaterlab.ogg|label=Hall to Bubble Path}}, {{BGM|title=Ocean (slow)|filename=BGM_27_ocean(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Underwater Ship is a world accessed through an elevator found in the Playground."
+  },
+  "59": {
+    "name": "Playground",
+    "wiki": "https://yume.wiki/prayers/Playground",
+    "mapIds": [
+      38,
+      41,
+      59
+    ],
+    "metadata": {
+      "headercolor": "#100c6b",
+      "headerfontcolor": "#f7e331",
+      "image": "Playground.png",
+      "Effects": "Phantom",
+      "Map Type": "Small, Looping",
+      "NPCS": "Aby the Phantom",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Symbols Maze|isolation_type=DeadEnd}}, {{Connection|Black Caves}}, {{Connection|Underwater Ship}}, {{Connection|Green World|chaser_type=Trap}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "RemovedConnections": "{{Connection|Macabre World|chaser_type=Trap|is_removed=true}}",
+      "Map ID": "0038, 0041, 0059",
+      "BGM": "{{BGM|title=Bassybass|filename=BGM 13 bassybass.ogg}}, {{BGM|title=Air Conditioner|filename=BGM 3 airconditioner.ogg|label=Elevator}}, {{BGM|title=Bassybass (slow)|filename=BGM_13_bassybass(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Playground is one of the four main areas accessible from the Nexus and can be entered through the red door."
+  },
+  "60": {
+    "name": "Green World",
+    "wiki": "https://yume.wiki/prayers/Green_World",
+    "mapIds": [
+      2,
+      12,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#0f1a09",
+      "headerfontcolor": "#87bc2b",
+      "image": "Macabreworld.jpg",
+      "Effects": "Tall Geta",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Blobmen, Chimiko, Ghostly Mist, Glitched Mist",
+      "Connections": "{{Connection|Nexus|directions=Exit through the green door.}}, {{Connection|Outlands|directions=Go to the end of the Green Hallway.}}, {{Connection|Glitch World|directions=Interact with the teleport node at the end of the long arrow south-east of the entrance.}}, {{Connection|Playground|chaser_type=Catch}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0002, 0012, 0060",
+      "BGM": "{{BGM|title=Empty Choir|filename=BGM_10_AP-emptychoir(slow50).ogg}}, {{BGM|title=Empty Choir (fast)|filename=BGM_10_AP-emptychoir(fast150).ogg|label=Trap}} }}"
+    },
+    "description": "Green World is one of the four main areas accessible from the Nexus and can be entered through the green door."
+  },
+  "61": {
+    "name": "Forest World",
+    "wiki": "https://yume.wiki/prayers/Forest_World",
+    "mapIds": [
+      61,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#106d42",
+      "headerfontcolor": "#a86d4d",
+      "image": "HiddenForest.png",
+      "caption": "Entrance from Snowy Streets",
+      "Map Type": "Medium, Looping",
+      "NPCS": "Spider",
+      "Connections": "{{Connection|Snowy Streets|directions=Enter the tree portal.}}, {{Connection|Miko Shrine|directions=Enter the brown door.}}",
+      "Map ID": "0061, 0081",
+      "BGM": "{{BGM|title=Forest Loop|filename=BGM 21 forestloop.ogg}}, {{BGM|title=Echonio|filename=BGM_9_AP-echonio(slow70).ogg|label=Sunflower Field}} }}"
+    },
+    "description": "Forest World can be reached through a tree portal in the frozen lake section of the Snowy Streets."
+  },
+  "62": {
+    "name": "Spirit Town",
+    "wiki": "https://yume.wiki/prayers/Spirit_Town",
+    "mapIds": [
+      62,
+      64,
+      65,
+      66,
+      78,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#180800",
+      "headerfontcolor": "#d8f400",
+      "image": "AP Spirit Town.png",
+      "Effects": "Food",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "Bar Phantoms (Deer Phantom, Snowy Streets Angel, Aby the Phantom)ChimikoEloboterMetroborgsNeon-eyed Hoodies",
+      "Connections": "{{Connection|Snowy Streets|directions=Walk up the alleyway to the left of the vent ladder.|unlock_type=Unlock}}, {{Connection|Borderland Corridor|directions=Go down the path to the left of the cone blockade and enter the manhole.}}, {{Connection|Symbols Maze|directions=Go through the door on the right wall in the alley marked with a \"!\" sign and walk to the end of the checker-tile path.}}, {{Connection|Elevator Room|directions=Go through the door to the right of the cone blockade.}}, {{Connection|Industrial Maze|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Unlock the door in the backroom of the Kitchen using the key from the Underwater Ship.}}, {{Connection|Snowy Streets|chaser_type=Catch}}",
+      "Map ID": "0062, 0064, 0065, 0066, 0078, 0108",
+      "BGM": "{{BGM|title=Spirit Town|filename=BGM 33 SpiritTown.ogg}}, {{BGM|title=Air Conditioner|filename=BGM_3_airconditioner(slow50).ogg|label=Room 1}}, {{BGM|title=Bottlecap Pop|filename=BGM 14 bottlecap pop.ogg|label=Bar}}, {{BGM|title=Chimiko|filename=BGM 16 Chimiko.ogg|label=Chimiko Shop}}, {{BGM|title=Ocean|filename=BGM_27_ocean(slow70).ogg|label=Checker Tile Path}} }}"
+    },
+    "description": "Spirit Town is an area accessible from the ladder in the Borderland Corridor."
+  },
+  "63": {
+    "name": "Borderland Corridor",
+    "wiki": "https://yume.wiki/prayers/Borderland_Corridor",
+    "mapIds": [
+      63,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#2f2501",
+      "headerfontcolor": "#b4a883",
+      "image": "Borderland_Corridor.jpeg",
+      "Map Type": "Small, Non-looping",
+      "Connections": "{{Connection|Outlands|directions=Head to the end of the hallway on the right.}}, {{Connection|Spirit Town|directions=Go up the ladder at the left end of the corridor.}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0063, 0074",
+      "BGM": "{{BGM|title=Wind 02|filename=BGM 39 Wind-02(slow50).ogg}}, {{BGM|title=Chimiko|filename=BGM_16_Chimiko(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Borderland Corridor is an underground passage that connects the second section of the Outlands with Spirit Town."
+  },
+  "64": {
+    "name": "Spirit Town",
+    "wiki": "https://yume.wiki/prayers/Spirit_Town",
+    "mapIds": [
+      62,
+      64,
+      65,
+      66,
+      78,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#180800",
+      "headerfontcolor": "#d8f400",
+      "image": "AP Spirit Town.png",
+      "Effects": "Food",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "Bar Phantoms (Deer Phantom, Snowy Streets Angel, Aby the Phantom)ChimikoEloboterMetroborgsNeon-eyed Hoodies",
+      "Connections": "{{Connection|Snowy Streets|directions=Walk up the alleyway to the left of the vent ladder.|unlock_type=Unlock}}, {{Connection|Borderland Corridor|directions=Go down the path to the left of the cone blockade and enter the manhole.}}, {{Connection|Symbols Maze|directions=Go through the door on the right wall in the alley marked with a \"!\" sign and walk to the end of the checker-tile path.}}, {{Connection|Elevator Room|directions=Go through the door to the right of the cone blockade.}}, {{Connection|Industrial Maze|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Unlock the door in the backroom of the Kitchen using the key from the Underwater Ship.}}, {{Connection|Snowy Streets|chaser_type=Catch}}",
+      "Map ID": "0062, 0064, 0065, 0066, 0078, 0108",
+      "BGM": "{{BGM|title=Spirit Town|filename=BGM 33 SpiritTown.ogg}}, {{BGM|title=Air Conditioner|filename=BGM_3_airconditioner(slow50).ogg|label=Room 1}}, {{BGM|title=Bottlecap Pop|filename=BGM 14 bottlecap pop.ogg|label=Bar}}, {{BGM|title=Chimiko|filename=BGM 16 Chimiko.ogg|label=Chimiko Shop}}, {{BGM|title=Ocean|filename=BGM_27_ocean(slow70).ogg|label=Checker Tile Path}} }}"
+    },
+    "description": "Spirit Town is an area accessible from the ladder in the Borderland Corridor."
+  },
+  "65": {
+    "name": "Spirit Town",
+    "wiki": "https://yume.wiki/prayers/Spirit_Town",
+    "mapIds": [
+      62,
+      64,
+      65,
+      66,
+      78,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#180800",
+      "headerfontcolor": "#d8f400",
+      "image": "AP Spirit Town.png",
+      "Effects": "Food",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "Bar Phantoms (Deer Phantom, Snowy Streets Angel, Aby the Phantom)ChimikoEloboterMetroborgsNeon-eyed Hoodies",
+      "Connections": "{{Connection|Snowy Streets|directions=Walk up the alleyway to the left of the vent ladder.|unlock_type=Unlock}}, {{Connection|Borderland Corridor|directions=Go down the path to the left of the cone blockade and enter the manhole.}}, {{Connection|Symbols Maze|directions=Go through the door on the right wall in the alley marked with a \"!\" sign and walk to the end of the checker-tile path.}}, {{Connection|Elevator Room|directions=Go through the door to the right of the cone blockade.}}, {{Connection|Industrial Maze|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Unlock the door in the backroom of the Kitchen using the key from the Underwater Ship.}}, {{Connection|Snowy Streets|chaser_type=Catch}}",
+      "Map ID": "0062, 0064, 0065, 0066, 0078, 0108",
+      "BGM": "{{BGM|title=Spirit Town|filename=BGM 33 SpiritTown.ogg}}, {{BGM|title=Air Conditioner|filename=BGM_3_airconditioner(slow50).ogg|label=Room 1}}, {{BGM|title=Bottlecap Pop|filename=BGM 14 bottlecap pop.ogg|label=Bar}}, {{BGM|title=Chimiko|filename=BGM 16 Chimiko.ogg|label=Chimiko Shop}}, {{BGM|title=Ocean|filename=BGM_27_ocean(slow70).ogg|label=Checker Tile Path}} }}"
+    },
+    "description": "Spirit Town is an area accessible from the ladder in the Borderland Corridor."
+  },
+  "66": {
+    "name": "Spirit Town",
+    "wiki": "https://yume.wiki/prayers/Spirit_Town",
+    "mapIds": [
+      62,
+      64,
+      65,
+      66,
+      78,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#180800",
+      "headerfontcolor": "#d8f400",
+      "image": "AP Spirit Town.png",
+      "Effects": "Food",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "Bar Phantoms (Deer Phantom, Snowy Streets Angel, Aby the Phantom)ChimikoEloboterMetroborgsNeon-eyed Hoodies",
+      "Connections": "{{Connection|Snowy Streets|directions=Walk up the alleyway to the left of the vent ladder.|unlock_type=Unlock}}, {{Connection|Borderland Corridor|directions=Go down the path to the left of the cone blockade and enter the manhole.}}, {{Connection|Symbols Maze|directions=Go through the door on the right wall in the alley marked with a \"!\" sign and walk to the end of the checker-tile path.}}, {{Connection|Elevator Room|directions=Go through the door to the right of the cone blockade.}}, {{Connection|Industrial Maze|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Unlock the door in the backroom of the Kitchen using the key from the Underwater Ship.}}, {{Connection|Snowy Streets|chaser_type=Catch}}",
+      "Map ID": "0062, 0064, 0065, 0066, 0078, 0108",
+      "BGM": "{{BGM|title=Spirit Town|filename=BGM 33 SpiritTown.ogg}}, {{BGM|title=Air Conditioner|filename=BGM_3_airconditioner(slow50).ogg|label=Room 1}}, {{BGM|title=Bottlecap Pop|filename=BGM 14 bottlecap pop.ogg|label=Bar}}, {{BGM|title=Chimiko|filename=BGM 16 Chimiko.ogg|label=Chimiko Shop}}, {{BGM|title=Ocean|filename=BGM_27_ocean(slow70).ogg|label=Checker Tile Path}} }}"
+    },
+    "description": "Spirit Town is an area accessible from the ladder in the Borderland Corridor."
+  },
+  "67": {
+    "name": "Miko Shrine",
+    "wiki": "https://yume.wiki/prayers/Miko_Shrine",
+    "mapIds": [
+      67
+    ],
+    "metadata": {
+      "headercolor": "#633031",
+      "headerfontcolor": "#b5b2ad",
+      "image": "DifferentShrine.png",
+      "caption": "Entrance from Forest World",
+      "Effects": "Karakasa",
+      "Map Type": "Small, Non-looping",
+      "NPCS": "Chimiko, Karakasa Teacher",
+      "Connections": "{{Connection|Forest World}}, {{Connection|Borderland Corridor|chaser_type=Catch}}, {{Connection|Green World|chaser_type=Catch}}, {{Connection|Playground|chaser_type=Catch}}, {{Connection|Underwater Ship|chaser_type=Catch}}",
+      "RemovedConnections": "{{Connection|Macabre World|chaser_type=Catch|is_removed=true}}",
+      "Map ID": "0067",
+      "BGM": "{{BGM|title=Lotus|filename=BGM 25 lotus.ogg}} }}"
+    },
+    "description": "The Miko Shrine can be reached through a door in Forest World."
+  },
+  "68": {
+    "name": "Black Caves",
+    "wiki": "https://yume.wiki/prayers/Black_Caves",
+    "mapIds": [
+      50,
+      68,
+      75
+    ],
+    "metadata": {
+      "headercolor": "#101710",
+      "headerfontcolor": "#7882ad",
+      "image": "Darkmaze.png",
+      "caption": "It's so dark in here...",
+      "Effects": "Light",
+      "Map Type": "Medium, Non-looping, Multiple maps",
+      "NPCS": "Golden Eyes, Purple Eyes",
+      "Connections": "{{Connection|Playground|directions=Return to the entrance.}}, {{Connection|Monochrome City|directions=Enter the white door with a question mark on it.}}, {{Connection|Snowy Streets|chaser_type=Trap}}",
+      "Map ID": "0050, 0068, 0075",
+      "BGM": "{{BGM|title=Spirit Town|filename=BGM_33_SpiritTown(slow50).ogg}} }}"
+    },
+    "description": "The Black Caves (also known as the Dark Maze) is an area accessible from the Playground."
+  },
+  "69": {
+    "name": "Monochrome City",
+    "wiki": "https://yume.wiki/prayers/Monochrome_City",
+    "mapIds": [
+      56,
+      69,
+      70,
+      71,
+      73,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#353535",
+      "headerfontcolor": "#b5b2b5",
+      "image": "White_town.png",
+      "Effects": "Monochrome",
+      "Events": "Monochrome City Spirit Murder",
+      "NPCS": "Monoka, Monoka's followers",
+      "Connections": "{{Connection|Black Caves}}",
+      "BGM": "{{BGM|title=Colors|filename=BGM 18 Colors.ogg}}, {{BGM|title=Wind Chimes|filename=BGM 40 WindChimes.ogg|label=Monoka's Garden}}, {{BGM|title=Radio (slow)|filename=BGM_29_radio(slow50).ogg|label=After Monoka's Death}}, {{BGM|title=Rain Indoors with Thunder (slow)|filename=BGM_11_AP-Rain_indoors-wThunder(slow50).ogg|label=\"Shrine\"}}, {{BGM|title=Thunderstorm (slow)|filename=BGM_34_ThunderStorm(slow50).ogg|label=\"Knoll\"}}, {{BGM|title=Abyss (slow)|filename=BGM_2_abyss(slow50).ogg|label=\"Knoll\": Void}}",
+      "Map ID": "0056, 0069, 0070, 0071, 0073, 0103",
+      "Map Type": "Large, Multiple maps }}"
+    },
+    "description": "Monochrome City is an area accessible by making your way to Black Caves' exit: a door bearing a question mark."
+  },
+  "70": {
+    "name": "Monochrome City",
+    "wiki": "https://yume.wiki/prayers/Monochrome_City",
+    "mapIds": [
+      56,
+      69,
+      70,
+      71,
+      73,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#353535",
+      "headerfontcolor": "#b5b2b5",
+      "image": "White_town.png",
+      "Effects": "Monochrome",
+      "Events": "Monochrome City Spirit Murder",
+      "NPCS": "Monoka, Monoka's followers",
+      "Connections": "{{Connection|Black Caves}}",
+      "BGM": "{{BGM|title=Colors|filename=BGM 18 Colors.ogg}}, {{BGM|title=Wind Chimes|filename=BGM 40 WindChimes.ogg|label=Monoka's Garden}}, {{BGM|title=Radio (slow)|filename=BGM_29_radio(slow50).ogg|label=After Monoka's Death}}, {{BGM|title=Rain Indoors with Thunder (slow)|filename=BGM_11_AP-Rain_indoors-wThunder(slow50).ogg|label=\"Shrine\"}}, {{BGM|title=Thunderstorm (slow)|filename=BGM_34_ThunderStorm(slow50).ogg|label=\"Knoll\"}}, {{BGM|title=Abyss (slow)|filename=BGM_2_abyss(slow50).ogg|label=\"Knoll\": Void}}",
+      "Map ID": "0056, 0069, 0070, 0071, 0073, 0103",
+      "Map Type": "Large, Multiple maps }}"
+    },
+    "description": "Monochrome City is an area accessible by making your way to Black Caves' exit: a door bearing a question mark."
+  },
+  "71": {
+    "name": "Monochrome City",
+    "wiki": "https://yume.wiki/prayers/Monochrome_City",
+    "mapIds": [
+      56,
+      69,
+      70,
+      71,
+      73,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#353535",
+      "headerfontcolor": "#b5b2b5",
+      "image": "White_town.png",
+      "Effects": "Monochrome",
+      "Events": "Monochrome City Spirit Murder",
+      "NPCS": "Monoka, Monoka's followers",
+      "Connections": "{{Connection|Black Caves}}",
+      "BGM": "{{BGM|title=Colors|filename=BGM 18 Colors.ogg}}, {{BGM|title=Wind Chimes|filename=BGM 40 WindChimes.ogg|label=Monoka's Garden}}, {{BGM|title=Radio (slow)|filename=BGM_29_radio(slow50).ogg|label=After Monoka's Death}}, {{BGM|title=Rain Indoors with Thunder (slow)|filename=BGM_11_AP-Rain_indoors-wThunder(slow50).ogg|label=\"Shrine\"}}, {{BGM|title=Thunderstorm (slow)|filename=BGM_34_ThunderStorm(slow50).ogg|label=\"Knoll\"}}, {{BGM|title=Abyss (slow)|filename=BGM_2_abyss(slow50).ogg|label=\"Knoll\": Void}}",
+      "Map ID": "0056, 0069, 0070, 0071, 0073, 0103",
+      "Map Type": "Large, Multiple maps }}"
+    },
+    "description": "Monochrome City is an area accessible by making your way to Black Caves' exit: a door bearing a question mark."
+  },
+  "73": {
+    "name": "Monochrome City",
+    "wiki": "https://yume.wiki/prayers/Monochrome_City",
+    "mapIds": [
+      56,
+      69,
+      70,
+      71,
+      73,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#353535",
+      "headerfontcolor": "#b5b2b5",
+      "image": "White_town.png",
+      "Effects": "Monochrome",
+      "Events": "Monochrome City Spirit Murder",
+      "NPCS": "Monoka, Monoka's followers",
+      "Connections": "{{Connection|Black Caves}}",
+      "BGM": "{{BGM|title=Colors|filename=BGM 18 Colors.ogg}}, {{BGM|title=Wind Chimes|filename=BGM 40 WindChimes.ogg|label=Monoka's Garden}}, {{BGM|title=Radio (slow)|filename=BGM_29_radio(slow50).ogg|label=After Monoka's Death}}, {{BGM|title=Rain Indoors with Thunder (slow)|filename=BGM_11_AP-Rain_indoors-wThunder(slow50).ogg|label=\"Shrine\"}}, {{BGM|title=Thunderstorm (slow)|filename=BGM_34_ThunderStorm(slow50).ogg|label=\"Knoll\"}}, {{BGM|title=Abyss (slow)|filename=BGM_2_abyss(slow50).ogg|label=\"Knoll\": Void}}",
+      "Map ID": "0056, 0069, 0070, 0071, 0073, 0103",
+      "Map Type": "Large, Multiple maps }}"
+    },
+    "description": "Monochrome City is an area accessible by making your way to Black Caves' exit: a door bearing a question mark."
+  },
+  "74": {
+    "name": "Borderland Corridor",
+    "wiki": "https://yume.wiki/prayers/Borderland_Corridor",
+    "mapIds": [
+      63,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#2f2501",
+      "headerfontcolor": "#b4a883",
+      "image": "Borderland_Corridor.jpeg",
+      "Map Type": "Small, Non-looping",
+      "Connections": "{{Connection|Outlands|directions=Head to the end of the hallway on the right.}}, {{Connection|Spirit Town|directions=Go up the ladder at the left end of the corridor.}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0063, 0074",
+      "BGM": "{{BGM|title=Wind 02|filename=BGM 39 Wind-02(slow50).ogg}}, {{BGM|title=Chimiko|filename=BGM_16_Chimiko(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Borderland Corridor is an underground passage that connects the second section of the Outlands with Spirit Town."
+  },
+  "75": {
+    "name": "Black Caves",
+    "wiki": "https://yume.wiki/prayers/Black_Caves",
+    "mapIds": [
+      50,
+      68,
+      75
+    ],
+    "metadata": {
+      "headercolor": "#101710",
+      "headerfontcolor": "#7882ad",
+      "image": "Darkmaze.png",
+      "caption": "It's so dark in here...",
+      "Effects": "Light",
+      "Map Type": "Medium, Non-looping, Multiple maps",
+      "NPCS": "Golden Eyes, Purple Eyes",
+      "Connections": "{{Connection|Playground|directions=Return to the entrance.}}, {{Connection|Monochrome City|directions=Enter the white door with a question mark on it.}}, {{Connection|Snowy Streets|chaser_type=Trap}}",
+      "Map ID": "0050, 0068, 0075",
+      "BGM": "{{BGM|title=Spirit Town|filename=BGM_33_SpiritTown(slow50).ogg}} }}"
+    },
+    "description": "The Black Caves (also known as the Dark Maze) is an area accessible from the Playground."
+  },
+  "76": {
+    "name": "Corrupt Beach",
+    "wiki": "https://yume.wiki/prayers/Corrupt_Beach",
+    "mapIds": [
+      76,
+      77
+    ],
+    "metadata": {
+      "headercolor": "#404040",
+      "headerfontcolor": "#c0c0c0",
+      "image": "Corrupt Beach.png",
+      "Map Type": "Small, Non-looping",
+      "Connections": "{{Connection|Ocean Floor}}",
+      "BGM": "{{BGM|title=Radio (fast)|filename=BGM_29_radio(fast150).ogg}}",
+      "Map ID": "0076, 0077 }}"
+    },
+    "description": "Corrupt Beach is an area accessible from the north of the Ocean Floor."
+  },
+  "77": {
+    "name": "Corrupt Beach",
+    "wiki": "https://yume.wiki/prayers/Corrupt_Beach",
+    "mapIds": [
+      76,
+      77
+    ],
+    "metadata": {
+      "headercolor": "#404040",
+      "headerfontcolor": "#c0c0c0",
+      "image": "Corrupt Beach.png",
+      "Map Type": "Small, Non-looping",
+      "Connections": "{{Connection|Ocean Floor}}",
+      "BGM": "{{BGM|title=Radio (fast)|filename=BGM_29_radio(fast150).ogg}}",
+      "Map ID": "0076, 0077 }}"
+    },
+    "description": "Corrupt Beach is an area accessible from the north of the Ocean Floor."
+  },
+  "78": {
+    "name": "Spirit Town",
+    "wiki": "https://yume.wiki/prayers/Spirit_Town",
+    "mapIds": [
+      62,
+      64,
+      65,
+      66,
+      78,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#180800",
+      "headerfontcolor": "#d8f400",
+      "image": "AP Spirit Town.png",
+      "Effects": "Food",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "Bar Phantoms (Deer Phantom, Snowy Streets Angel, Aby the Phantom)ChimikoEloboterMetroborgsNeon-eyed Hoodies",
+      "Connections": "{{Connection|Snowy Streets|directions=Walk up the alleyway to the left of the vent ladder.|unlock_type=Unlock}}, {{Connection|Borderland Corridor|directions=Go down the path to the left of the cone blockade and enter the manhole.}}, {{Connection|Symbols Maze|directions=Go through the door on the right wall in the alley marked with a \"!\" sign and walk to the end of the checker-tile path.}}, {{Connection|Elevator Room|directions=Go through the door to the right of the cone blockade.}}, {{Connection|Industrial Maze|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Unlock the door in the backroom of the Kitchen using the key from the Underwater Ship.}}, {{Connection|Snowy Streets|chaser_type=Catch}}",
+      "Map ID": "0062, 0064, 0065, 0066, 0078, 0108",
+      "BGM": "{{BGM|title=Spirit Town|filename=BGM 33 SpiritTown.ogg}}, {{BGM|title=Air Conditioner|filename=BGM_3_airconditioner(slow50).ogg|label=Room 1}}, {{BGM|title=Bottlecap Pop|filename=BGM 14 bottlecap pop.ogg|label=Bar}}, {{BGM|title=Chimiko|filename=BGM 16 Chimiko.ogg|label=Chimiko Shop}}, {{BGM|title=Ocean|filename=BGM_27_ocean(slow70).ogg|label=Checker Tile Path}} }}"
+    },
+    "description": "Spirit Town is an area accessible from the ladder in the Borderland Corridor."
+  },
+  "79": {
+    "name": "Apartment",
+    "wiki": "https://yume.wiki/prayers/Apartment",
+    "mapIds": [
+      79
+    ],
+    "metadata": {
+      "headercolor": "#262b3e",
+      "headerfontcolor": "#cbd3d7",
+      "image": "Apartment.jpg",
+      "Effects": "Guitar",
+      "Map Type": "Small, Non-looping",
+      "NPCS": "Bro",
+      "Connections": "{{Connection|Complex}}",
+      "Map ID": "0079",
+      "BGM": "{{BGM|title=Air Conditioner|filename=BGM 3 airconditioner.ogg}} }}"
+    },
+    "description": "The Apartment can be entered through the leftmost door in the Complex."
+  },
+  "80": {
+    "name": "Symbols Maze",
+    "wiki": "https://yume.wiki/prayers/Symbols_Maze",
+    "mapIds": [
+      80
+    ],
+    "metadata": {
+      "headercolor": "#181821",
+      "headerfontcolor": "#94ff00",
+      "image": "Symbols Maze 1.PNG",
+      "Map Type": "Large, Looping",
+      "Events": "Symbols Switch",
+      "NPCS": "Blue Cubes, Chimiko, Shadowrette",
+      "Connections": "{{Connection|Broken Clock Park|isolation_type=DeadEnd}}, {{Connection|Playground|isolation_type=Return|directions=Interact with the blue cube in the top-right.}}, {{Connection|Spirit Town}}, {{Connection|Underwater Ship|directions=Interact with the blue cube in the bottom-right.'}}, {{Connection|Complex|chaser_type=Catch}}",
+      "Map ID": "0080",
+      "BGM": "{{BGM|title=Absolute Zero|filename=BGM 1 absolute-zero.ogg}}, {{BGM|title=Recollection|filename=BGM 31 Recollection.ogg|label=Beyond}} }}"
+    },
+    "description": "The Symbols Maze can be reached through the alleyway door in Spirit Town, the Underwater Ship, or Broken Clock Park."
+  },
+  "81": {
+    "name": "Forest World",
+    "wiki": "https://yume.wiki/prayers/Forest_World",
+    "mapIds": [
+      61,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#106d42",
+      "headerfontcolor": "#a86d4d",
+      "image": "HiddenForest.png",
+      "caption": "Entrance from Snowy Streets",
+      "Map Type": "Medium, Looping",
+      "NPCS": "Spider",
+      "Connections": "{{Connection|Snowy Streets|directions=Enter the tree portal.}}, {{Connection|Miko Shrine|directions=Enter the brown door.}}",
+      "Map ID": "0061, 0081",
+      "BGM": "{{BGM|title=Forest Loop|filename=BGM 21 forestloop.ogg}}, {{BGM|title=Echonio|filename=BGM_9_AP-echonio(slow70).ogg|label=Sunflower Field}} }}"
+    },
+    "description": "Forest World can be reached through a tree portal in the frozen lake section of the Snowy Streets."
+  },
+  "84": {
+    "name": "Broken Clock Park",
+    "wiki": "https://yume.wiki/prayers/Broken_Clock_Park",
+    "mapIds": [
+      49,
+      84,
+      95,
+      96,
+      97,
+      98
+    ],
+    "metadata": {
+      "headercolor": "#185163",
+      "headerfontcolor": "#ddd95f",
+      "image": "Broken Clock Park 2.PNG",
+      "NPCS": "Floating Eyeball, Eyeball Monster",
+      "Connections": "{{Connection|Gradient World}}, {{Connection|Symbols Maze|isolation_type=Return|directions=Enter the door below the clock with no hands and interact with the spinning blue cube.}}",
+      "BGM": "{{BGM|title=Ocean Depths|filename=BGM 28 ocean depths.ogg}}, {{BGM|title=Ocean Depths (slow)|filename=BGM_28_ocean-depths(slow50).ogg|label=Subarea}}",
+      "Map ID": "0049, 0084, 0095, 0096, 0097, 0098",
+      "Map Type": "Small, Looping, Multiple maps }}"
+    },
+    "description": "Broken Clock Park is accessible from the red and blue orb in Gradient World."
+  },
+  "85": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "86": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "87": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "88": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "89": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "90": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "91": {
+    "name": "Game Boy World",
+    "wiki": "https://yume.wiki/prayers/Game_Boy_World",
+    "mapIds": [
+      26,
+      28,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      57,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "metadata": {
+      "headercolor": "#cef742",
+      "headerfontcolor": "#000000",
+      "image": "ClassicGameboyTown.png",
+      "Effects": "Koraiyn",
+      "Events": "MissingNo. Event",
+      "NPCS": "Koraiyn, MissingNo.",
+      "Map Type": "Large, Multiple maps",
+      "Connections": "{{Connection|Industrial Maze}}",
+      "Map ID": "0026, 0028, 0030, 0031, 0032, 0033, 0034, 0035, 0036, 0037, 0057, 0085, 0086, 0087, 0088, 0089, 0090, 0091",
+      "BGM": "{{BGM|title=AP001|filename=BGM 4 AP001.ogg|label=GB Town: Desert Landscape}}, {{BGM|title=AP001 (slow)|filename=BGM_4_AP001(slow50).ogg|label=GB Forest}}, {{BGM|title=AP002|filename=BGM 5 AP002.ogg|label=GB Tower}}, {{BGM|title=AP003|filename=BGM 6 AP003.ogg|label=GB Town}}, {{BGM|title=AP004|filename=BGM 7 AP004.ogg|label=GB Town Interior and GB Forest Basement}}, {{BGM|title=AP004 (slow)|filename=BGM_7_AP004(slow90).ogg|label=GB Tower: Koraiyn Room}}, {{BGM|title=AP-chipdirge(mansion)|filename=BGM 8 AP-chipdirge(mansion).ogg|label=GB Mansion}}, {{BGM|title=Noise Track (slow)|filename=BGM_26_noise-track(slow60).ogg|label=GB Town: Room 4}}, {{BGM|title=Noise Track (slower)|filename=BGM_26_noise-track(slow50).ogg|label=GB Mansion Entrance and GB Mural}} }}"
+    },
+    "description": "Game Boy World is a world accessed through a small Game Boy in the Industrial Maze."
+  },
+  "92": {
+    "name": "Underwater Ship",
+    "wiki": "https://yume.wiki/prayers/Underwater_Ship",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      58,
+      92,
+      101,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#1079bd",
+      "headerfontcolor": "#ffffff",
+      "image": "AP_UnderwaterShip.png",
+      "Events": "Cat Eyes Event",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "CatFish SpiritsHalo JellyfishJellyfish",
+      "Connections": "{{Connection|Playground}}, {{Connection|Ocean Floor}}, {{Connection|Symbols Maze}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046, 0058, 0092, 0101, 0109",
+      "BGM": "{{BGM|title=Ocean|filename=BGM 27 ocean.ogg}}, {{BGM|title=Bubbles (slow)|filename=BGM_15_Bubbles(slow50).ogg|label=Rusty Key}}, {{BGM|title=Bubbles (fast)|filename=BGM_15_Bubbles(fast150).ogg|label=Bubble Path}}, {{BGM|title=Underwater Lab|filename=BGM 37 underwaterlab.ogg|label=Lab Room}}, {{BGM|title=Underwater Lab (slow)|filename=BGM_37_underwaterlab.ogg|label=Hall to Bubble Path}}, {{BGM|title=Ocean (slow)|filename=BGM_27_ocean(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Underwater Ship is a world accessed through an elevator found in the Playground."
+  },
+  "93": {
+    "name": "Complex",
+    "wiki": "https://yume.wiki/prayers/Complex",
+    "mapIds": [
+      93,
+      107
+    ],
+    "metadata": {
+      "headercolor": "#202430",
+      "headerfontcolor": "#f7fcf8",
+      "image": "Complex.jpg",
+      "Map Type": "Small, Non-looping",
+      "Connections": "{{Connection|Elevator Room|directions=Enter the elevator.}}, {{Connection|Apartment|directions=Enter the door on the far left end of the hall.}}, {{Connection|Symbols Maze|chaser_type=Trap}}",
+      "Map ID": "0093, 0107",
+      "BGM": "{{BGM|title=Complex|filename=BGM 19 complex.ogg}}, {{BGM|title=Radio (slow)|filename=BGM_29_radio(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Complex can be reached by interacting with the Chimiko in the Elevator."
+  },
+  "94": {
+    "name": "Elevator Room",
+    "wiki": "https://yume.wiki/prayers/Elevator_Room",
+    "mapIds": [
+      94,
+      99
+    ],
+    "metadata": {
+      "headercolor": "#101420",
+      "headerfontcolor": "#b8fc00",
+      "image": "Elevator_Room.jpg",
+      "Map Type": "Small, Non-looping, Multiple maps",
+      "NPCS": "Chimiko",
+      "Connections": "{{Connection|Spirit Town}}, {{Connection|Complex}}",
+      "Map ID": "0094, 0099",
+      "BGM": "{{BGM|title=Gears|filename=BGM_22_Gears(slow50).ogg}}, {{BGM|title=Elevator 02|filename=BGM 20 elevator02.ogg|label=Elevator}} }}"
+    },
+    "description": "The Elevator Room can be accessed by the door with the manji symbol above it in Spirit Town."
+  },
+  "95": {
+    "name": "Broken Clock Park",
+    "wiki": "https://yume.wiki/prayers/Broken_Clock_Park",
+    "mapIds": [
+      49,
+      84,
+      95,
+      96,
+      97,
+      98
+    ],
+    "metadata": {
+      "headercolor": "#185163",
+      "headerfontcolor": "#ddd95f",
+      "image": "Broken Clock Park 2.PNG",
+      "NPCS": "Floating Eyeball, Eyeball Monster",
+      "Connections": "{{Connection|Gradient World}}, {{Connection|Symbols Maze|isolation_type=Return|directions=Enter the door below the clock with no hands and interact with the spinning blue cube.}}",
+      "BGM": "{{BGM|title=Ocean Depths|filename=BGM 28 ocean depths.ogg}}, {{BGM|title=Ocean Depths (slow)|filename=BGM_28_ocean-depths(slow50).ogg|label=Subarea}}",
+      "Map ID": "0049, 0084, 0095, 0096, 0097, 0098",
+      "Map Type": "Small, Looping, Multiple maps }}"
+    },
+    "description": "Broken Clock Park is accessible from the red and blue orb in Gradient World."
+  },
+  "96": {
+    "name": "Broken Clock Park",
+    "wiki": "https://yume.wiki/prayers/Broken_Clock_Park",
+    "mapIds": [
+      49,
+      84,
+      95,
+      96,
+      97,
+      98
+    ],
+    "metadata": {
+      "headercolor": "#185163",
+      "headerfontcolor": "#ddd95f",
+      "image": "Broken Clock Park 2.PNG",
+      "NPCS": "Floating Eyeball, Eyeball Monster",
+      "Connections": "{{Connection|Gradient World}}, {{Connection|Symbols Maze|isolation_type=Return|directions=Enter the door below the clock with no hands and interact with the spinning blue cube.}}",
+      "BGM": "{{BGM|title=Ocean Depths|filename=BGM 28 ocean depths.ogg}}, {{BGM|title=Ocean Depths (slow)|filename=BGM_28_ocean-depths(slow50).ogg|label=Subarea}}",
+      "Map ID": "0049, 0084, 0095, 0096, 0097, 0098",
+      "Map Type": "Small, Looping, Multiple maps }}"
+    },
+    "description": "Broken Clock Park is accessible from the red and blue orb in Gradient World."
+  },
+  "97": {
+    "name": "Broken Clock Park",
+    "wiki": "https://yume.wiki/prayers/Broken_Clock_Park",
+    "mapIds": [
+      49,
+      84,
+      95,
+      96,
+      97,
+      98
+    ],
+    "metadata": {
+      "headercolor": "#185163",
+      "headerfontcolor": "#ddd95f",
+      "image": "Broken Clock Park 2.PNG",
+      "NPCS": "Floating Eyeball, Eyeball Monster",
+      "Connections": "{{Connection|Gradient World}}, {{Connection|Symbols Maze|isolation_type=Return|directions=Enter the door below the clock with no hands and interact with the spinning blue cube.}}",
+      "BGM": "{{BGM|title=Ocean Depths|filename=BGM 28 ocean depths.ogg}}, {{BGM|title=Ocean Depths (slow)|filename=BGM_28_ocean-depths(slow50).ogg|label=Subarea}}",
+      "Map ID": "0049, 0084, 0095, 0096, 0097, 0098",
+      "Map Type": "Small, Looping, Multiple maps }}"
+    },
+    "description": "Broken Clock Park is accessible from the red and blue orb in Gradient World."
+  },
+  "98": {
+    "name": "Broken Clock Park",
+    "wiki": "https://yume.wiki/prayers/Broken_Clock_Park",
+    "mapIds": [
+      49,
+      84,
+      95,
+      96,
+      97,
+      98
+    ],
+    "metadata": {
+      "headercolor": "#185163",
+      "headerfontcolor": "#ddd95f",
+      "image": "Broken Clock Park 2.PNG",
+      "NPCS": "Floating Eyeball, Eyeball Monster",
+      "Connections": "{{Connection|Gradient World}}, {{Connection|Symbols Maze|isolation_type=Return|directions=Enter the door below the clock with no hands and interact with the spinning blue cube.}}",
+      "BGM": "{{BGM|title=Ocean Depths|filename=BGM 28 ocean depths.ogg}}, {{BGM|title=Ocean Depths (slow)|filename=BGM_28_ocean-depths(slow50).ogg|label=Subarea}}",
+      "Map ID": "0049, 0084, 0095, 0096, 0097, 0098",
+      "Map Type": "Small, Looping, Multiple maps }}"
+    },
+    "description": "Broken Clock Park is accessible from the red and blue orb in Gradient World."
+  },
+  "99": {
+    "name": "Elevator Room",
+    "wiki": "https://yume.wiki/prayers/Elevator_Room",
+    "mapIds": [
+      94,
+      99
+    ],
+    "metadata": {
+      "headercolor": "#101420",
+      "headerfontcolor": "#b8fc00",
+      "image": "Elevator_Room.jpg",
+      "Map Type": "Small, Non-looping, Multiple maps",
+      "NPCS": "Chimiko",
+      "Connections": "{{Connection|Spirit Town}}, {{Connection|Complex}}",
+      "Map ID": "0094, 0099",
+      "BGM": "{{BGM|title=Gears|filename=BGM_22_Gears(slow50).ogg}}, {{BGM|title=Elevator 02|filename=BGM 20 elevator02.ogg|label=Elevator}} }}"
+    },
+    "description": "The Elevator Room can be accessed by the door with the manji symbol above it in Spirit Town."
+  },
+  "100": {
+    "name": "Arrow Lane",
+    "wiki": "https://yume.wiki/prayers/Arrow_Lane",
+    "mapIds": [
+      100
+    ],
+    "metadata": {
+      "headercolor": "#259e00",
+      "headerfontcolor": "#fdfdd2",
+      "image": "Arrow Lane.png",
+      "Map Type": "Large, Looping",
+      "NPCS": "Arrows, Blip",
+      "Connections": "{{Connection|Glitch World}}, {{Connection|Nexus|one_way_type=NoReturn}}",
+      "Map ID": "0100",
+      "BGM": "{{BGM|title=Arrows|filename=BGM 12 arrows.ogg}} }}"
+    },
+    "description": "Arrow Lane is an area accessed by a green arrow that occasionally appears in Glitch World's main area."
+  },
+  "101": {
+    "name": "Underwater Ship",
+    "wiki": "https://yume.wiki/prayers/Underwater_Ship",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      58,
+      92,
+      101,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#1079bd",
+      "headerfontcolor": "#ffffff",
+      "image": "AP_UnderwaterShip.png",
+      "Events": "Cat Eyes Event",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "CatFish SpiritsHalo JellyfishJellyfish",
+      "Connections": "{{Connection|Playground}}, {{Connection|Ocean Floor}}, {{Connection|Symbols Maze}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046, 0058, 0092, 0101, 0109",
+      "BGM": "{{BGM|title=Ocean|filename=BGM 27 ocean.ogg}}, {{BGM|title=Bubbles (slow)|filename=BGM_15_Bubbles(slow50).ogg|label=Rusty Key}}, {{BGM|title=Bubbles (fast)|filename=BGM_15_Bubbles(fast150).ogg|label=Bubble Path}}, {{BGM|title=Underwater Lab|filename=BGM 37 underwaterlab.ogg|label=Lab Room}}, {{BGM|title=Underwater Lab (slow)|filename=BGM_37_underwaterlab.ogg|label=Hall to Bubble Path}}, {{BGM|title=Ocean (slow)|filename=BGM_27_ocean(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Underwater Ship is a world accessed through an elevator found in the Playground."
+  },
+  "102": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "103": {
+    "name": "Monochrome City",
+    "wiki": "https://yume.wiki/prayers/Monochrome_City",
+    "mapIds": [
+      56,
+      69,
+      70,
+      71,
+      73,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#353535",
+      "headerfontcolor": "#b5b2b5",
+      "image": "White_town.png",
+      "Effects": "Monochrome",
+      "Events": "Monochrome City Spirit Murder",
+      "NPCS": "Monoka, Monoka's followers",
+      "Connections": "{{Connection|Black Caves}}",
+      "BGM": "{{BGM|title=Colors|filename=BGM 18 Colors.ogg}}, {{BGM|title=Wind Chimes|filename=BGM 40 WindChimes.ogg|label=Monoka's Garden}}, {{BGM|title=Radio (slow)|filename=BGM_29_radio(slow50).ogg|label=After Monoka's Death}}, {{BGM|title=Rain Indoors with Thunder (slow)|filename=BGM_11_AP-Rain_indoors-wThunder(slow50).ogg|label=\"Shrine\"}}, {{BGM|title=Thunderstorm (slow)|filename=BGM_34_ThunderStorm(slow50).ogg|label=\"Knoll\"}}, {{BGM|title=Abyss (slow)|filename=BGM_2_abyss(slow50).ogg|label=\"Knoll\": Void}}",
+      "Map ID": "0056, 0069, 0070, 0071, 0073, 0103",
+      "Map Type": "Large, Multiple maps }}"
+    },
+    "description": "Monochrome City is an area accessible by making your way to Black Caves' exit: a door bearing a question mark."
+  },
+  "104": {
+    "name": "Industrial Maze",
+    "wiki": "https://yume.wiki/prayers/Industrial_Maze",
+    "mapIds": [
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      51,
+      52,
+      53,
+      54,
+      55,
+      102,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#402126",
+      "headerfontcolor": "#f3f0f1",
+      "image": "Indmaze.jpg",
+      "Effects": "Shovel",
+      "Map Type": "Large, Non-looping",
+      "Connections": "{{Connection|Clock Work World|directions=Exit through the gray door.}}, {{Connection|Game Boy World|directions=Interact with the Game Boy in one of the rusty rooms.}}, {{Connection|Spirit Town|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Use the Rusty Key from the Underwater Ship on one of the rusty doors.}}",
+      "Map ID": "0015, 0016, 0017, 0018, 0019, 0020, 0021, 0022, 0024, 0025, 0051, 0052, 0053, 0054, 0055, 0102, 0104",
+      "BGM": "{{BGM|title=Industrial Ambience|filename=BGM 24 Industrial-Ambience.ogg}}, {{BGM|title=Industrial Ambience (slow)|filename=BGM_24_Industrial-Ambience(slow50).ogg|label=Rusty Room}} }}"
+    },
+    "description": "The Industrial Maze is a world accessed through a gray door found in Clock Work World."
+  },
+  "105": {
+    "name": "Snowy Streets",
+    "wiki": "https://yume.wiki/prayers/Snowy_Streets",
+    "mapIds": [
+      7,
+      8,
+      27,
+      29,
+      39,
+      105,
+      106,
+      110
+    ],
+    "metadata": {
+      "headercolor": "#9c9eff",
+      "headerfontcolor": "#003c9c",
+      "image": "SnowyStreets.png",
+      "Effects": "Halo",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Snow Girls, Frozen Lake Leaders, Snowy Streets Angel, Chimiko",
+      "Connections": "{{Connection|Nexus|directions=Exit through the blue door.}}, {{Connection|Forest World|directions=Go through the portal of two trees.}}, {{Connection|Spirit Town|directions=Exit through the Road in the Sky.|unlock_type=Locked}}, {{Connection|Black Caves|chaser_type=Catch}}, {{Connection|Spirit Town|chaser_type=Trap}}",
+      "Map ID": "0007, 0008, 0027, 0029, 0039, 0105, 0106, 0110",
+      "BGM": "{{BGM|title=Snowy|filename=BGM 32 snowy.ogg}}, {{BGM|title=Snowy (quiet)|filename=BGM_32_snowy(volume20).ogg|label=Bus}}, {{BGM|title=Snowy (slow)|filename=BGM_32_snowy(slow90).ogg|label=Deep Snow Path & Snow Girl Army}}, {{BGM|title=Snowy (slower)|filename=BGM_32_snowy(slow80).ogg|label=Road in the Sky}}, {{BGM|title=Snowy (slowest)|filename=BGM_32_snowy(slow60).ogg|label=Trap}} }}"
+    },
+    "description": "The Snowy Streets is one of the four main areas accessible from the Nexus and can be entered through the blue door."
+  },
+  "106": {
+    "name": "Snowy Streets",
+    "wiki": "https://yume.wiki/prayers/Snowy_Streets",
+    "mapIds": [
+      7,
+      8,
+      27,
+      29,
+      39,
+      105,
+      106,
+      110
+    ],
+    "metadata": {
+      "headercolor": "#9c9eff",
+      "headerfontcolor": "#003c9c",
+      "image": "SnowyStreets.png",
+      "Effects": "Halo",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Snow Girls, Frozen Lake Leaders, Snowy Streets Angel, Chimiko",
+      "Connections": "{{Connection|Nexus|directions=Exit through the blue door.}}, {{Connection|Forest World|directions=Go through the portal of two trees.}}, {{Connection|Spirit Town|directions=Exit through the Road in the Sky.|unlock_type=Locked}}, {{Connection|Black Caves|chaser_type=Catch}}, {{Connection|Spirit Town|chaser_type=Trap}}",
+      "Map ID": "0007, 0008, 0027, 0029, 0039, 0105, 0106, 0110",
+      "BGM": "{{BGM|title=Snowy|filename=BGM 32 snowy.ogg}}, {{BGM|title=Snowy (quiet)|filename=BGM_32_snowy(volume20).ogg|label=Bus}}, {{BGM|title=Snowy (slow)|filename=BGM_32_snowy(slow90).ogg|label=Deep Snow Path & Snow Girl Army}}, {{BGM|title=Snowy (slower)|filename=BGM_32_snowy(slow80).ogg|label=Road in the Sky}}, {{BGM|title=Snowy (slowest)|filename=BGM_32_snowy(slow60).ogg|label=Trap}} }}"
+    },
+    "description": "The Snowy Streets is one of the four main areas accessible from the Nexus and can be entered through the blue door."
+  },
+  "107": {
+    "name": "Complex",
+    "wiki": "https://yume.wiki/prayers/Complex",
+    "mapIds": [
+      93,
+      107
+    ],
+    "metadata": {
+      "headercolor": "#202430",
+      "headerfontcolor": "#f7fcf8",
+      "image": "Complex.jpg",
+      "Map Type": "Small, Non-looping",
+      "Connections": "{{Connection|Elevator Room|directions=Enter the elevator.}}, {{Connection|Apartment|directions=Enter the door on the far left end of the hall.}}, {{Connection|Symbols Maze|chaser_type=Trap}}",
+      "Map ID": "0093, 0107",
+      "BGM": "{{BGM|title=Complex|filename=BGM 19 complex.ogg}}, {{BGM|title=Radio (slow)|filename=BGM_29_radio(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Complex can be reached by interacting with the Chimiko in the Elevator."
+  },
+  "108": {
+    "name": "Spirit Town",
+    "wiki": "https://yume.wiki/prayers/Spirit_Town",
+    "mapIds": [
+      62,
+      64,
+      65,
+      66,
+      78,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#180800",
+      "headerfontcolor": "#d8f400",
+      "image": "AP Spirit Town.png",
+      "Effects": "Food",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "Bar Phantoms (Deer Phantom, Snowy Streets Angel, Aby the Phantom)ChimikoEloboterMetroborgsNeon-eyed Hoodies",
+      "Connections": "{{Connection|Snowy Streets|directions=Walk up the alleyway to the left of the vent ladder.|unlock_type=Unlock}}, {{Connection|Borderland Corridor|directions=Go down the path to the left of the cone blockade and enter the manhole.}}, {{Connection|Symbols Maze|directions=Go through the door on the right wall in the alley marked with a \"!\" sign and walk to the end of the checker-tile path.}}, {{Connection|Elevator Room|directions=Go through the door to the right of the cone blockade.}}, {{Connection|Industrial Maze|unlock_conditions=Requires the Rusty Key item located in the Underwater Ship.|directions=Unlock the door in the backroom of the Kitchen using the key from the Underwater Ship.}}, {{Connection|Snowy Streets|chaser_type=Catch}}",
+      "Map ID": "0062, 0064, 0065, 0066, 0078, 0108",
+      "BGM": "{{BGM|title=Spirit Town|filename=BGM 33 SpiritTown.ogg}}, {{BGM|title=Air Conditioner|filename=BGM_3_airconditioner(slow50).ogg|label=Room 1}}, {{BGM|title=Bottlecap Pop|filename=BGM 14 bottlecap pop.ogg|label=Bar}}, {{BGM|title=Chimiko|filename=BGM 16 Chimiko.ogg|label=Chimiko Shop}}, {{BGM|title=Ocean|filename=BGM_27_ocean(slow70).ogg|label=Checker Tile Path}} }}"
+    },
+    "description": "Spirit Town is an area accessible from the ladder in the Borderland Corridor."
+  },
+  "109": {
+    "name": "Underwater Ship",
+    "wiki": "https://yume.wiki/prayers/Underwater_Ship",
+    "mapIds": [
+      42,
+      43,
+      44,
+      45,
+      46,
+      58,
+      92,
+      101,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#1079bd",
+      "headerfontcolor": "#ffffff",
+      "image": "AP_UnderwaterShip.png",
+      "Events": "Cat Eyes Event",
+      "Map Type": "Medium, Looping, Multiple maps",
+      "NPCS": "CatFish SpiritsHalo JellyfishJellyfish",
+      "Connections": "{{Connection|Playground}}, {{Connection|Ocean Floor}}, {{Connection|Symbols Maze}}, {{Connection|Miko Shrine|chaser_type=Trap}}",
+      "Map ID": "0042, 0043, 0044, 0045, 0046, 0058, 0092, 0101, 0109",
+      "BGM": "{{BGM|title=Ocean|filename=BGM 27 ocean.ogg}}, {{BGM|title=Bubbles (slow)|filename=BGM_15_Bubbles(slow50).ogg|label=Rusty Key}}, {{BGM|title=Bubbles (fast)|filename=BGM_15_Bubbles(fast150).ogg|label=Bubble Path}}, {{BGM|title=Underwater Lab|filename=BGM 37 underwaterlab.ogg|label=Lab Room}}, {{BGM|title=Underwater Lab (slow)|filename=BGM_37_underwaterlab.ogg|label=Hall to Bubble Path}}, {{BGM|title=Ocean (slow)|filename=BGM_27_ocean(slow50).ogg|label=Trap}} }}"
+    },
+    "description": "The Underwater Ship is a world accessed through an elevator found in the Playground."
+  },
+  "110": {
+    "name": "Snowy Streets",
+    "wiki": "https://yume.wiki/prayers/Snowy_Streets",
+    "mapIds": [
+      7,
+      8,
+      27,
+      29,
+      39,
+      105,
+      106,
+      110
+    ],
+    "metadata": {
+      "headercolor": "#9c9eff",
+      "headerfontcolor": "#003c9c",
+      "image": "SnowyStreets.png",
+      "Effects": "Halo",
+      "Map Type": "Large, Looping, Multiple maps",
+      "NPCS": "Snow Girls, Frozen Lake Leaders, Snowy Streets Angel, Chimiko",
+      "Connections": "{{Connection|Nexus|directions=Exit through the blue door.}}, {{Connection|Forest World|directions=Go through the portal of two trees.}}, {{Connection|Spirit Town|directions=Exit through the Road in the Sky.|unlock_type=Locked}}, {{Connection|Black Caves|chaser_type=Catch}}, {{Connection|Spirit Town|chaser_type=Trap}}",
+      "Map ID": "0007, 0008, 0027, 0029, 0039, 0105, 0106, 0110",
+      "BGM": "{{BGM|title=Snowy|filename=BGM 32 snowy.ogg}}, {{BGM|title=Snowy (quiet)|filename=BGM_32_snowy(volume20).ogg|label=Bus}}, {{BGM|title=Snowy (slow)|filename=BGM_32_snowy(slow90).ogg|label=Deep Snow Path & Snow Girl Army}}, {{BGM|title=Snowy (slower)|filename=BGM_32_snowy(slow80).ogg|label=Road in the Sky}}, {{BGM|title=Snowy (slowest)|filename=BGM_32_snowy(slow60).ogg|label=Trap}} }}"
+    },
+    "description": "The Snowy Streets is one of the four main areas accessible from the Nexus and can be entered through the blue door."
+  }
+}

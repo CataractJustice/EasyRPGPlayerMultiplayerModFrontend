@@ -1,0 +1,3820 @@
+{
+  "1": {
+    "name": "Leon's Bedroom",
+    "wiki": "https://yume.wiki/fog/Leon%27s_Bedroom",
+    "mapIds": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "metadata": {
+      "headercolor": "#A05C1C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "leonRoom.png",
+      "Collectibles": "Laptop",
+      "Events": "Endings",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Tegan's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Compact World|unlock_conditions=Must be Emory}}",
+      "BGM": "{{BGM|title=FOG_save|speed=100|label=Saving the game}}, {{BGM|title=FOG_ambient97|speed=50|label=Dream Room}}",
+      "Map ID": "0001, 0003, 0004, 0006 }}"
+    },
+    "description": "'''Leon's Bedroom''' is the game's starting point, and where Leon resides. It can also be accessed from either Tegan's computer, Emory's bed or Emory's Nexus."
+  },
+  "3": {
+    "name": "Leon's Bedroom",
+    "wiki": "https://yume.wiki/fog/Leon%27s_Bedroom",
+    "mapIds": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "metadata": {
+      "headercolor": "#A05C1C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "leonRoom.png",
+      "Collectibles": "Laptop",
+      "Events": "Endings",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Tegan's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Compact World|unlock_conditions=Must be Emory}}",
+      "BGM": "{{BGM|title=FOG_save|speed=100|label=Saving the game}}, {{BGM|title=FOG_ambient97|speed=50|label=Dream Room}}",
+      "Map ID": "0001, 0003, 0004, 0006 }}"
+    },
+    "description": "'''Leon's Bedroom''' is the game's starting point, and where Leon resides. It can also be accessed from either Tegan's computer, Emory's bed or Emory's Nexus."
+  },
+  "4": {
+    "name": "Leon's Bedroom",
+    "wiki": "https://yume.wiki/fog/Leon%27s_Bedroom",
+    "mapIds": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "metadata": {
+      "headercolor": "#A05C1C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "leonRoom.png",
+      "Collectibles": "Laptop",
+      "Events": "Endings",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Tegan's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Compact World|unlock_conditions=Must be Emory}}",
+      "BGM": "{{BGM|title=FOG_save|speed=100|label=Saving the game}}, {{BGM|title=FOG_ambient97|speed=50|label=Dream Room}}",
+      "Map ID": "0001, 0003, 0004, 0006 }}"
+    },
+    "description": "'''Leon's Bedroom''' is the game's starting point, and where Leon resides. It can also be accessed from either Tegan's computer, Emory's bed or Emory's Nexus."
+  },
+  "6": {
+    "name": "Leon's Bedroom",
+    "wiki": "https://yume.wiki/fog/Leon%27s_Bedroom",
+    "mapIds": [
+      1,
+      3,
+      4,
+      6
+    ],
+    "metadata": {
+      "headercolor": "#A05C1C",
+      "headerfontcolor": "#FFFFFF",
+      "image": "leonRoom.png",
+      "Collectibles": "Laptop",
+      "Events": "Endings",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Tegan's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Compact World|unlock_conditions=Must be Emory}}",
+      "BGM": "{{BGM|title=FOG_save|speed=100|label=Saving the game}}, {{BGM|title=FOG_ambient97|speed=50|label=Dream Room}}",
+      "Map ID": "0001, 0003, 0004, 0006 }}"
+    },
+    "description": "'''Leon's Bedroom''' is the game's starting point, and where Leon resides. It can also be accessed from either Tegan's computer, Emory's bed or Emory's Nexus."
+  },
+  "7": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/fog/Nexus",
+    "mapIds": [
+      7
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#7A757A",
+      "image": "ynoproject_fog_Nexus_screenshot_2026-04-06-14h57m59s.png",
+      "Connections": "{{Connection|Leon's Bedroom|unlock_conditions=Must be Leon}}, {{Connection|Tegan's Bedroom|unlock_conditions=Must be Tegan}}, {{Connection|Neon World}}, {{Connection|Arrow World}}, {{Connection|Color World}}, {{Connection|Side World}}, {{Connection|Impalement World}}, {{Connection|Nature World}}, {{Connection|Grass World}}, {{Connection|Sky World}}, {{Connection|Compact World}}, {{Connection|Glitch World}}, {{Connection|Dark World}}, {{Connection|Type World}}",
+      "BGM": "None",
+      "Map ID": "0007 }}"
+    },
+    "description": "The Nexus is the main hub of Leon's and Tegan's dream worlds, accessible from the doors in their dream bedrooms."
+  },
+  "8": {
+    "name": "Neon World",
+    "wiki": "https://yume.wiki/fog/Neon_World",
+    "mapIds": [
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#466CEB",
+      "image": "NeonWorld.png",
+      "Effects": "Photon, Neon",
+      "Collectibles": "Rain Boots",
+      "NPCS": "Neon Shapes",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Blue Dub Room}}",
+      "BGM": "{{BGM|title=FOG_a_neon|speed=100}}",
+      "Map ID": "0008, 0009 }}"
+    },
+    "description": "Neon World is a world accessible from the blue door in either Nexus."
+  },
+  "9": {
+    "name": "Neon World",
+    "wiki": "https://yume.wiki/fog/Neon_World",
+    "mapIds": [
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#466CEB",
+      "image": "NeonWorld.png",
+      "Effects": "Photon, Neon",
+      "Collectibles": "Rain Boots",
+      "NPCS": "Neon Shapes",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Blue Dub Room}}",
+      "BGM": "{{BGM|title=FOG_a_neon|speed=100}}",
+      "Map ID": "0008, 0009 }}"
+    },
+    "description": "Neon World is a world accessible from the blue door in either Nexus."
+  },
+  "10": {
+    "name": "Arrow World",
+    "wiki": "https://yume.wiki/fog/Arrow_World",
+    "mapIds": [
+      10,
+      11,
+      12,
+      21,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#FE0101",
+      "headerfontcolor": "#050052",
+      "image": "ArrowWorld.png",
+      "Effects": "Alternate",
+      "Collectibles": "Stress Balls, Red Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Basement Hallway}}",
+      "BGM": "{{BGM|title=FOG_a_arrow|speed=100}}, {{BGM|title=FOG_a_arrow2|speed=100}}",
+      "Map ID": "0010, 0011, 0012, 0021, 0045 }}"
+    },
+    "description": "Arrow World is a world accessible from the stoplight door in either Nexus."
+  },
+  "11": {
+    "name": "Arrow World",
+    "wiki": "https://yume.wiki/fog/Arrow_World",
+    "mapIds": [
+      10,
+      11,
+      12,
+      21,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#FE0101",
+      "headerfontcolor": "#050052",
+      "image": "ArrowWorld.png",
+      "Effects": "Alternate",
+      "Collectibles": "Stress Balls, Red Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Basement Hallway}}",
+      "BGM": "{{BGM|title=FOG_a_arrow|speed=100}}, {{BGM|title=FOG_a_arrow2|speed=100}}",
+      "Map ID": "0010, 0011, 0012, 0021, 0045 }}"
+    },
+    "description": "Arrow World is a world accessible from the stoplight door in either Nexus."
+  },
+  "12": {
+    "name": "Arrow World",
+    "wiki": "https://yume.wiki/fog/Arrow_World",
+    "mapIds": [
+      10,
+      11,
+      12,
+      21,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#FE0101",
+      "headerfontcolor": "#050052",
+      "image": "ArrowWorld.png",
+      "Effects": "Alternate",
+      "Collectibles": "Stress Balls, Red Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Basement Hallway}}",
+      "BGM": "{{BGM|title=FOG_a_arrow|speed=100}}, {{BGM|title=FOG_a_arrow2|speed=100}}",
+      "Map ID": "0010, 0011, 0012, 0021, 0045 }}"
+    },
+    "description": "Arrow World is a world accessible from the stoplight door in either Nexus."
+  },
+  "15": {
+    "name": "Color World",
+    "wiki": "https://yume.wiki/fog/Color_World",
+    "mapIds": [
+      15,
+      17
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6161FF",
+      "image": "ColorWorld.png",
+      "Effects": "Clown",
+      "Collectibles": "Paintbrush, Pink Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Teleport Maze}}, {{Connection|A2600 World}}, {{Connection|Star Path}}",
+      "BGM": "{{BGM|title=FOG_a_color|speed=100}}, {{BGM|title=FOG_ambient08|speed=100|label=Power Room}}",
+      "Map ID": "0015, 0017 }}"
+    },
+    "description": "Color World is a world accessible from a colorful door in either Nexus."
+  },
+  "16": {
+    "name": "A2600 World",
+    "wiki": "https://yume.wiki/fog/A2600_World",
+    "mapIds": [
+      16,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00C000",
+      "image": "A2600World.png",
+      "Effects": "Key (Tegan)",
+      "Collectibles": "Orange Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Color World}}",
+      "BGM": "None",
+      "Map ID": "0016, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167 }}"
+    },
+    "description": "A2600 World is a world accessible from either a green monster in Color World or a blue gradient door in Emory's Nexus."
+  },
+  "17": {
+    "name": "Color World",
+    "wiki": "https://yume.wiki/fog/Color_World",
+    "mapIds": [
+      15,
+      17
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6161FF",
+      "image": "ColorWorld.png",
+      "Effects": "Clown",
+      "Collectibles": "Paintbrush, Pink Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Teleport Maze}}, {{Connection|A2600 World}}, {{Connection|Star Path}}",
+      "BGM": "{{BGM|title=FOG_a_color|speed=100}}, {{BGM|title=FOG_ambient08|speed=100|label=Power Room}}",
+      "Map ID": "0015, 0017 }}"
+    },
+    "description": "Color World is a world accessible from a colorful door in either Nexus."
+  },
+  "18": {
+    "name": "Star Path",
+    "wiki": "https://yume.wiki/fog/Star_Path",
+    "mapIds": [
+      18
+    ],
+    "metadata": {
+      "headercolor": "#ABABAB",
+      "headerfontcolor": "#750075",
+      "image": "StarPath.png",
+      "Connections": "{{Connection|Color World}}, {{Connection|Rainbow Maze}}, {{Connection|Space Station}}",
+      "BGM": "{{BGM|title=FOG_ambient22|speed=100}}",
+      "Map ID": "0018 }}"
+    },
+    "description": "Star Path is an area accessible from Color World."
+  },
+  "19": {
+    "name": "Space Station",
+    "wiki": "https://yume.wiki/fog/Space_Station",
+    "mapIds": [
+      19,
+      20,
+      46,
+      47,
+      148
+    ],
+    "metadata": {
+      "headercolor": "#333333",
+      "headerfontcolor": "#C78F57",
+      "image": "FOG_SpaceStation.png",
+      "Collectibles": "Space Suit, Pager, Cyan Box",
+      "Connections": "{{Connection|Star Path}}, {{Connection|Graffiti World}}, {{Connection|Another Star Path}}",
+      "BGM": "{{BGM|title=FOG_ambient23|speed=100}}, {{BGM|title=FOG_ambient09|speed=100|label=Captain's Quarters}}",
+      "Map ID": "0019, 0020, 0046, 0047, 0148 }}"
+    },
+    "description": "Space Station is an area accessible from the end of Star Path."
+  },
+  "20": {
+    "name": "Space Station",
+    "wiki": "https://yume.wiki/fog/Space_Station",
+    "mapIds": [
+      19,
+      20,
+      46,
+      47,
+      148
+    ],
+    "metadata": {
+      "headercolor": "#333333",
+      "headerfontcolor": "#C78F57",
+      "image": "FOG_SpaceStation.png",
+      "Collectibles": "Space Suit, Pager, Cyan Box",
+      "Connections": "{{Connection|Star Path}}, {{Connection|Graffiti World}}, {{Connection|Another Star Path}}",
+      "BGM": "{{BGM|title=FOG_ambient23|speed=100}}, {{BGM|title=FOG_ambient09|speed=100|label=Captain's Quarters}}",
+      "Map ID": "0019, 0020, 0046, 0047, 0148 }}"
+    },
+    "description": "Space Station is an area accessible from the end of Star Path."
+  },
+  "21": {
+    "name": "Arrow World",
+    "wiki": "https://yume.wiki/fog/Arrow_World",
+    "mapIds": [
+      10,
+      11,
+      12,
+      21,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#FE0101",
+      "headerfontcolor": "#050052",
+      "image": "ArrowWorld.png",
+      "Effects": "Alternate",
+      "Collectibles": "Stress Balls, Red Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Basement Hallway}}",
+      "BGM": "{{BGM|title=FOG_a_arrow|speed=100}}, {{BGM|title=FOG_a_arrow2|speed=100}}",
+      "Map ID": "0010, 0011, 0012, 0021, 0045 }}"
+    },
+    "description": "Arrow World is a world accessible from the stoplight door in either Nexus."
+  },
+  "22": {
+    "name": "Grass World",
+    "wiki": "https://yume.wiki/fog/Grass_World",
+    "mapIds": [
+      22,
+      23,
+      24,
+      25,
+      185
+    ],
+    "metadata": {
+      "headercolor": "#9DD501",
+      "headerfontcolor": "#5A4E3A",
+      "image": "FOG-GrassWorld.png",
+      "Effects": "8 Ball",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_grass|speed=100}}, {{BGM|title=FOG_zigup|speed=100|label=Stairs}}",
+      "Map ID": "0022, 0023, 0024, 0025, 0185 }}"
+    },
+    "description": "Grass World is a world accessible from the light green door with swirly symbols in either Nexus."
+  },
+  "23": {
+    "name": "Grass World",
+    "wiki": "https://yume.wiki/fog/Grass_World",
+    "mapIds": [
+      22,
+      23,
+      24,
+      25,
+      185
+    ],
+    "metadata": {
+      "headercolor": "#9DD501",
+      "headerfontcolor": "#5A4E3A",
+      "image": "FOG-GrassWorld.png",
+      "Effects": "8 Ball",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_grass|speed=100}}, {{BGM|title=FOG_zigup|speed=100|label=Stairs}}",
+      "Map ID": "0022, 0023, 0024, 0025, 0185 }}"
+    },
+    "description": "Grass World is a world accessible from the light green door with swirly symbols in either Nexus."
+  },
+  "24": {
+    "name": "Grass World",
+    "wiki": "https://yume.wiki/fog/Grass_World",
+    "mapIds": [
+      22,
+      23,
+      24,
+      25,
+      185
+    ],
+    "metadata": {
+      "headercolor": "#9DD501",
+      "headerfontcolor": "#5A4E3A",
+      "image": "FOG-GrassWorld.png",
+      "Effects": "8 Ball",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_grass|speed=100}}, {{BGM|title=FOG_zigup|speed=100|label=Stairs}}",
+      "Map ID": "0022, 0023, 0024, 0025, 0185 }}"
+    },
+    "description": "Grass World is a world accessible from the light green door with swirly symbols in either Nexus."
+  },
+  "25": {
+    "name": "Grass World",
+    "wiki": "https://yume.wiki/fog/Grass_World",
+    "mapIds": [
+      22,
+      23,
+      24,
+      25,
+      185
+    ],
+    "metadata": {
+      "headercolor": "#9DD501",
+      "headerfontcolor": "#5A4E3A",
+      "image": "FOG-GrassWorld.png",
+      "Effects": "8 Ball",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_grass|speed=100}}, {{BGM|title=FOG_zigup|speed=100|label=Stairs}}",
+      "Map ID": "0022, 0023, 0024, 0025, 0185 }}"
+    },
+    "description": "Grass World is a world accessible from the light green door with swirly symbols in either Nexus."
+  },
+  "26": {
+    "name": "Compact World",
+    "wiki": "https://yume.wiki/fog/Compact_World",
+    "mapIds": [
+      26,
+      27,
+      28,
+      29,
+      49,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#A48970",
+      "headerfontcolor": "#560109",
+      "image": "CompactWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Office Complex}}, {{Connection|Blood Maze}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Another White Desert|unlock_conditions=N equal or above 150|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0026, 0027, 0028, 0029, 0049, 0089, 0090, 0091, 0092 }}"
+    },
+    "description": "Compact World is a world accessible from the gray door in either Nexus and a dark red door with squares in Emory's Nexus. It can also be accessed from the version of Leon's Bedroom accessible from Emory's Nexus."
+  },
+  "27": {
+    "name": "Compact World",
+    "wiki": "https://yume.wiki/fog/Compact_World",
+    "mapIds": [
+      26,
+      27,
+      28,
+      29,
+      49,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#A48970",
+      "headerfontcolor": "#560109",
+      "image": "CompactWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Office Complex}}, {{Connection|Blood Maze}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Another White Desert|unlock_conditions=N equal or above 150|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0026, 0027, 0028, 0029, 0049, 0089, 0090, 0091, 0092 }}"
+    },
+    "description": "Compact World is a world accessible from the gray door in either Nexus and a dark red door with squares in Emory's Nexus. It can also be accessed from the version of Leon's Bedroom accessible from Emory's Nexus."
+  },
+  "28": {
+    "name": "Compact World",
+    "wiki": "https://yume.wiki/fog/Compact_World",
+    "mapIds": [
+      26,
+      27,
+      28,
+      29,
+      49,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#A48970",
+      "headerfontcolor": "#560109",
+      "image": "CompactWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Office Complex}}, {{Connection|Blood Maze}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Another White Desert|unlock_conditions=N equal or above 150|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0026, 0027, 0028, 0029, 0049, 0089, 0090, 0091, 0092 }}"
+    },
+    "description": "Compact World is a world accessible from the gray door in either Nexus and a dark red door with squares in Emory's Nexus. It can also be accessed from the version of Leon's Bedroom accessible from Emory's Nexus."
+  },
+  "29": {
+    "name": "Compact World",
+    "wiki": "https://yume.wiki/fog/Compact_World",
+    "mapIds": [
+      26,
+      27,
+      28,
+      29,
+      49,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#A48970",
+      "headerfontcolor": "#560109",
+      "image": "CompactWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Office Complex}}, {{Connection|Blood Maze}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Another White Desert|unlock_conditions=N equal or above 150|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0026, 0027, 0028, 0029, 0049, 0089, 0090, 0091, 0092 }}"
+    },
+    "description": "Compact World is a world accessible from the gray door in either Nexus and a dark red door with squares in Emory's Nexus. It can also be accessed from the version of Leon's Bedroom accessible from Emory's Nexus."
+  },
+  "30": {
+    "name": "Glitch World",
+    "wiki": "https://yume.wiki/fog/Glitch_World",
+    "mapIds": [
+      30,
+      31,
+      102,
+      116
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FFFFFF",
+      "image": "GlitchWorld_FOG.png",
+      "Effects": "Bug Spray",
+      "Collectibles": "Floppy Disk, Gray Box",
+      "Events": "Error",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|White Desert}}, {{Connection|EGA City}}",
+      "BGM": "{{BGM|title=FOG_ambient03|speed=100}}, {{BGM|title=FOG_ambient04|speed=100|label=Labyrinth}}, {{BGM|title=FOG_ambient05|speed=100|label=Effect Room}}",
+      "Map ID": "0030, 0031, 0102, 0116 }}"
+    },
+    "description": "Glitch World is a world accessible from the flashing door with black outlines in either Nexus."
+  },
+  "31": {
+    "name": "Glitch World",
+    "wiki": "https://yume.wiki/fog/Glitch_World",
+    "mapIds": [
+      30,
+      31,
+      102,
+      116
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FFFFFF",
+      "image": "GlitchWorld_FOG.png",
+      "Effects": "Bug Spray",
+      "Collectibles": "Floppy Disk, Gray Box",
+      "Events": "Error",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|White Desert}}, {{Connection|EGA City}}",
+      "BGM": "{{BGM|title=FOG_ambient03|speed=100}}, {{BGM|title=FOG_ambient04|speed=100|label=Labyrinth}}, {{BGM|title=FOG_ambient05|speed=100|label=Effect Room}}",
+      "Map ID": "0030, 0031, 0102, 0116 }}"
+    },
+    "description": "Glitch World is a world accessible from the flashing door with black outlines in either Nexus."
+  },
+  "32": {
+    "name": "Dark World",
+    "wiki": "https://yume.wiki/fog/Dark_World",
+    "mapIds": [
+      32,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D700D6",
+      "image": "FOG DarkWorld.png",
+      "Effects": "Flashlight",
+      "Collectibles": "Puzzle Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}",
+      "BGM": "{{BGM|title=FOG_a_dark|speed=100}}",
+      "Map ID": "0032, 0033, 0034 }}"
+    },
+    "description": "Dark World is a world accessible from the door with toned down colors in either Nexus."
+  },
+  "33": {
+    "name": "Dark World",
+    "wiki": "https://yume.wiki/fog/Dark_World",
+    "mapIds": [
+      32,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D700D6",
+      "image": "FOG DarkWorld.png",
+      "Effects": "Flashlight",
+      "Collectibles": "Puzzle Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}",
+      "BGM": "{{BGM|title=FOG_a_dark|speed=100}}",
+      "Map ID": "0032, 0033, 0034 }}"
+    },
+    "description": "Dark World is a world accessible from the door with toned down colors in either Nexus."
+  },
+  "34": {
+    "name": "Dark World",
+    "wiki": "https://yume.wiki/fog/Dark_World",
+    "mapIds": [
+      32,
+      33,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D700D6",
+      "image": "FOG DarkWorld.png",
+      "Effects": "Flashlight",
+      "Collectibles": "Puzzle Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}",
+      "BGM": "{{BGM|title=FOG_a_dark|speed=100}}",
+      "Map ID": "0032, 0033, 0034 }}"
+    },
+    "description": "Dark World is a world accessible from the door with toned down colors in either Nexus."
+  },
+  "36": {
+    "name": "Type World",
+    "wiki": "https://yume.wiki/fog/Type_World",
+    "mapIds": [
+      36,
+      37,
+      48,
+      108,
+      111,
+      115,
+      168
+    ],
+    "metadata": {
+      "headercolor": "#19AE6D",
+      "headerfontcolor": "#003821",
+      "image": "TypeWorld.png",
+      "Effects": "Microphone, Cheerleader",
+      "Collectibles": "Radio, Pencil, Medallion",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Another Blood Maze}}",
+      "BGM": "{{BGM|title=FOG_ambient21|speed=100}}, {{BGM|title=FOG_ambient08|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50|label=Tunnel to Blood Maze}}",
+      "Map ID": "0036, 0037, 0048, 0108, 0111, 0115, 0168 }}"
+    },
+    "description": "Type World is a world accessible from the door with shapes cut out of it in either Nexus."
+  },
+  "37": {
+    "name": "Type World",
+    "wiki": "https://yume.wiki/fog/Type_World",
+    "mapIds": [
+      36,
+      37,
+      48,
+      108,
+      111,
+      115,
+      168
+    ],
+    "metadata": {
+      "headercolor": "#19AE6D",
+      "headerfontcolor": "#003821",
+      "image": "TypeWorld.png",
+      "Effects": "Microphone, Cheerleader",
+      "Collectibles": "Radio, Pencil, Medallion",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Another Blood Maze}}",
+      "BGM": "{{BGM|title=FOG_ambient21|speed=100}}, {{BGM|title=FOG_ambient08|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50|label=Tunnel to Blood Maze}}",
+      "Map ID": "0036, 0037, 0048, 0108, 0111, 0115, 0168 }}"
+    },
+    "description": "Type World is a world accessible from the door with shapes cut out of it in either Nexus."
+  },
+  "38": {
+    "name": "Sky World",
+    "wiki": "https://yume.wiki/fog/Sky_World",
+    "mapIds": [
+      38
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#1C7FA6",
+      "image": "SkyWorld.png",
+      "Collectibles": "Glasses",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Blood Sky World}}",
+      "BGM": "{{BGM|title=FOG_a_sky|speed=100}}",
+      "Map ID": "0038 }}"
+    },
+    "description": "Sky World is a world accessible from the white door/hatch with gray outlines in either Nexus."
+  },
+  "39": {
+    "name": "Side World",
+    "wiki": "https://yume.wiki/fog/Side_World",
+    "mapIds": [
+      39,
+      81,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#787878",
+      "image": "SideWorld.png",
+      "Collectibles": "Potato, Heart",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|EGA City}}, {{Connection|Alley Maze}}, {{Connection|Another Nature World}}",
+      "BGM": "{{BGM|title=FOG_a_side|speed=100|label=Night}}, {{BGM|title=FOG_ambient25|speed=100|label=Day}}",
+      "Map ID": "0039, 0081, 0082 }}"
+    },
+    "description": "Side World is a world accessible from the door with 2 yellow circles in either Nexus."
+  },
+  "40": {
+    "name": "Impalement World",
+    "wiki": "https://yume.wiki/fog/Impalement_World",
+    "mapIds": [
+      40,
+      50,
+      171
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#787878",
+      "image": "ImpalementWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Inverse Impalement World}}, {{Connection|Blood Sky World}}, {{Connection|Red Temple}}",
+      "BGM": "{{BGM|title=FOG_a_impale|speed=100}}",
+      "Map ID": "0040, 0050, 0171 }}"
+    },
+    "description": "Impalement World is a world accessible from the dark red door (without squares) in either Nexus."
+  },
+  "41": {
+    "name": "Inverse Impalement World",
+    "wiki": "https://yume.wiki/fog/Inverse_Impalement_World",
+    "mapIds": [
+      41
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D23775",
+      "image": "InverseImpalementWorld.png",
+      "Connections": "{{Connection|Impalement World}}, {{Connection|Blood Maze|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=FOG_a_impale2|speed=100}}",
+      "Map ID": "0041 }}"
+    },
+    "description": "Inverse Impalement World is a world accessible from a button in Impalement World."
+  },
+  "42": {
+    "name": "Nature World",
+    "wiki": "https://yume.wiki/fog/Nature_World",
+    "mapIds": [
+      42,
+      109,
+      110,
+      112,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#007038",
+      "headerfontcolor": "#00FAFA",
+      "image": "NatureWorld.png",
+      "Effects": "Firefly, Lamia",
+      "Collectibles": "Portrait, Bloody Knife, Green Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Sweets World}}",
+      "BGM": "{{BGM|title=FOG_a_nature|speed=100}}, {{BGM|title=FOG_Thirteen|speed=100|label=Corpse House}}",
+      "Map ID": "0042, 0109, 0110, 0112, 0114 }}"
+    },
+    "description": "Nature World is a world accessible from a plain wooden door in either Nexus."
+  },
+  "43": {
+    "name": "Rainbow Maze",
+    "wiki": "https://yume.wiki/fog/Rainbow_Maze",
+    "mapIds": [
+      43,
+      150
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BF00FF",
+      "image": "RainbowMaze.png",
+      "Collectibles": "Beret, White Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|White Desert}}, {{Connection|Arrow World}}, {{Connection|Dead Sky World}}, {{Connection|Star Path}}, {{Connection|Compact World}}, {{Connection|Another Compact World}}, {{Connection|Another White Desert}}",
+      "BGM": "{{BGM|title=FOG_m_rainbow|speed=100}}, {{BGM|title=FOG_ambient08|speed=100|label=Power Room}}",
+      "Map ID": "0043, 0150 }}"
+    },
+    "description": "Rainbow Maze is a world accessible from floating colored blocks in many areas, including Arrow World and Compact World, and also from a black door with flashing outlines in Emory's Nexus."
+  },
+  "44": {
+    "name": "Blue Dub Room",
+    "wiki": "https://yume.wiki/fog/Blue_Dub_Room",
+    "mapIds": [
+      44
+    ],
+    "metadata": {
+      "headercolor": "#060026",
+      "headerfontcolor": "#0078F0",
+      "image": "BlueDubRoom.png",
+      "Connections": "{{Connection|Neon World}}, {{Connection|Heaven}}, {{Connection|Water Fountain Campus|isolation_type=Return}}",
+      "BGM": "{{BGM|title=FOG_a_bluedub|speed=100}}",
+      "Map ID": "0044 }}"
+    },
+    "description": "Blue Dub Room is a room accessible from a black and white entrance in Neon World."
+  },
+  "45": {
+    "name": "Arrow World",
+    "wiki": "https://yume.wiki/fog/Arrow_World",
+    "mapIds": [
+      10,
+      11,
+      12,
+      21,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#FE0101",
+      "headerfontcolor": "#050052",
+      "image": "ArrowWorld.png",
+      "Effects": "Alternate",
+      "Collectibles": "Stress Balls, Red Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Basement Hallway}}",
+      "BGM": "{{BGM|title=FOG_a_arrow|speed=100}}, {{BGM|title=FOG_a_arrow2|speed=100}}",
+      "Map ID": "0010, 0011, 0012, 0021, 0045 }}"
+    },
+    "description": "Arrow World is a world accessible from the stoplight door in either Nexus."
+  },
+  "46": {
+    "name": "Space Station",
+    "wiki": "https://yume.wiki/fog/Space_Station",
+    "mapIds": [
+      19,
+      20,
+      46,
+      47,
+      148
+    ],
+    "metadata": {
+      "headercolor": "#333333",
+      "headerfontcolor": "#C78F57",
+      "image": "FOG_SpaceStation.png",
+      "Collectibles": "Space Suit, Pager, Cyan Box",
+      "Connections": "{{Connection|Star Path}}, {{Connection|Graffiti World}}, {{Connection|Another Star Path}}",
+      "BGM": "{{BGM|title=FOG_ambient23|speed=100}}, {{BGM|title=FOG_ambient09|speed=100|label=Captain's Quarters}}",
+      "Map ID": "0019, 0020, 0046, 0047, 0148 }}"
+    },
+    "description": "Space Station is an area accessible from the end of Star Path."
+  },
+  "47": {
+    "name": "Space Station",
+    "wiki": "https://yume.wiki/fog/Space_Station",
+    "mapIds": [
+      19,
+      20,
+      46,
+      47,
+      148
+    ],
+    "metadata": {
+      "headercolor": "#333333",
+      "headerfontcolor": "#C78F57",
+      "image": "FOG_SpaceStation.png",
+      "Collectibles": "Space Suit, Pager, Cyan Box",
+      "Connections": "{{Connection|Star Path}}, {{Connection|Graffiti World}}, {{Connection|Another Star Path}}",
+      "BGM": "{{BGM|title=FOG_ambient23|speed=100}}, {{BGM|title=FOG_ambient09|speed=100|label=Captain's Quarters}}",
+      "Map ID": "0019, 0020, 0046, 0047, 0148 }}"
+    },
+    "description": "Space Station is an area accessible from the end of Star Path."
+  },
+  "48": {
+    "name": "Type World",
+    "wiki": "https://yume.wiki/fog/Type_World",
+    "mapIds": [
+      36,
+      37,
+      48,
+      108,
+      111,
+      115,
+      168
+    ],
+    "metadata": {
+      "headercolor": "#19AE6D",
+      "headerfontcolor": "#003821",
+      "image": "TypeWorld.png",
+      "Effects": "Microphone, Cheerleader",
+      "Collectibles": "Radio, Pencil, Medallion",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Another Blood Maze}}",
+      "BGM": "{{BGM|title=FOG_ambient21|speed=100}}, {{BGM|title=FOG_ambient08|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50|label=Tunnel to Blood Maze}}",
+      "Map ID": "0036, 0037, 0048, 0108, 0111, 0115, 0168 }}"
+    },
+    "description": "Type World is a world accessible from the door with shapes cut out of it in either Nexus."
+  },
+  "49": {
+    "name": "Compact World",
+    "wiki": "https://yume.wiki/fog/Compact_World",
+    "mapIds": [
+      26,
+      27,
+      28,
+      29,
+      49,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#A48970",
+      "headerfontcolor": "#560109",
+      "image": "CompactWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Office Complex}}, {{Connection|Blood Maze}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Another White Desert|unlock_conditions=N equal or above 150|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0026, 0027, 0028, 0029, 0049, 0089, 0090, 0091, 0092 }}"
+    },
+    "description": "Compact World is a world accessible from the gray door in either Nexus and a dark red door with squares in Emory's Nexus. It can also be accessed from the version of Leon's Bedroom accessible from Emory's Nexus."
+  },
+  "50": {
+    "name": "Impalement World",
+    "wiki": "https://yume.wiki/fog/Impalement_World",
+    "mapIds": [
+      40,
+      50,
+      171
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#787878",
+      "image": "ImpalementWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Inverse Impalement World}}, {{Connection|Blood Sky World}}, {{Connection|Red Temple}}",
+      "BGM": "{{BGM|title=FOG_a_impale|speed=100}}",
+      "Map ID": "0040, 0050, 0171 }}"
+    },
+    "description": "Impalement World is a world accessible from the dark red door (without squares) in either Nexus."
+  },
+  "51": {
+    "name": "Red Temple",
+    "wiki": "https://yume.wiki/fog/Red_Temple",
+    "mapIds": [
+      51,
+      71,
+      72,
+      73,
+      74,
+      173,
+      174
+    ],
+    "metadata": {
+      "headercolor": "#5A022B",
+      "headerfontcolor": "#B282B5",
+      "image": "RedTemple.png",
+      "Effects": "At Sign",
+      "Collectibles": "Dunce Cap, Needle",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Impalement World}}",
+      "BGM": "{{BGM|title=FOG_a_redtemple|speed=100}}",
+      "Map ID": "0051, 0071, 0072, 0073, 0074, 0173, 0174 }}"
+    },
+    "description": "Red Temple is an area accessible from either a red staircase in Impalement World or a black door with swirls in Emory's Nexus."
+  },
+  "52": {
+    "name": "Basement Hallway",
+    "wiki": "https://yume.wiki/fog/Basement_Hallway",
+    "mapIds": [
+      52
+    ],
+    "metadata": {
+      "headercolor": "#2D1801",
+      "headerfontcolor": "#D66800",
+      "image": "BasementHallway.png",
+      "Connections": "{{Connection|Arrow World}}, {{Connection|Dark World}}, {{Connection|Office Complex}}, {{Connection|Side World}}",
+      "BGM": "{{BGM|title=FOG_ambient24|speed=100}}",
+      "Map ID": "0052 }}"
+    },
+    "description": "Basement Hallway is a four-way branching path accessible from a yellow doorway in Side World's third section or a bridge in Arrow World."
+  },
+  "53": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "54": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "55": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "56": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "57": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "58": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "59": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "60": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "61": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "62": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "63": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "64": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "65": {
+    "name": "Dub Bridge",
+    "wiki": "https://yume.wiki/fog/Dub_Bridge",
+    "mapIds": [
+      65,
+      66,
+      67
+    ],
+    "metadata": {
+      "headercolor": "#633100",
+      "headerfontcolor": "#EDC67B",
+      "image": "DubBridge.png",
+      "Connections": "{{Connection|Water Fountain Campus|isolation_type=Return}}, {{Connection|Office Complex}}",
+      "BGM": "{{BGM|title=FOG_a_bluedub2|speed=100}}",
+      "Map ID": "0065, 0066, 0067 }}"
+    },
+    "description": "Dub Bridge is accessible from an isolated section of Water Fountain Campus and serves as a connection to Office Complex."
+  },
+  "66": {
+    "name": "Dub Bridge",
+    "wiki": "https://yume.wiki/fog/Dub_Bridge",
+    "mapIds": [
+      65,
+      66,
+      67
+    ],
+    "metadata": {
+      "headercolor": "#633100",
+      "headerfontcolor": "#EDC67B",
+      "image": "DubBridge.png",
+      "Connections": "{{Connection|Water Fountain Campus|isolation_type=Return}}, {{Connection|Office Complex}}",
+      "BGM": "{{BGM|title=FOG_a_bluedub2|speed=100}}",
+      "Map ID": "0065, 0066, 0067 }}"
+    },
+    "description": "Dub Bridge is accessible from an isolated section of Water Fountain Campus and serves as a connection to Office Complex."
+  },
+  "67": {
+    "name": "Dub Bridge",
+    "wiki": "https://yume.wiki/fog/Dub_Bridge",
+    "mapIds": [
+      65,
+      66,
+      67
+    ],
+    "metadata": {
+      "headercolor": "#633100",
+      "headerfontcolor": "#EDC67B",
+      "image": "DubBridge.png",
+      "Connections": "{{Connection|Water Fountain Campus|isolation_type=Return}}, {{Connection|Office Complex}}",
+      "BGM": "{{BGM|title=FOG_a_bluedub2|speed=100}}",
+      "Map ID": "0065, 0066, 0067 }}"
+    },
+    "description": "Dub Bridge is accessible from an isolated section of Water Fountain Campus and serves as a connection to Office Complex."
+  },
+  "68": {
+    "name": "Water Fountain Campus",
+    "wiki": "https://yume.wiki/fog/Water_Fountain_Campus",
+    "mapIds": [
+      68,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#EEC77B",
+      "headerfontcolor": "#714318",
+      "image": "WaterFountainCampus.png",
+      "Collectibles": "Comic Book, Sketchbook, Fidget Spinner, Blue Box",
+      "Connections": "{{Connection|EGA City}}, {{Connection|Blood Maze}}, {{Connection|Dead Alley}}, {{Connection|Blue Dub Room|isolation_type=DeadEnd}}, {{Connection|Dub Bridge|isolation_type=DeadEnd}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a7_dreamsky|speed=100}}, {{BGM|title=FOG_a_neon2|speed=100|label=Convention Center}}",
+      "Map ID": "0068, 0147 }}"
+    },
+    "description": "Water Fountain Campus is a convention center area accessible from the far-left end of EGA City or from the denim blue door near the far right side on the middle floor of Emory's Nexus."
+  },
+  "69": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "70": {
+    "name": "Blood Fountain Campus",
+    "wiki": "https://yume.wiki/fog/Blood_Fountain_Campus",
+    "mapIds": [
+      70,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#EEC77B",
+      "headerfontcolor": "#30100F",
+      "image": "BloodFountainCampus.png",
+      "Effects": "Robot, Starter Pistol",
+      "Collectibles": "Red Marker, Violet Box",
+      "Connections": "{{Connection|Another Blood Maze}}, {{Connection|Another Star Path}}, {{Connection|Office Complex|isolation_type=DeadEnd}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a7_dreamsky|speed=90}}, {{BGM|title=FOG_TectonicCreep|speed=100|label=Interior}}",
+      "Map ID": "0070, 0119, 0120, 0121, 0122, 0123, 0124 }}"
+    },
+    "description": "Blood Fountain Campus is a school accessible from either Another Star Path or a gray door on the second floor of Emory's Nexus."
+  },
+  "71": {
+    "name": "Red Temple",
+    "wiki": "https://yume.wiki/fog/Red_Temple",
+    "mapIds": [
+      51,
+      71,
+      72,
+      73,
+      74,
+      173,
+      174
+    ],
+    "metadata": {
+      "headercolor": "#5A022B",
+      "headerfontcolor": "#B282B5",
+      "image": "RedTemple.png",
+      "Effects": "At Sign",
+      "Collectibles": "Dunce Cap, Needle",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Impalement World}}",
+      "BGM": "{{BGM|title=FOG_a_redtemple|speed=100}}",
+      "Map ID": "0051, 0071, 0072, 0073, 0074, 0173, 0174 }}"
+    },
+    "description": "Red Temple is an area accessible from either a red staircase in Impalement World or a black door with swirls in Emory's Nexus."
+  },
+  "72": {
+    "name": "Red Temple",
+    "wiki": "https://yume.wiki/fog/Red_Temple",
+    "mapIds": [
+      51,
+      71,
+      72,
+      73,
+      74,
+      173,
+      174
+    ],
+    "metadata": {
+      "headercolor": "#5A022B",
+      "headerfontcolor": "#B282B5",
+      "image": "RedTemple.png",
+      "Effects": "At Sign",
+      "Collectibles": "Dunce Cap, Needle",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Impalement World}}",
+      "BGM": "{{BGM|title=FOG_a_redtemple|speed=100}}",
+      "Map ID": "0051, 0071, 0072, 0073, 0074, 0173, 0174 }}"
+    },
+    "description": "Red Temple is an area accessible from either a red staircase in Impalement World or a black door with swirls in Emory's Nexus."
+  },
+  "73": {
+    "name": "Red Temple",
+    "wiki": "https://yume.wiki/fog/Red_Temple",
+    "mapIds": [
+      51,
+      71,
+      72,
+      73,
+      74,
+      173,
+      174
+    ],
+    "metadata": {
+      "headercolor": "#5A022B",
+      "headerfontcolor": "#B282B5",
+      "image": "RedTemple.png",
+      "Effects": "At Sign",
+      "Collectibles": "Dunce Cap, Needle",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Impalement World}}",
+      "BGM": "{{BGM|title=FOG_a_redtemple|speed=100}}",
+      "Map ID": "0051, 0071, 0072, 0073, 0074, 0173, 0174 }}"
+    },
+    "description": "Red Temple is an area accessible from either a red staircase in Impalement World or a black door with swirls in Emory's Nexus."
+  },
+  "74": {
+    "name": "Red Temple",
+    "wiki": "https://yume.wiki/fog/Red_Temple",
+    "mapIds": [
+      51,
+      71,
+      72,
+      73,
+      74,
+      173,
+      174
+    ],
+    "metadata": {
+      "headercolor": "#5A022B",
+      "headerfontcolor": "#B282B5",
+      "image": "RedTemple.png",
+      "Effects": "At Sign",
+      "Collectibles": "Dunce Cap, Needle",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Impalement World}}",
+      "BGM": "{{BGM|title=FOG_a_redtemple|speed=100}}",
+      "Map ID": "0051, 0071, 0072, 0073, 0074, 0173, 0174 }}"
+    },
+    "description": "Red Temple is an area accessible from either a red staircase in Impalement World or a black door with swirls in Emory's Nexus."
+  },
+  "76": {
+    "name": "Tegan's Bedroom",
+    "wiki": "https://yume.wiki/fog/Tegan%27s_Bedroom",
+    "mapIds": [
+      76,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#905418",
+      "headerfontcolor": "#E7EB00",
+      "image": "TegansBedroom.png",
+      "Collectibles": "Dream Diary",
+      "Events": "Endings",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}",
+      "BGM": "{{BGM|title=FOG_save|speed=100|label=Saving the game}}, {{BGM|title=FOG_ambient97|speed=100|label=Dream Room}}",
+      "Map ID": "0076, 0078, 0079, 0080 }}"
+    },
+    "description": "'''Tegan's Bedroom''' is accessible from either Leon's computer, Emory's bed or Emory's Nexus and is where Tegan resides."
+  },
+  "78": {
+    "name": "Tegan's Bedroom",
+    "wiki": "https://yume.wiki/fog/Tegan%27s_Bedroom",
+    "mapIds": [
+      76,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#905418",
+      "headerfontcolor": "#E7EB00",
+      "image": "TegansBedroom.png",
+      "Collectibles": "Dream Diary",
+      "Events": "Endings",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}",
+      "BGM": "{{BGM|title=FOG_save|speed=100|label=Saving the game}}, {{BGM|title=FOG_ambient97|speed=100|label=Dream Room}}",
+      "Map ID": "0076, 0078, 0079, 0080 }}"
+    },
+    "description": "'''Tegan's Bedroom''' is accessible from either Leon's computer, Emory's bed or Emory's Nexus and is where Tegan resides."
+  },
+  "79": {
+    "name": "Tegan's Bedroom",
+    "wiki": "https://yume.wiki/fog/Tegan%27s_Bedroom",
+    "mapIds": [
+      76,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#905418",
+      "headerfontcolor": "#E7EB00",
+      "image": "TegansBedroom.png",
+      "Collectibles": "Dream Diary",
+      "Events": "Endings",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}",
+      "BGM": "{{BGM|title=FOG_save|speed=100|label=Saving the game}}, {{BGM|title=FOG_ambient97|speed=100|label=Dream Room}}",
+      "Map ID": "0076, 0078, 0079, 0080 }}"
+    },
+    "description": "'''Tegan's Bedroom''' is accessible from either Leon's computer, Emory's bed or Emory's Nexus and is where Tegan resides."
+  },
+  "80": {
+    "name": "Tegan's Bedroom",
+    "wiki": "https://yume.wiki/fog/Tegan%27s_Bedroom",
+    "mapIds": [
+      76,
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#905418",
+      "headerfontcolor": "#E7EB00",
+      "image": "TegansBedroom.png",
+      "Collectibles": "Dream Diary",
+      "Events": "Endings",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}",
+      "BGM": "{{BGM|title=FOG_save|speed=100|label=Saving the game}}, {{BGM|title=FOG_ambient97|speed=100|label=Dream Room}}",
+      "Map ID": "0076, 0078, 0079, 0080 }}"
+    },
+    "description": "'''Tegan's Bedroom''' is accessible from either Leon's computer, Emory's bed or Emory's Nexus and is where Tegan resides."
+  },
+  "81": {
+    "name": "Side World",
+    "wiki": "https://yume.wiki/fog/Side_World",
+    "mapIds": [
+      39,
+      81,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#787878",
+      "image": "SideWorld.png",
+      "Collectibles": "Potato, Heart",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|EGA City}}, {{Connection|Alley Maze}}, {{Connection|Another Nature World}}",
+      "BGM": "{{BGM|title=FOG_a_side|speed=100|label=Night}}, {{BGM|title=FOG_ambient25|speed=100|label=Day}}",
+      "Map ID": "0039, 0081, 0082 }}"
+    },
+    "description": "Side World is a world accessible from the door with 2 yellow circles in either Nexus."
+  },
+  "82": {
+    "name": "Side World",
+    "wiki": "https://yume.wiki/fog/Side_World",
+    "mapIds": [
+      39,
+      81,
+      82
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#787878",
+      "image": "SideWorld.png",
+      "Collectibles": "Potato, Heart",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|EGA City}}, {{Connection|Alley Maze}}, {{Connection|Another Nature World}}",
+      "BGM": "{{BGM|title=FOG_a_side|speed=100|label=Night}}, {{BGM|title=FOG_ambient25|speed=100|label=Day}}",
+      "Map ID": "0039, 0081, 0082 }}"
+    },
+    "description": "Side World is a world accessible from the door with 2 yellow circles in either Nexus."
+  },
+  "83": {
+    "name": "Alley Maze",
+    "wiki": "https://yume.wiki/fog/Alley_Maze",
+    "mapIds": [
+      83
+    ],
+    "metadata": {
+      "headercolor": "#3D1003",
+      "headerfontcolor": "#DA6301",
+      "image": "AlleyMaze.png",
+      "Effects": "Onion",
+      "Connections": "{{Connection|Side World}}, {{Connection|Blood Sky World}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_sadness|speed=100}}",
+      "Map ID": "0083 }}"
+    },
+    "description": "Alley Maze is an area accessible from either Side World's third section or the door with blue circles in Emory's Nexus."
+  },
+  "84": {
+    "name": "EGA City",
+    "wiki": "https://yume.wiki/fog/EGA_City",
+    "mapIds": [
+      84,
+      85,
+      107
+    ],
+    "metadata": {
+      "headercolor": "#8F4700",
+      "headerfontcolor": "#D3D3CF",
+      "image": "EGACity.png",
+      "Collectibles": "Beanie, Indigo Box",
+      "Connections": "{{Connection|Office Complex}}, {{Connection|Side World}}, {{Connection|Glitch World}}, {{Connection|Water Fountain Campus}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_ecity|speed=100}}",
+      "Map ID": "0084, 0085, 0107 }}"
+    },
+    "description": "EGA City is an area accessible from either the labyrinth in Glitch World or the black shining door at the bottom of Emory's Nexus."
+  },
+  "85": {
+    "name": "EGA City",
+    "wiki": "https://yume.wiki/fog/EGA_City",
+    "mapIds": [
+      84,
+      85,
+      107
+    ],
+    "metadata": {
+      "headercolor": "#8F4700",
+      "headerfontcolor": "#D3D3CF",
+      "image": "EGACity.png",
+      "Collectibles": "Beanie, Indigo Box",
+      "Connections": "{{Connection|Office Complex}}, {{Connection|Side World}}, {{Connection|Glitch World}}, {{Connection|Water Fountain Campus}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_ecity|speed=100}}",
+      "Map ID": "0084, 0085, 0107 }}"
+    },
+    "description": "EGA City is an area accessible from either the labyrinth in Glitch World or the black shining door at the bottom of Emory's Nexus."
+  },
+  "86": {
+    "name": "Emory's Bedroom",
+    "wiki": "https://yume.wiki/fog/Emory%27s_Bedroom",
+    "mapIds": [
+      86,
+      88
+    ],
+    "metadata": {
+      "headercolor": "#F8F1BF",
+      "headerfontcolor": "#9E5E1A",
+      "image": "ynoproject_fog_Emory's_Bedroom_screenshot_2026-04-06-15h01m41s.png",
+      "Effects": "Mouse",
+      "Events": "Endings",
+      "Connections": "{{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_ambient08|speed=100|label=Dream Bedroom}}",
+      "Map ID": "0086, 0088 }}"
+    },
+    "description": "'''Emory's Bedroom''' is accessible from either real world computer and is where Emory resides. Its dream variant can also be accessed from Emory's Nexus."
+  },
+  "87": {
+    "name": "Emory's Nexus",
+    "wiki": "https://yume.wiki/fog/Emory%27s_Nexus",
+    "mapIds": [
+      87
+    ],
+    "metadata": {
+      "headercolor": "#5B5D5B",
+      "headerfontcolor": "#FFFFFF",
+      "image": "ynoproject_fog_Emory's_Nexus_screenshot_2026-04-06-15h02m07s.png",
+      "250px]]\n|Effects": "|Events = |NPCS = |Connections = {{Connection|Leon's Bedroom}}, {{Connection|Tegan's Bedroom}}, {{Connection|Emory's Bedroom}}, {{Connection|Office Complex}}, {{Connection|A2600 World}}, {{Connection|Glitch World}}, {{Connection|EGA City}}, {{Connection|Another Nature World}}, {{Connection|Alley Maze}}, {{Connection|Compact World}}, {{Connection|Red Temple}}, {{Connection|Arrow World}}, {{Connection|Sky World}}, {{Connection|Blood Sky World}}, {{Connection|Another White Desert}}, {{Connection|Dark World}}, {{Connection|Blood Fountain Campus}}, {{Connection|Grass World}}, {{Connection|Rainbow Maze}}, {{Connection|Neon World}}, {{Connection|Impalement World}}, {{Connection|Water Fountain Campus}}, {{Connection|White Desert}}, {{Connection|Graffiti World}}, {{Connection|Nature World}}, {{Connection|Type World}}, {{Connection|Side World}}, {{Connection|Dead Alley}}, {{Connection|Color World}}, {{Connection|Another Blood Maze}} |BGM = {{BGM|title=FOG_ambient01|speed=100}} |Map ID = 0087 }}"
+    },
+    "description": "'''Emory's Nexus''' is the main hub of Emory's dream world, accessible from the window in their bedroom."
+  },
+  "88": {
+    "name": "Emory's Bedroom",
+    "wiki": "https://yume.wiki/fog/Emory%27s_Bedroom",
+    "mapIds": [
+      86,
+      88
+    ],
+    "metadata": {
+      "headercolor": "#F8F1BF",
+      "headerfontcolor": "#9E5E1A",
+      "image": "ynoproject_fog_Emory's_Bedroom_screenshot_2026-04-06-15h01m41s.png",
+      "Effects": "Mouse",
+      "Events": "Endings",
+      "Connections": "{{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_ambient08|speed=100|label=Dream Bedroom}}",
+      "Map ID": "0086, 0088 }}"
+    },
+    "description": "'''Emory's Bedroom''' is accessible from either real world computer and is where Emory resides. Its dream variant can also be accessed from Emory's Nexus."
+  },
+  "89": {
+    "name": "Compact World",
+    "wiki": "https://yume.wiki/fog/Compact_World",
+    "mapIds": [
+      26,
+      27,
+      28,
+      29,
+      49,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#A48970",
+      "headerfontcolor": "#560109",
+      "image": "CompactWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Office Complex}}, {{Connection|Blood Maze}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Another White Desert|unlock_conditions=N equal or above 150|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0026, 0027, 0028, 0029, 0049, 0089, 0090, 0091, 0092 }}"
+    },
+    "description": "Compact World is a world accessible from the gray door in either Nexus and a dark red door with squares in Emory's Nexus. It can also be accessed from the version of Leon's Bedroom accessible from Emory's Nexus."
+  },
+  "90": {
+    "name": "Compact World",
+    "wiki": "https://yume.wiki/fog/Compact_World",
+    "mapIds": [
+      26,
+      27,
+      28,
+      29,
+      49,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#A48970",
+      "headerfontcolor": "#560109",
+      "image": "CompactWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Office Complex}}, {{Connection|Blood Maze}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Another White Desert|unlock_conditions=N equal or above 150|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0026, 0027, 0028, 0029, 0049, 0089, 0090, 0091, 0092 }}"
+    },
+    "description": "Compact World is a world accessible from the gray door in either Nexus and a dark red door with squares in Emory's Nexus. It can also be accessed from the version of Leon's Bedroom accessible from Emory's Nexus."
+  },
+  "91": {
+    "name": "Compact World",
+    "wiki": "https://yume.wiki/fog/Compact_World",
+    "mapIds": [
+      26,
+      27,
+      28,
+      29,
+      49,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#A48970",
+      "headerfontcolor": "#560109",
+      "image": "CompactWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Office Complex}}, {{Connection|Blood Maze}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Another White Desert|unlock_conditions=N equal or above 150|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0026, 0027, 0028, 0029, 0049, 0089, 0090, 0091, 0092 }}"
+    },
+    "description": "Compact World is a world accessible from the gray door in either Nexus and a dark red door with squares in Emory's Nexus. It can also be accessed from the version of Leon's Bedroom accessible from Emory's Nexus."
+  },
+  "92": {
+    "name": "Compact World",
+    "wiki": "https://yume.wiki/fog/Compact_World",
+    "mapIds": [
+      26,
+      27,
+      28,
+      29,
+      49,
+      89,
+      90,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#A48970",
+      "headerfontcolor": "#560109",
+      "image": "CompactWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Rainbow Maze}}, {{Connection|Office Complex}}, {{Connection|Blood Maze}}, {{Connection|Leon's Bedroom|unlock_conditions=Must be Emory}}, {{Connection|Another White Desert|unlock_conditions=N equal or above 150|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0026, 0027, 0028, 0029, 0049, 0089, 0090, 0091, 0092 }}"
+    },
+    "description": "Compact World is a world accessible from the gray door in either Nexus and a dark red door with squares in Emory's Nexus. It can also be accessed from the version of Leon's Bedroom accessible from Emory's Nexus."
+  },
+  "93": {
+    "name": "Blood Maze",
+    "wiki": "https://yume.wiki/fog/Blood_Maze",
+    "mapIds": [
+      93,
+      94,
+      172
+    ],
+    "metadata": {
+      "headercolor": "#281111",
+      "headerfontcolor": "#AD7175",
+      "image": "BloodMaze.png",
+      "Collectibles": "Bottle",
+      "Connections": "{{Connection|Compact World}}, {{Connection|Blood Sky World}}, {{Connection|Water Fountain Campus}}, {{Connection|Another Blood Maze}}, {{Connection|Inverse Impalement World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0093, 0094, 0172 }}"
+    },
+    "description": "Blood Maze is an area accessible from a bloody staircase in Compact World."
+  },
+  "94": {
+    "name": "Blood Maze",
+    "wiki": "https://yume.wiki/fog/Blood_Maze",
+    "mapIds": [
+      93,
+      94,
+      172
+    ],
+    "metadata": {
+      "headercolor": "#281111",
+      "headerfontcolor": "#AD7175",
+      "image": "BloodMaze.png",
+      "Collectibles": "Bottle",
+      "Connections": "{{Connection|Compact World}}, {{Connection|Blood Sky World}}, {{Connection|Water Fountain Campus}}, {{Connection|Another Blood Maze}}, {{Connection|Inverse Impalement World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0093, 0094, 0172 }}"
+    },
+    "description": "Blood Maze is an area accessible from a bloody staircase in Compact World."
+  },
+  "95": {
+    "name": "Another Blood Maze",
+    "wiki": "https://yume.wiki/fog/Another_Blood_Maze",
+    "mapIds": [
+      95
+    ],
+    "metadata": {
+      "headercolor": "#281111",
+      "headerfontcolor": "#AD7175",
+      "image": "AnotherBloodMaze.png",
+      "Effects": "Banshee",
+      "Collectibles": "Eyeball",
+      "Connections": "{{Connection|Blood Fountain Campus}}, {{Connection|Type World}}, {{Connection|Blood Sky World}}, {{Connection|Blood Maze}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a7_bloodsky|speed=100}}",
+      "Map ID": "0095 }}"
+    },
+    "description": "Another Blood Maze is an alternate version of Blood Maze, accessible from either a gray tunnel in Type World or the maroon door on the right of Emory's Nexus."
+  },
+  "97": {
+    "name": "Dead Alley",
+    "wiki": "https://yume.wiki/fog/Dead_Alley",
+    "mapIds": [
+      97,
+      98
+    ],
+    "metadata": {
+      "headercolor": "#280901",
+      "headerfontcolor": "#C76000",
+      "image": "DeadAlley.png",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Sweets World}}, {{Connection|Water Fountain Campus}}, {{Connection|Mitsuru's Bedroom}}, {{Connection|Feldon's Bedroom}}, {{Connection|Lindsey's Bedroom}}, {{Connection|Blood Sky World}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_arrow2|speed=150}}",
+      "Map ID": "0097, 0098 }}"
+    },
+    "description": "Dead Alley is an area accessible from Water Fountain Campus, or from the brown door with four windows at the top floor in Emory's Nexus."
+  },
+  "98": {
+    "name": "Dead Alley",
+    "wiki": "https://yume.wiki/fog/Dead_Alley",
+    "mapIds": [
+      97,
+      98
+    ],
+    "metadata": {
+      "headercolor": "#280901",
+      "headerfontcolor": "#C76000",
+      "image": "DeadAlley.png",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Sweets World}}, {{Connection|Water Fountain Campus}}, {{Connection|Mitsuru's Bedroom}}, {{Connection|Feldon's Bedroom}}, {{Connection|Lindsey's Bedroom}}, {{Connection|Blood Sky World}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_arrow2|speed=150}}",
+      "Map ID": "0097, 0098 }}"
+    },
+    "description": "Dead Alley is an area accessible from Water Fountain Campus, or from the brown door with four windows at the top floor in Emory's Nexus."
+  },
+  "102": {
+    "name": "Glitch World",
+    "wiki": "https://yume.wiki/fog/Glitch_World",
+    "mapIds": [
+      30,
+      31,
+      102,
+      116
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FFFFFF",
+      "image": "GlitchWorld_FOG.png",
+      "Effects": "Bug Spray",
+      "Collectibles": "Floppy Disk, Gray Box",
+      "Events": "Error",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|White Desert}}, {{Connection|EGA City}}",
+      "BGM": "{{BGM|title=FOG_ambient03|speed=100}}, {{BGM|title=FOG_ambient04|speed=100|label=Labyrinth}}, {{BGM|title=FOG_ambient05|speed=100|label=Effect Room}}",
+      "Map ID": "0030, 0031, 0102, 0116 }}"
+    },
+    "description": "Glitch World is a world accessible from the flashing door with black outlines in either Nexus."
+  },
+  "103": {
+    "name": "Blood Sky World",
+    "wiki": "https://yume.wiki/fog/Blood_Sky_World",
+    "mapIds": [
+      103,
+      105
+    ],
+    "metadata": {
+      "headercolor": "#2B0102",
+      "headerfontcolor": "#9D9D9D",
+      "image": "BloodSkyWorld.png",
+      "Collectibles": "Jawbreaker",
+      "Connections": "{{Connection|Sky World}}, {{Connection|Dead Sky World}}, {{Connection|Blood Maze}}, {{Connection|Another Blood Maze}}, {{Connection|Dead Alley}},{{Connection|Alley Maze}}, {{Connection|Impalement World}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_TheyDontMix|speed=80}}",
+      "Map ID": "0103, 0105 }}"
+    },
+    "description": "Blood Sky World is an area accessible from an isolated magenta tile in Sky World or the bloody hatch on the floor in Emory's Nexus."
+  },
+  "104": {
+    "name": "Dead Sky World",
+    "wiki": "https://yume.wiki/fog/Dead_Sky_World",
+    "mapIds": [
+      104
+    ],
+    "metadata": {
+      "headercolor": "#2B0102",
+      "headerfontcolor": "#9D9D9D",
+      "image": "DeadSkyWorld.png",
+      "Effects": "Deadpan",
+      "Collectibles": "Worn Out Book",
+      "Connections": "{{Connection|Blood Sky World}}, {{Connection|Rainbow Maze}}",
+      "BGM": "{{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0104 }}"
+    },
+    "description": "Dead Sky World is an area accessible from an isolated white tile in Blood Sky World."
+  },
+  "105": {
+    "name": "Blood Sky World",
+    "wiki": "https://yume.wiki/fog/Blood_Sky_World",
+    "mapIds": [
+      103,
+      105
+    ],
+    "metadata": {
+      "headercolor": "#2B0102",
+      "headerfontcolor": "#9D9D9D",
+      "image": "BloodSkyWorld.png",
+      "Collectibles": "Jawbreaker",
+      "Connections": "{{Connection|Sky World}}, {{Connection|Dead Sky World}}, {{Connection|Blood Maze}}, {{Connection|Another Blood Maze}}, {{Connection|Dead Alley}},{{Connection|Alley Maze}}, {{Connection|Impalement World}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_TheyDontMix|speed=80}}",
+      "Map ID": "0103, 0105 }}"
+    },
+    "description": "Blood Sky World is an area accessible from an isolated magenta tile in Sky World or the bloody hatch on the floor in Emory's Nexus."
+  },
+  "106": {
+    "name": "Sweets World",
+    "wiki": "https://yume.wiki/fog/Sweets_World",
+    "mapIds": [
+      106
+    ],
+    "metadata": {
+      "headercolor": "#5D58FE",
+      "headerfontcolor": "#FCFCC5",
+      "image": "SweetsWorld.png",
+      "Collectibles": "Cherry",
+      "Connections": "{{Connection|Nature World}}, {{Connection|Dead Alley}}",
+      "BGM": "{{BGM|title=FOG_ambient25|speed=120}}",
+      "Map ID": "0106 }}"
+    },
+    "description": "Sweets World is an area accessible from the bloody dumpster in the open area of Dead Alley."
+  },
+  "107": {
+    "name": "EGA City",
+    "wiki": "https://yume.wiki/fog/EGA_City",
+    "mapIds": [
+      84,
+      85,
+      107
+    ],
+    "metadata": {
+      "headercolor": "#8F4700",
+      "headerfontcolor": "#D3D3CF",
+      "image": "EGACity.png",
+      "Collectibles": "Beanie, Indigo Box",
+      "Connections": "{{Connection|Office Complex}}, {{Connection|Side World}}, {{Connection|Glitch World}}, {{Connection|Water Fountain Campus}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_ecity|speed=100}}",
+      "Map ID": "0084, 0085, 0107 }}"
+    },
+    "description": "EGA City is an area accessible from either the labyrinth in Glitch World or the black shining door at the bottom of Emory's Nexus."
+  },
+  "108": {
+    "name": "Type World",
+    "wiki": "https://yume.wiki/fog/Type_World",
+    "mapIds": [
+      36,
+      37,
+      48,
+      108,
+      111,
+      115,
+      168
+    ],
+    "metadata": {
+      "headercolor": "#19AE6D",
+      "headerfontcolor": "#003821",
+      "image": "TypeWorld.png",
+      "Effects": "Microphone, Cheerleader",
+      "Collectibles": "Radio, Pencil, Medallion",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Another Blood Maze}}",
+      "BGM": "{{BGM|title=FOG_ambient21|speed=100}}, {{BGM|title=FOG_ambient08|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50|label=Tunnel to Blood Maze}}",
+      "Map ID": "0036, 0037, 0048, 0108, 0111, 0115, 0168 }}"
+    },
+    "description": "Type World is a world accessible from the door with shapes cut out of it in either Nexus."
+  },
+  "109": {
+    "name": "Nature World",
+    "wiki": "https://yume.wiki/fog/Nature_World",
+    "mapIds": [
+      42,
+      109,
+      110,
+      112,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#007038",
+      "headerfontcolor": "#00FAFA",
+      "image": "NatureWorld.png",
+      "Effects": "Firefly, Lamia",
+      "Collectibles": "Portrait, Bloody Knife, Green Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Sweets World}}",
+      "BGM": "{{BGM|title=FOG_a_nature|speed=100}}, {{BGM|title=FOG_Thirteen|speed=100|label=Corpse House}}",
+      "Map ID": "0042, 0109, 0110, 0112, 0114 }}"
+    },
+    "description": "Nature World is a world accessible from a plain wooden door in either Nexus."
+  },
+  "110": {
+    "name": "Nature World",
+    "wiki": "https://yume.wiki/fog/Nature_World",
+    "mapIds": [
+      42,
+      109,
+      110,
+      112,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#007038",
+      "headerfontcolor": "#00FAFA",
+      "image": "NatureWorld.png",
+      "Effects": "Firefly, Lamia",
+      "Collectibles": "Portrait, Bloody Knife, Green Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Sweets World}}",
+      "BGM": "{{BGM|title=FOG_a_nature|speed=100}}, {{BGM|title=FOG_Thirteen|speed=100|label=Corpse House}}",
+      "Map ID": "0042, 0109, 0110, 0112, 0114 }}"
+    },
+    "description": "Nature World is a world accessible from a plain wooden door in either Nexus."
+  },
+  "111": {
+    "name": "Type World",
+    "wiki": "https://yume.wiki/fog/Type_World",
+    "mapIds": [
+      36,
+      37,
+      48,
+      108,
+      111,
+      115,
+      168
+    ],
+    "metadata": {
+      "headercolor": "#19AE6D",
+      "headerfontcolor": "#003821",
+      "image": "TypeWorld.png",
+      "Effects": "Microphone, Cheerleader",
+      "Collectibles": "Radio, Pencil, Medallion",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Another Blood Maze}}",
+      "BGM": "{{BGM|title=FOG_ambient21|speed=100}}, {{BGM|title=FOG_ambient08|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50|label=Tunnel to Blood Maze}}",
+      "Map ID": "0036, 0037, 0048, 0108, 0111, 0115, 0168 }}"
+    },
+    "description": "Type World is a world accessible from the door with shapes cut out of it in either Nexus."
+  },
+  "112": {
+    "name": "Nature World",
+    "wiki": "https://yume.wiki/fog/Nature_World",
+    "mapIds": [
+      42,
+      109,
+      110,
+      112,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#007038",
+      "headerfontcolor": "#00FAFA",
+      "image": "NatureWorld.png",
+      "Effects": "Firefly, Lamia",
+      "Collectibles": "Portrait, Bloody Knife, Green Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Sweets World}}",
+      "BGM": "{{BGM|title=FOG_a_nature|speed=100}}, {{BGM|title=FOG_Thirteen|speed=100|label=Corpse House}}",
+      "Map ID": "0042, 0109, 0110, 0112, 0114 }}"
+    },
+    "description": "Nature World is a world accessible from a plain wooden door in either Nexus."
+  },
+  "113": {
+    "name": "Another Nature World",
+    "wiki": "https://yume.wiki/fog/Another_Nature_World",
+    "mapIds": [
+      113
+    ],
+    "metadata": {
+      "headercolor": "#00AA54",
+      "headerfontcolor": "#0B2908",
+      "image": "AnotherNatureWorld.png",
+      "Effects": "Bug Net",
+      "Collectibles": "Yellow Box",
+      "Events": "Chasing Rainbows",
+      "Connections": "{{Connection|Side World}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_nature|speed=100}}",
+      "Map ID": "0113 }}"
+    },
+    "description": "Another Nature World is a world accessible from a fence opening in Side World as either Leon or Tegan during daytime or as Emory via a wooden door with dark red triangles in their Nexus."
+  },
+  "114": {
+    "name": "Nature World",
+    "wiki": "https://yume.wiki/fog/Nature_World",
+    "mapIds": [
+      42,
+      109,
+      110,
+      112,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#007038",
+      "headerfontcolor": "#00FAFA",
+      "image": "NatureWorld.png",
+      "Effects": "Firefly, Lamia",
+      "Collectibles": "Portrait, Bloody Knife, Green Box",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Sweets World}}",
+      "BGM": "{{BGM|title=FOG_a_nature|speed=100}}, {{BGM|title=FOG_Thirteen|speed=100|label=Corpse House}}",
+      "Map ID": "0042, 0109, 0110, 0112, 0114 }}"
+    },
+    "description": "Nature World is a world accessible from a plain wooden door in either Nexus."
+  },
+  "115": {
+    "name": "Type World",
+    "wiki": "https://yume.wiki/fog/Type_World",
+    "mapIds": [
+      36,
+      37,
+      48,
+      108,
+      111,
+      115,
+      168
+    ],
+    "metadata": {
+      "headercolor": "#19AE6D",
+      "headerfontcolor": "#003821",
+      "image": "TypeWorld.png",
+      "Effects": "Microphone, Cheerleader",
+      "Collectibles": "Radio, Pencil, Medallion",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Another Blood Maze}}",
+      "BGM": "{{BGM|title=FOG_ambient21|speed=100}}, {{BGM|title=FOG_ambient08|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50|label=Tunnel to Blood Maze}}",
+      "Map ID": "0036, 0037, 0048, 0108, 0111, 0115, 0168 }}"
+    },
+    "description": "Type World is a world accessible from the door with shapes cut out of it in either Nexus."
+  },
+  "116": {
+    "name": "Glitch World",
+    "wiki": "https://yume.wiki/fog/Glitch_World",
+    "mapIds": [
+      30,
+      31,
+      102,
+      116
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FFFFFF",
+      "image": "GlitchWorld_FOG.png",
+      "Effects": "Bug Spray",
+      "Collectibles": "Floppy Disk, Gray Box",
+      "Events": "Error",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|White Desert}}, {{Connection|EGA City}}",
+      "BGM": "{{BGM|title=FOG_ambient03|speed=100}}, {{BGM|title=FOG_ambient04|speed=100|label=Labyrinth}}, {{BGM|title=FOG_ambient05|speed=100|label=Effect Room}}",
+      "Map ID": "0030, 0031, 0102, 0116 }}"
+    },
+    "description": "Glitch World is a world accessible from the flashing door with black outlines in either Nexus."
+  },
+  "117": {
+    "name": "Graffiti World",
+    "wiki": "https://yume.wiki/fog/Graffiti_World",
+    "mapIds": [
+      117
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#AA7139",
+      "image": "GraffitiWorld.png",
+      "Effects": "Key (Leon)",
+      "Connections": "{{Connection|Space Station}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_graffiti|speed=50}}",
+      "Map ID": "0117 }}"
+    },
+    "description": "Graffiti World is an area accessible from the top of Space Station or the purple and gray door on the far-right in the middle floor of Emory's Nexus."
+  },
+  "118": {
+    "name": "Teleport Maze",
+    "wiki": "https://yume.wiki/fog/Teleport_Maze",
+    "mapIds": [
+      118
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#0000FF",
+      "image": "TeleportMaze.png",
+      "Collectibles": "Piece of Fog",
+      "Connections": "{{Connection|Color World}}, {{Connection|Office Complex|isolation_type=Return}}",
+      "BGM": "{{BGM|title=FOG_ambient02|speed=100}}",
+      "Map ID": "0118 }}"
+    },
+    "description": "Teleport Maze is an area accessible from a star in Color World."
+  },
+  "119": {
+    "name": "Blood Fountain Campus",
+    "wiki": "https://yume.wiki/fog/Blood_Fountain_Campus",
+    "mapIds": [
+      70,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#EEC77B",
+      "headerfontcolor": "#30100F",
+      "image": "BloodFountainCampus.png",
+      "Effects": "Robot, Starter Pistol",
+      "Collectibles": "Red Marker, Violet Box",
+      "Connections": "{{Connection|Another Blood Maze}}, {{Connection|Another Star Path}}, {{Connection|Office Complex|isolation_type=DeadEnd}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a7_dreamsky|speed=90}}, {{BGM|title=FOG_TectonicCreep|speed=100|label=Interior}}",
+      "Map ID": "0070, 0119, 0120, 0121, 0122, 0123, 0124 }}"
+    },
+    "description": "Blood Fountain Campus is a school accessible from either Another Star Path or a gray door on the second floor of Emory's Nexus."
+  },
+  "120": {
+    "name": "Blood Fountain Campus",
+    "wiki": "https://yume.wiki/fog/Blood_Fountain_Campus",
+    "mapIds": [
+      70,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#EEC77B",
+      "headerfontcolor": "#30100F",
+      "image": "BloodFountainCampus.png",
+      "Effects": "Robot, Starter Pistol",
+      "Collectibles": "Red Marker, Violet Box",
+      "Connections": "{{Connection|Another Blood Maze}}, {{Connection|Another Star Path}}, {{Connection|Office Complex|isolation_type=DeadEnd}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a7_dreamsky|speed=90}}, {{BGM|title=FOG_TectonicCreep|speed=100|label=Interior}}",
+      "Map ID": "0070, 0119, 0120, 0121, 0122, 0123, 0124 }}"
+    },
+    "description": "Blood Fountain Campus is a school accessible from either Another Star Path or a gray door on the second floor of Emory's Nexus."
+  },
+  "121": {
+    "name": "Blood Fountain Campus",
+    "wiki": "https://yume.wiki/fog/Blood_Fountain_Campus",
+    "mapIds": [
+      70,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#EEC77B",
+      "headerfontcolor": "#30100F",
+      "image": "BloodFountainCampus.png",
+      "Effects": "Robot, Starter Pistol",
+      "Collectibles": "Red Marker, Violet Box",
+      "Connections": "{{Connection|Another Blood Maze}}, {{Connection|Another Star Path}}, {{Connection|Office Complex|isolation_type=DeadEnd}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a7_dreamsky|speed=90}}, {{BGM|title=FOG_TectonicCreep|speed=100|label=Interior}}",
+      "Map ID": "0070, 0119, 0120, 0121, 0122, 0123, 0124 }}"
+    },
+    "description": "Blood Fountain Campus is a school accessible from either Another Star Path or a gray door on the second floor of Emory's Nexus."
+  },
+  "122": {
+    "name": "Blood Fountain Campus",
+    "wiki": "https://yume.wiki/fog/Blood_Fountain_Campus",
+    "mapIds": [
+      70,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#EEC77B",
+      "headerfontcolor": "#30100F",
+      "image": "BloodFountainCampus.png",
+      "Effects": "Robot, Starter Pistol",
+      "Collectibles": "Red Marker, Violet Box",
+      "Connections": "{{Connection|Another Blood Maze}}, {{Connection|Another Star Path}}, {{Connection|Office Complex|isolation_type=DeadEnd}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a7_dreamsky|speed=90}}, {{BGM|title=FOG_TectonicCreep|speed=100|label=Interior}}",
+      "Map ID": "0070, 0119, 0120, 0121, 0122, 0123, 0124 }}"
+    },
+    "description": "Blood Fountain Campus is a school accessible from either Another Star Path or a gray door on the second floor of Emory's Nexus."
+  },
+  "123": {
+    "name": "Blood Fountain Campus",
+    "wiki": "https://yume.wiki/fog/Blood_Fountain_Campus",
+    "mapIds": [
+      70,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#EEC77B",
+      "headerfontcolor": "#30100F",
+      "image": "BloodFountainCampus.png",
+      "Effects": "Robot, Starter Pistol",
+      "Collectibles": "Red Marker, Violet Box",
+      "Connections": "{{Connection|Another Blood Maze}}, {{Connection|Another Star Path}}, {{Connection|Office Complex|isolation_type=DeadEnd}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a7_dreamsky|speed=90}}, {{BGM|title=FOG_TectonicCreep|speed=100|label=Interior}}",
+      "Map ID": "0070, 0119, 0120, 0121, 0122, 0123, 0124 }}"
+    },
+    "description": "Blood Fountain Campus is a school accessible from either Another Star Path or a gray door on the second floor of Emory's Nexus."
+  },
+  "124": {
+    "name": "Blood Fountain Campus",
+    "wiki": "https://yume.wiki/fog/Blood_Fountain_Campus",
+    "mapIds": [
+      70,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#EEC77B",
+      "headerfontcolor": "#30100F",
+      "image": "BloodFountainCampus.png",
+      "Effects": "Robot, Starter Pistol",
+      "Collectibles": "Red Marker, Violet Box",
+      "Connections": "{{Connection|Another Blood Maze}}, {{Connection|Another Star Path}}, {{Connection|Office Complex|isolation_type=DeadEnd}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a7_dreamsky|speed=90}}, {{BGM|title=FOG_TectonicCreep|speed=100|label=Interior}}",
+      "Map ID": "0070, 0119, 0120, 0121, 0122, 0123, 0124 }}"
+    },
+    "description": "Blood Fountain Campus is a school accessible from either Another Star Path or a gray door on the second floor of Emory's Nexus."
+  },
+  "125": {
+    "name": "Mitsuru's Bedroom",
+    "wiki": "https://yume.wiki/fog/Mitsuru%27s_Bedroom",
+    "mapIds": [
+      125
+    ],
+    "metadata": {
+      "headercolor": "#8EB8B8",
+      "headerfontcolor": "#424342",
+      "image": "MitsurusBedroom.png",
+      "Connections": "{{Connection|Dead Alley}}",
+      "BGM": "{{BGM|title=FOG_a_sadness|speed=60}}",
+      "Map ID": "0125 }}"
+    },
+    "description": "'''Mitsuru's Bedroom''' is a room accessible from the brown door in Dead Alley."
+  },
+  "126": {
+    "name": "Feldon's Bedroom",
+    "wiki": "https://yume.wiki/FOG:Feldon's_Bedroom",
+    "mapIds": [
+      126,
+      127
+    ],
+    "metadata": {
+      "headercolor": "#6B84A0",
+      "headerfontcolor": "#14143E",
+      "image": "FeldonsBedroom.png",
+      "Collectibles": "Magazine, Guitar",
+      "Connections": "{{Connection|Dead Alley}}",
+      "BGM": "{{BGM|title=FOG_ambient25|speed=50}}",
+      "Map ID": "0126, 0127 }}"
+    },
+    "description": "'''Feldon's Bedroom''' is a room accessible from the gray door in Dead Alley."
+  },
+  "127": {
+    "name": "Feldon's Bedroom",
+    "wiki": "https://yume.wiki/FOG:Feldon's_Bedroom",
+    "mapIds": [
+      126,
+      127
+    ],
+    "metadata": {
+      "headercolor": "#6B84A0",
+      "headerfontcolor": "#14143E",
+      "image": "FeldonsBedroom.png",
+      "Collectibles": "Magazine, Guitar",
+      "Connections": "{{Connection|Dead Alley}}",
+      "BGM": "{{BGM|title=FOG_ambient25|speed=50}}",
+      "Map ID": "0126, 0127 }}"
+    },
+    "description": "'''Feldon's Bedroom''' is a room accessible from the gray door in Dead Alley."
+  },
+  "128": {
+    "name": "Lindsey's Bedroom",
+    "wiki": "https://yume.wiki/FOG:Lindsey's_Bedroom",
+    "mapIds": [
+      128
+    ],
+    "metadata": {
+      "headercolor": "#C3F8E6",
+      "headerfontcolor": "#3E783A",
+      "image": "LindseysBedroom.png",
+      "Connections": "{{Connection|Dead Alley}}",
+      "BGM": "{{BGM|title=FOG_ambient00|speed=100}}",
+      "Map ID": "0128 }}"
+    },
+    "description": "'''Lindsey's Bedroom''' is a room accessible from the white door in Dead Alley."
+  },
+  "129": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "130": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "131": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "132": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "133": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "134": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "135": {
+    "name": "Sewer",
+    "wiki": "https://yume.wiki/fog/Sewer",
+    "mapIds": [
+      135
+    ],
+    "metadata": {
+      "headercolor": "#283018",
+      "headerfontcolor": "#B9B9B9",
+      "image": "FOG_Sewer.png",
+      "Connections": "{{Connection|Dead Alley}}, {{Connection|Office Complex}}",
+      "BGM": "{{BGM|title=FOG_ambient09|speed=100}}",
+      "Map ID": "0135 }}"
+    },
+    "description": "Sewer is a small area accessible from either the elevator in Office Complex or the manhole in the open area of Dead Alley."
+  },
+  "136": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "137": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "138": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "139": {
+    "name": "White Desert",
+    "wiki": "https://yume.wiki/fog/White_Desert",
+    "mapIds": [
+      139,
+      169,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000000",
+      "image": "WhiteDesert.png",
+      "Effects": "Monochrome, Lamp",
+      "Collectibles": "Black Box",
+      "Connections": "{{Connection|Glitch World}}, {{Connection|Rainbow Maze}}, {{Connection|Emory's Nexus}}, {{Connection|Nowhere}}",
+      "BGM": "{{BGM|title=FOG_zigup|speed=150}}",
+      "Map ID": "0139, 0169, 0170 }}"
+    },
+    "description": "White Desert is an area accessible from the face path in Glitch World or the far-right monochrome door in the second row of Emory's Nexus."
+  },
+  "140": {
+    "name": "Nowhere",
+    "wiki": "https://yume.wiki/fog/Nowhere",
+    "mapIds": [
+      140
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000000",
+      "image": "Nowhere.png",
+      "Effects": "Key (Emory)",
+      "Collectibles": "Skull",
+      "Connections": "{{Connection|White Desert}}",
+      "BGM": "{{BGM|title=FOG_zigup|speed=150}}",
+      "Map ID": "0140 }}"
+    },
+    "description": "Nowhere is a small looping area accessible from a pair of eyes in White Desert."
+  },
+  "144": {
+    "name": "Heaven",
+    "wiki": "https://yume.wiki/fog/Heaven",
+    "mapIds": [
+      144
+    ],
+    "metadata": {
+      "headercolor": "#DAE0E5",
+      "headerfontcolor": "#4242FF",
+      "image": "FOG_Heaven.png",
+      "Effects": "Ladybug",
+      "Collectibles": "Incense",
+      "Connections": "{{Connection|Blue Dub Room}}",
+      "BGM": "{{BGM|title=FOG_a_neon2|speed=50}}",
+      "Map ID": "0144 }}"
+    },
+    "description": "Heaven is a small looping area accessible from a white creature in Blue Dub Room."
+  },
+  "145": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "146": {
+    "name": "Office Complex",
+    "wiki": "https://yume.wiki/fog/Office_Complex",
+    "mapIds": [
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      69,
+      129,
+      130,
+      131,
+      132,
+      133,
+      134,
+      136,
+      137,
+      138,
+      145,
+      146
+    ],
+    "metadata": {
+      "headercolor": "#326BA4",
+      "headerfontcolor": "#FFE785",
+      "image": "OfficeComplex.png",
+      "Effects": "Bottle, Uniform",
+      "Collectibles": "Cell Phone, Cappuccino, Pen, Bell Collar, Newspaper",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Basement Hallway}}, {{Connection|Compact World}}, {{Connection|EGA City}}, {{Connection|Teleport Maze|isolation_type=DeadEnd}}, {{Connection|Blood Fountain Campus|isolation_type=Return}}, {{Connection|Dub Bridge}}, {{Connection|Sewer}}",
+      "BGM": "{{BGM|title=FOG_a_office|speed=100}}, {{BGM|title=FOG_ambient96|speed=50|label=Corridor}}, {{BGM|title=FOG_a_arrow2|speed=50}}, {{BGM|title=FOG_a_hallways|speed=100|label=Hallways}}, {{BGM|title=FOG_a_front|speed=100|label=Front Desk}}, {{BGM|title=FOG_Thirteen|speed=100|label=Top Floor}}",
+      "Map ID": "0053, 0054, 0055, 0056, 0057, 0058, 0059, 0060, 0061, 0062, 0063, 0064, 0069, 0129, 0130, 0131, 0132, 0133, 0134, 0136, 0137, 0138, 0145, 0146 }}"
+    },
+    "description": "Office Complex is the largest area in FOG, accessible from Dub Bridge, the far-left cream-colored door in Emory's Nexus, or the gray door in the very middle of the lower floor in Emory's Nexus."
+  },
+  "147": {
+    "name": "Water Fountain Campus",
+    "wiki": "https://yume.wiki/fog/Water_Fountain_Campus",
+    "mapIds": [
+      68,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#EEC77B",
+      "headerfontcolor": "#714318",
+      "image": "WaterFountainCampus.png",
+      "Collectibles": "Comic Book, Sketchbook, Fidget Spinner, Blue Box",
+      "Connections": "{{Connection|EGA City}}, {{Connection|Blood Maze}}, {{Connection|Dead Alley}}, {{Connection|Blue Dub Room|isolation_type=DeadEnd}}, {{Connection|Dub Bridge|isolation_type=DeadEnd}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a7_dreamsky|speed=100}}, {{BGM|title=FOG_a_neon2|speed=100|label=Convention Center}}",
+      "Map ID": "0068, 0147 }}"
+    },
+    "description": "Water Fountain Campus is a convention center area accessible from the far-left end of EGA City or from the denim blue door near the far right side on the middle floor of Emory's Nexus."
+  },
+  "148": {
+    "name": "Space Station",
+    "wiki": "https://yume.wiki/fog/Space_Station",
+    "mapIds": [
+      19,
+      20,
+      46,
+      47,
+      148
+    ],
+    "metadata": {
+      "headercolor": "#333333",
+      "headerfontcolor": "#C78F57",
+      "image": "FOG_SpaceStation.png",
+      "Collectibles": "Space Suit, Pager, Cyan Box",
+      "Connections": "{{Connection|Star Path}}, {{Connection|Graffiti World}}, {{Connection|Another Star Path}}",
+      "BGM": "{{BGM|title=FOG_ambient23|speed=100}}, {{BGM|title=FOG_ambient09|speed=100|label=Captain's Quarters}}",
+      "Map ID": "0019, 0020, 0046, 0047, 0148 }}"
+    },
+    "description": "Space Station is an area accessible from the end of Star Path."
+  },
+  "149": {
+    "name": "Another Star Path",
+    "wiki": "https://yume.wiki/fog/Another_Star_Path",
+    "mapIds": [
+      149
+    ],
+    "metadata": {
+      "headercolor": "#ABABAB",
+      "headerfontcolor": "#750075",
+      "image": "AnotherStarPath.png",
+      "Connections": "{{Connection|Space Station}}, {{Connection|Blood Fountain Campus}}",
+      "BGM": "{{BGM|title=FOG_ambient22|speed=100}}",
+      "Map ID": "0149 }}"
+    },
+    "description": "Another Star Path is a different version of Star Path, accessible from Space Station."
+  },
+  "150": {
+    "name": "Rainbow Maze",
+    "wiki": "https://yume.wiki/fog/Rainbow_Maze",
+    "mapIds": [
+      43,
+      150
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#BF00FF",
+      "image": "RainbowMaze.png",
+      "Collectibles": "Beret, White Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|White Desert}}, {{Connection|Arrow World}}, {{Connection|Dead Sky World}}, {{Connection|Star Path}}, {{Connection|Compact World}}, {{Connection|Another Compact World}}, {{Connection|Another White Desert}}",
+      "BGM": "{{BGM|title=FOG_m_rainbow|speed=100}}, {{BGM|title=FOG_ambient08|speed=100|label=Power Room}}",
+      "Map ID": "0043, 0150 }}"
+    },
+    "description": "Rainbow Maze is a world accessible from floating colored blocks in many areas, including Arrow World and Compact World, and also from a black door with flashing outlines in Emory's Nexus."
+  },
+  "151": {
+    "name": "Another Compact World",
+    "wiki": "https://yume.wiki/fog/Another_Compact_World",
+    "mapIds": [
+      151
+    ],
+    "metadata": {
+      "headercolor": "#A48970",
+      "headerfontcolor": "#560109",
+      "image": "AnotherCompactWorld.png",
+      "Connections": "{{Connection|Rainbow Maze}}, {{Connection|Dreamer Lab}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=100}}",
+      "Map ID": "0151 }}"
+    },
+    "description": "Another Compact World is a different version of Compact World accessible from one of the staircases in Rainbow Maze."
+  },
+  "152": {
+    "name": "Dreamer Lab",
+    "wiki": "https://yume.wiki/fog/Dreamer_Lab",
+    "mapIds": [
+      152
+    ],
+    "metadata": {
+      "headercolor": "#393B39",
+      "headerfontcolor": "#ACAFAC",
+      "image": "DreamerLab.png",
+      "Collectibles": "Crystal, Martha's Voice",
+      "Connections": "{{Connection|Another Compact World}}",
+      "BGM": "{{BGM|title=FOG_ambient07|speed=50}}",
+      "Map ID": "0152 }}"
+    },
+    "description": "Dreamer Lab is a room accessible from Another Compact World."
+  },
+  "153": {
+    "name": "Another White Desert",
+    "wiki": "https://yume.wiki/fog/Another_White_Desert",
+    "mapIds": [
+      153,
+      154,
+      155,
+      156
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000000",
+      "image": "AnotherWhiteDesert.png",
+      "Collectibles": "Spork, Wart",
+      "Connections": "{{Connection|Rainbow Maze}}, {{Connection|Emory's Nexus}}, {{Connection|Nothingness}}, {{Connection|Compact World|unlock_conditions=N equal or above 150|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=FOG_zigup|speed=150}}",
+      "Map ID": "0153, 0154, 0155, 0156 }}"
+    },
+    "description": "Another White Desert is a world accessible from either a staircase in Rainbow Maze or the white door on the left side of the second floor in Emory's Nexus."
+  },
+  "154": {
+    "name": "Another White Desert",
+    "wiki": "https://yume.wiki/fog/Another_White_Desert",
+    "mapIds": [
+      153,
+      154,
+      155,
+      156
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000000",
+      "image": "AnotherWhiteDesert.png",
+      "Collectibles": "Spork, Wart",
+      "Connections": "{{Connection|Rainbow Maze}}, {{Connection|Emory's Nexus}}, {{Connection|Nothingness}}, {{Connection|Compact World|unlock_conditions=N equal or above 150|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=FOG_zigup|speed=150}}",
+      "Map ID": "0153, 0154, 0155, 0156 }}"
+    },
+    "description": "Another White Desert is a world accessible from either a staircase in Rainbow Maze or the white door on the left side of the second floor in Emory's Nexus."
+  },
+  "155": {
+    "name": "Another White Desert",
+    "wiki": "https://yume.wiki/fog/Another_White_Desert",
+    "mapIds": [
+      153,
+      154,
+      155,
+      156
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000000",
+      "image": "AnotherWhiteDesert.png",
+      "Collectibles": "Spork, Wart",
+      "Connections": "{{Connection|Rainbow Maze}}, {{Connection|Emory's Nexus}}, {{Connection|Nothingness}}, {{Connection|Compact World|unlock_conditions=N equal or above 150|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=FOG_zigup|speed=150}}",
+      "Map ID": "0153, 0154, 0155, 0156 }}"
+    },
+    "description": "Another White Desert is a world accessible from either a staircase in Rainbow Maze or the white door on the left side of the second floor in Emory's Nexus."
+  },
+  "156": {
+    "name": "Another White Desert",
+    "wiki": "https://yume.wiki/fog/Another_White_Desert",
+    "mapIds": [
+      153,
+      154,
+      155,
+      156
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000000",
+      "image": "AnotherWhiteDesert.png",
+      "Collectibles": "Spork, Wart",
+      "Connections": "{{Connection|Rainbow Maze}}, {{Connection|Emory's Nexus}}, {{Connection|Nothingness}}, {{Connection|Compact World|unlock_conditions=N equal or above 150|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=FOG_zigup|speed=150}}",
+      "Map ID": "0153, 0154, 0155, 0156 }}"
+    },
+    "description": "Another White Desert is a world accessible from either a staircase in Rainbow Maze or the white door on the left side of the second floor in Emory's Nexus."
+  },
+  "157": {
+    "name": "Nothingness",
+    "wiki": "https://yume.wiki/fog/Nothingness",
+    "mapIds": [
+      157
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Nothingness.png",
+      "Effects": "Grayscale",
+      "Collectibles": "Dark Matter, Brown Box",
+      "Connections": "{{Connection|Another White Desert}}",
+      "BGM": "{{BGM|title=FOG_zigup|speed=150}}",
+      "Map ID": "0157 }}"
+    },
+    "description": "Nothingness is a small looping area accessible from a red eye in Another White Desert."
+  },
+  "159": {
+    "name": "A2600 World",
+    "wiki": "https://yume.wiki/fog/A2600_World",
+    "mapIds": [
+      16,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00C000",
+      "image": "A2600World.png",
+      "Effects": "Key (Tegan)",
+      "Collectibles": "Orange Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Color World}}",
+      "BGM": "None",
+      "Map ID": "0016, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167 }}"
+    },
+    "description": "A2600 World is a world accessible from either a green monster in Color World or a blue gradient door in Emory's Nexus."
+  },
+  "160": {
+    "name": "A2600 World",
+    "wiki": "https://yume.wiki/fog/A2600_World",
+    "mapIds": [
+      16,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00C000",
+      "image": "A2600World.png",
+      "Effects": "Key (Tegan)",
+      "Collectibles": "Orange Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Color World}}",
+      "BGM": "None",
+      "Map ID": "0016, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167 }}"
+    },
+    "description": "A2600 World is a world accessible from either a green monster in Color World or a blue gradient door in Emory's Nexus."
+  },
+  "161": {
+    "name": "A2600 World",
+    "wiki": "https://yume.wiki/fog/A2600_World",
+    "mapIds": [
+      16,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00C000",
+      "image": "A2600World.png",
+      "Effects": "Key (Tegan)",
+      "Collectibles": "Orange Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Color World}}",
+      "BGM": "None",
+      "Map ID": "0016, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167 }}"
+    },
+    "description": "A2600 World is a world accessible from either a green monster in Color World or a blue gradient door in Emory's Nexus."
+  },
+  "162": {
+    "name": "A2600 World",
+    "wiki": "https://yume.wiki/fog/A2600_World",
+    "mapIds": [
+      16,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00C000",
+      "image": "A2600World.png",
+      "Effects": "Key (Tegan)",
+      "Collectibles": "Orange Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Color World}}",
+      "BGM": "None",
+      "Map ID": "0016, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167 }}"
+    },
+    "description": "A2600 World is a world accessible from either a green monster in Color World or a blue gradient door in Emory's Nexus."
+  },
+  "163": {
+    "name": "A2600 World",
+    "wiki": "https://yume.wiki/fog/A2600_World",
+    "mapIds": [
+      16,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00C000",
+      "image": "A2600World.png",
+      "Effects": "Key (Tegan)",
+      "Collectibles": "Orange Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Color World}}",
+      "BGM": "None",
+      "Map ID": "0016, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167 }}"
+    },
+    "description": "A2600 World is a world accessible from either a green monster in Color World or a blue gradient door in Emory's Nexus."
+  },
+  "164": {
+    "name": "A2600 World",
+    "wiki": "https://yume.wiki/fog/A2600_World",
+    "mapIds": [
+      16,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00C000",
+      "image": "A2600World.png",
+      "Effects": "Key (Tegan)",
+      "Collectibles": "Orange Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Color World}}",
+      "BGM": "None",
+      "Map ID": "0016, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167 }}"
+    },
+    "description": "A2600 World is a world accessible from either a green monster in Color World or a blue gradient door in Emory's Nexus."
+  },
+  "165": {
+    "name": "A2600 World",
+    "wiki": "https://yume.wiki/fog/A2600_World",
+    "mapIds": [
+      16,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00C000",
+      "image": "A2600World.png",
+      "Effects": "Key (Tegan)",
+      "Collectibles": "Orange Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Color World}}",
+      "BGM": "None",
+      "Map ID": "0016, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167 }}"
+    },
+    "description": "A2600 World is a world accessible from either a green monster in Color World or a blue gradient door in Emory's Nexus."
+  },
+  "166": {
+    "name": "A2600 World",
+    "wiki": "https://yume.wiki/fog/A2600_World",
+    "mapIds": [
+      16,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00C000",
+      "image": "A2600World.png",
+      "Effects": "Key (Tegan)",
+      "Collectibles": "Orange Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Color World}}",
+      "BGM": "None",
+      "Map ID": "0016, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167 }}"
+    },
+    "description": "A2600 World is a world accessible from either a green monster in Color World or a blue gradient door in Emory's Nexus."
+  },
+  "167": {
+    "name": "A2600 World",
+    "wiki": "https://yume.wiki/fog/A2600_World",
+    "mapIds": [
+      16,
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00C000",
+      "image": "A2600World.png",
+      "Effects": "Key (Tegan)",
+      "Collectibles": "Orange Box",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Color World}}",
+      "BGM": "None",
+      "Map ID": "0016, 0159, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167 }}"
+    },
+    "description": "A2600 World is a world accessible from either a green monster in Color World or a blue gradient door in Emory's Nexus."
+  },
+  "168": {
+    "name": "Type World",
+    "wiki": "https://yume.wiki/fog/Type_World",
+    "mapIds": [
+      36,
+      37,
+      48,
+      108,
+      111,
+      115,
+      168
+    ],
+    "metadata": {
+      "headercolor": "#19AE6D",
+      "headerfontcolor": "#003821",
+      "image": "TypeWorld.png",
+      "Effects": "Microphone, Cheerleader",
+      "Collectibles": "Radio, Pencil, Medallion",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Another Blood Maze}}",
+      "BGM": "{{BGM|title=FOG_ambient21|speed=100}}, {{BGM|title=FOG_ambient08|speed=100}}, {{BGM|title=FOG_a7_bloodsky|speed=50|label=Tunnel to Blood Maze}}",
+      "Map ID": "0036, 0037, 0048, 0108, 0111, 0115, 0168 }}"
+    },
+    "description": "Type World is a world accessible from the door with shapes cut out of it in either Nexus."
+  },
+  "169": {
+    "name": "White Desert",
+    "wiki": "https://yume.wiki/fog/White_Desert",
+    "mapIds": [
+      139,
+      169,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000000",
+      "image": "WhiteDesert.png",
+      "Effects": "Monochrome, Lamp",
+      "Collectibles": "Black Box",
+      "Connections": "{{Connection|Glitch World}}, {{Connection|Rainbow Maze}}, {{Connection|Emory's Nexus}}, {{Connection|Nowhere}}",
+      "BGM": "{{BGM|title=FOG_zigup|speed=150}}",
+      "Map ID": "0139, 0169, 0170 }}"
+    },
+    "description": "White Desert is an area accessible from the face path in Glitch World or the far-right monochrome door in the second row of Emory's Nexus."
+  },
+  "170": {
+    "name": "White Desert",
+    "wiki": "https://yume.wiki/fog/White_Desert",
+    "mapIds": [
+      139,
+      169,
+      170
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#000000",
+      "image": "WhiteDesert.png",
+      "Effects": "Monochrome, Lamp",
+      "Collectibles": "Black Box",
+      "Connections": "{{Connection|Glitch World}}, {{Connection|Rainbow Maze}}, {{Connection|Emory's Nexus}}, {{Connection|Nowhere}}",
+      "BGM": "{{BGM|title=FOG_zigup|speed=150}}",
+      "Map ID": "0139, 0169, 0170 }}"
+    },
+    "description": "White Desert is an area accessible from the face path in Glitch World or the far-right monochrome door in the second row of Emory's Nexus."
+  },
+  "171": {
+    "name": "Impalement World",
+    "wiki": "https://yume.wiki/fog/Impalement_World",
+    "mapIds": [
+      40,
+      50,
+      171
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#787878",
+      "image": "ImpalementWorld.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}, {{Connection|Inverse Impalement World}}, {{Connection|Blood Sky World}}, {{Connection|Red Temple}}",
+      "BGM": "{{BGM|title=FOG_a_impale|speed=100}}",
+      "Map ID": "0040, 0050, 0171 }}"
+    },
+    "description": "Impalement World is a world accessible from the dark red door (without squares) in either Nexus."
+  },
+  "172": {
+    "name": "Blood Maze",
+    "wiki": "https://yume.wiki/fog/Blood_Maze",
+    "mapIds": [
+      93,
+      94,
+      172
+    ],
+    "metadata": {
+      "headercolor": "#281111",
+      "headerfontcolor": "#AD7175",
+      "image": "BloodMaze.png",
+      "Collectibles": "Bottle",
+      "Connections": "{{Connection|Compact World}}, {{Connection|Blood Sky World}}, {{Connection|Water Fountain Campus}}, {{Connection|Another Blood Maze}}, {{Connection|Inverse Impalement World|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=FOG_a7_bloodsky|speed=50}}",
+      "Map ID": "0093, 0094, 0172 }}"
+    },
+    "description": "Blood Maze is an area accessible from a bloody staircase in Compact World."
+  },
+  "173": {
+    "name": "Red Temple",
+    "wiki": "https://yume.wiki/fog/Red_Temple",
+    "mapIds": [
+      51,
+      71,
+      72,
+      73,
+      74,
+      173,
+      174
+    ],
+    "metadata": {
+      "headercolor": "#5A022B",
+      "headerfontcolor": "#B282B5",
+      "image": "RedTemple.png",
+      "Effects": "At Sign",
+      "Collectibles": "Dunce Cap, Needle",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Impalement World}}",
+      "BGM": "{{BGM|title=FOG_a_redtemple|speed=100}}",
+      "Map ID": "0051, 0071, 0072, 0073, 0074, 0173, 0174 }}"
+    },
+    "description": "Red Temple is an area accessible from either a red staircase in Impalement World or a black door with swirls in Emory's Nexus."
+  },
+  "174": {
+    "name": "Red Temple",
+    "wiki": "https://yume.wiki/fog/Red_Temple",
+    "mapIds": [
+      51,
+      71,
+      72,
+      73,
+      74,
+      173,
+      174
+    ],
+    "metadata": {
+      "headercolor": "#5A022B",
+      "headerfontcolor": "#B282B5",
+      "image": "RedTemple.png",
+      "Effects": "At Sign",
+      "Collectibles": "Dunce Cap, Needle",
+      "Connections": "{{Connection|Emory's Nexus}}, {{Connection|Impalement World}}",
+      "BGM": "{{BGM|title=FOG_a_redtemple|speed=100}}",
+      "Map ID": "0051, 0071, 0072, 0073, 0074, 0173, 0174 }}"
+    },
+    "description": "Red Temple is an area accessible from either a red staircase in Impalement World or a black door with swirls in Emory's Nexus."
+  },
+  "185": {
+    "name": "Grass World",
+    "wiki": "https://yume.wiki/fog/Grass_World",
+    "mapIds": [
+      22,
+      23,
+      24,
+      25,
+      185
+    ],
+    "metadata": {
+      "headercolor": "#9DD501",
+      "headerfontcolor": "#5A4E3A",
+      "image": "FOG-GrassWorld.png",
+      "Effects": "8 Ball",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Emory's Nexus}}",
+      "BGM": "{{BGM|title=FOG_a_grass|speed=100}}, {{BGM|title=FOG_zigup|speed=100|label=Stairs}}",
+      "Map ID": "0022, 0023, 0024, 0025, 0185 }}"
+    },
+    "description": "Grass World is a world accessible from the light green door with swirly symbols in either Nexus."
+  }
+}

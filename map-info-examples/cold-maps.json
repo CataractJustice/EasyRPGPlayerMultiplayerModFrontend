@@ -1,0 +1,3749 @@
+{
+  "2": {
+    "name": "Home",
+    "wiki": "https://yume.wiki/cold/Home",
+    "mapIds": [
+      2,
+      13,
+      95,
+      122,
+      133
+    ],
+    "metadata": {
+      "headercolor": "#D6D7E7",
+      "headerfontcolor": "#52414A",
+      "image": "COLDHome.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Freeze to Death",
+      "Connections": "{{Connection|Begin|one_way_type=NoEntry}}, {{Connection|Snowy Nexus}}, {{Connection|Inside Box}}",
+      "BGM": "{{BGM|title=BonFire_rachelcatallo|speed=100|label=Saving the game}}, {{BGM|title=Untitled2_ros|speed=60|label=Ruin}}",
+      "Map ID": "0002, 0013, 0095, 0122, 0133 }}"
+    },
+    "description": "Home is where Aruben resides and where he starts off in the dream world."
+  },
+  "3": {
+    "name": "Snowy Nexus",
+    "wiki": "https://yume.wiki/cold/Snowy_Nexus",
+    "mapIds": [
+      3,
+      14
+    ],
+    "metadata": {
+      "headercolor": "#D6D7E7",
+      "headerfontcolor": "#715669",
+      "image": "COLDSnowyNexus.png",
+      "JapaneseName": "扉部屋",
+      "Name": "Tobira Beya, Door Room, 選択, Sentaku, Choice",
+      "Events": "Ending",
+      "Connections": "{{Connection|Home}}, {{Connection|Snowy}}, {{Connection|Masker}}, {{Connection|Study}}, {{Connection|Rainy Street}}, {{Connection|Toys}}",
+      "BGM": "{{BGM|title=Untitled2_ros|speed=50}}",
+      "Map ID": "0003, 0014 }}"
+    },
+    "description": "Snowy Nexus is the main hub of Aruben's dream world, accessible from the opening in the dream world version of Home."
+  },
+  "5": {
+    "name": "Masker",
+    "wiki": "https://yume.wiki/cold/Masker",
+    "mapIds": [
+      5,
+      11
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#634184",
+      "image": "COLDMasker.png",
+      "JapaneseName": "仮面の世界",
+      "Name": "Kamen no Sekai, Mask World",
+      "Collectibles": "Sabitsuki, Sewa, Soutarou",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Smiling|one_way_type=NoReturn}}, {{Connection|Cyan Building}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=50}}, {{BGM|title=Mask World_sc|speed=100}} - Crazy",
+      "Map ID": "0005, 0011 }}"
+    },
+    "description": "Masker is a world accessible from the white door with a creepy face on it in Snowy Nexus."
+  },
+  "6": {
+    "name": "Snowy",
+    "wiki": "https://yume.wiki/cold/Snowy",
+    "mapIds": [
+      6,
+      52,
+      53
+    ],
+    "metadata": {
+      "headercolor": "#D6D7E7",
+      "headerfontcolor": "#715669",
+      "image": "COLDSnowy.png",
+      "JapaneseName": "雪の世界",
+      "Name": "Yuki no Sekai, Snow World, 雪と並木, Yuki to Namiki, Snow and Rows of Trees",
+      "Effects": "Snowball",
+      "Events": "Build a Snowman",
+      "Collectibles": "Cathy, Kikei, Kuro, Mikan, Nire, Noelia, Urotsuki",
+      "NPCS": "Twintails Girl",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Green Grass}}, {{Connection|Garbagebag|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Snow_sc|speed=50}}",
+      "Map ID": "0006, 0052, 0053 }}"
+    },
+    "description": "Snowy is a world accessible by going through the row of trees to the north in Snowy Nexus."
+  },
+  "7": {
+    "name": "Begin",
+    "wiki": "https://yume.wiki/cold/Begin",
+    "mapIds": [
+      7,
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#4A535E",
+      "image": "COLDBegin.png",
+      "JapaneseName": "現実部屋：始まり",
+      "Name": "Genjitsu Heya: Hajimari, Real Room: Begin",
+      "Events": "Freeze to Death",
+      "Connections": "{{Connection|Home|one_way_type=NoReturn}}",
+      "Map ID": "0007, 0008, 0009 }}"
+    },
+    "description": "Begin is the game's starting area and leads straight to Home."
+  },
+  "8": {
+    "name": "Begin",
+    "wiki": "https://yume.wiki/cold/Begin",
+    "mapIds": [
+      7,
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#4A535E",
+      "image": "COLDBegin.png",
+      "JapaneseName": "現実部屋：始まり",
+      "Name": "Genjitsu Heya: Hajimari, Real Room: Begin",
+      "Events": "Freeze to Death",
+      "Connections": "{{Connection|Home|one_way_type=NoReturn}}",
+      "Map ID": "0007, 0008, 0009 }}"
+    },
+    "description": "Begin is the game's starting area and leads straight to Home."
+  },
+  "9": {
+    "name": "Begin",
+    "wiki": "https://yume.wiki/cold/Begin",
+    "mapIds": [
+      7,
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#4A535E",
+      "image": "COLDBegin.png",
+      "JapaneseName": "現実部屋：始まり",
+      "Name": "Genjitsu Heya: Hajimari, Real Room: Begin",
+      "Events": "Freeze to Death",
+      "Connections": "{{Connection|Home|one_way_type=NoReturn}}",
+      "Map ID": "0007, 0008, 0009 }}"
+    },
+    "description": "Begin is the game's starting area and leads straight to Home."
+  },
+  "10": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "11": {
+    "name": "Masker",
+    "wiki": "https://yume.wiki/cold/Masker",
+    "mapIds": [
+      5,
+      11
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#634184",
+      "image": "COLDMasker.png",
+      "JapaneseName": "仮面の世界",
+      "Name": "Kamen no Sekai, Mask World",
+      "Collectibles": "Sabitsuki, Sewa, Soutarou",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Smiling|one_way_type=NoReturn}}, {{Connection|Cyan Building}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=50}}, {{BGM|title=Mask World_sc|speed=100}} - Crazy",
+      "Map ID": "0005, 0011 }}"
+    },
+    "description": "Masker is a world accessible from the white door with a creepy face on it in Snowy Nexus."
+  },
+  "12": {
+    "name": "Smiling",
+    "wiki": "https://yume.wiki/cold/Smiling",
+    "mapIds": [
+      12,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EFDF4A",
+      "headerfontcolor": "#000000",
+      "image": "COLDSmiling.png",
+      "JapaneseName": "笑顔",
+      "Name": "Egao, Smile",
+      "Effects": "Smile",
+      "Collectibles": "Nozomi, Qiu Qin, Suzutsuki",
+      "Connections": "{{Connection|Masker|one_way_type=NoEntry}}, {{Connection|Plants Hell|unlock_conditions=Obtain the Smile effect}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=100}}",
+      "Map ID": "0012, 0061, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070 }}"
+    },
+    "description": "Smiling is a world accessible from the Crazy sub-area of Masker."
+  },
+  "13": {
+    "name": "Home",
+    "wiki": "https://yume.wiki/cold/Home",
+    "mapIds": [
+      2,
+      13,
+      95,
+      122,
+      133
+    ],
+    "metadata": {
+      "headercolor": "#D6D7E7",
+      "headerfontcolor": "#52414A",
+      "image": "COLDHome.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Freeze to Death",
+      "Connections": "{{Connection|Begin|one_way_type=NoEntry}}, {{Connection|Snowy Nexus}}, {{Connection|Inside Box}}",
+      "BGM": "{{BGM|title=BonFire_rachelcatallo|speed=100|label=Saving the game}}, {{BGM|title=Untitled2_ros|speed=60|label=Ruin}}",
+      "Map ID": "0002, 0013, 0095, 0122, 0133 }}"
+    },
+    "description": "Home is where Aruben resides and where he starts off in the dream world."
+  },
+  "14": {
+    "name": "Snowy Nexus",
+    "wiki": "https://yume.wiki/cold/Snowy_Nexus",
+    "mapIds": [
+      3,
+      14
+    ],
+    "metadata": {
+      "headercolor": "#D6D7E7",
+      "headerfontcolor": "#715669",
+      "image": "COLDSnowyNexus.png",
+      "JapaneseName": "扉部屋",
+      "Name": "Tobira Beya, Door Room, 選択, Sentaku, Choice",
+      "Events": "Ending",
+      "Connections": "{{Connection|Home}}, {{Connection|Snowy}}, {{Connection|Masker}}, {{Connection|Study}}, {{Connection|Rainy Street}}, {{Connection|Toys}}",
+      "BGM": "{{BGM|title=Untitled2_ros|speed=50}}",
+      "Map ID": "0003, 0014 }}"
+    },
+    "description": "Snowy Nexus is the main hub of Aruben's dream world, accessible from the opening in the dream world version of Home."
+  },
+  "15": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "16": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "17": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "18": {
+    "name": "Toys",
+    "wiki": "https://yume.wiki/cold/Toys",
+    "mapIds": [
+      18
+    ],
+    "metadata": {
+      "headercolor": "#000063",
+      "headerfontcolor": "#1F9900",
+      "image": "COLDToys.png",
+      "JapaneseName": "おもちゃ",
+      "Name": "Omocha, Toys",
+      "Effects": "Toy Box",
+      "Collectibles": "A, Aiko, Hanatsuki, Tamashitsuki",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|People|one_way_type=NoReturn}}, {{Connection|Workbook}}",
+      "BGM": "{{BGM|title=Toy_World_sc|speed=50}}",
+      "Map ID": "0018 }}"
+    },
+    "description": "Toys is a world accessible from the black door with colorful outlines in Snowy Nexus."
+  },
+  "19": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "20": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "21": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "22": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "23": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "24": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "25": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "26": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "27": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "28": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "29": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "30": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "31": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "32": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "33": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "34": {
+    "name": "Old Hospital",
+    "wiki": "https://yume.wiki/cold/Old_Hospital",
+    "mapIds": [
+      34,
+      96,
+      112,
+      113,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#F7F3FF",
+      "headerfontcolor": "#826C59",
+      "image": "COLDOldHospital.png",
+      "JapaneseName": "旧病棟",
+      "Name": "Kyū Byōtō, Old Hospital",
+      "Events": "Corrupted Ward",
+      "Collectibles": "Hizashi, Musubitsuki",
+      "NPCS": "My Brother, Hospital Inhabitants",
+      "Connections": "{{Connection|Plants Hell|one_way_type=NoEntry}}, {{Connection|Cyan Building|one_way_type=NoEntry}}, {{Connection|Brother's Ward}}",
+      "BGM": "{{BGM|title=Hospital_L_ZLD1|label=Main Area, Brother's Ward (Night)|speed=50}}, {{BGM|title=HospitalL_ZLD1|label=Brother's Ward}}, {{BGM|title=Hospital_ZLD1|label=Corrupted Ward event}}",
+      "Map ID": "0034, 0096, 0112, 0113, 0114 }}"
+    },
+    "description": "Old Hospital is an area accessible after completing the His Room event, from either F2 in Cyan Building or a pale plant in Plants Hell."
+  },
+  "35": {
+    "name": "People",
+    "wiki": "https://yume.wiki/cold/People",
+    "mapIds": [
+      35,
+      37,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#1F8478",
+      "image": "COLDPeople.png",
+      "JapaneseName": "ひとびと",
+      "Name": "Hitobito, People, いろぬり, Ironuri, Coloring",
+      "Collectibles": "Kageko, Sumitsuki",
+      "Connections": "{{Connection|Toys|one_way_type=NoEntry}}, {{Connection|Fake FC World}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=PsychedelicTiles_ZLD1|speed=50}}",
+      "Map ID": "0035, 0037, 0040",
+      "VersionAdded": "C",
+      "VersionsUpdated": "CO demo+ }}"
+    },
+    "description": "People is a world accessible from a string surrounded by pillars in Toys.  ==Features=="
+  },
+  "36": {
+    "name": "Fake FC World",
+    "wiki": "https://yume.wiki/cold/Fake_FC_World",
+    "mapIds": [
+      36,
+      56,
+      57,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#298A63",
+      "headerfontcolor": "#0B0E18",
+      "image": "COLDFakeFCWorld.png",
+      "JapaneseName": "偽FC",
+      "Name": "Nise FC, Fake FC",
+      "Effects": "Old Man",
+      "Events": "None",
+      "Collectibles": "Alexei, Geoff",
+      "NPCS": "None",
+      "Connections": "{{Connection|People}}, {{Connection|ERROR|one_way_type=NoReturn}}",
+      "Map ID": "0036, 0056, 0057, 0058 }}"
+    },
+    "description": "Fake FC World is a world accessible from a ladder between 2 small stick figures in People."
+  },
+  "37": {
+    "name": "People",
+    "wiki": "https://yume.wiki/cold/People",
+    "mapIds": [
+      35,
+      37,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#1F8478",
+      "image": "COLDPeople.png",
+      "JapaneseName": "ひとびと",
+      "Name": "Hitobito, People, いろぬり, Ironuri, Coloring",
+      "Collectibles": "Kageko, Sumitsuki",
+      "Connections": "{{Connection|Toys|one_way_type=NoEntry}}, {{Connection|Fake FC World}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=PsychedelicTiles_ZLD1|speed=50}}",
+      "Map ID": "0035, 0037, 0040",
+      "VersionAdded": "C",
+      "VersionsUpdated": "CO demo+ }}"
+    },
+    "description": "People is a world accessible from a string surrounded by pillars in Toys.  ==Features=="
+  },
+  "38": {
+    "name": "Garbagebag",
+    "wiki": "https://yume.wiki/cold/Garbagebag",
+    "mapIds": [
+      19,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      38
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#6F749F",
+      "image": "COLDGarbagebag.png",
+      "JapaneseName": "ゴミ袋",
+      "Name": "Gomi Bukuro, Trash Bag",
+      "Effects": "Hood",
+      "Collectibles": "Mayu, Pale, Yukiko",
+      "NPCS": "Ghost, Floating Aruben",
+      "Connections": "{{Connection|Snowy|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Snow Trashbag_sc|speed=50}}",
+      "Map ID": "0019, 0021, 0022, 0023, 0024, 0025, 0026, 0027, 0028, 0029, 0030, 0031, 0038 }}"
+    },
+    "description": "Garbagebag is a world accessible from the garbage bag in Snowy."
+  },
+  "39": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "40": {
+    "name": "People",
+    "wiki": "https://yume.wiki/cold/People",
+    "mapIds": [
+      35,
+      37,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#1F8478",
+      "image": "COLDPeople.png",
+      "JapaneseName": "ひとびと",
+      "Name": "Hitobito, People, いろぬり, Ironuri, Coloring",
+      "Collectibles": "Kageko, Sumitsuki",
+      "Connections": "{{Connection|Toys|one_way_type=NoEntry}}, {{Connection|Fake FC World}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=PsychedelicTiles_ZLD1|speed=50}}",
+      "Map ID": "0035, 0037, 0040",
+      "VersionAdded": "C",
+      "VersionsUpdated": "CO demo+ }}"
+    },
+    "description": "People is a world accessible from a string surrounded by pillars in Toys.  ==Features=="
+  },
+  "41": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "42": {
+    "name": "Green Grass",
+    "wiki": "https://yume.wiki/cold/Green_Grass",
+    "mapIds": [
+      42
+    ],
+    "metadata": {
+      "headercolor": "#59D065",
+      "headerfontcolor": "#584532",
+      "image": "COLDGreenGrass.png",
+      "JapaneseName": "緑の草木",
+      "Name": "Midori no Kusaki, Green Plants",
+      "Collectibles": "Lefia, Sometsuki",
+      "Connections": "{{Connection|Snowy}}, {{Connection|Tree Cave}}",
+      "Map ID": "0042 }}"
+    },
+    "description": "Green Grass is a world accessible from Snowy Outside."
+  },
+  "44": {
+    "name": "Plants Hell",
+    "wiki": "https://yume.wiki/cold/Plants_Hell",
+    "mapIds": [
+      44
+    ],
+    "metadata": {
+      "headercolor": "#101C31",
+      "headerfontcolor": "#119C1B",
+      "image": "COLDPlantsHell.png",
+      "JapaneseName": "植物地獄",
+      "Name": "Shokubutsu Jigoku, Plants Hell",
+      "Collectibles": "Itsuki, Mariana",
+      "NPCS": "The Scrapper",
+      "Connections": "{{Connection|Study}}, {{Connection|Smiling}}, {{Connection|WIP|one_way_type=NoReturn}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|School|unlock_conditions=Visit School from Rainy at least once|one_way_type=NoReturn}}, {{Connection|Cyan Building|chaser_type=Catch}}, {{Connection|People|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=Plant_ZLD1|speed=150}}",
+      "Map ID": "0044 }}"
+    },
+    "description": "Plants Hell is a world accessible from either a pink flower in Smiling or a green flower in Study."
+  },
+  "45": {
+    "name": "Speak",
+    "wiki": "https://yume.wiki/cold/Speak",
+    "mapIds": [
+      45
+    ],
+    "metadata": {
+      "headercolor": "#101C31",
+      "headerfontcolor": "#52FF6B",
+      "image": "COLDSpeak.png",
+      "JapaneseName": "カラフル",
+      "Name": "Karafuru, Colorful",
+      "Effects": "Sign",
+      "Collectibles": "Minnatsuki",
+      "Connections": "{{Connection|WIP}}",
+      "Map ID": "0045 }}"
+    },
+    "description": "Speak is an area accessible from a white flower in WIP."
+  },
+  "46": {
+    "name": "WIP",
+    "wiki": "https://yume.wiki/cold/WIP",
+    "mapIds": [
+      46
+    ],
+    "metadata": {
+      "headercolor": "#101C31",
+      "headerfontcolor": "#ADAEAD",
+      "image": "COLDWIP.png",
+      "JapaneseName": "制作中",
+      "Name": "Seisaku Chū, Work In Progress",
+      "Collectibles": "Naoto",
+      "Connections": "{{Connection|Plants Hell|one_way_type=NoEntry}}, {{Connection|Speak}}",
+      "BGM": "{{BGM|title=NostalgicTheme_ZLD1|speed=150}}",
+      "Map ID": "0046 }}"
+    },
+    "description": "WIP is a world accessible from a low-quality green flower in Plants Hell."
+  },
+  "47": {
+    "name": "Study",
+    "wiki": "https://yume.wiki/cold/Study",
+    "mapIds": [
+      47,
+      59,
+      60,
+      117,
+      134,
+      135,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D94B2C",
+      "image": "COLDStudy.png",
+      "JapaneseName": "おべんきょう",
+      "Name": "Obenkyō, Study, おべんきょう通路, Obenkyō Tsūro, Study Path",
+      "Collectibles": "Aitsuki, Amora, Cygnus, James, Kubotsuki, Totsutsuki, Zakurotsuki",
+      "NPCS": "The Scrapper, Cone Crab",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Plants Hell}}",
+      "BGM": "{{BGM|title=class_nex}}",
+      "Map ID": "0047, 0059, 0060, 0117, 0134, 0135, 0136, 0137 }}"
+    },
+    "description": "Study is a world accessible from the orange door in Snowy Nexus."
+  },
+  "48": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "49": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "50": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "51": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "52": {
+    "name": "Snowy",
+    "wiki": "https://yume.wiki/cold/Snowy",
+    "mapIds": [
+      6,
+      52,
+      53
+    ],
+    "metadata": {
+      "headercolor": "#D6D7E7",
+      "headerfontcolor": "#715669",
+      "image": "COLDSnowy.png",
+      "JapaneseName": "雪の世界",
+      "Name": "Yuki no Sekai, Snow World, 雪と並木, Yuki to Namiki, Snow and Rows of Trees",
+      "Effects": "Snowball",
+      "Events": "Build a Snowman",
+      "Collectibles": "Cathy, Kikei, Kuro, Mikan, Nire, Noelia, Urotsuki",
+      "NPCS": "Twintails Girl",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Green Grass}}, {{Connection|Garbagebag|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Snow_sc|speed=50}}",
+      "Map ID": "0006, 0052, 0053 }}"
+    },
+    "description": "Snowy is a world accessible by going through the row of trees to the north in Snowy Nexus."
+  },
+  "53": {
+    "name": "Snowy",
+    "wiki": "https://yume.wiki/cold/Snowy",
+    "mapIds": [
+      6,
+      52,
+      53
+    ],
+    "metadata": {
+      "headercolor": "#D6D7E7",
+      "headerfontcolor": "#715669",
+      "image": "COLDSnowy.png",
+      "JapaneseName": "雪の世界",
+      "Name": "Yuki no Sekai, Snow World, 雪と並木, Yuki to Namiki, Snow and Rows of Trees",
+      "Effects": "Snowball",
+      "Events": "Build a Snowman",
+      "Collectibles": "Cathy, Kikei, Kuro, Mikan, Nire, Noelia, Urotsuki",
+      "NPCS": "Twintails Girl",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Green Grass}}, {{Connection|Garbagebag|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Snow_sc|speed=50}}",
+      "Map ID": "0006, 0052, 0053 }}"
+    },
+    "description": "Snowy is a world accessible by going through the row of trees to the north in Snowy Nexus."
+  },
+  "54": {
+    "name": "Tree Cave",
+    "wiki": "https://yume.wiki/cold/Tree_Cave",
+    "mapIds": [
+      54,
+      55,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#211021",
+      "headerfontcolor": "#B27066",
+      "image": "COLDTreeCave.png",
+      "JapaneseName": "大樹のどうくつ",
+      "Name": "Taiju no Dōkutsu, Big Tree Cavern, 大樹のどうくつ：すみか, Taiju no Dōkutsu: Sumika, Big Tree Cavern: Home",
+      "Effects": "Tiger",
+      "Collectibles": "Corbin, Yomika",
+      "Connections": "{{Connection|Green Grass}}",
+      "Map ID": "0054, 0055, 0062 }}"
+    },
+    "description": "Tree Cave is an area accessible from a red tree in Green Grass."
+  },
+  "55": {
+    "name": "Tree Cave",
+    "wiki": "https://yume.wiki/cold/Tree_Cave",
+    "mapIds": [
+      54,
+      55,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#211021",
+      "headerfontcolor": "#B27066",
+      "image": "COLDTreeCave.png",
+      "JapaneseName": "大樹のどうくつ",
+      "Name": "Taiju no Dōkutsu, Big Tree Cavern, 大樹のどうくつ：すみか, Taiju no Dōkutsu: Sumika, Big Tree Cavern: Home",
+      "Effects": "Tiger",
+      "Collectibles": "Corbin, Yomika",
+      "Connections": "{{Connection|Green Grass}}",
+      "Map ID": "0054, 0055, 0062 }}"
+    },
+    "description": "Tree Cave is an area accessible from a red tree in Green Grass."
+  },
+  "56": {
+    "name": "Fake FC World",
+    "wiki": "https://yume.wiki/cold/Fake_FC_World",
+    "mapIds": [
+      36,
+      56,
+      57,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#298A63",
+      "headerfontcolor": "#0B0E18",
+      "image": "COLDFakeFCWorld.png",
+      "JapaneseName": "偽FC",
+      "Name": "Nise FC, Fake FC",
+      "Effects": "Old Man",
+      "Events": "None",
+      "Collectibles": "Alexei, Geoff",
+      "NPCS": "None",
+      "Connections": "{{Connection|People}}, {{Connection|ERROR|one_way_type=NoReturn}}",
+      "Map ID": "0036, 0056, 0057, 0058 }}"
+    },
+    "description": "Fake FC World is a world accessible from a ladder between 2 small stick figures in People."
+  },
+  "57": {
+    "name": "Fake FC World",
+    "wiki": "https://yume.wiki/cold/Fake_FC_World",
+    "mapIds": [
+      36,
+      56,
+      57,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#298A63",
+      "headerfontcolor": "#0B0E18",
+      "image": "COLDFakeFCWorld.png",
+      "JapaneseName": "偽FC",
+      "Name": "Nise FC, Fake FC",
+      "Effects": "Old Man",
+      "Events": "None",
+      "Collectibles": "Alexei, Geoff",
+      "NPCS": "None",
+      "Connections": "{{Connection|People}}, {{Connection|ERROR|one_way_type=NoReturn}}",
+      "Map ID": "0036, 0056, 0057, 0058 }}"
+    },
+    "description": "Fake FC World is a world accessible from a ladder between 2 small stick figures in People."
+  },
+  "58": {
+    "name": "Fake FC World",
+    "wiki": "https://yume.wiki/cold/Fake_FC_World",
+    "mapIds": [
+      36,
+      56,
+      57,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#298A63",
+      "headerfontcolor": "#0B0E18",
+      "image": "COLDFakeFCWorld.png",
+      "JapaneseName": "偽FC",
+      "Name": "Nise FC, Fake FC",
+      "Effects": "Old Man",
+      "Events": "None",
+      "Collectibles": "Alexei, Geoff",
+      "NPCS": "None",
+      "Connections": "{{Connection|People}}, {{Connection|ERROR|one_way_type=NoReturn}}",
+      "Map ID": "0036, 0056, 0057, 0058 }}"
+    },
+    "description": "Fake FC World is a world accessible from a ladder between 2 small stick figures in People."
+  },
+  "59": {
+    "name": "Study",
+    "wiki": "https://yume.wiki/cold/Study",
+    "mapIds": [
+      47,
+      59,
+      60,
+      117,
+      134,
+      135,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D94B2C",
+      "image": "COLDStudy.png",
+      "JapaneseName": "おべんきょう",
+      "Name": "Obenkyō, Study, おべんきょう通路, Obenkyō Tsūro, Study Path",
+      "Collectibles": "Aitsuki, Amora, Cygnus, James, Kubotsuki, Totsutsuki, Zakurotsuki",
+      "NPCS": "The Scrapper, Cone Crab",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Plants Hell}}",
+      "BGM": "{{BGM|title=class_nex}}",
+      "Map ID": "0047, 0059, 0060, 0117, 0134, 0135, 0136, 0137 }}"
+    },
+    "description": "Study is a world accessible from the orange door in Snowy Nexus."
+  },
+  "60": {
+    "name": "Study",
+    "wiki": "https://yume.wiki/cold/Study",
+    "mapIds": [
+      47,
+      59,
+      60,
+      117,
+      134,
+      135,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D94B2C",
+      "image": "COLDStudy.png",
+      "JapaneseName": "おべんきょう",
+      "Name": "Obenkyō, Study, おべんきょう通路, Obenkyō Tsūro, Study Path",
+      "Collectibles": "Aitsuki, Amora, Cygnus, James, Kubotsuki, Totsutsuki, Zakurotsuki",
+      "NPCS": "The Scrapper, Cone Crab",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Plants Hell}}",
+      "BGM": "{{BGM|title=class_nex}}",
+      "Map ID": "0047, 0059, 0060, 0117, 0134, 0135, 0136, 0137 }}"
+    },
+    "description": "Study is a world accessible from the orange door in Snowy Nexus."
+  },
+  "61": {
+    "name": "Smiling",
+    "wiki": "https://yume.wiki/cold/Smiling",
+    "mapIds": [
+      12,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EFDF4A",
+      "headerfontcolor": "#000000",
+      "image": "COLDSmiling.png",
+      "JapaneseName": "笑顔",
+      "Name": "Egao, Smile",
+      "Effects": "Smile",
+      "Collectibles": "Nozomi, Qiu Qin, Suzutsuki",
+      "Connections": "{{Connection|Masker|one_way_type=NoEntry}}, {{Connection|Plants Hell|unlock_conditions=Obtain the Smile effect}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=100}}",
+      "Map ID": "0012, 0061, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070 }}"
+    },
+    "description": "Smiling is a world accessible from the Crazy sub-area of Masker."
+  },
+  "62": {
+    "name": "Tree Cave",
+    "wiki": "https://yume.wiki/cold/Tree_Cave",
+    "mapIds": [
+      54,
+      55,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#211021",
+      "headerfontcolor": "#B27066",
+      "image": "COLDTreeCave.png",
+      "JapaneseName": "大樹のどうくつ",
+      "Name": "Taiju no Dōkutsu, Big Tree Cavern, 大樹のどうくつ：すみか, Taiju no Dōkutsu: Sumika, Big Tree Cavern: Home",
+      "Effects": "Tiger",
+      "Collectibles": "Corbin, Yomika",
+      "Connections": "{{Connection|Green Grass}}",
+      "Map ID": "0054, 0055, 0062 }}"
+    },
+    "description": "Tree Cave is an area accessible from a red tree in Green Grass."
+  },
+  "63": {
+    "name": "Smiling",
+    "wiki": "https://yume.wiki/cold/Smiling",
+    "mapIds": [
+      12,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EFDF4A",
+      "headerfontcolor": "#000000",
+      "image": "COLDSmiling.png",
+      "JapaneseName": "笑顔",
+      "Name": "Egao, Smile",
+      "Effects": "Smile",
+      "Collectibles": "Nozomi, Qiu Qin, Suzutsuki",
+      "Connections": "{{Connection|Masker|one_way_type=NoEntry}}, {{Connection|Plants Hell|unlock_conditions=Obtain the Smile effect}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=100}}",
+      "Map ID": "0012, 0061, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070 }}"
+    },
+    "description": "Smiling is a world accessible from the Crazy sub-area of Masker."
+  },
+  "64": {
+    "name": "Smiling",
+    "wiki": "https://yume.wiki/cold/Smiling",
+    "mapIds": [
+      12,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EFDF4A",
+      "headerfontcolor": "#000000",
+      "image": "COLDSmiling.png",
+      "JapaneseName": "笑顔",
+      "Name": "Egao, Smile",
+      "Effects": "Smile",
+      "Collectibles": "Nozomi, Qiu Qin, Suzutsuki",
+      "Connections": "{{Connection|Masker|one_way_type=NoEntry}}, {{Connection|Plants Hell|unlock_conditions=Obtain the Smile effect}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=100}}",
+      "Map ID": "0012, 0061, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070 }}"
+    },
+    "description": "Smiling is a world accessible from the Crazy sub-area of Masker."
+  },
+  "65": {
+    "name": "Smiling",
+    "wiki": "https://yume.wiki/cold/Smiling",
+    "mapIds": [
+      12,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EFDF4A",
+      "headerfontcolor": "#000000",
+      "image": "COLDSmiling.png",
+      "JapaneseName": "笑顔",
+      "Name": "Egao, Smile",
+      "Effects": "Smile",
+      "Collectibles": "Nozomi, Qiu Qin, Suzutsuki",
+      "Connections": "{{Connection|Masker|one_way_type=NoEntry}}, {{Connection|Plants Hell|unlock_conditions=Obtain the Smile effect}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=100}}",
+      "Map ID": "0012, 0061, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070 }}"
+    },
+    "description": "Smiling is a world accessible from the Crazy sub-area of Masker."
+  },
+  "66": {
+    "name": "Smiling",
+    "wiki": "https://yume.wiki/cold/Smiling",
+    "mapIds": [
+      12,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EFDF4A",
+      "headerfontcolor": "#000000",
+      "image": "COLDSmiling.png",
+      "JapaneseName": "笑顔",
+      "Name": "Egao, Smile",
+      "Effects": "Smile",
+      "Collectibles": "Nozomi, Qiu Qin, Suzutsuki",
+      "Connections": "{{Connection|Masker|one_way_type=NoEntry}}, {{Connection|Plants Hell|unlock_conditions=Obtain the Smile effect}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=100}}",
+      "Map ID": "0012, 0061, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070 }}"
+    },
+    "description": "Smiling is a world accessible from the Crazy sub-area of Masker."
+  },
+  "67": {
+    "name": "Smiling",
+    "wiki": "https://yume.wiki/cold/Smiling",
+    "mapIds": [
+      12,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EFDF4A",
+      "headerfontcolor": "#000000",
+      "image": "COLDSmiling.png",
+      "JapaneseName": "笑顔",
+      "Name": "Egao, Smile",
+      "Effects": "Smile",
+      "Collectibles": "Nozomi, Qiu Qin, Suzutsuki",
+      "Connections": "{{Connection|Masker|one_way_type=NoEntry}}, {{Connection|Plants Hell|unlock_conditions=Obtain the Smile effect}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=100}}",
+      "Map ID": "0012, 0061, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070 }}"
+    },
+    "description": "Smiling is a world accessible from the Crazy sub-area of Masker."
+  },
+  "68": {
+    "name": "Smiling",
+    "wiki": "https://yume.wiki/cold/Smiling",
+    "mapIds": [
+      12,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EFDF4A",
+      "headerfontcolor": "#000000",
+      "image": "COLDSmiling.png",
+      "JapaneseName": "笑顔",
+      "Name": "Egao, Smile",
+      "Effects": "Smile",
+      "Collectibles": "Nozomi, Qiu Qin, Suzutsuki",
+      "Connections": "{{Connection|Masker|one_way_type=NoEntry}}, {{Connection|Plants Hell|unlock_conditions=Obtain the Smile effect}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=100}}",
+      "Map ID": "0012, 0061, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070 }}"
+    },
+    "description": "Smiling is a world accessible from the Crazy sub-area of Masker."
+  },
+  "69": {
+    "name": "Smiling",
+    "wiki": "https://yume.wiki/cold/Smiling",
+    "mapIds": [
+      12,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EFDF4A",
+      "headerfontcolor": "#000000",
+      "image": "COLDSmiling.png",
+      "JapaneseName": "笑顔",
+      "Name": "Egao, Smile",
+      "Effects": "Smile",
+      "Collectibles": "Nozomi, Qiu Qin, Suzutsuki",
+      "Connections": "{{Connection|Masker|one_way_type=NoEntry}}, {{Connection|Plants Hell|unlock_conditions=Obtain the Smile effect}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=100}}",
+      "Map ID": "0012, 0061, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070 }}"
+    },
+    "description": "Smiling is a world accessible from the Crazy sub-area of Masker."
+  },
+  "70": {
+    "name": "Smiling",
+    "wiki": "https://yume.wiki/cold/Smiling",
+    "mapIds": [
+      12,
+      61,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
+    ],
+    "metadata": {
+      "headercolor": "#EFDF4A",
+      "headerfontcolor": "#000000",
+      "image": "COLDSmiling.png",
+      "JapaneseName": "笑顔",
+      "Name": "Egao, Smile",
+      "Effects": "Smile",
+      "Collectibles": "Nozomi, Qiu Qin, Suzutsuki",
+      "Connections": "{{Connection|Masker|one_way_type=NoEntry}}, {{Connection|Plants Hell|unlock_conditions=Obtain the Smile effect}}",
+      "BGM": "{{BGM|title=Mask World_sc|speed=100}}",
+      "Map ID": "0012, 0061, 0063, 0064, 0065, 0066, 0067, 0068, 0069, 0070 }}"
+    },
+    "description": "Smiling is a world accessible from the Crazy sub-area of Masker."
+  },
+  "71": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "72": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "73": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "74": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "75": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "76": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "77": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "78": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "79": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "80": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "81": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "82": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "83": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "84": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "85": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "86": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "87": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "88": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "89": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "90": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "91": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "92": {
+    "name": "Cyan Building",
+    "wiki": "https://yume.wiki/cold/Cyan_Building",
+    "mapIds": [
+      10,
+      15,
+      16,
+      17,
+      20,
+      32,
+      33,
+      41,
+      48,
+      49,
+      50,
+      51,
+      91,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#428A8C",
+      "headerfontcolor": "#28003D",
+      "image": "COLDCyanBuilding.png",
+      "JapaneseName": "シアンの建物",
+      "Name": "Shian no Tatemono, Cyan Building",
+      "Events": "His Room",
+      "Collectibles": "Tatsuki, Yakitsuki, Yin Ming",
+      "NPCS": "Smiling Man",
+      "Connections": "{{Connection|Masker}}, {{Connection|Old Hospital|unlock_conditions=Complete the His Room event|one_way_type=NoReturn}}, {{Connection|Plants Hell|chaser_type=Trap}}",
+      "Map ID": "0010, 0015, 0016, 0017, 0020, 0032, 0033, 0041, 0048, 0049, 0050, 0051, 0091, 0092 }}"
+    },
+    "description": "Cyan Building is an area accessible from a building in Masker."
+  },
+  "93": {
+    "name": "Rainy Street",
+    "wiki": "https://yume.wiki/cold/Rainy_Street",
+    "mapIds": [
+      93,
+      94,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#23132A",
+      "headerfontcolor": "#6386A5",
+      "image": "COLDRainyStreet.png",
+      "JapaneseName": "雨の路地",
+      "Name": "Ame no Roji, Rainy Alleyway, お店, Omise, Shop, 雨降り, Amefuri, Rainy",
+      "Events": "Walking to School, Twilight Feline",
+      "Collectibles": "Danaë, Harley, Irving, Usotsuki, Wormiko",
+      "NPCS": "Nrutaz, Twilight Cat",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|School|one_way_type=NoReturn}}",
+      "Map ID": "0093, 0094, 0101 }}"
+    },
+    "description": "Rainy Street is a world accessible from the light blue door in Snowy Nexus."
+  },
+  "94": {
+    "name": "Rainy Street",
+    "wiki": "https://yume.wiki/cold/Rainy_Street",
+    "mapIds": [
+      93,
+      94,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#23132A",
+      "headerfontcolor": "#6386A5",
+      "image": "COLDRainyStreet.png",
+      "JapaneseName": "雨の路地",
+      "Name": "Ame no Roji, Rainy Alleyway, お店, Omise, Shop, 雨降り, Amefuri, Rainy",
+      "Events": "Walking to School, Twilight Feline",
+      "Collectibles": "Danaë, Harley, Irving, Usotsuki, Wormiko",
+      "NPCS": "Nrutaz, Twilight Cat",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|School|one_way_type=NoReturn}}",
+      "Map ID": "0093, 0094, 0101 }}"
+    },
+    "description": "Rainy Street is a world accessible from the light blue door in Snowy Nexus."
+  },
+  "95": {
+    "name": "Home",
+    "wiki": "https://yume.wiki/cold/Home",
+    "mapIds": [
+      2,
+      13,
+      95,
+      122,
+      133
+    ],
+    "metadata": {
+      "headercolor": "#D6D7E7",
+      "headerfontcolor": "#52414A",
+      "image": "COLDHome.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Freeze to Death",
+      "Connections": "{{Connection|Begin|one_way_type=NoEntry}}, {{Connection|Snowy Nexus}}, {{Connection|Inside Box}}",
+      "BGM": "{{BGM|title=BonFire_rachelcatallo|speed=100|label=Saving the game}}, {{BGM|title=Untitled2_ros|speed=60|label=Ruin}}",
+      "Map ID": "0002, 0013, 0095, 0122, 0133 }}"
+    },
+    "description": "Home is where Aruben resides and where he starts off in the dream world."
+  },
+  "96": {
+    "name": "Old Hospital",
+    "wiki": "https://yume.wiki/cold/Old_Hospital",
+    "mapIds": [
+      34,
+      96,
+      112,
+      113,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#F7F3FF",
+      "headerfontcolor": "#826C59",
+      "image": "COLDOldHospital.png",
+      "JapaneseName": "旧病棟",
+      "Name": "Kyū Byōtō, Old Hospital",
+      "Events": "Corrupted Ward",
+      "Collectibles": "Hizashi, Musubitsuki",
+      "NPCS": "My Brother, Hospital Inhabitants",
+      "Connections": "{{Connection|Plants Hell|one_way_type=NoEntry}}, {{Connection|Cyan Building|one_way_type=NoEntry}}, {{Connection|Brother's Ward}}",
+      "BGM": "{{BGM|title=Hospital_L_ZLD1|label=Main Area, Brother's Ward (Night)|speed=50}}, {{BGM|title=HospitalL_ZLD1|label=Brother's Ward}}, {{BGM|title=Hospital_ZLD1|label=Corrupted Ward event}}",
+      "Map ID": "0034, 0096, 0112, 0113, 0114 }}"
+    },
+    "description": "Old Hospital is an area accessible after completing the His Room event, from either F2 in Cyan Building or a pale plant in Plants Hell."
+  },
+  "97": {
+    "name": "Brother's Ward",
+    "wiki": "https://yume.wiki/cold/Brother%27s_Ward",
+    "mapIds": [
+      97,
+      98,
+      99,
+      100,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#F7F3FF",
+      "headerfontcolor": "#826C59",
+      "image": "COLDBrother'sWard.png",
+      "JapaneseName": "旧病棟：兄の病室",
+      "Name": "Kyū Byōtō: Ani no Byōshitsu, Old Hospital: Brother's Ward",
+      "Events": "My Dear Memory",
+      "NPCS": "My Brother",
+      "Connections": "{{Connection|Old Hospital}}",
+      "Map ID": "0097, 0098, 0099, 0100, 0103 }}"
+    },
+    "description": "'''Brother's Ward''' is an area accessible from Old Hospital."
+  },
+  "98": {
+    "name": "Brother's Ward",
+    "wiki": "https://yume.wiki/cold/Brother%27s_Ward",
+    "mapIds": [
+      97,
+      98,
+      99,
+      100,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#F7F3FF",
+      "headerfontcolor": "#826C59",
+      "image": "COLDBrother'sWard.png",
+      "JapaneseName": "旧病棟：兄の病室",
+      "Name": "Kyū Byōtō: Ani no Byōshitsu, Old Hospital: Brother's Ward",
+      "Events": "My Dear Memory",
+      "NPCS": "My Brother",
+      "Connections": "{{Connection|Old Hospital}}",
+      "Map ID": "0097, 0098, 0099, 0100, 0103 }}"
+    },
+    "description": "'''Brother's Ward''' is an area accessible from Old Hospital."
+  },
+  "99": {
+    "name": "Brother's Ward",
+    "wiki": "https://yume.wiki/cold/Brother%27s_Ward",
+    "mapIds": [
+      97,
+      98,
+      99,
+      100,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#F7F3FF",
+      "headerfontcolor": "#826C59",
+      "image": "COLDBrother'sWard.png",
+      "JapaneseName": "旧病棟：兄の病室",
+      "Name": "Kyū Byōtō: Ani no Byōshitsu, Old Hospital: Brother's Ward",
+      "Events": "My Dear Memory",
+      "NPCS": "My Brother",
+      "Connections": "{{Connection|Old Hospital}}",
+      "Map ID": "0097, 0098, 0099, 0100, 0103 }}"
+    },
+    "description": "'''Brother's Ward''' is an area accessible from Old Hospital."
+  },
+  "100": {
+    "name": "Brother's Ward",
+    "wiki": "https://yume.wiki/cold/Brother%27s_Ward",
+    "mapIds": [
+      97,
+      98,
+      99,
+      100,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#F7F3FF",
+      "headerfontcolor": "#826C59",
+      "image": "COLDBrother'sWard.png",
+      "JapaneseName": "旧病棟：兄の病室",
+      "Name": "Kyū Byōtō: Ani no Byōshitsu, Old Hospital: Brother's Ward",
+      "Events": "My Dear Memory",
+      "NPCS": "My Brother",
+      "Connections": "{{Connection|Old Hospital}}",
+      "Map ID": "0097, 0098, 0099, 0100, 0103 }}"
+    },
+    "description": "'''Brother's Ward''' is an area accessible from Old Hospital."
+  },
+  "101": {
+    "name": "Rainy Street",
+    "wiki": "https://yume.wiki/cold/Rainy_Street",
+    "mapIds": [
+      93,
+      94,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#23132A",
+      "headerfontcolor": "#6386A5",
+      "image": "COLDRainyStreet.png",
+      "JapaneseName": "雨の路地",
+      "Name": "Ame no Roji, Rainy Alleyway, お店, Omise, Shop, 雨降り, Amefuri, Rainy",
+      "Events": "Walking to School, Twilight Feline",
+      "Collectibles": "Danaë, Harley, Irving, Usotsuki, Wormiko",
+      "NPCS": "Nrutaz, Twilight Cat",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|School|one_way_type=NoReturn}}",
+      "Map ID": "0093, 0094, 0101 }}"
+    },
+    "description": "Rainy Street is a world accessible from the light blue door in Snowy Nexus."
+  },
+  "102": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "103": {
+    "name": "Brother's Ward",
+    "wiki": "https://yume.wiki/cold/Brother%27s_Ward",
+    "mapIds": [
+      97,
+      98,
+      99,
+      100,
+      103
+    ],
+    "metadata": {
+      "headercolor": "#F7F3FF",
+      "headerfontcolor": "#826C59",
+      "image": "COLDBrother'sWard.png",
+      "JapaneseName": "旧病棟：兄の病室",
+      "Name": "Kyū Byōtō: Ani no Byōshitsu, Old Hospital: Brother's Ward",
+      "Events": "My Dear Memory",
+      "NPCS": "My Brother",
+      "Connections": "{{Connection|Old Hospital}}",
+      "Map ID": "0097, 0098, 0099, 0100, 0103 }}"
+    },
+    "description": "'''Brother's Ward''' is an area accessible from Old Hospital."
+  },
+  "104": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "105": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "106": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "107": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "108": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "109": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "110": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "111": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "112": {
+    "name": "Old Hospital",
+    "wiki": "https://yume.wiki/cold/Old_Hospital",
+    "mapIds": [
+      34,
+      96,
+      112,
+      113,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#F7F3FF",
+      "headerfontcolor": "#826C59",
+      "image": "COLDOldHospital.png",
+      "JapaneseName": "旧病棟",
+      "Name": "Kyū Byōtō, Old Hospital",
+      "Events": "Corrupted Ward",
+      "Collectibles": "Hizashi, Musubitsuki",
+      "NPCS": "My Brother, Hospital Inhabitants",
+      "Connections": "{{Connection|Plants Hell|one_way_type=NoEntry}}, {{Connection|Cyan Building|one_way_type=NoEntry}}, {{Connection|Brother's Ward}}",
+      "BGM": "{{BGM|title=Hospital_L_ZLD1|label=Main Area, Brother's Ward (Night)|speed=50}}, {{BGM|title=HospitalL_ZLD1|label=Brother's Ward}}, {{BGM|title=Hospital_ZLD1|label=Corrupted Ward event}}",
+      "Map ID": "0034, 0096, 0112, 0113, 0114 }}"
+    },
+    "description": "Old Hospital is an area accessible after completing the His Room event, from either F2 in Cyan Building or a pale plant in Plants Hell."
+  },
+  "113": {
+    "name": "Old Hospital",
+    "wiki": "https://yume.wiki/cold/Old_Hospital",
+    "mapIds": [
+      34,
+      96,
+      112,
+      113,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#F7F3FF",
+      "headerfontcolor": "#826C59",
+      "image": "COLDOldHospital.png",
+      "JapaneseName": "旧病棟",
+      "Name": "Kyū Byōtō, Old Hospital",
+      "Events": "Corrupted Ward",
+      "Collectibles": "Hizashi, Musubitsuki",
+      "NPCS": "My Brother, Hospital Inhabitants",
+      "Connections": "{{Connection|Plants Hell|one_way_type=NoEntry}}, {{Connection|Cyan Building|one_way_type=NoEntry}}, {{Connection|Brother's Ward}}",
+      "BGM": "{{BGM|title=Hospital_L_ZLD1|label=Main Area, Brother's Ward (Night)|speed=50}}, {{BGM|title=HospitalL_ZLD1|label=Brother's Ward}}, {{BGM|title=Hospital_ZLD1|label=Corrupted Ward event}}",
+      "Map ID": "0034, 0096, 0112, 0113, 0114 }}"
+    },
+    "description": "Old Hospital is an area accessible after completing the His Room event, from either F2 in Cyan Building or a pale plant in Plants Hell."
+  },
+  "114": {
+    "name": "Old Hospital",
+    "wiki": "https://yume.wiki/cold/Old_Hospital",
+    "mapIds": [
+      34,
+      96,
+      112,
+      113,
+      114
+    ],
+    "metadata": {
+      "headercolor": "#F7F3FF",
+      "headerfontcolor": "#826C59",
+      "image": "COLDOldHospital.png",
+      "JapaneseName": "旧病棟",
+      "Name": "Kyū Byōtō, Old Hospital",
+      "Events": "Corrupted Ward",
+      "Collectibles": "Hizashi, Musubitsuki",
+      "NPCS": "My Brother, Hospital Inhabitants",
+      "Connections": "{{Connection|Plants Hell|one_way_type=NoEntry}}, {{Connection|Cyan Building|one_way_type=NoEntry}}, {{Connection|Brother's Ward}}",
+      "BGM": "{{BGM|title=Hospital_L_ZLD1|label=Main Area, Brother's Ward (Night)|speed=50}}, {{BGM|title=HospitalL_ZLD1|label=Brother's Ward}}, {{BGM|title=Hospital_ZLD1|label=Corrupted Ward event}}",
+      "Map ID": "0034, 0096, 0112, 0113, 0114 }}"
+    },
+    "description": "Old Hospital is an area accessible after completing the His Room event, from either F2 in Cyan Building or a pale plant in Plants Hell."
+  },
+  "116": {
+    "name": "Cries World",
+    "wiki": "https://yume.wiki/cold/Cries_World",
+    "mapIds": [
+      116,
+      131
+    ],
+    "metadata": {
+      "headercolor": "#101C31",
+      "headerfontcolor": "#2B9EBA",
+      "image": "COLDCriesWorld.png",
+      "JapaneseName": "叫び",
+      "Name": "Sakebi, Cries, 叫びの道, Sakebi no Michi, Cries Path",
+      "Collectibles": "Akira, Gizatsuki, Hazuki",
+      "Connections": "{{Connection|Workbook}}, {{Connection|AAAAA|one_way_type=NoReturn}}",
+      "Map ID": "0116, 0131 }}"
+    },
+    "description": "Cries World is a world accessible from a circular character lying on the ground in Workbook."
+  },
+  "117": {
+    "name": "Study",
+    "wiki": "https://yume.wiki/cold/Study",
+    "mapIds": [
+      47,
+      59,
+      60,
+      117,
+      134,
+      135,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D94B2C",
+      "image": "COLDStudy.png",
+      "JapaneseName": "おべんきょう",
+      "Name": "Obenkyō, Study, おべんきょう通路, Obenkyō Tsūro, Study Path",
+      "Collectibles": "Aitsuki, Amora, Cygnus, James, Kubotsuki, Totsutsuki, Zakurotsuki",
+      "NPCS": "The Scrapper, Cone Crab",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Plants Hell}}",
+      "BGM": "{{BGM|title=class_nex}}",
+      "Map ID": "0047, 0059, 0060, 0117, 0134, 0135, 0136, 0137 }}"
+    },
+    "description": "Study is a world accessible from the orange door in Snowy Nexus."
+  },
+  "118": {
+    "name": "ERROR",
+    "wiki": "https://yume.wiki/cold/ERROR",
+    "mapIds": [
+      118,
+      132
+    ],
+    "metadata": {
+      "headercolor": "#101C31",
+      "headerfontcolor": "#F7F3FF",
+      "image": "COLDERROR.png",
+      "JapaneseName": "偽FC：エラー",
+      "Name": "Nise FC: Erā, Fake FC: Error, 偽FC：横スクロール, Nise FC: Yoko-sukurōru, Fake FC: Sidescrolling",
+      "Events": "Game Over",
+      "Collectibles": "Muma",
+      "Connections": "{{Connection|Fake FC World|one_way_type=NoEntry}}",
+      "Map ID": "0118, 0132 }}"
+    },
+    "description": "ERROR is an area accessible from a black block in Fake FC World."
+  },
+  "121": {
+    "name": "Workbook",
+    "wiki": "https://yume.wiki/cold/Workbook",
+    "mapIds": [
+      121
+    ],
+    "metadata": {
+      "headercolor": "#101C31",
+      "headerfontcolor": "#C6CBE7",
+      "image": "COLDWorkbook.png",
+      "JapaneseName": "練習帳",
+      "Name": "Renshū Chō, Workbook",
+      "Collectibles": "Joshua",
+      "Connections": "{{Connection|Toys}}, {{Connection|Cries World}}",
+      "BGM": "{{BGM|title=Learnnig_ZLD1|speed=100}}",
+      "Map ID": "0121 }}"
+    },
+    "description": "Workbook is an area accessible from a lowercase \"a\" in Toys."
+  },
+  "122": {
+    "name": "Home",
+    "wiki": "https://yume.wiki/cold/Home",
+    "mapIds": [
+      2,
+      13,
+      95,
+      122,
+      133
+    ],
+    "metadata": {
+      "headercolor": "#D6D7E7",
+      "headerfontcolor": "#52414A",
+      "image": "COLDHome.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Freeze to Death",
+      "Connections": "{{Connection|Begin|one_way_type=NoEntry}}, {{Connection|Snowy Nexus}}, {{Connection|Inside Box}}",
+      "BGM": "{{BGM|title=BonFire_rachelcatallo|speed=100|label=Saving the game}}, {{BGM|title=Untitled2_ros|speed=60|label=Ruin}}",
+      "Map ID": "0002, 0013, 0095, 0122, 0133 }}"
+    },
+    "description": "Home is where Aruben resides and where he starts off in the dream world."
+  },
+  "123": {
+    "name": "Inside Box",
+    "wiki": "https://yume.wiki/cold/Inside_Box",
+    "mapIds": [
+      39,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      123
+    ],
+    "metadata": {
+      "headercolor": "#D6D5E3",
+      "headerfontcolor": "#52414A",
+      "image": "COLDInsideBox.png",
+      "JapaneseName": "箱の中",
+      "Name": "Hako no Naka, Inside Box",
+      "Collectibles": "Madotsuki",
+      "Connections": "{{Connection|Home}}",
+      "Map ID": "0039, 0071, 0072, 0073, 0074, 0075, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090, 0123 }}"
+    },
+    "description": "Inside Box is an area accessible from a box in Home, which appears after getting the Toy Box effect."
+  },
+  "125": {
+    "name": "AAAAA",
+    "wiki": "https://yume.wiki/cold/AAAAA",
+    "mapIds": [
+      125,
+      126
+    ],
+    "metadata": {
+      "headercolor": "#101C31",
+      "headerfontcolor": "#FF2929",
+      "image": "COLDAAAAA.png",
+      "JapaneseName": "叫びの道：AAAAAの道",
+      "Name": "Sakebi no Michi: AAAAA no Michi, Cries Road: AAAAA Road",
+      "Effects": "A",
+      "Events": "A Overflow",
+      "Connections": "{{Connection|Cries World|one_way_type=NoEntry}}",
+      "Map ID": "0125, 0126 }}"
+    },
+    "description": "AAAAA is an area accessible from Cries World."
+  },
+  "126": {
+    "name": "AAAAA",
+    "wiki": "https://yume.wiki/cold/AAAAA",
+    "mapIds": [
+      125,
+      126
+    ],
+    "metadata": {
+      "headercolor": "#101C31",
+      "headerfontcolor": "#FF2929",
+      "image": "COLDAAAAA.png",
+      "JapaneseName": "叫びの道：AAAAAの道",
+      "Name": "Sakebi no Michi: AAAAA no Michi, Cries Road: AAAAA Road",
+      "Effects": "A",
+      "Events": "A Overflow",
+      "Connections": "{{Connection|Cries World|one_way_type=NoEntry}}",
+      "Map ID": "0125, 0126 }}"
+    },
+    "description": "AAAAA is an area accessible from Cries World."
+  },
+  "127": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "128": {
+    "name": "School",
+    "wiki": "https://yume.wiki/cold/School",
+    "mapIds": [
+      102,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      127,
+      128
+    ],
+    "metadata": {
+      "headercolor": "#F7E7D6",
+      "headerfontcolor": "#424131",
+      "image": "COLDSchool.png",
+      "JapaneseName": "学校",
+      "Name": "Gakkō, School",
+      "Effects": "Uniform",
+      "Events": "RUN",
+      "Collectibles": "Althea, Eric, Hirosae, Hua Ju, Kodama, Nagatsuki",
+      "NPCS": "The Blue-Jay, Nrutaz, Scarecrow, The Scrapper",
+      "Connections": "{{Connection|Rainy Street|one_way_type=NoEntry}}, {{Connection|Playground}}, {{Connection|Plants Hell|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1|speed=50}}, {{BGM|title=PeacefulSchoolNS_ZLD1|label=Rooftop|speed=50}},{{BGM|title=Pianoschool_ZLD|label=Outside|speed=50}}, {{BGM|title=class_nex|label=RUN event}}",
+      "Map ID": "0102, 0104, 0105, 0106, 0107, 0108, 0109, 0110, 0111, 0127, 0128 }}"
+    },
+    "description": "School is a world accessible from Rainy Street."
+  },
+  "129": {
+    "name": "Playground",
+    "wiki": "https://yume.wiki/cold/Playground",
+    "mapIds": [
+      129,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#4E8667",
+      "headerfontcolor": "#0D0D17",
+      "image": "COLDPlayground.png",
+      "JapaneseName": "遊び場",
+      "Name": "Asobi Ba, Playground",
+      "Effects": "Basketball",
+      "Events": "Fading Apparition, Basketball Attack",
+      "Collectibles": "Alex, Conrad",
+      "NPCS": "Apparition",
+      "Connections": "{{Connection|School}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1}}",
+      "Map ID": "0129, 0130 }}"
+    },
+    "description": "Playground is an area accessible from the outside section of School."
+  },
+  "130": {
+    "name": "Playground",
+    "wiki": "https://yume.wiki/cold/Playground",
+    "mapIds": [
+      129,
+      130
+    ],
+    "metadata": {
+      "headercolor": "#4E8667",
+      "headerfontcolor": "#0D0D17",
+      "image": "COLDPlayground.png",
+      "JapaneseName": "遊び場",
+      "Name": "Asobi Ba, Playground",
+      "Effects": "Basketball",
+      "Events": "Fading Apparition, Basketball Attack",
+      "Collectibles": "Alex, Conrad",
+      "NPCS": "Apparition",
+      "Connections": "{{Connection|School}}",
+      "BGM": "{{BGM|title=PeacefulSchool_ZLD1}}",
+      "Map ID": "0129, 0130 }}"
+    },
+    "description": "Playground is an area accessible from the outside section of School."
+  },
+  "131": {
+    "name": "Cries World",
+    "wiki": "https://yume.wiki/cold/Cries_World",
+    "mapIds": [
+      116,
+      131
+    ],
+    "metadata": {
+      "headercolor": "#101C31",
+      "headerfontcolor": "#2B9EBA",
+      "image": "COLDCriesWorld.png",
+      "JapaneseName": "叫び",
+      "Name": "Sakebi, Cries, 叫びの道, Sakebi no Michi, Cries Path",
+      "Collectibles": "Akira, Gizatsuki, Hazuki",
+      "Connections": "{{Connection|Workbook}}, {{Connection|AAAAA|one_way_type=NoReturn}}",
+      "Map ID": "0116, 0131 }}"
+    },
+    "description": "Cries World is a world accessible from a circular character lying on the ground in Workbook."
+  },
+  "132": {
+    "name": "ERROR",
+    "wiki": "https://yume.wiki/cold/ERROR",
+    "mapIds": [
+      118,
+      132
+    ],
+    "metadata": {
+      "headercolor": "#101C31",
+      "headerfontcolor": "#F7F3FF",
+      "image": "COLDERROR.png",
+      "JapaneseName": "偽FC：エラー",
+      "Name": "Nise FC: Erā, Fake FC: Error, 偽FC：横スクロール, Nise FC: Yoko-sukurōru, Fake FC: Sidescrolling",
+      "Events": "Game Over",
+      "Collectibles": "Muma",
+      "Connections": "{{Connection|Fake FC World|one_way_type=NoEntry}}",
+      "Map ID": "0118, 0132 }}"
+    },
+    "description": "ERROR is an area accessible from a black block in Fake FC World."
+  },
+  "133": {
+    "name": "Home",
+    "wiki": "https://yume.wiki/cold/Home",
+    "mapIds": [
+      2,
+      13,
+      95,
+      122,
+      133
+    ],
+    "metadata": {
+      "headercolor": "#D6D7E7",
+      "headerfontcolor": "#52414A",
+      "image": "COLDHome.png",
+      "JapaneseName": "現実部屋",
+      "Name": "Genjitsu Heya, Real Room, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Freeze to Death",
+      "Connections": "{{Connection|Begin|one_way_type=NoEntry}}, {{Connection|Snowy Nexus}}, {{Connection|Inside Box}}",
+      "BGM": "{{BGM|title=BonFire_rachelcatallo|speed=100|label=Saving the game}}, {{BGM|title=Untitled2_ros|speed=60|label=Ruin}}",
+      "Map ID": "0002, 0013, 0095, 0122, 0133 }}"
+    },
+    "description": "Home is where Aruben resides and where he starts off in the dream world."
+  },
+  "134": {
+    "name": "Study",
+    "wiki": "https://yume.wiki/cold/Study",
+    "mapIds": [
+      47,
+      59,
+      60,
+      117,
+      134,
+      135,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D94B2C",
+      "image": "COLDStudy.png",
+      "JapaneseName": "おべんきょう",
+      "Name": "Obenkyō, Study, おべんきょう通路, Obenkyō Tsūro, Study Path",
+      "Collectibles": "Aitsuki, Amora, Cygnus, James, Kubotsuki, Totsutsuki, Zakurotsuki",
+      "NPCS": "The Scrapper, Cone Crab",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Plants Hell}}",
+      "BGM": "{{BGM|title=class_nex}}",
+      "Map ID": "0047, 0059, 0060, 0117, 0134, 0135, 0136, 0137 }}"
+    },
+    "description": "Study is a world accessible from the orange door in Snowy Nexus."
+  },
+  "135": {
+    "name": "Study",
+    "wiki": "https://yume.wiki/cold/Study",
+    "mapIds": [
+      47,
+      59,
+      60,
+      117,
+      134,
+      135,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D94B2C",
+      "image": "COLDStudy.png",
+      "JapaneseName": "おべんきょう",
+      "Name": "Obenkyō, Study, おべんきょう通路, Obenkyō Tsūro, Study Path",
+      "Collectibles": "Aitsuki, Amora, Cygnus, James, Kubotsuki, Totsutsuki, Zakurotsuki",
+      "NPCS": "The Scrapper, Cone Crab",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Plants Hell}}",
+      "BGM": "{{BGM|title=class_nex}}",
+      "Map ID": "0047, 0059, 0060, 0117, 0134, 0135, 0136, 0137 }}"
+    },
+    "description": "Study is a world accessible from the orange door in Snowy Nexus."
+  },
+  "136": {
+    "name": "Study",
+    "wiki": "https://yume.wiki/cold/Study",
+    "mapIds": [
+      47,
+      59,
+      60,
+      117,
+      134,
+      135,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D94B2C",
+      "image": "COLDStudy.png",
+      "JapaneseName": "おべんきょう",
+      "Name": "Obenkyō, Study, おべんきょう通路, Obenkyō Tsūro, Study Path",
+      "Collectibles": "Aitsuki, Amora, Cygnus, James, Kubotsuki, Totsutsuki, Zakurotsuki",
+      "NPCS": "The Scrapper, Cone Crab",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Plants Hell}}",
+      "BGM": "{{BGM|title=class_nex}}",
+      "Map ID": "0047, 0059, 0060, 0117, 0134, 0135, 0136, 0137 }}"
+    },
+    "description": "Study is a world accessible from the orange door in Snowy Nexus."
+  },
+  "137": {
+    "name": "Study",
+    "wiki": "https://yume.wiki/cold/Study",
+    "mapIds": [
+      47,
+      59,
+      60,
+      117,
+      134,
+      135,
+      136,
+      137
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#D94B2C",
+      "image": "COLDStudy.png",
+      "JapaneseName": "おべんきょう",
+      "Name": "Obenkyō, Study, おべんきょう通路, Obenkyō Tsūro, Study Path",
+      "Collectibles": "Aitsuki, Amora, Cygnus, James, Kubotsuki, Totsutsuki, Zakurotsuki",
+      "NPCS": "The Scrapper, Cone Crab",
+      "Connections": "{{Connection|Snowy Nexus}}, {{Connection|Plants Hell}}",
+      "BGM": "{{BGM|title=class_nex}}",
+      "Map ID": "0047, 0059, 0060, 0117, 0134, 0135, 0136, 0137 }}"
+    },
+    "description": "Study is a world accessible from the orange door in Snowy Nexus."
+  }
+}

@@ -1,0 +1,1442 @@
+{
+  "4": {
+    "name": "Reshnha's Bedroom",
+    "wiki": "https://yume.wiki/cerasus/Reshnha%27s_Bedroom",
+    "mapIds": [
+      4,
+      5
+    ],
+    "metadata": {
+      "headercolor": "#d3eed3",
+      "headerfontcolor": "#fa6e79",
+      "image": "reshnha_bedroom.png",
+      "Map ID": "004, 005",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Achievement Room}}",
+      "NPCS": "}}"
+    },
+    "description": "Cerasus begins here, in Reshnha's bedroom, with Reshnha waking up lying on the floor with Stomidori's Letter at his side. While the Nexus is the center of the Dream World, this is where Reshnha begins his journey to return to the real world, and where he returns after certain events and when using Rambutan effect."
+  },
+  "5": {
+    "name": "Reshnha's Bedroom",
+    "wiki": "https://yume.wiki/cerasus/Reshnha%27s_Bedroom",
+    "mapIds": [
+      4,
+      5
+    ],
+    "metadata": {
+      "headercolor": "#d3eed3",
+      "headerfontcolor": "#fa6e79",
+      "image": "reshnha_bedroom.png",
+      "Map ID": "004, 005",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Achievement Room}}",
+      "NPCS": "}}"
+    },
+    "description": "Cerasus begins here, in Reshnha's bedroom, with Reshnha waking up lying on the floor with Stomidori's Letter at his side. While the Nexus is the center of the Dream World, this is where Reshnha begins his journey to return to the real world, and where he returns after certain events and when using Rambutan effect."
+  },
+  "6": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/cerasus/Nexus",
+    "mapIds": [
+      6
+    ],
+    "metadata": {
+      "image": "cerasus_nexus.png",
+      "headercolor": "#2E1D2A",
+      "headerfontcolor": "#D6BCC7",
+      "Connections": "{{Connection|Reshnha's Bedroom}}, {{Connection|Dead Techno Fields}}, {{Connection|X Street}}, {{Connection|Soicean Sepia}}, {{Connection|Nevula}}, {{Connection|D-W-Factory}}",
+      "Map ID": "6",
+      "VersionAdded": "}}"
+    },
+    "description": "The Nexus is the center of the Dream World, and the first location entered after exiting Reshnha's Bedroom. There are currently 5 locations accessible from here, excluding Reshnha's Bedroom. Each one has a small platform decorated with different items to indicate which world is being accessed."
+  },
+  "79": {
+    "name": "Bamboo Forest Maze",
+    "wiki": "https://yume.wiki/cerasus/Bamboo_Forest_Maze",
+    "mapIds": [
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#e2e697",
+      "headerfontcolor": "#1d4534",
+      "image": "Missing image data.png",
+      "Name": "Bamboo Forest",
+      "Collectibles": "Pwee Doll #1",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "79, 80",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bamboo Forest Maze is an area that serves as a simple small maze."
+  },
+  "80": {
+    "name": "Bamboo Forest Maze",
+    "wiki": "https://yume.wiki/cerasus/Bamboo_Forest_Maze",
+    "mapIds": [
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#e2e697",
+      "headerfontcolor": "#1d4534",
+      "image": "Missing image data.png",
+      "Name": "Bamboo Forest",
+      "Collectibles": "Pwee Doll #1",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "79, 80",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bamboo Forest Maze is an area that serves as a simple small maze."
+  },
+  "93": {
+    "name": "Industrial Tubes",
+    "wiki": "https://yume.wiki/cerasus/Industrial_Tubes",
+    "mapIds": [
+      93
+    ],
+    "metadata": {
+      "headercolor": "#cd295e",
+      "headerfontcolor": "#2c063e",
+      "image": "IndustrialTubes crs.png",
+      "Name": "Industrial Tubes",
+      "NPCS": "Wire-Man",
+      "Connections": "{{Connection|Dead Techno Fields}}, {{Connection|Heaven Temple}}, {{Connection|Azure Road}}",
+      "Map ID": "93 }}"
+    },
+    "description": "Industrial Tubes is an area accessible by going through a red door in Dead Techno Fields.  ==Features== This world is a small area resembling a series of long, labyrinthine corridors with red walls and floors. There are air vents and windows scattered throughout many of the passageways."
+  },
+  "106": {
+    "name": "Soicean Sepia",
+    "wiki": "https://yume.wiki/cerasus/Soicean_Sepia",
+    "mapIds": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "metadata": {
+      "title1": "Soicean Sepia",
+      "headercolor": "#e2b27e",
+      "headerfontcolor": "#2b2b45",
+      "image": "soi.PNG",
+      "NPCS": "Taryna, Lawry, Toriangu",
+      "BGM": ", (Toriangu Rooms), (Taryna's Room)",
+      "Map ID": "106, 107, 108, 109, 110, 111, 112",
+      "Connections": "Nexus, Rainy Tops, Flat Rock Wilderness }}"
+    },
+    "description": "Spicean Sepia is a large area consisting of many platforms connected by stairways, with windows scattered about the skyline. Some platforms contain rooms, and on the last platform is one containing a dark passageway that will lead to a spinning moon that will change the entrance of the passageway to the entrance of Rainy Tops. On another platform before this one is a fence shaped item that will transport Reshnha to the Flat Rock Wilderness once interacted with. Main Area The main area of this world is chock full of strange NPCs walking upon the sand colored platforms such as the Vremels with their flapping jaws, the strange living Dust Clouds, and the wonderful unkillable Pescongo found at one of the ends of the platform's paths. Toriangu Rooms There are also many rooms in this world, however 4 of them contain NPCs called Toriangu, who make chirping sounds when interacted with. These NPC's react differently based on which effect is equipped. If the Suit Effect is equipped, they will back away from Reshnha. If the Mushroom Effect is equipped, they will move quickly towards Reshnha and will make a longer chirp when interacted with. Each room is furnished like a house. The third room from the Nexus entrance has two doors, and has a TV inside. Interacting with this TV will show a random image from a selection of 5 images on the screen. CerasusTv1.png | \"안녕\" is Korean for Hello, Goodbye, or Peace... It seems all are fitting for this image. CerasusTv2.png | Oh boy, is this a hidden camera show? Is poor Reshnha being pranked? CerasusTv3.png | At ease at the edge of the city. tv4.png | Hello Stomidori! tv5.png | Taryna drawn with thick brushstrokes. Taryna's Room Taryna's room is the next room after the Toriangu room with a TV in it. She will be sitting here at her desk, making an expression based on what effect is equipped. If no effect is equipped, she will have a serious and bored expression. If the Suit Effect is equipped, she will have wide sparkling eyes and a small smile. If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will have a big grin and rapidly moving eyes. Menu Themes Interacting with Taryna allows you to change the games menu theme! There are many themes to choose from the start, and collecting notes will add more themes. Depending on which effect is equipped, her dialogue will also be different. If no effect is equipped, she will say \"Menu schemes here. I have a few available for you, Resh.\" before the selection menu appears, after choosing a theme she will say \"Good. See ya later, tall boy.\", and if no theme is chosen she will say \"Thanks for wasting my time, tall boy.\" If the Suit Effect is equipped, her starting dialogue will be the same, however if no theme is chosen she will say \"Try thinking more again.\". If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will say \"Oh my, I have some menu schemes available for that body of yours~\" before the selection menu appears, after choosing a theme she will say \"See ya later~\", and if no theme is chosen she will say \"Tell me when you've changed your mind!\" {| class=\"article-table\" !Theme !Appearance !Cancel Dialogue !Note |- |Default |File:Default.PNG |\"Guess it's too normal for you.\" | |- |Metallic Green |File:Green.PNG |\"Guess it's too green for you.\" | |- |Blue Squares |File:Square.PNG |\"Guess it's too geometrical for you.\" | |- |Star Shine |File:Star.PNG |\"Guess it's too girly for you.\" | |- |Retro Terminal |File:retro.PNG |\"Guess it's too old for you.\" | |- |Bright |File:Bright.PNG |\"Guess it's too colorful for you.\" | |- |Ruby |File:ruby.PNG |\"Guess it's too painful for you.\" |This theme is unlocked after collecting the Crimson Notes. |- |Purpura |File:purpura.PNG |\"Guess it's too uncertain for you.\" |This theme is unlocked after collecting the Royal Notes. |- |Verdant |File:verdant.PNG |\"Guess it's too scary for you.\" |This theme is unlocked after collecting the Emerald Notes. |- |Lapis |File:lapis.PNG |\"Guess it's too happy for you.\" |This theme is unlocked after collecting the Azure Notes. |- |Stomidori |File:stomi.PNG |\"Guess it's no Stomidori for you.\" |This theme is unlocked after collecting the Stomidori plushie from the Ufo Catcher in Paul's Tower. |- |Gilbert |File:gilbert.PNG |\"Oh thank god.\" |This theme is unlocked after collecting the Gilbert plushie from the Ufo Catcher in Paul's Tower. |- |Moirl |File:moirl.PNG |\"Guess it's no soul for you.\" |This theme is unlocked after collecting the Moirl plushie from the Ufo Catcher in Paul's Tower. |- |B.P. |File:BP.PNG |\"Mu\" |This theme is unlocked after collecting the B.P. plushie from the Ufo Catcher in Paul's Tower."
+  },
+  "107": {
+    "name": "Soicean Sepia",
+    "wiki": "https://yume.wiki/cerasus/Soicean_Sepia",
+    "mapIds": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "metadata": {
+      "title1": "Soicean Sepia",
+      "headercolor": "#e2b27e",
+      "headerfontcolor": "#2b2b45",
+      "image": "soi.PNG",
+      "NPCS": "Taryna, Lawry, Toriangu",
+      "BGM": ", (Toriangu Rooms), (Taryna's Room)",
+      "Map ID": "106, 107, 108, 109, 110, 111, 112",
+      "Connections": "Nexus, Rainy Tops, Flat Rock Wilderness }}"
+    },
+    "description": "Spicean Sepia is a large area consisting of many platforms connected by stairways, with windows scattered about the skyline. Some platforms contain rooms, and on the last platform is one containing a dark passageway that will lead to a spinning moon that will change the entrance of the passageway to the entrance of Rainy Tops. On another platform before this one is a fence shaped item that will transport Reshnha to the Flat Rock Wilderness once interacted with. Main Area The main area of this world is chock full of strange NPCs walking upon the sand colored platforms such as the Vremels with their flapping jaws, the strange living Dust Clouds, and the wonderful unkillable Pescongo found at one of the ends of the platform's paths. Toriangu Rooms There are also many rooms in this world, however 4 of them contain NPCs called Toriangu, who make chirping sounds when interacted with. These NPC's react differently based on which effect is equipped. If the Suit Effect is equipped, they will back away from Reshnha. If the Mushroom Effect is equipped, they will move quickly towards Reshnha and will make a longer chirp when interacted with. Each room is furnished like a house. The third room from the Nexus entrance has two doors, and has a TV inside. Interacting with this TV will show a random image from a selection of 5 images on the screen. CerasusTv1.png | \"안녕\" is Korean for Hello, Goodbye, or Peace... It seems all are fitting for this image. CerasusTv2.png | Oh boy, is this a hidden camera show? Is poor Reshnha being pranked? CerasusTv3.png | At ease at the edge of the city. tv4.png | Hello Stomidori! tv5.png | Taryna drawn with thick brushstrokes. Taryna's Room Taryna's room is the next room after the Toriangu room with a TV in it. She will be sitting here at her desk, making an expression based on what effect is equipped. If no effect is equipped, she will have a serious and bored expression. If the Suit Effect is equipped, she will have wide sparkling eyes and a small smile. If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will have a big grin and rapidly moving eyes. Menu Themes Interacting with Taryna allows you to change the games menu theme! There are many themes to choose from the start, and collecting notes will add more themes. Depending on which effect is equipped, her dialogue will also be different. If no effect is equipped, she will say \"Menu schemes here. I have a few available for you, Resh.\" before the selection menu appears, after choosing a theme she will say \"Good. See ya later, tall boy.\", and if no theme is chosen she will say \"Thanks for wasting my time, tall boy.\" If the Suit Effect is equipped, her starting dialogue will be the same, however if no theme is chosen she will say \"Try thinking more again.\". If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will say \"Oh my, I have some menu schemes available for that body of yours~\" before the selection menu appears, after choosing a theme she will say \"See ya later~\", and if no theme is chosen she will say \"Tell me when you've changed your mind!\" {| class=\"article-table\" !Theme !Appearance !Cancel Dialogue !Note |- |Default |File:Default.PNG |\"Guess it's too normal for you.\" | |- |Metallic Green |File:Green.PNG |\"Guess it's too green for you.\" | |- |Blue Squares |File:Square.PNG |\"Guess it's too geometrical for you.\" | |- |Star Shine |File:Star.PNG |\"Guess it's too girly for you.\" | |- |Retro Terminal |File:retro.PNG |\"Guess it's too old for you.\" | |- |Bright |File:Bright.PNG |\"Guess it's too colorful for you.\" | |- |Ruby |File:ruby.PNG |\"Guess it's too painful for you.\" |This theme is unlocked after collecting the Crimson Notes. |- |Purpura |File:purpura.PNG |\"Guess it's too uncertain for you.\" |This theme is unlocked after collecting the Royal Notes. |- |Verdant |File:verdant.PNG |\"Guess it's too scary for you.\" |This theme is unlocked after collecting the Emerald Notes. |- |Lapis |File:lapis.PNG |\"Guess it's too happy for you.\" |This theme is unlocked after collecting the Azure Notes. |- |Stomidori |File:stomi.PNG |\"Guess it's no Stomidori for you.\" |This theme is unlocked after collecting the Stomidori plushie from the Ufo Catcher in Paul's Tower. |- |Gilbert |File:gilbert.PNG |\"Oh thank god.\" |This theme is unlocked after collecting the Gilbert plushie from the Ufo Catcher in Paul's Tower. |- |Moirl |File:moirl.PNG |\"Guess it's no soul for you.\" |This theme is unlocked after collecting the Moirl plushie from the Ufo Catcher in Paul's Tower. |- |B.P. |File:BP.PNG |\"Mu\" |This theme is unlocked after collecting the B.P. plushie from the Ufo Catcher in Paul's Tower."
+  },
+  "108": {
+    "name": "Soicean Sepia",
+    "wiki": "https://yume.wiki/cerasus/Soicean_Sepia",
+    "mapIds": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "metadata": {
+      "title1": "Soicean Sepia",
+      "headercolor": "#e2b27e",
+      "headerfontcolor": "#2b2b45",
+      "image": "soi.PNG",
+      "NPCS": "Taryna, Lawry, Toriangu",
+      "BGM": ", (Toriangu Rooms), (Taryna's Room)",
+      "Map ID": "106, 107, 108, 109, 110, 111, 112",
+      "Connections": "Nexus, Rainy Tops, Flat Rock Wilderness }}"
+    },
+    "description": "Spicean Sepia is a large area consisting of many platforms connected by stairways, with windows scattered about the skyline. Some platforms contain rooms, and on the last platform is one containing a dark passageway that will lead to a spinning moon that will change the entrance of the passageway to the entrance of Rainy Tops. On another platform before this one is a fence shaped item that will transport Reshnha to the Flat Rock Wilderness once interacted with. Main Area The main area of this world is chock full of strange NPCs walking upon the sand colored platforms such as the Vremels with their flapping jaws, the strange living Dust Clouds, and the wonderful unkillable Pescongo found at one of the ends of the platform's paths. Toriangu Rooms There are also many rooms in this world, however 4 of them contain NPCs called Toriangu, who make chirping sounds when interacted with. These NPC's react differently based on which effect is equipped. If the Suit Effect is equipped, they will back away from Reshnha. If the Mushroom Effect is equipped, they will move quickly towards Reshnha and will make a longer chirp when interacted with. Each room is furnished like a house. The third room from the Nexus entrance has two doors, and has a TV inside. Interacting with this TV will show a random image from a selection of 5 images on the screen. CerasusTv1.png | \"안녕\" is Korean for Hello, Goodbye, or Peace... It seems all are fitting for this image. CerasusTv2.png | Oh boy, is this a hidden camera show? Is poor Reshnha being pranked? CerasusTv3.png | At ease at the edge of the city. tv4.png | Hello Stomidori! tv5.png | Taryna drawn with thick brushstrokes. Taryna's Room Taryna's room is the next room after the Toriangu room with a TV in it. She will be sitting here at her desk, making an expression based on what effect is equipped. If no effect is equipped, she will have a serious and bored expression. If the Suit Effect is equipped, she will have wide sparkling eyes and a small smile. If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will have a big grin and rapidly moving eyes. Menu Themes Interacting with Taryna allows you to change the games menu theme! There are many themes to choose from the start, and collecting notes will add more themes. Depending on which effect is equipped, her dialogue will also be different. If no effect is equipped, she will say \"Menu schemes here. I have a few available for you, Resh.\" before the selection menu appears, after choosing a theme she will say \"Good. See ya later, tall boy.\", and if no theme is chosen she will say \"Thanks for wasting my time, tall boy.\" If the Suit Effect is equipped, her starting dialogue will be the same, however if no theme is chosen she will say \"Try thinking more again.\". If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will say \"Oh my, I have some menu schemes available for that body of yours~\" before the selection menu appears, after choosing a theme she will say \"See ya later~\", and if no theme is chosen she will say \"Tell me when you've changed your mind!\" {| class=\"article-table\" !Theme !Appearance !Cancel Dialogue !Note |- |Default |File:Default.PNG |\"Guess it's too normal for you.\" | |- |Metallic Green |File:Green.PNG |\"Guess it's too green for you.\" | |- |Blue Squares |File:Square.PNG |\"Guess it's too geometrical for you.\" | |- |Star Shine |File:Star.PNG |\"Guess it's too girly for you.\" | |- |Retro Terminal |File:retro.PNG |\"Guess it's too old for you.\" | |- |Bright |File:Bright.PNG |\"Guess it's too colorful for you.\" | |- |Ruby |File:ruby.PNG |\"Guess it's too painful for you.\" |This theme is unlocked after collecting the Crimson Notes. |- |Purpura |File:purpura.PNG |\"Guess it's too uncertain for you.\" |This theme is unlocked after collecting the Royal Notes. |- |Verdant |File:verdant.PNG |\"Guess it's too scary for you.\" |This theme is unlocked after collecting the Emerald Notes. |- |Lapis |File:lapis.PNG |\"Guess it's too happy for you.\" |This theme is unlocked after collecting the Azure Notes. |- |Stomidori |File:stomi.PNG |\"Guess it's no Stomidori for you.\" |This theme is unlocked after collecting the Stomidori plushie from the Ufo Catcher in Paul's Tower. |- |Gilbert |File:gilbert.PNG |\"Oh thank god.\" |This theme is unlocked after collecting the Gilbert plushie from the Ufo Catcher in Paul's Tower. |- |Moirl |File:moirl.PNG |\"Guess it's no soul for you.\" |This theme is unlocked after collecting the Moirl plushie from the Ufo Catcher in Paul's Tower. |- |B.P. |File:BP.PNG |\"Mu\" |This theme is unlocked after collecting the B.P. plushie from the Ufo Catcher in Paul's Tower."
+  },
+  "109": {
+    "name": "Soicean Sepia",
+    "wiki": "https://yume.wiki/cerasus/Soicean_Sepia",
+    "mapIds": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "metadata": {
+      "title1": "Soicean Sepia",
+      "headercolor": "#e2b27e",
+      "headerfontcolor": "#2b2b45",
+      "image": "soi.PNG",
+      "NPCS": "Taryna, Lawry, Toriangu",
+      "BGM": ", (Toriangu Rooms), (Taryna's Room)",
+      "Map ID": "106, 107, 108, 109, 110, 111, 112",
+      "Connections": "Nexus, Rainy Tops, Flat Rock Wilderness }}"
+    },
+    "description": "Spicean Sepia is a large area consisting of many platforms connected by stairways, with windows scattered about the skyline. Some platforms contain rooms, and on the last platform is one containing a dark passageway that will lead to a spinning moon that will change the entrance of the passageway to the entrance of Rainy Tops. On another platform before this one is a fence shaped item that will transport Reshnha to the Flat Rock Wilderness once interacted with. Main Area The main area of this world is chock full of strange NPCs walking upon the sand colored platforms such as the Vremels with their flapping jaws, the strange living Dust Clouds, and the wonderful unkillable Pescongo found at one of the ends of the platform's paths. Toriangu Rooms There are also many rooms in this world, however 4 of them contain NPCs called Toriangu, who make chirping sounds when interacted with. These NPC's react differently based on which effect is equipped. If the Suit Effect is equipped, they will back away from Reshnha. If the Mushroom Effect is equipped, they will move quickly towards Reshnha and will make a longer chirp when interacted with. Each room is furnished like a house. The third room from the Nexus entrance has two doors, and has a TV inside. Interacting with this TV will show a random image from a selection of 5 images on the screen. CerasusTv1.png | \"안녕\" is Korean for Hello, Goodbye, or Peace... It seems all are fitting for this image. CerasusTv2.png | Oh boy, is this a hidden camera show? Is poor Reshnha being pranked? CerasusTv3.png | At ease at the edge of the city. tv4.png | Hello Stomidori! tv5.png | Taryna drawn with thick brushstrokes. Taryna's Room Taryna's room is the next room after the Toriangu room with a TV in it. She will be sitting here at her desk, making an expression based on what effect is equipped. If no effect is equipped, she will have a serious and bored expression. If the Suit Effect is equipped, she will have wide sparkling eyes and a small smile. If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will have a big grin and rapidly moving eyes. Menu Themes Interacting with Taryna allows you to change the games menu theme! There are many themes to choose from the start, and collecting notes will add more themes. Depending on which effect is equipped, her dialogue will also be different. If no effect is equipped, she will say \"Menu schemes here. I have a few available for you, Resh.\" before the selection menu appears, after choosing a theme she will say \"Good. See ya later, tall boy.\", and if no theme is chosen she will say \"Thanks for wasting my time, tall boy.\" If the Suit Effect is equipped, her starting dialogue will be the same, however if no theme is chosen she will say \"Try thinking more again.\". If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will say \"Oh my, I have some menu schemes available for that body of yours~\" before the selection menu appears, after choosing a theme she will say \"See ya later~\", and if no theme is chosen she will say \"Tell me when you've changed your mind!\" {| class=\"article-table\" !Theme !Appearance !Cancel Dialogue !Note |- |Default |File:Default.PNG |\"Guess it's too normal for you.\" | |- |Metallic Green |File:Green.PNG |\"Guess it's too green for you.\" | |- |Blue Squares |File:Square.PNG |\"Guess it's too geometrical for you.\" | |- |Star Shine |File:Star.PNG |\"Guess it's too girly for you.\" | |- |Retro Terminal |File:retro.PNG |\"Guess it's too old for you.\" | |- |Bright |File:Bright.PNG |\"Guess it's too colorful for you.\" | |- |Ruby |File:ruby.PNG |\"Guess it's too painful for you.\" |This theme is unlocked after collecting the Crimson Notes. |- |Purpura |File:purpura.PNG |\"Guess it's too uncertain for you.\" |This theme is unlocked after collecting the Royal Notes. |- |Verdant |File:verdant.PNG |\"Guess it's too scary for you.\" |This theme is unlocked after collecting the Emerald Notes. |- |Lapis |File:lapis.PNG |\"Guess it's too happy for you.\" |This theme is unlocked after collecting the Azure Notes. |- |Stomidori |File:stomi.PNG |\"Guess it's no Stomidori for you.\" |This theme is unlocked after collecting the Stomidori plushie from the Ufo Catcher in Paul's Tower. |- |Gilbert |File:gilbert.PNG |\"Oh thank god.\" |This theme is unlocked after collecting the Gilbert plushie from the Ufo Catcher in Paul's Tower. |- |Moirl |File:moirl.PNG |\"Guess it's no soul for you.\" |This theme is unlocked after collecting the Moirl plushie from the Ufo Catcher in Paul's Tower. |- |B.P. |File:BP.PNG |\"Mu\" |This theme is unlocked after collecting the B.P. plushie from the Ufo Catcher in Paul's Tower."
+  },
+  "110": {
+    "name": "Soicean Sepia",
+    "wiki": "https://yume.wiki/cerasus/Soicean_Sepia",
+    "mapIds": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "metadata": {
+      "title1": "Soicean Sepia",
+      "headercolor": "#e2b27e",
+      "headerfontcolor": "#2b2b45",
+      "image": "soi.PNG",
+      "NPCS": "Taryna, Lawry, Toriangu",
+      "BGM": ", (Toriangu Rooms), (Taryna's Room)",
+      "Map ID": "106, 107, 108, 109, 110, 111, 112",
+      "Connections": "Nexus, Rainy Tops, Flat Rock Wilderness }}"
+    },
+    "description": "Spicean Sepia is a large area consisting of many platforms connected by stairways, with windows scattered about the skyline. Some platforms contain rooms, and on the last platform is one containing a dark passageway that will lead to a spinning moon that will change the entrance of the passageway to the entrance of Rainy Tops. On another platform before this one is a fence shaped item that will transport Reshnha to the Flat Rock Wilderness once interacted with. Main Area The main area of this world is chock full of strange NPCs walking upon the sand colored platforms such as the Vremels with their flapping jaws, the strange living Dust Clouds, and the wonderful unkillable Pescongo found at one of the ends of the platform's paths. Toriangu Rooms There are also many rooms in this world, however 4 of them contain NPCs called Toriangu, who make chirping sounds when interacted with. These NPC's react differently based on which effect is equipped. If the Suit Effect is equipped, they will back away from Reshnha. If the Mushroom Effect is equipped, they will move quickly towards Reshnha and will make a longer chirp when interacted with. Each room is furnished like a house. The third room from the Nexus entrance has two doors, and has a TV inside. Interacting with this TV will show a random image from a selection of 5 images on the screen. CerasusTv1.png | \"안녕\" is Korean for Hello, Goodbye, or Peace... It seems all are fitting for this image. CerasusTv2.png | Oh boy, is this a hidden camera show? Is poor Reshnha being pranked? CerasusTv3.png | At ease at the edge of the city. tv4.png | Hello Stomidori! tv5.png | Taryna drawn with thick brushstrokes. Taryna's Room Taryna's room is the next room after the Toriangu room with a TV in it. She will be sitting here at her desk, making an expression based on what effect is equipped. If no effect is equipped, she will have a serious and bored expression. If the Suit Effect is equipped, she will have wide sparkling eyes and a small smile. If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will have a big grin and rapidly moving eyes. Menu Themes Interacting with Taryna allows you to change the games menu theme! There are many themes to choose from the start, and collecting notes will add more themes. Depending on which effect is equipped, her dialogue will also be different. If no effect is equipped, she will say \"Menu schemes here. I have a few available for you, Resh.\" before the selection menu appears, after choosing a theme she will say \"Good. See ya later, tall boy.\", and if no theme is chosen she will say \"Thanks for wasting my time, tall boy.\" If the Suit Effect is equipped, her starting dialogue will be the same, however if no theme is chosen she will say \"Try thinking more again.\". If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will say \"Oh my, I have some menu schemes available for that body of yours~\" before the selection menu appears, after choosing a theme she will say \"See ya later~\", and if no theme is chosen she will say \"Tell me when you've changed your mind!\" {| class=\"article-table\" !Theme !Appearance !Cancel Dialogue !Note |- |Default |File:Default.PNG |\"Guess it's too normal for you.\" | |- |Metallic Green |File:Green.PNG |\"Guess it's too green for you.\" | |- |Blue Squares |File:Square.PNG |\"Guess it's too geometrical for you.\" | |- |Star Shine |File:Star.PNG |\"Guess it's too girly for you.\" | |- |Retro Terminal |File:retro.PNG |\"Guess it's too old for you.\" | |- |Bright |File:Bright.PNG |\"Guess it's too colorful for you.\" | |- |Ruby |File:ruby.PNG |\"Guess it's too painful for you.\" |This theme is unlocked after collecting the Crimson Notes. |- |Purpura |File:purpura.PNG |\"Guess it's too uncertain for you.\" |This theme is unlocked after collecting the Royal Notes. |- |Verdant |File:verdant.PNG |\"Guess it's too scary for you.\" |This theme is unlocked after collecting the Emerald Notes. |- |Lapis |File:lapis.PNG |\"Guess it's too happy for you.\" |This theme is unlocked after collecting the Azure Notes. |- |Stomidori |File:stomi.PNG |\"Guess it's no Stomidori for you.\" |This theme is unlocked after collecting the Stomidori plushie from the Ufo Catcher in Paul's Tower. |- |Gilbert |File:gilbert.PNG |\"Oh thank god.\" |This theme is unlocked after collecting the Gilbert plushie from the Ufo Catcher in Paul's Tower. |- |Moirl |File:moirl.PNG |\"Guess it's no soul for you.\" |This theme is unlocked after collecting the Moirl plushie from the Ufo Catcher in Paul's Tower. |- |B.P. |File:BP.PNG |\"Mu\" |This theme is unlocked after collecting the B.P. plushie from the Ufo Catcher in Paul's Tower."
+  },
+  "111": {
+    "name": "Soicean Sepia",
+    "wiki": "https://yume.wiki/cerasus/Soicean_Sepia",
+    "mapIds": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "metadata": {
+      "title1": "Soicean Sepia",
+      "headercolor": "#e2b27e",
+      "headerfontcolor": "#2b2b45",
+      "image": "soi.PNG",
+      "NPCS": "Taryna, Lawry, Toriangu",
+      "BGM": ", (Toriangu Rooms), (Taryna's Room)",
+      "Map ID": "106, 107, 108, 109, 110, 111, 112",
+      "Connections": "Nexus, Rainy Tops, Flat Rock Wilderness }}"
+    },
+    "description": "Spicean Sepia is a large area consisting of many platforms connected by stairways, with windows scattered about the skyline. Some platforms contain rooms, and on the last platform is one containing a dark passageway that will lead to a spinning moon that will change the entrance of the passageway to the entrance of Rainy Tops. On another platform before this one is a fence shaped item that will transport Reshnha to the Flat Rock Wilderness once interacted with. Main Area The main area of this world is chock full of strange NPCs walking upon the sand colored platforms such as the Vremels with their flapping jaws, the strange living Dust Clouds, and the wonderful unkillable Pescongo found at one of the ends of the platform's paths. Toriangu Rooms There are also many rooms in this world, however 4 of them contain NPCs called Toriangu, who make chirping sounds when interacted with. These NPC's react differently based on which effect is equipped. If the Suit Effect is equipped, they will back away from Reshnha. If the Mushroom Effect is equipped, they will move quickly towards Reshnha and will make a longer chirp when interacted with. Each room is furnished like a house. The third room from the Nexus entrance has two doors, and has a TV inside. Interacting with this TV will show a random image from a selection of 5 images on the screen. CerasusTv1.png | \"안녕\" is Korean for Hello, Goodbye, or Peace... It seems all are fitting for this image. CerasusTv2.png | Oh boy, is this a hidden camera show? Is poor Reshnha being pranked? CerasusTv3.png | At ease at the edge of the city. tv4.png | Hello Stomidori! tv5.png | Taryna drawn with thick brushstrokes. Taryna's Room Taryna's room is the next room after the Toriangu room with a TV in it. She will be sitting here at her desk, making an expression based on what effect is equipped. If no effect is equipped, she will have a serious and bored expression. If the Suit Effect is equipped, she will have wide sparkling eyes and a small smile. If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will have a big grin and rapidly moving eyes. Menu Themes Interacting with Taryna allows you to change the games menu theme! There are many themes to choose from the start, and collecting notes will add more themes. Depending on which effect is equipped, her dialogue will also be different. If no effect is equipped, she will say \"Menu schemes here. I have a few available for you, Resh.\" before the selection menu appears, after choosing a theme she will say \"Good. See ya later, tall boy.\", and if no theme is chosen she will say \"Thanks for wasting my time, tall boy.\" If the Suit Effect is equipped, her starting dialogue will be the same, however if no theme is chosen she will say \"Try thinking more again.\". If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will say \"Oh my, I have some menu schemes available for that body of yours~\" before the selection menu appears, after choosing a theme she will say \"See ya later~\", and if no theme is chosen she will say \"Tell me when you've changed your mind!\" {| class=\"article-table\" !Theme !Appearance !Cancel Dialogue !Note |- |Default |File:Default.PNG |\"Guess it's too normal for you.\" | |- |Metallic Green |File:Green.PNG |\"Guess it's too green for you.\" | |- |Blue Squares |File:Square.PNG |\"Guess it's too geometrical for you.\" | |- |Star Shine |File:Star.PNG |\"Guess it's too girly for you.\" | |- |Retro Terminal |File:retro.PNG |\"Guess it's too old for you.\" | |- |Bright |File:Bright.PNG |\"Guess it's too colorful for you.\" | |- |Ruby |File:ruby.PNG |\"Guess it's too painful for you.\" |This theme is unlocked after collecting the Crimson Notes. |- |Purpura |File:purpura.PNG |\"Guess it's too uncertain for you.\" |This theme is unlocked after collecting the Royal Notes. |- |Verdant |File:verdant.PNG |\"Guess it's too scary for you.\" |This theme is unlocked after collecting the Emerald Notes. |- |Lapis |File:lapis.PNG |\"Guess it's too happy for you.\" |This theme is unlocked after collecting the Azure Notes. |- |Stomidori |File:stomi.PNG |\"Guess it's no Stomidori for you.\" |This theme is unlocked after collecting the Stomidori plushie from the Ufo Catcher in Paul's Tower. |- |Gilbert |File:gilbert.PNG |\"Oh thank god.\" |This theme is unlocked after collecting the Gilbert plushie from the Ufo Catcher in Paul's Tower. |- |Moirl |File:moirl.PNG |\"Guess it's no soul for you.\" |This theme is unlocked after collecting the Moirl plushie from the Ufo Catcher in Paul's Tower. |- |B.P. |File:BP.PNG |\"Mu\" |This theme is unlocked after collecting the B.P. plushie from the Ufo Catcher in Paul's Tower."
+  },
+  "112": {
+    "name": "Soicean Sepia",
+    "wiki": "https://yume.wiki/cerasus/Soicean_Sepia",
+    "mapIds": [
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112
+    ],
+    "metadata": {
+      "title1": "Soicean Sepia",
+      "headercolor": "#e2b27e",
+      "headerfontcolor": "#2b2b45",
+      "image": "soi.PNG",
+      "NPCS": "Taryna, Lawry, Toriangu",
+      "BGM": ", (Toriangu Rooms), (Taryna's Room)",
+      "Map ID": "106, 107, 108, 109, 110, 111, 112",
+      "Connections": "Nexus, Rainy Tops, Flat Rock Wilderness }}"
+    },
+    "description": "Spicean Sepia is a large area consisting of many platforms connected by stairways, with windows scattered about the skyline. Some platforms contain rooms, and on the last platform is one containing a dark passageway that will lead to a spinning moon that will change the entrance of the passageway to the entrance of Rainy Tops. On another platform before this one is a fence shaped item that will transport Reshnha to the Flat Rock Wilderness once interacted with. Main Area The main area of this world is chock full of strange NPCs walking upon the sand colored platforms such as the Vremels with their flapping jaws, the strange living Dust Clouds, and the wonderful unkillable Pescongo found at one of the ends of the platform's paths. Toriangu Rooms There are also many rooms in this world, however 4 of them contain NPCs called Toriangu, who make chirping sounds when interacted with. These NPC's react differently based on which effect is equipped. If the Suit Effect is equipped, they will back away from Reshnha. If the Mushroom Effect is equipped, they will move quickly towards Reshnha and will make a longer chirp when interacted with. Each room is furnished like a house. The third room from the Nexus entrance has two doors, and has a TV inside. Interacting with this TV will show a random image from a selection of 5 images on the screen. CerasusTv1.png | \"안녕\" is Korean for Hello, Goodbye, or Peace... It seems all are fitting for this image. CerasusTv2.png | Oh boy, is this a hidden camera show? Is poor Reshnha being pranked? CerasusTv3.png | At ease at the edge of the city. tv4.png | Hello Stomidori! tv5.png | Taryna drawn with thick brushstrokes. Taryna's Room Taryna's room is the next room after the Toriangu room with a TV in it. She will be sitting here at her desk, making an expression based on what effect is equipped. If no effect is equipped, she will have a serious and bored expression. If the Suit Effect is equipped, she will have wide sparkling eyes and a small smile. If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will have a big grin and rapidly moving eyes. Menu Themes Interacting with Taryna allows you to change the games menu theme! There are many themes to choose from the start, and collecting notes will add more themes. Depending on which effect is equipped, her dialogue will also be different. If no effect is equipped, she will say \"Menu schemes here. I have a few available for you, Resh.\" before the selection menu appears, after choosing a theme she will say \"Good. See ya later, tall boy.\", and if no theme is chosen she will say \"Thanks for wasting my time, tall boy.\" If the Suit Effect is equipped, her starting dialogue will be the same, however if no theme is chosen she will say \"Try thinking more again.\". If the Seraph, Rambutan, Swim Tube, Mushroom, Bowler, or Kanudog effects are equipped, she will say \"Oh my, I have some menu schemes available for that body of yours~\" before the selection menu appears, after choosing a theme she will say \"See ya later~\", and if no theme is chosen she will say \"Tell me when you've changed your mind!\" {| class=\"article-table\" !Theme !Appearance !Cancel Dialogue !Note |- |Default |File:Default.PNG |\"Guess it's too normal for you.\" | |- |Metallic Green |File:Green.PNG |\"Guess it's too green for you.\" | |- |Blue Squares |File:Square.PNG |\"Guess it's too geometrical for you.\" | |- |Star Shine |File:Star.PNG |\"Guess it's too girly for you.\" | |- |Retro Terminal |File:retro.PNG |\"Guess it's too old for you.\" | |- |Bright |File:Bright.PNG |\"Guess it's too colorful for you.\" | |- |Ruby |File:ruby.PNG |\"Guess it's too painful for you.\" |This theme is unlocked after collecting the Crimson Notes. |- |Purpura |File:purpura.PNG |\"Guess it's too uncertain for you.\" |This theme is unlocked after collecting the Royal Notes. |- |Verdant |File:verdant.PNG |\"Guess it's too scary for you.\" |This theme is unlocked after collecting the Emerald Notes. |- |Lapis |File:lapis.PNG |\"Guess it's too happy for you.\" |This theme is unlocked after collecting the Azure Notes. |- |Stomidori |File:stomi.PNG |\"Guess it's no Stomidori for you.\" |This theme is unlocked after collecting the Stomidori plushie from the Ufo Catcher in Paul's Tower. |- |Gilbert |File:gilbert.PNG |\"Oh thank god.\" |This theme is unlocked after collecting the Gilbert plushie from the Ufo Catcher in Paul's Tower. |- |Moirl |File:moirl.PNG |\"Guess it's no soul for you.\" |This theme is unlocked after collecting the Moirl plushie from the Ufo Catcher in Paul's Tower. |- |B.P. |File:BP.PNG |\"Mu\" |This theme is unlocked after collecting the B.P. plushie from the Ufo Catcher in Paul's Tower."
+  },
+  "116": {
+    "name": "Achievement Room",
+    "wiki": "https://yume.wiki/cerasus/Achievement_Room",
+    "mapIds": [
+      116
+    ],
+    "metadata": {
+      "title1": "Achievement Room",
+      "Connections": "{{Connection|Reshnha's Bedroom}}",
+      "headercolor": "#b0a7b8",
+      "headerfontcolor": "#ec273f",
+      "image": "!achievementroomreshnha.png",
+      "Map ID": "116 }}"
+    },
+    "description": "The Achievement Room is a room accessible from Reshnha's bedroom via the rightmost door. This room is different from Reshnha's Bedroom, containing a stained glass window of an unknown figure, trees with red blossoms, and several computer screens. Two of these computers can be interacted with, giving access to the Mailbox and the Picture Gallery."
+  },
+  "117": {
+    "name": "Submarine Fields",
+    "wiki": "https://yume.wiki/cerasus/Submarine_Fields",
+    "mapIds": [
+      117
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#3a3277",
+      "image": "Missing image data.png",
+      "Name": "Submarine",
+      "Effects": "Pool Ring",
+      "Events": "(TBA)",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "117 }}"
+    },
+    "description": null
+  },
+  "144": {
+    "name": "Museum",
+    "wiki": "https://yume.wiki/cerasus/Museum",
+    "mapIds": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#e2e2e2",
+      "headerfontcolor": "#9e4f4d",
+      "image": "Missing image data.png",
+      "Name": "Museum",
+      "Collectibles": "(TBA)",
+      "Events": "(TBA)",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "144, 145, 146, 147, 148, 149 }}"
+    },
+    "description": null
+  },
+  "145": {
+    "name": "Museum",
+    "wiki": "https://yume.wiki/cerasus/Museum",
+    "mapIds": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#e2e2e2",
+      "headerfontcolor": "#9e4f4d",
+      "image": "Missing image data.png",
+      "Name": "Museum",
+      "Collectibles": "(TBA)",
+      "Events": "(TBA)",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "144, 145, 146, 147, 148, 149 }}"
+    },
+    "description": null
+  },
+  "146": {
+    "name": "Museum",
+    "wiki": "https://yume.wiki/cerasus/Museum",
+    "mapIds": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#e2e2e2",
+      "headerfontcolor": "#9e4f4d",
+      "image": "Missing image data.png",
+      "Name": "Museum",
+      "Collectibles": "(TBA)",
+      "Events": "(TBA)",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "144, 145, 146, 147, 148, 149 }}"
+    },
+    "description": null
+  },
+  "147": {
+    "name": "Museum",
+    "wiki": "https://yume.wiki/cerasus/Museum",
+    "mapIds": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#e2e2e2",
+      "headerfontcolor": "#9e4f4d",
+      "image": "Missing image data.png",
+      "Name": "Museum",
+      "Collectibles": "(TBA)",
+      "Events": "(TBA)",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "144, 145, 146, 147, 148, 149 }}"
+    },
+    "description": null
+  },
+  "148": {
+    "name": "Museum",
+    "wiki": "https://yume.wiki/cerasus/Museum",
+    "mapIds": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#e2e2e2",
+      "headerfontcolor": "#9e4f4d",
+      "image": "Missing image data.png",
+      "Name": "Museum",
+      "Collectibles": "(TBA)",
+      "Events": "(TBA)",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "144, 145, 146, 147, 148, 149 }}"
+    },
+    "description": null
+  },
+  "149": {
+    "name": "Museum",
+    "wiki": "https://yume.wiki/cerasus/Museum",
+    "mapIds": [
+      144,
+      145,
+      146,
+      147,
+      148,
+      149
+    ],
+    "metadata": {
+      "headercolor": "#e2e2e2",
+      "headerfontcolor": "#9e4f4d",
+      "image": "Missing image data.png",
+      "Name": "Museum",
+      "Collectibles": "(TBA)",
+      "Events": "(TBA)",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "144, 145, 146, 147, 148, 149 }}"
+    },
+    "description": null
+  },
+  "157": {
+    "name": "Pink Café",
+    "wiki": "https://yume.wiki/cerasus/Pink_Caf%C3%A9",
+    "mapIds": [
+      157
+    ],
+    "metadata": {
+      "headercolor": "#460e2b",
+      "headerfontcolor": "#ff8274",
+      "image": "Missing image data.png",
+      "Name": "P-Café",
+      "Collectibles": "(TBA)",
+      "Events": "(TBA)",
+      "NPCS": "Gilbert",
+      "Connections": "{{Connection|D-W-Factory|effects_needed=Seraph}}",
+      "BGM": "(TBA)",
+      "Map ID": "157 }}"
+    },
+    "description": null
+  },
+  "163": {
+    "name": "Monochrome Lily Pads",
+    "wiki": "https://yume.wiki/cerasus/Monochrome_Lily_Pads",
+    "mapIds": [
+      163
+    ],
+    "metadata": {
+      "headercolor": "#f0f6f0",
+      "headerfontcolor": "#222323",
+      "image": "Missing image data.png",
+      "Name": "Lilypads",
+      "Effects": "Kanudog",
+      "Collectibles": "(TBA)",
+      "Events": "Kanudog Hunt",
+      "NPCS": "Jorgeshroom, Kanudogs",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "163, 163 }}"
+    },
+    "description": null
+  },
+  "192": {
+    "name": "Heaven Temple",
+    "wiki": "https://yume.wiki/cerasus/Heaven_Temple",
+    "mapIds": [
+      192,
+      193,
+      194,
+      195
+    ],
+    "metadata": {
+      "headercolor": "#fed5be",
+      "headerfontcolor": "#005845",
+      "image": "Missing image data.png",
+      "Name": "Distant Temple",
+      "Effects": "Seraph",
+      "Collectibles": "(TBA)",
+      "Events": "Seraph Awakening, Seraph's Flight",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "192, 193, 194, 195",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "193": {
+    "name": "Heaven Temple",
+    "wiki": "https://yume.wiki/cerasus/Heaven_Temple",
+    "mapIds": [
+      192,
+      193,
+      194,
+      195
+    ],
+    "metadata": {
+      "headercolor": "#fed5be",
+      "headerfontcolor": "#005845",
+      "image": "Missing image data.png",
+      "Name": "Distant Temple",
+      "Effects": "Seraph",
+      "Collectibles": "(TBA)",
+      "Events": "Seraph Awakening, Seraph's Flight",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "192, 193, 194, 195",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "194": {
+    "name": "Heaven Temple",
+    "wiki": "https://yume.wiki/cerasus/Heaven_Temple",
+    "mapIds": [
+      192,
+      193,
+      194,
+      195
+    ],
+    "metadata": {
+      "headercolor": "#fed5be",
+      "headerfontcolor": "#005845",
+      "image": "Missing image data.png",
+      "Name": "Distant Temple",
+      "Effects": "Seraph",
+      "Collectibles": "(TBA)",
+      "Events": "Seraph Awakening, Seraph's Flight",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "192, 193, 194, 195",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "195": {
+    "name": "Heaven Temple",
+    "wiki": "https://yume.wiki/cerasus/Heaven_Temple",
+    "mapIds": [
+      192,
+      193,
+      194,
+      195
+    ],
+    "metadata": {
+      "headercolor": "#fed5be",
+      "headerfontcolor": "#005845",
+      "image": "Missing image data.png",
+      "Name": "Distant Temple",
+      "Effects": "Seraph",
+      "Collectibles": "(TBA)",
+      "Events": "Seraph Awakening, Seraph's Flight",
+      "NPCS": "(TBA)",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "192, 193, 194, 195",
+      "VersionAdded": "}}"
+    },
+    "description": null
+  },
+  "198": {
+    "name": "Windowplane",
+    "wiki": "https://yume.wiki/cerasus/Windowplane",
+    "mapIds": [
+      198,
+      199
+    ],
+    "metadata": {
+      "headercolor": "#ff34c8",
+      "headerfontcolor": "#ffff04",
+      "image": "Missing image data.png",
+      "Name": "Windowplane",
+      "Collectibles": "Gallery Image",
+      "Events": "Bluescreen of (Not) Death, Talk to Meat!",
+      "NPCS": "Meatboyo",
+      "Connections": "TBA",
+      "BGM": "TBA",
+      "Map ID": "198, 199 }}"
+    },
+    "description": null
+  },
+  "199": {
+    "name": "Windowplane",
+    "wiki": "https://yume.wiki/cerasus/Windowplane",
+    "mapIds": [
+      198,
+      199
+    ],
+    "metadata": {
+      "headercolor": "#ff34c8",
+      "headerfontcolor": "#ffff04",
+      "image": "Missing image data.png",
+      "Name": "Windowplane",
+      "Collectibles": "Gallery Image",
+      "Events": "Bluescreen of (Not) Death, Talk to Meat!",
+      "NPCS": "Meatboyo",
+      "Connections": "TBA",
+      "BGM": "TBA",
+      "Map ID": "198, 199 }}"
+    },
+    "description": null
+  },
+  "211": {
+    "name": "Manjaa's Beach",
+    "wiki": "https://yume.wiki/cerasus/Manjaa%27s_Beach",
+    "mapIds": [
+      211,
+      212,
+      213,
+      214
+    ],
+    "metadata": {
+      "headercolor": "#14121d",
+      "headerfontcolor": "#f1f2ff",
+      "image": "Missing image data.png",
+      "Name": "Manjaa's Beach",
+      "Collectibles": "Gallery Image #35",
+      "NPCS": "Manjaa",
+      "Connections": "{{Connection|White Rooftops}}",
+      "BGM": "TBA",
+      "Map ID": "211, 212, 213, 214",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Manjaa's Beach''' is an area accessible from White Rooftops."
+  },
+  "212": {
+    "name": "Manjaa's Beach",
+    "wiki": "https://yume.wiki/cerasus/Manjaa%27s_Beach",
+    "mapIds": [
+      211,
+      212,
+      213,
+      214
+    ],
+    "metadata": {
+      "headercolor": "#14121d",
+      "headerfontcolor": "#f1f2ff",
+      "image": "Missing image data.png",
+      "Name": "Manjaa's Beach",
+      "Collectibles": "Gallery Image #35",
+      "NPCS": "Manjaa",
+      "Connections": "{{Connection|White Rooftops}}",
+      "BGM": "TBA",
+      "Map ID": "211, 212, 213, 214",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Manjaa's Beach''' is an area accessible from White Rooftops."
+  },
+  "213": {
+    "name": "Manjaa's Beach",
+    "wiki": "https://yume.wiki/cerasus/Manjaa%27s_Beach",
+    "mapIds": [
+      211,
+      212,
+      213,
+      214
+    ],
+    "metadata": {
+      "headercolor": "#14121d",
+      "headerfontcolor": "#f1f2ff",
+      "image": "Missing image data.png",
+      "Name": "Manjaa's Beach",
+      "Collectibles": "Gallery Image #35",
+      "NPCS": "Manjaa",
+      "Connections": "{{Connection|White Rooftops}}",
+      "BGM": "TBA",
+      "Map ID": "211, 212, 213, 214",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Manjaa's Beach''' is an area accessible from White Rooftops."
+  },
+  "214": {
+    "name": "Manjaa's Beach",
+    "wiki": "https://yume.wiki/cerasus/Manjaa%27s_Beach",
+    "mapIds": [
+      211,
+      212,
+      213,
+      214
+    ],
+    "metadata": {
+      "headercolor": "#14121d",
+      "headerfontcolor": "#f1f2ff",
+      "image": "Missing image data.png",
+      "Name": "Manjaa's Beach",
+      "Collectibles": "Gallery Image #35",
+      "NPCS": "Manjaa",
+      "Connections": "{{Connection|White Rooftops}}",
+      "BGM": "TBA",
+      "Map ID": "211, 212, 213, 214",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Manjaa's Beach''' is an area accessible from White Rooftops."
+  },
+  "217": {
+    "name": "Wallas' Lunches",
+    "wiki": "https://yume.wiki/cerasus/Wallas%27_Lunches",
+    "mapIds": [
+      217
+    ],
+    "metadata": {
+      "headercolor": "#e06b51",
+      "headerfontcolor": "#ffffe0",
+      "image": "Missing image data.png",
+      "Name": "WALLAS' LUNCHES",
+      "Collectibles": "(TBA)",
+      "Events": "(TBA)",
+      "NPCS": "Meatboyo, Liam",
+      "Connections": "(TBA)",
+      "BGM": "(TBA)",
+      "Map ID": "217 }}"
+    },
+    "description": null
+  },
+  "228": {
+    "name": "Paul's Tower",
+    "wiki": "https://yume.wiki/cerasus/Paul%27s_Tower",
+    "mapIds": [
+      228
+    ],
+    "metadata": {
+      "headercolor": "#2f233f",
+      "headerfontcolor": "#20b0f0",
+      "image": "Missing image data.png",
+      "Name": "Paul Loading",
+      "Collectibles": "Gallery Image #31, Stomidori Menu Theme, Gilbert Menu Theme, Moirl Menu Theme, B.P. Menu Theme",
+      "Events": "(TBA)",
+      "NPCS": "(N/A)",
+      "Connections": "(TBA)",
+      "BGM": "{{BGM|title=Those Blocks of Ours|filename=ThoseBlocksofOurs.ogg}}",
+      "Map ID": "228",
+      "VersionAdded": "}}"
+    },
+    "description": "'''Paul's Tower' is an area in Cerasus''."
+  },
+  "357": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "358": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "359": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "360": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "361": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "362": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "363": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "364": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "365": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "366": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "367": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "368": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "369": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "370": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "371": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "372": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  },
+  "373": {
+    "name": "Glowquarium",
+    "wiki": "https://yume.wiki/cerasus/Glowquarium",
+    "mapIds": [
+      357,
+      358,
+      359,
+      360,
+      361,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      368,
+      369,
+      370,
+      371,
+      372,
+      373
+    ],
+    "metadata": {
+      "headercolor": "#86f1d6",
+      "headerfontcolor": "#fe483c",
+      "image": "Missing image data.png",
+      "Name": "TBA",
+      "Effects": "N/A",
+      "Collectibles": "N/A",
+      "Events": "Arcade Cabinets",
+      "NPCS": "Bottle of Sin.",
+      "Connections": "{{Connection|Dead Techno Fields}}",
+      "BGM": "TBA",
+      "Map ID": "357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373",
+      "VersionAdded": "Trunk",
+      "Contributing": "}}"
+    },
+    "description": "The Glowquarium is an area accessible from Dead Techno Fields."
+  }
+}

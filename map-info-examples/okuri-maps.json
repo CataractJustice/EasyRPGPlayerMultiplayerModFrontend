@@ -1,0 +1,1198 @@
+{
+  "1": {
+    "name": "Debug Room",
+    "wiki": "https://yume.wiki/okuri/Debug_Room",
+    "mapIds": [
+      1
+    ],
+    "metadata": {
+      "headercolor": "#ECE4E0",
+      "headerfontcolor": "#574B52",
+      "Effects": "All",
+      "Connections": "{{Connection|My Room|one_way_type=NoEntry}}, {{Connection|Calendar|one_way_type=NoReturn}}, {{Connection|Row of Cherryblossom Trees|one_way_type=NoReturn}}, {{Connection|Smoky Sand|one_way_type=NoReturn}}, {{Connection|Ceremony|one_way_type=NoReturn}}, {{Connection|Forest of Eyes|one_way_type=NoReturn}}, {{Connection|Maple Pattern|one_way_type=NoReturn}}, {{Connection|Veranda|one_way_type=NoReturn}}, {{Connection|Bus Stop|one_way_type=NoReturn}}, {{Connection|Seaside Town|one_way_type=NoReturn}}",
+      "Map ID": "0001 }}"
+    },
+    "description": "Debug Room is Okuri's debug room, which is normally inaccessible."
+  },
+  "3": {
+    "name": "My Room",
+    "wiki": "https://yume.wiki/okuri/My_Room",
+    "mapIds": [
+      3,
+      4,
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#ECE4E0",
+      "headerfontcolor": "#574B52",
+      "image": "Okuri_myRoom.png",
+      "caption": "Mitsuki's room during daytime.",
+      "JapaneseName": "自室",
+      "Name": "Jishitsu, My Room, 夢自室, Yume Jishitsu, My Room in Dream, 自宅, Jitaku, Home",
+      "Events": "Endings, Flower Dream",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0003 (Room), 0004 (Room while dreaming), 0008, 0009 (Home) }}"
+    },
+    "description": "My Room is where Mitsuki resides."
+  },
+  "4": {
+    "name": "My Room",
+    "wiki": "https://yume.wiki/okuri/My_Room",
+    "mapIds": [
+      3,
+      4,
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#ECE4E0",
+      "headerfontcolor": "#574B52",
+      "image": "Okuri_myRoom.png",
+      "caption": "Mitsuki's room during daytime.",
+      "JapaneseName": "自室",
+      "Name": "Jishitsu, My Room, 夢自室, Yume Jishitsu, My Room in Dream, 自宅, Jitaku, Home",
+      "Events": "Endings, Flower Dream",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0003 (Room), 0004 (Room while dreaming), 0008, 0009 (Home) }}"
+    },
+    "description": "My Room is where Mitsuki resides."
+  },
+  "6": {
+    "name": "Calendar",
+    "wiki": "https://yume.wiki/okuri/Calendar",
+    "mapIds": [
+      6
+    ],
+    "metadata": {
+      "headercolor": "#EBE3B9",
+      "headerfontcolor": "#5C4972",
+      "image": "Okuri_Calendar.png",
+      "JapaneseName": "扉部屋",
+      "Name": "Tobirabeya, Door Room",
+      "Connections": "{{Connection|My Room}}, {{Connection|Reed Bed}}, {{Connection|Chrysanthemums and Water Surface}}, {{Connection|Field of Sunflowers}}, {{Connection|Row of Cherryblossom Trees}}, {{Connection|Ceremony|one_way_type=NoEntry}}",
+      "Map ID": "0006 }}"
+    },
+    "description": "Calendar is the main hub of Mitsuki's dream world, accessible from the door in My Room."
+  },
+  "8": {
+    "name": "My Room",
+    "wiki": "https://yume.wiki/okuri/My_Room",
+    "mapIds": [
+      3,
+      4,
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#ECE4E0",
+      "headerfontcolor": "#574B52",
+      "image": "Okuri_myRoom.png",
+      "caption": "Mitsuki's room during daytime.",
+      "JapaneseName": "自室",
+      "Name": "Jishitsu, My Room, 夢自室, Yume Jishitsu, My Room in Dream, 自宅, Jitaku, Home",
+      "Events": "Endings, Flower Dream",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0003 (Room), 0004 (Room while dreaming), 0008, 0009 (Home) }}"
+    },
+    "description": "My Room is where Mitsuki resides."
+  },
+  "9": {
+    "name": "My Room",
+    "wiki": "https://yume.wiki/okuri/My_Room",
+    "mapIds": [
+      3,
+      4,
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#ECE4E0",
+      "headerfontcolor": "#574B52",
+      "image": "Okuri_myRoom.png",
+      "caption": "Mitsuki's room during daytime.",
+      "JapaneseName": "自室",
+      "Name": "Jishitsu, My Room, 夢自室, Yume Jishitsu, My Room in Dream, 自宅, Jitaku, Home",
+      "Events": "Endings, Flower Dream",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0003 (Room), 0004 (Room while dreaming), 0008, 0009 (Home) }}"
+    },
+    "description": "My Room is where Mitsuki resides."
+  },
+  "11": {
+    "name": "Reed Bed",
+    "wiki": "https://yume.wiki/okuri/Reed_Bed",
+    "mapIds": [
+      11,
+      26
+    ],
+    "metadata": {
+      "headercolor": "#C6B981",
+      "headerfontcolor": "#564345",
+      "image": "Okuri_ReedBed.png",
+      "JapaneseName": "葦の水辺",
+      "Name": "Ashi no Mizube, Reed Bed",
+      "Effects": "Crane",
+      "Events": "Crane's Flight",
+      "NPCS": "Crane",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Town}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0011, 0026 }}"
+    },
+    "description": "Reed Bed is an area accessible from the yellow door in Calendar."
+  },
+  "12": {
+    "name": "Bus Stop",
+    "wiki": "https://yume.wiki/okuri/Bus_Stop",
+    "mapIds": [
+      12,
+      29,
+      43
+    ],
+    "metadata": {
+      "headercolor": "#DBE6ED",
+      "headerfontcolor": "#4F6396",
+      "image": "Okuri_BusStop.png",
+      "JapaneseName": "バス停",
+      "Name": "Basutei, Bus Stop, 氷柱道, Tsurara Michi, Icicle Road",
+      "Effects": "Snow",
+      "Events": "Snow Storm",
+      "Connections": "{{Connection|Town}}, {{Connection|Maze}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0012, 0029, 0043 }}"
+    },
+    "description": "Bus Stop is an area accessible from one of the houses with a yellow roof in Town."
+  },
+  "13": {
+    "name": "Garden",
+    "wiki": "https://yume.wiki/okuri/Garden",
+    "mapIds": [
+      13
+    ],
+    "metadata": {
+      "headercolor": "#E1E1E4",
+      "headerfontcolor": "#49695E",
+      "image": "Okuri_Garden.png",
+      "JapaneseName": "庭",
+      "Name": "Niwa, Garden",
+      "Effects": "Fuki Shoot",
+      "Events": "Fuki Shoot Harvesting",
+      "Connections": "{{Connection|Maze}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0013 }}"
+    },
+    "description": "Garden is an area accessible from the bell passage in Maze."
+  },
+  "14": {
+    "name": "Row of Cherryblossom Trees",
+    "wiki": "https://yume.wiki/okuri/Row_of_Cherryblossom_Trees",
+    "mapIds": [
+      14,
+      23
+    ],
+    "metadata": {
+      "headercolor": "#F5DFF2",
+      "headerfontcolor": "#765F7B",
+      "image": "Okuri_CherryblossomTrees.png",
+      "JapaneseName": "桜並木",
+      "Name": "Sakura Namiki, Row of Cherryblossom Trees",
+      "Effects": "Sakura",
+      "Events": "Falling Cherry Blossom, Tree Root Grave",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Veranda}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0014, 0023 }}"
+    },
+    "description": "Row of Cherryblossom Trees is an area accessible from the pink door in Calendar."
+  },
+  "15": {
+    "name": "Veranda",
+    "wiki": "https://yume.wiki/okuri/Veranda",
+    "mapIds": [
+      15,
+      25,
+      24,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#826476",
+      "headerfontcolor": "#F2F8E7",
+      "image": "Okuri_Veranda.png",
+      "caption": "Entrance from Row of Cherryblossom Trees.",
+      "JapaneseName": "縁側",
+      "Name": "Engawa, Veranda, 窓のある廊下, Mado no Aru Rōka, Windowed Corridor",
+      "Effects": "Turtle",
+      "Events": "Disappearing Turtle",
+      "NPCS": "Turtle",
+      "Connections": "{{Connection|Row of Cherryblossom Trees}}, {{Connection|Maze}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close}}",
+      "Map ID": "0015 (Main area outside), 0025 (Main area inside), 0024, 0041 (both Windowed Corridor) }}"
+    },
+    "description": "Veranda is an area accessible from a tree opening in Row of Cherryblossom Trees."
+  },
+  "16": {
+    "name": "Hydrangea Square",
+    "wiki": "https://yume.wiki/okuri/Hydrangea_Square",
+    "mapIds": [
+      16
+    ],
+    "metadata": {
+      "headercolor": "#334B80",
+      "headerfontcolor": "#A3E3EA",
+      "image": "Okuri_HydrangeaSquare.png",
+      "JapaneseName": "紫陽花広場",
+      "Name": "Ajisai Hiroba, Hydrangea Square",
+      "Effects": "Hydrangea",
+      "Events": "Rain Storm",
+      "Connections": "{{Connection|Maze}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0016 }}"
+    },
+    "description": "Hydrangea Square is an area accessible from the tile path in Maze."
+  },
+  "17": {
+    "name": "Field of Sunflowers",
+    "wiki": "https://yume.wiki/okuri/Field_of_Sunflowers",
+    "mapIds": [
+      17,
+      30,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#225A19",
+      "headerfontcolor": "#DBBC62",
+      "image": "Okuri_FieldSunflowers.png",
+      "JapaneseName": "向日葵の原",
+      "Name": "Himawari no Hara, Field of Sunflowers",
+      "Effects": "Sunflower",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Maze}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close, Smoke}}",
+      "Map ID": "0017 (Main area), 0030 (Subarea without Smoke effect), 0058 (Subarea with Smoke effect) }}"
+    },
+    "description": "Field of Sunflowers is an area accessible from the green door in Calendar."
+  },
+  "18": {
+    "name": "Seaside Town",
+    "wiki": "https://yume.wiki/okuri/Seaside_Town",
+    "mapIds": [
+      18,
+      44
+    ],
+    "metadata": {
+      "headercolor": "#73CAE9",
+      "headerfontcolor": "#474862",
+      "image": "Okuri_SeasideTown.png",
+      "JapaneseName": "海辺の町",
+      "Name": "Umibe no Machi, Seaside Town",
+      "Effects": "Heat Haze",
+      "Events": "Window",
+      "Connections": "{{Connection|Maze}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close, Heat Haze|unlock_conditions=See the Window event}}",
+      "Map ID": "0018, 0044 }}"
+    },
+    "description": "Seaside Town is an area accessible from the white floating rectangles in Maze."
+  },
+  "19": {
+    "name": "Smoky Sand",
+    "wiki": "https://yume.wiki/okuri/Smoky_Sand",
+    "mapIds": [
+      19,
+      46
+    ],
+    "metadata": {
+      "headercolor": "#DEDEDE",
+      "headerfontcolor": "#463F4E",
+      "image": "Okuri_SmokySand.png",
+      "JapaneseName": "煙る砂",
+      "Name": "Keburu Suna, Smoky Sand",
+      "Effects": "Smoke",
+      "Events": "Disintegrating",
+      "Connections": "{{Connection|Department Store}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0019, 0046 }}"
+    },
+    "description": "Smoky Sand is an area accessible from the flower room in Department Store."
+  },
+  "20": {
+    "name": "Chrysanthemums and Water Surface",
+    "wiki": "https://yume.wiki/okuri/Chrysanthemums_and_Water_Surface",
+    "mapIds": [
+      20
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#FFF284",
+      "image": "Okuri_Chrysanthemums.png",
+      "JapaneseName": "菊と水面",
+      "Name": "Kiku to Suimen, Chrysanthemums and Water Surface",
+      "Effects": "Chrysanthemum",
+      "Events": "White Chrysanthemum",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Department Store}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0020 }}"
+    },
+    "description": "Chrysanthemums and Water Surface is an area accessible from the gray door in Calendar."
+  },
+  "21": {
+    "name": "Maple Pattern",
+    "wiki": "https://yume.wiki/okuri/Maple_Pattern",
+    "mapIds": [
+      21,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#0C0404",
+      "headerfontcolor": "#CC4C37",
+      "image": "Okuri_MaplePattern.png",
+      "JapaneseName": "紅葉模様",
+      "Name": "Momiji Moyō, Maple Pattern, 寝室, Shinshitsu, Bedroom",
+      "Effects": "Maple",
+      "Events": "Fallen Picture Frame",
+      "Connections": "{{Connection|Department Store}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0021, 0040 }}"
+    },
+    "description": "Maple Pattern is an area accessible from one of the people in Department Store."
+  },
+  "22": {
+    "name": "Ceremony",
+    "wiki": "https://yume.wiki/okuri/Ceremony",
+    "mapIds": [
+      22,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#B799B2",
+      "headerfontcolor": "#272B3B",
+      "image": "Okuri_Ceremony.png",
+      "JapaneseName": "集会",
+      "Name": "Shūkai, Ceremony, 畳の間, Tatami no Ma, Tatami Room",
+      "Effects": "Close",
+      "Events": "Chrysanthemum",
+      "NPCS": "Strangers",
+      "Connections": "{{Connection|Forest of Eyes}}, {{Connection|Calendar|one_way_type=NoReturn|unlock_conditions=Only works while getting the Close effect}}, {{Connection|Maze|isolation_type=Return}}, {{Connection|Flower Corridor|chance_description=1/3 chance per dream|effects_needed=Close}}",
+      "Map ID": "0022 (Main area), 0047 (Entrance), 0048 (Room with a lot of beds), 0049 (Room with a lot of people), 0050 (Room with a single bed and butsudan), 0051 (Tatami Room) }}"
+    },
+    "description": "Ceremony is an area accessible from a C-shaped entrance in Forest of Eyes."
+  },
+  "23": {
+    "name": "Row of Cherryblossom Trees",
+    "wiki": "https://yume.wiki/okuri/Row_of_Cherryblossom_Trees",
+    "mapIds": [
+      14,
+      23
+    ],
+    "metadata": {
+      "headercolor": "#F5DFF2",
+      "headerfontcolor": "#765F7B",
+      "image": "Okuri_CherryblossomTrees.png",
+      "JapaneseName": "桜並木",
+      "Name": "Sakura Namiki, Row of Cherryblossom Trees",
+      "Effects": "Sakura",
+      "Events": "Falling Cherry Blossom, Tree Root Grave",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Veranda}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0014, 0023 }}"
+    },
+    "description": "Row of Cherryblossom Trees is an area accessible from the pink door in Calendar."
+  },
+  "24": {
+    "name": "Veranda",
+    "wiki": "https://yume.wiki/okuri/Veranda",
+    "mapIds": [
+      15,
+      25,
+      24,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#826476",
+      "headerfontcolor": "#F2F8E7",
+      "image": "Okuri_Veranda.png",
+      "caption": "Entrance from Row of Cherryblossom Trees.",
+      "JapaneseName": "縁側",
+      "Name": "Engawa, Veranda, 窓のある廊下, Mado no Aru Rōka, Windowed Corridor",
+      "Effects": "Turtle",
+      "Events": "Disappearing Turtle",
+      "NPCS": "Turtle",
+      "Connections": "{{Connection|Row of Cherryblossom Trees}}, {{Connection|Maze}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close}}",
+      "Map ID": "0015 (Main area outside), 0025 (Main area inside), 0024, 0041 (both Windowed Corridor) }}"
+    },
+    "description": "Veranda is an area accessible from a tree opening in Row of Cherryblossom Trees."
+  },
+  "25": {
+    "name": "Veranda",
+    "wiki": "https://yume.wiki/okuri/Veranda",
+    "mapIds": [
+      15,
+      25,
+      24,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#826476",
+      "headerfontcolor": "#F2F8E7",
+      "image": "Okuri_Veranda.png",
+      "caption": "Entrance from Row of Cherryblossom Trees.",
+      "JapaneseName": "縁側",
+      "Name": "Engawa, Veranda, 窓のある廊下, Mado no Aru Rōka, Windowed Corridor",
+      "Effects": "Turtle",
+      "Events": "Disappearing Turtle",
+      "NPCS": "Turtle",
+      "Connections": "{{Connection|Row of Cherryblossom Trees}}, {{Connection|Maze}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close}}",
+      "Map ID": "0015 (Main area outside), 0025 (Main area inside), 0024, 0041 (both Windowed Corridor) }}"
+    },
+    "description": "Veranda is an area accessible from a tree opening in Row of Cherryblossom Trees."
+  },
+  "26": {
+    "name": "Reed Bed",
+    "wiki": "https://yume.wiki/okuri/Reed_Bed",
+    "mapIds": [
+      11,
+      26
+    ],
+    "metadata": {
+      "headercolor": "#C6B981",
+      "headerfontcolor": "#564345",
+      "image": "Okuri_ReedBed.png",
+      "JapaneseName": "葦の水辺",
+      "Name": "Ashi no Mizube, Reed Bed",
+      "Effects": "Crane",
+      "Events": "Crane's Flight",
+      "NPCS": "Crane",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Town}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0011, 0026 }}"
+    },
+    "description": "Reed Bed is an area accessible from the yellow door in Calendar."
+  },
+  "27": {
+    "name": "Town",
+    "wiki": "https://yume.wiki/okuri/Town",
+    "mapIds": [
+      27
+    ],
+    "metadata": {
+      "headercolor": "#D2CAC6",
+      "headerfontcolor": "#704D48",
+      "image": "Okuri_Town.png",
+      "JapaneseName": "集落",
+      "Name": "Shūraku, Town",
+      "Connections": "{{Connection|Reed Bed}}, {{Connection|Forest of Eyes}}, {{Connection|Bus Stop}}",
+      "Map ID": "0027 }}"
+    },
+    "description": "Town is an area accessible from a staircase in Reed Bed."
+  },
+  "28": {
+    "name": "Forest of Eyes",
+    "wiki": "https://yume.wiki/okuri/Forest_of_Eyes",
+    "mapIds": [
+      28
+    ],
+    "metadata": {
+      "headercolor": "#302736",
+      "headerfontcolor": "#93969C",
+      "image": "Okuri_ForestEyes.png",
+      "JapaneseName": "目の森",
+      "Name": "Me no Mori, Forest of Eyes",
+      "Events": "Closed eyes",
+      "Connections": "{{Connection|Town}}, {{Connection|Ceremony}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0028 }}"
+    },
+    "description": "Forest of Eyes is an area accessible from one of the houses with a red roof in Town."
+  },
+  "29": {
+    "name": "Bus Stop",
+    "wiki": "https://yume.wiki/okuri/Bus_Stop",
+    "mapIds": [
+      12,
+      29,
+      43
+    ],
+    "metadata": {
+      "headercolor": "#DBE6ED",
+      "headerfontcolor": "#4F6396",
+      "image": "Okuri_BusStop.png",
+      "JapaneseName": "バス停",
+      "Name": "Basutei, Bus Stop, 氷柱道, Tsurara Michi, Icicle Road",
+      "Effects": "Snow",
+      "Events": "Snow Storm",
+      "Connections": "{{Connection|Town}}, {{Connection|Maze}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0012, 0029, 0043 }}"
+    },
+    "description": "Bus Stop is an area accessible from one of the houses with a yellow roof in Town."
+  },
+  "30": {
+    "name": "Field of Sunflowers",
+    "wiki": "https://yume.wiki/okuri/Field_of_Sunflowers",
+    "mapIds": [
+      17,
+      30,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#225A19",
+      "headerfontcolor": "#DBBC62",
+      "image": "Okuri_FieldSunflowers.png",
+      "JapaneseName": "向日葵の原",
+      "Name": "Himawari no Hara, Field of Sunflowers",
+      "Effects": "Sunflower",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Maze}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close, Smoke}}",
+      "Map ID": "0017 (Main area), 0030 (Subarea without Smoke effect), 0058 (Subarea with Smoke effect) }}"
+    },
+    "description": "Field of Sunflowers is an area accessible from the green door in Calendar."
+  },
+  "31": {
+    "name": "Maze",
+    "wiki": "https://yume.wiki/okuri/Maze",
+    "mapIds": [
+      31,
+      32,
+      42
+    ],
+    "metadata": {
+      "headercolor": "#455A78",
+      "headerfontcolor": "#FFFEF0",
+      "image": "Okuri_Maze.png",
+      "caption": "Entrance from Field of Sunflowers.",
+      "JapaneseName": "迷路",
+      "Name": "Meiro, Maze, タイル通路, Tairu Tsūro, Tile Path, 鈴の通路, Suzu no Tsūro, Bell Passage",
+      "Events": "Knocking bell",
+      "Connections": "{{Connection|Field of Sunflowers}}, {{Connection|Bus Stop}}, {{Connection|Hydrangea Square}}, {{Connection|Garden}}, {{Connection|Veranda}}, {{Connection|Seaside Town}}, {{Connection|Ceremony|isolation_type=DeadEnd}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close}}",
+      "Map ID": "0031 (Main area), 0032 (Tile Path), 0042 (Bell Passage) }}"
+    },
+    "description": "Maze is an area accessible from a floating and spinning sunflower in Field of Sunflowers."
+  },
+  "32": {
+    "name": "Maze",
+    "wiki": "https://yume.wiki/okuri/Maze",
+    "mapIds": [
+      31,
+      32,
+      42
+    ],
+    "metadata": {
+      "headercolor": "#455A78",
+      "headerfontcolor": "#FFFEF0",
+      "image": "Okuri_Maze.png",
+      "caption": "Entrance from Field of Sunflowers.",
+      "JapaneseName": "迷路",
+      "Name": "Meiro, Maze, タイル通路, Tairu Tsūro, Tile Path, 鈴の通路, Suzu no Tsūro, Bell Passage",
+      "Events": "Knocking bell",
+      "Connections": "{{Connection|Field of Sunflowers}}, {{Connection|Bus Stop}}, {{Connection|Hydrangea Square}}, {{Connection|Garden}}, {{Connection|Veranda}}, {{Connection|Seaside Town}}, {{Connection|Ceremony|isolation_type=DeadEnd}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close}}",
+      "Map ID": "0031 (Main area), 0032 (Tile Path), 0042 (Bell Passage) }}"
+    },
+    "description": "Maze is an area accessible from a floating and spinning sunflower in Field of Sunflowers."
+  },
+  "33": {
+    "name": "Department Store",
+    "wiki": "https://yume.wiki/okuri/Department_Store",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#F9EAE1",
+      "headerfontcolor": "#4E3336",
+      "image": "Okuri_DepartmentStore.png",
+      "JapaneseName": "デパート",
+      "Name": "Depāto, Department Store, 建物, Tatemono, Building",
+      "Events": "Emptiness",
+      "NPCS": "Receptionist, Strangers",
+      "Connections": "{{Connection|Chrysanthemums and Water Surface}}, {{Connection|Smoky Sand}}, {{Connection|Maple Pattern}}",
+      "Map ID": "0033 (Entrance), 0034 (still Entrance), 0035 (Reception), 0036 (Street), 0037 (Entrance to room with people), 0038 (Room with people), 0039 (Room with flowers), 0045 (Reception during Emptiness event) }}"
+    },
+    "description": "Department Store is an area accessible from a brown entrance in Chrysanthemums and Water Surface."
+  },
+  "34": {
+    "name": "Department Store",
+    "wiki": "https://yume.wiki/okuri/Department_Store",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#F9EAE1",
+      "headerfontcolor": "#4E3336",
+      "image": "Okuri_DepartmentStore.png",
+      "JapaneseName": "デパート",
+      "Name": "Depāto, Department Store, 建物, Tatemono, Building",
+      "Events": "Emptiness",
+      "NPCS": "Receptionist, Strangers",
+      "Connections": "{{Connection|Chrysanthemums and Water Surface}}, {{Connection|Smoky Sand}}, {{Connection|Maple Pattern}}",
+      "Map ID": "0033 (Entrance), 0034 (still Entrance), 0035 (Reception), 0036 (Street), 0037 (Entrance to room with people), 0038 (Room with people), 0039 (Room with flowers), 0045 (Reception during Emptiness event) }}"
+    },
+    "description": "Department Store is an area accessible from a brown entrance in Chrysanthemums and Water Surface."
+  },
+  "35": {
+    "name": "Department Store",
+    "wiki": "https://yume.wiki/okuri/Department_Store",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#F9EAE1",
+      "headerfontcolor": "#4E3336",
+      "image": "Okuri_DepartmentStore.png",
+      "JapaneseName": "デパート",
+      "Name": "Depāto, Department Store, 建物, Tatemono, Building",
+      "Events": "Emptiness",
+      "NPCS": "Receptionist, Strangers",
+      "Connections": "{{Connection|Chrysanthemums and Water Surface}}, {{Connection|Smoky Sand}}, {{Connection|Maple Pattern}}",
+      "Map ID": "0033 (Entrance), 0034 (still Entrance), 0035 (Reception), 0036 (Street), 0037 (Entrance to room with people), 0038 (Room with people), 0039 (Room with flowers), 0045 (Reception during Emptiness event) }}"
+    },
+    "description": "Department Store is an area accessible from a brown entrance in Chrysanthemums and Water Surface."
+  },
+  "36": {
+    "name": "Department Store",
+    "wiki": "https://yume.wiki/okuri/Department_Store",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#F9EAE1",
+      "headerfontcolor": "#4E3336",
+      "image": "Okuri_DepartmentStore.png",
+      "JapaneseName": "デパート",
+      "Name": "Depāto, Department Store, 建物, Tatemono, Building",
+      "Events": "Emptiness",
+      "NPCS": "Receptionist, Strangers",
+      "Connections": "{{Connection|Chrysanthemums and Water Surface}}, {{Connection|Smoky Sand}}, {{Connection|Maple Pattern}}",
+      "Map ID": "0033 (Entrance), 0034 (still Entrance), 0035 (Reception), 0036 (Street), 0037 (Entrance to room with people), 0038 (Room with people), 0039 (Room with flowers), 0045 (Reception during Emptiness event) }}"
+    },
+    "description": "Department Store is an area accessible from a brown entrance in Chrysanthemums and Water Surface."
+  },
+  "37": {
+    "name": "Department Store",
+    "wiki": "https://yume.wiki/okuri/Department_Store",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#F9EAE1",
+      "headerfontcolor": "#4E3336",
+      "image": "Okuri_DepartmentStore.png",
+      "JapaneseName": "デパート",
+      "Name": "Depāto, Department Store, 建物, Tatemono, Building",
+      "Events": "Emptiness",
+      "NPCS": "Receptionist, Strangers",
+      "Connections": "{{Connection|Chrysanthemums and Water Surface}}, {{Connection|Smoky Sand}}, {{Connection|Maple Pattern}}",
+      "Map ID": "0033 (Entrance), 0034 (still Entrance), 0035 (Reception), 0036 (Street), 0037 (Entrance to room with people), 0038 (Room with people), 0039 (Room with flowers), 0045 (Reception during Emptiness event) }}"
+    },
+    "description": "Department Store is an area accessible from a brown entrance in Chrysanthemums and Water Surface."
+  },
+  "38": {
+    "name": "Department Store",
+    "wiki": "https://yume.wiki/okuri/Department_Store",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#F9EAE1",
+      "headerfontcolor": "#4E3336",
+      "image": "Okuri_DepartmentStore.png",
+      "JapaneseName": "デパート",
+      "Name": "Depāto, Department Store, 建物, Tatemono, Building",
+      "Events": "Emptiness",
+      "NPCS": "Receptionist, Strangers",
+      "Connections": "{{Connection|Chrysanthemums and Water Surface}}, {{Connection|Smoky Sand}}, {{Connection|Maple Pattern}}",
+      "Map ID": "0033 (Entrance), 0034 (still Entrance), 0035 (Reception), 0036 (Street), 0037 (Entrance to room with people), 0038 (Room with people), 0039 (Room with flowers), 0045 (Reception during Emptiness event) }}"
+    },
+    "description": "Department Store is an area accessible from a brown entrance in Chrysanthemums and Water Surface."
+  },
+  "39": {
+    "name": "Department Store",
+    "wiki": "https://yume.wiki/okuri/Department_Store",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#F9EAE1",
+      "headerfontcolor": "#4E3336",
+      "image": "Okuri_DepartmentStore.png",
+      "JapaneseName": "デパート",
+      "Name": "Depāto, Department Store, 建物, Tatemono, Building",
+      "Events": "Emptiness",
+      "NPCS": "Receptionist, Strangers",
+      "Connections": "{{Connection|Chrysanthemums and Water Surface}}, {{Connection|Smoky Sand}}, {{Connection|Maple Pattern}}",
+      "Map ID": "0033 (Entrance), 0034 (still Entrance), 0035 (Reception), 0036 (Street), 0037 (Entrance to room with people), 0038 (Room with people), 0039 (Room with flowers), 0045 (Reception during Emptiness event) }}"
+    },
+    "description": "Department Store is an area accessible from a brown entrance in Chrysanthemums and Water Surface."
+  },
+  "40": {
+    "name": "Maple Pattern",
+    "wiki": "https://yume.wiki/okuri/Maple_Pattern",
+    "mapIds": [
+      21,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#0C0404",
+      "headerfontcolor": "#CC4C37",
+      "image": "Okuri_MaplePattern.png",
+      "JapaneseName": "紅葉模様",
+      "Name": "Momiji Moyō, Maple Pattern, 寝室, Shinshitsu, Bedroom",
+      "Effects": "Maple",
+      "Events": "Fallen Picture Frame",
+      "Connections": "{{Connection|Department Store}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0021, 0040 }}"
+    },
+    "description": "Maple Pattern is an area accessible from one of the people in Department Store."
+  },
+  "41": {
+    "name": "Veranda",
+    "wiki": "https://yume.wiki/okuri/Veranda",
+    "mapIds": [
+      15,
+      25,
+      24,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#826476",
+      "headerfontcolor": "#F2F8E7",
+      "image": "Okuri_Veranda.png",
+      "caption": "Entrance from Row of Cherryblossom Trees.",
+      "JapaneseName": "縁側",
+      "Name": "Engawa, Veranda, 窓のある廊下, Mado no Aru Rōka, Windowed Corridor",
+      "Effects": "Turtle",
+      "Events": "Disappearing Turtle",
+      "NPCS": "Turtle",
+      "Connections": "{{Connection|Row of Cherryblossom Trees}}, {{Connection|Maze}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close}}",
+      "Map ID": "0015 (Main area outside), 0025 (Main area inside), 0024, 0041 (both Windowed Corridor) }}"
+    },
+    "description": "Veranda is an area accessible from a tree opening in Row of Cherryblossom Trees."
+  },
+  "42": {
+    "name": "Maze",
+    "wiki": "https://yume.wiki/okuri/Maze",
+    "mapIds": [
+      31,
+      32,
+      42
+    ],
+    "metadata": {
+      "headercolor": "#455A78",
+      "headerfontcolor": "#FFFEF0",
+      "image": "Okuri_Maze.png",
+      "caption": "Entrance from Field of Sunflowers.",
+      "JapaneseName": "迷路",
+      "Name": "Meiro, Maze, タイル通路, Tairu Tsūro, Tile Path, 鈴の通路, Suzu no Tsūro, Bell Passage",
+      "Events": "Knocking bell",
+      "Connections": "{{Connection|Field of Sunflowers}}, {{Connection|Bus Stop}}, {{Connection|Hydrangea Square}}, {{Connection|Garden}}, {{Connection|Veranda}}, {{Connection|Seaside Town}}, {{Connection|Ceremony|isolation_type=DeadEnd}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close}}",
+      "Map ID": "0031 (Main area), 0032 (Tile Path), 0042 (Bell Passage) }}"
+    },
+    "description": "Maze is an area accessible from a floating and spinning sunflower in Field of Sunflowers."
+  },
+  "43": {
+    "name": "Bus Stop",
+    "wiki": "https://yume.wiki/okuri/Bus_Stop",
+    "mapIds": [
+      12,
+      29,
+      43
+    ],
+    "metadata": {
+      "headercolor": "#DBE6ED",
+      "headerfontcolor": "#4F6396",
+      "image": "Okuri_BusStop.png",
+      "JapaneseName": "バス停",
+      "Name": "Basutei, Bus Stop, 氷柱道, Tsurara Michi, Icicle Road",
+      "Effects": "Snow",
+      "Events": "Snow Storm",
+      "Connections": "{{Connection|Town}}, {{Connection|Maze}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0012, 0029, 0043 }}"
+    },
+    "description": "Bus Stop is an area accessible from one of the houses with a yellow roof in Town."
+  },
+  "44": {
+    "name": "Seaside Town",
+    "wiki": "https://yume.wiki/okuri/Seaside_Town",
+    "mapIds": [
+      18,
+      44
+    ],
+    "metadata": {
+      "headercolor": "#73CAE9",
+      "headerfontcolor": "#474862",
+      "image": "Okuri_SeasideTown.png",
+      "JapaneseName": "海辺の町",
+      "Name": "Umibe no Machi, Seaside Town",
+      "Effects": "Heat Haze",
+      "Events": "Window",
+      "Connections": "{{Connection|Maze}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close, Heat Haze|unlock_conditions=See the Window event}}",
+      "Map ID": "0018, 0044 }}"
+    },
+    "description": "Seaside Town is an area accessible from the white floating rectangles in Maze."
+  },
+  "45": {
+    "name": "Department Store",
+    "wiki": "https://yume.wiki/okuri/Department_Store",
+    "mapIds": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      45
+    ],
+    "metadata": {
+      "headercolor": "#F9EAE1",
+      "headerfontcolor": "#4E3336",
+      "image": "Okuri_DepartmentStore.png",
+      "JapaneseName": "デパート",
+      "Name": "Depāto, Department Store, 建物, Tatemono, Building",
+      "Events": "Emptiness",
+      "NPCS": "Receptionist, Strangers",
+      "Connections": "{{Connection|Chrysanthemums and Water Surface}}, {{Connection|Smoky Sand}}, {{Connection|Maple Pattern}}",
+      "Map ID": "0033 (Entrance), 0034 (still Entrance), 0035 (Reception), 0036 (Street), 0037 (Entrance to room with people), 0038 (Room with people), 0039 (Room with flowers), 0045 (Reception during Emptiness event) }}"
+    },
+    "description": "Department Store is an area accessible from a brown entrance in Chrysanthemums and Water Surface."
+  },
+  "46": {
+    "name": "Smoky Sand",
+    "wiki": "https://yume.wiki/okuri/Smoky_Sand",
+    "mapIds": [
+      19,
+      46
+    ],
+    "metadata": {
+      "headercolor": "#DEDEDE",
+      "headerfontcolor": "#463F4E",
+      "image": "Okuri_SmokySand.png",
+      "JapaneseName": "煙る砂",
+      "Name": "Keburu Suna, Smoky Sand",
+      "Effects": "Smoke",
+      "Events": "Disintegrating",
+      "Connections": "{{Connection|Department Store}}, {{Connection|Flower Corridor|one_way_type=NoEntry}}",
+      "Map ID": "0019, 0046 }}"
+    },
+    "description": "Smoky Sand is an area accessible from the flower room in Department Store."
+  },
+  "47": {
+    "name": "Ceremony",
+    "wiki": "https://yume.wiki/okuri/Ceremony",
+    "mapIds": [
+      22,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#B799B2",
+      "headerfontcolor": "#272B3B",
+      "image": "Okuri_Ceremony.png",
+      "JapaneseName": "集会",
+      "Name": "Shūkai, Ceremony, 畳の間, Tatami no Ma, Tatami Room",
+      "Effects": "Close",
+      "Events": "Chrysanthemum",
+      "NPCS": "Strangers",
+      "Connections": "{{Connection|Forest of Eyes}}, {{Connection|Calendar|one_way_type=NoReturn|unlock_conditions=Only works while getting the Close effect}}, {{Connection|Maze|isolation_type=Return}}, {{Connection|Flower Corridor|chance_description=1/3 chance per dream|effects_needed=Close}}",
+      "Map ID": "0022 (Main area), 0047 (Entrance), 0048 (Room with a lot of beds), 0049 (Room with a lot of people), 0050 (Room with a single bed and butsudan), 0051 (Tatami Room) }}"
+    },
+    "description": "Ceremony is an area accessible from a C-shaped entrance in Forest of Eyes."
+  },
+  "48": {
+    "name": "Ceremony",
+    "wiki": "https://yume.wiki/okuri/Ceremony",
+    "mapIds": [
+      22,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#B799B2",
+      "headerfontcolor": "#272B3B",
+      "image": "Okuri_Ceremony.png",
+      "JapaneseName": "集会",
+      "Name": "Shūkai, Ceremony, 畳の間, Tatami no Ma, Tatami Room",
+      "Effects": "Close",
+      "Events": "Chrysanthemum",
+      "NPCS": "Strangers",
+      "Connections": "{{Connection|Forest of Eyes}}, {{Connection|Calendar|one_way_type=NoReturn|unlock_conditions=Only works while getting the Close effect}}, {{Connection|Maze|isolation_type=Return}}, {{Connection|Flower Corridor|chance_description=1/3 chance per dream|effects_needed=Close}}",
+      "Map ID": "0022 (Main area), 0047 (Entrance), 0048 (Room with a lot of beds), 0049 (Room with a lot of people), 0050 (Room with a single bed and butsudan), 0051 (Tatami Room) }}"
+    },
+    "description": "Ceremony is an area accessible from a C-shaped entrance in Forest of Eyes."
+  },
+  "49": {
+    "name": "Ceremony",
+    "wiki": "https://yume.wiki/okuri/Ceremony",
+    "mapIds": [
+      22,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#B799B2",
+      "headerfontcolor": "#272B3B",
+      "image": "Okuri_Ceremony.png",
+      "JapaneseName": "集会",
+      "Name": "Shūkai, Ceremony, 畳の間, Tatami no Ma, Tatami Room",
+      "Effects": "Close",
+      "Events": "Chrysanthemum",
+      "NPCS": "Strangers",
+      "Connections": "{{Connection|Forest of Eyes}}, {{Connection|Calendar|one_way_type=NoReturn|unlock_conditions=Only works while getting the Close effect}}, {{Connection|Maze|isolation_type=Return}}, {{Connection|Flower Corridor|chance_description=1/3 chance per dream|effects_needed=Close}}",
+      "Map ID": "0022 (Main area), 0047 (Entrance), 0048 (Room with a lot of beds), 0049 (Room with a lot of people), 0050 (Room with a single bed and butsudan), 0051 (Tatami Room) }}"
+    },
+    "description": "Ceremony is an area accessible from a C-shaped entrance in Forest of Eyes."
+  },
+  "50": {
+    "name": "Ceremony",
+    "wiki": "https://yume.wiki/okuri/Ceremony",
+    "mapIds": [
+      22,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#B799B2",
+      "headerfontcolor": "#272B3B",
+      "image": "Okuri_Ceremony.png",
+      "JapaneseName": "集会",
+      "Name": "Shūkai, Ceremony, 畳の間, Tatami no Ma, Tatami Room",
+      "Effects": "Close",
+      "Events": "Chrysanthemum",
+      "NPCS": "Strangers",
+      "Connections": "{{Connection|Forest of Eyes}}, {{Connection|Calendar|one_way_type=NoReturn|unlock_conditions=Only works while getting the Close effect}}, {{Connection|Maze|isolation_type=Return}}, {{Connection|Flower Corridor|chance_description=1/3 chance per dream|effects_needed=Close}}",
+      "Map ID": "0022 (Main area), 0047 (Entrance), 0048 (Room with a lot of beds), 0049 (Room with a lot of people), 0050 (Room with a single bed and butsudan), 0051 (Tatami Room) }}"
+    },
+    "description": "Ceremony is an area accessible from a C-shaped entrance in Forest of Eyes."
+  },
+  "51": {
+    "name": "Ceremony",
+    "wiki": "https://yume.wiki/okuri/Ceremony",
+    "mapIds": [
+      22,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#B799B2",
+      "headerfontcolor": "#272B3B",
+      "image": "Okuri_Ceremony.png",
+      "JapaneseName": "集会",
+      "Name": "Shūkai, Ceremony, 畳の間, Tatami no Ma, Tatami Room",
+      "Effects": "Close",
+      "Events": "Chrysanthemum",
+      "NPCS": "Strangers",
+      "Connections": "{{Connection|Forest of Eyes}}, {{Connection|Calendar|one_way_type=NoReturn|unlock_conditions=Only works while getting the Close effect}}, {{Connection|Maze|isolation_type=Return}}, {{Connection|Flower Corridor|chance_description=1/3 chance per dream|effects_needed=Close}}",
+      "Map ID": "0022 (Main area), 0047 (Entrance), 0048 (Room with a lot of beds), 0049 (Room with a lot of people), 0050 (Room with a single bed and butsudan), 0051 (Tatami Room) }}"
+    },
+    "description": "Ceremony is an area accessible from a C-shaped entrance in Forest of Eyes."
+  },
+  "52": {
+    "name": "Flower Corridor",
+    "wiki": "https://yume.wiki/okuri/Flower_Corridor",
+    "mapIds": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "metadata": {
+      "headercolor": "#A38895",
+      "headerfontcolor": "#1B1B2A",
+      "image": "Okuri_FlowerCorridor.png",
+      "JapaneseName": "花の廊下",
+      "Name": "Hana no Rōka, Flower Corridor, 花の箱, Hana no Hako, Flower Box, 灰の箱, Hai no Hako, Ash Box, 花の通路, Hana no Tsūro, Flower Pathway, 布団の部屋, Futon no Heya, Futon Room",
+      "Events": "Funeral",
+      "Connections": "{{Connection|Ceremony|unlock_conditions=If any events (aside from funeral) weren't witnessed yet there is a chance to lead there, and only if the corresponding event wasn't witnessed yet and if the event requirements have been met. Otherwise, it is guaranteed.}}, {{Connection|Veranda|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Maze|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.}}, {{Connection|Field of Sunflowers|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Seaside Town|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Reed Bed|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Bus Stop|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Garden|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Row of Cherryblossom Trees|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Hydrangea Square|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Smoky Sand|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Chrysanthemums and Water Surface|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Maple Pattern|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|My Room|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Forest of Eyes|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}",
+      "Map ID": "0052 (Staircase), 0053 (Entrance to Funeral event), 0054 (Flower Box), 0055 (Ash Box), 0056 (Flower Pathway), 0057 (Futon Room) }}"
+    },
+    "description": "Flower Corridor is an area accessible from one of the butsudans located across the dream world after getting the Close effect. The connection from Ceremony has a 1/3 chance of being active per dream, with the rest have a 1/6 chance of being active per dream."
+  },
+  "53": {
+    "name": "Flower Corridor",
+    "wiki": "https://yume.wiki/okuri/Flower_Corridor",
+    "mapIds": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "metadata": {
+      "headercolor": "#A38895",
+      "headerfontcolor": "#1B1B2A",
+      "image": "Okuri_FlowerCorridor.png",
+      "JapaneseName": "花の廊下",
+      "Name": "Hana no Rōka, Flower Corridor, 花の箱, Hana no Hako, Flower Box, 灰の箱, Hai no Hako, Ash Box, 花の通路, Hana no Tsūro, Flower Pathway, 布団の部屋, Futon no Heya, Futon Room",
+      "Events": "Funeral",
+      "Connections": "{{Connection|Ceremony|unlock_conditions=If any events (aside from funeral) weren't witnessed yet there is a chance to lead there, and only if the corresponding event wasn't witnessed yet and if the event requirements have been met. Otherwise, it is guaranteed.}}, {{Connection|Veranda|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Maze|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.}}, {{Connection|Field of Sunflowers|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Seaside Town|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Reed Bed|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Bus Stop|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Garden|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Row of Cherryblossom Trees|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Hydrangea Square|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Smoky Sand|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Chrysanthemums and Water Surface|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Maple Pattern|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|My Room|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Forest of Eyes|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}",
+      "Map ID": "0052 (Staircase), 0053 (Entrance to Funeral event), 0054 (Flower Box), 0055 (Ash Box), 0056 (Flower Pathway), 0057 (Futon Room) }}"
+    },
+    "description": "Flower Corridor is an area accessible from one of the butsudans located across the dream world after getting the Close effect. The connection from Ceremony has a 1/3 chance of being active per dream, with the rest have a 1/6 chance of being active per dream."
+  },
+  "54": {
+    "name": "Flower Corridor",
+    "wiki": "https://yume.wiki/okuri/Flower_Corridor",
+    "mapIds": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "metadata": {
+      "headercolor": "#A38895",
+      "headerfontcolor": "#1B1B2A",
+      "image": "Okuri_FlowerCorridor.png",
+      "JapaneseName": "花の廊下",
+      "Name": "Hana no Rōka, Flower Corridor, 花の箱, Hana no Hako, Flower Box, 灰の箱, Hai no Hako, Ash Box, 花の通路, Hana no Tsūro, Flower Pathway, 布団の部屋, Futon no Heya, Futon Room",
+      "Events": "Funeral",
+      "Connections": "{{Connection|Ceremony|unlock_conditions=If any events (aside from funeral) weren't witnessed yet there is a chance to lead there, and only if the corresponding event wasn't witnessed yet and if the event requirements have been met. Otherwise, it is guaranteed.}}, {{Connection|Veranda|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Maze|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.}}, {{Connection|Field of Sunflowers|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Seaside Town|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Reed Bed|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Bus Stop|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Garden|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Row of Cherryblossom Trees|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Hydrangea Square|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Smoky Sand|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Chrysanthemums and Water Surface|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Maple Pattern|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|My Room|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Forest of Eyes|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}",
+      "Map ID": "0052 (Staircase), 0053 (Entrance to Funeral event), 0054 (Flower Box), 0055 (Ash Box), 0056 (Flower Pathway), 0057 (Futon Room) }}"
+    },
+    "description": "Flower Corridor is an area accessible from one of the butsudans located across the dream world after getting the Close effect. The connection from Ceremony has a 1/3 chance of being active per dream, with the rest have a 1/6 chance of being active per dream."
+  },
+  "55": {
+    "name": "Flower Corridor",
+    "wiki": "https://yume.wiki/okuri/Flower_Corridor",
+    "mapIds": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "metadata": {
+      "headercolor": "#A38895",
+      "headerfontcolor": "#1B1B2A",
+      "image": "Okuri_FlowerCorridor.png",
+      "JapaneseName": "花の廊下",
+      "Name": "Hana no Rōka, Flower Corridor, 花の箱, Hana no Hako, Flower Box, 灰の箱, Hai no Hako, Ash Box, 花の通路, Hana no Tsūro, Flower Pathway, 布団の部屋, Futon no Heya, Futon Room",
+      "Events": "Funeral",
+      "Connections": "{{Connection|Ceremony|unlock_conditions=If any events (aside from funeral) weren't witnessed yet there is a chance to lead there, and only if the corresponding event wasn't witnessed yet and if the event requirements have been met. Otherwise, it is guaranteed.}}, {{Connection|Veranda|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Maze|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.}}, {{Connection|Field of Sunflowers|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Seaside Town|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Reed Bed|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Bus Stop|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Garden|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Row of Cherryblossom Trees|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Hydrangea Square|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Smoky Sand|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Chrysanthemums and Water Surface|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Maple Pattern|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|My Room|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Forest of Eyes|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}",
+      "Map ID": "0052 (Staircase), 0053 (Entrance to Funeral event), 0054 (Flower Box), 0055 (Ash Box), 0056 (Flower Pathway), 0057 (Futon Room) }}"
+    },
+    "description": "Flower Corridor is an area accessible from one of the butsudans located across the dream world after getting the Close effect. The connection from Ceremony has a 1/3 chance of being active per dream, with the rest have a 1/6 chance of being active per dream."
+  },
+  "56": {
+    "name": "Flower Corridor",
+    "wiki": "https://yume.wiki/okuri/Flower_Corridor",
+    "mapIds": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "metadata": {
+      "headercolor": "#A38895",
+      "headerfontcolor": "#1B1B2A",
+      "image": "Okuri_FlowerCorridor.png",
+      "JapaneseName": "花の廊下",
+      "Name": "Hana no Rōka, Flower Corridor, 花の箱, Hana no Hako, Flower Box, 灰の箱, Hai no Hako, Ash Box, 花の通路, Hana no Tsūro, Flower Pathway, 布団の部屋, Futon no Heya, Futon Room",
+      "Events": "Funeral",
+      "Connections": "{{Connection|Ceremony|unlock_conditions=If any events (aside from funeral) weren't witnessed yet there is a chance to lead there, and only if the corresponding event wasn't witnessed yet and if the event requirements have been met. Otherwise, it is guaranteed.}}, {{Connection|Veranda|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Maze|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.}}, {{Connection|Field of Sunflowers|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Seaside Town|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Reed Bed|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Bus Stop|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Garden|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Row of Cherryblossom Trees|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Hydrangea Square|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Smoky Sand|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Chrysanthemums and Water Surface|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Maple Pattern|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|My Room|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Forest of Eyes|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}",
+      "Map ID": "0052 (Staircase), 0053 (Entrance to Funeral event), 0054 (Flower Box), 0055 (Ash Box), 0056 (Flower Pathway), 0057 (Futon Room) }}"
+    },
+    "description": "Flower Corridor is an area accessible from one of the butsudans located across the dream world after getting the Close effect. The connection from Ceremony has a 1/3 chance of being active per dream, with the rest have a 1/6 chance of being active per dream."
+  },
+  "57": {
+    "name": "Flower Corridor",
+    "wiki": "https://yume.wiki/okuri/Flower_Corridor",
+    "mapIds": [
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+    ],
+    "metadata": {
+      "headercolor": "#A38895",
+      "headerfontcolor": "#1B1B2A",
+      "image": "Okuri_FlowerCorridor.png",
+      "JapaneseName": "花の廊下",
+      "Name": "Hana no Rōka, Flower Corridor, 花の箱, Hana no Hako, Flower Box, 灰の箱, Hai no Hako, Ash Box, 花の通路, Hana no Tsūro, Flower Pathway, 布団の部屋, Futon no Heya, Futon Room",
+      "Events": "Funeral",
+      "Connections": "{{Connection|Ceremony|unlock_conditions=If any events (aside from funeral) weren't witnessed yet there is a chance to lead there, and only if the corresponding event wasn't witnessed yet and if the event requirements have been met. Otherwise, it is guaranteed.}}, {{Connection|Veranda|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Maze|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.}}, {{Connection|Field of Sunflowers|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Seaside Town|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.}}, {{Connection|Reed Bed|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Bus Stop|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Garden|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Row of Cherryblossom Trees|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Hydrangea Square|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Smoky Sand|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Chrysanthemums and Water Surface|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Maple Pattern|unlock_conditions=Has a chance to lead there only if any of the corresponding events weren't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|My Room|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}, {{Connection|Forest of Eyes|unlock_conditions=Has a chance to lead there only if the corresponding event wasn't witnessed yet and if the event requirements have been met.|one_way_type=NoReturn}}",
+      "Map ID": "0052 (Staircase), 0053 (Entrance to Funeral event), 0054 (Flower Box), 0055 (Ash Box), 0056 (Flower Pathway), 0057 (Futon Room) }}"
+    },
+    "description": "Flower Corridor is an area accessible from one of the butsudans located across the dream world after getting the Close effect. The connection from Ceremony has a 1/3 chance of being active per dream, with the rest have a 1/6 chance of being active per dream."
+  },
+  "58": {
+    "name": "Field of Sunflowers",
+    "wiki": "https://yume.wiki/okuri/Field_of_Sunflowers",
+    "mapIds": [
+      17,
+      30,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#225A19",
+      "headerfontcolor": "#DBBC62",
+      "image": "Okuri_FieldSunflowers.png",
+      "JapaneseName": "向日葵の原",
+      "Name": "Himawari no Hara, Field of Sunflowers",
+      "Effects": "Sunflower",
+      "Connections": "{{Connection|Calendar}}, {{Connection|Maze}}, {{Connection|Flower Corridor|chance_description=1/6 chance per dream|effects_needed=Close, Smoke}}",
+      "Map ID": "0017 (Main area), 0030 (Subarea without Smoke effect), 0058 (Subarea with Smoke effect) }}"
+    },
+    "description": "Field of Sunflowers is an area accessible from the green door in Calendar."
+  }
+}

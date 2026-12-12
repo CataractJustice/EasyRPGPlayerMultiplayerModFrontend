@@ -8,21 +8,24 @@ const MAX_REPEAT_TIMES = 10;
 export const spinCommand = {
 	name: "spin",
 	description: "Rotate the character 360 degrees.",
-	usage: "/spin <left|right> [delay ms] [repeat times]",
+	usage: "/spin [left|right] [delay ms] [repeat times]",
 	details: [
 		"Rotates the character a full turn clockwise (right) or counterclockwise (left), ending facing the original direction.",
+		"The direction is optional: if it is not specified, clockwise or counterclockwise is chosen randomly.",
 		"The optional delay is the time in milliseconds between frames. It defaults to 200 and must be between 100 and 2000.",
 		"The optional repeat count is how many full turns to spin. It defaults to 1 and must be between 1 and 10.",
 	],
 	run(context, args) {
-		const direction = args.length >= 1 ? args[0].toLowerCase() : null;
-		const delay = args.length >= 2 ? Number(args[1]) : DEFAULT_DELAY_MS;
-		const parsedRepeat = args.length === 3 ? Number(args[2]) : DEFAULT_REPEAT_TIMES;
+		const first = args.length >= 1 ? args[0].toLowerCase() : null;
+		const hasDirection = first === "left" || first === "right";
+		const direction = hasDirection ? first : (Math.random() < 0.5 ? "left" : "right");
+		const delayArgIndex = hasDirection ? 1 : 0;
+		const delay = args.length > delayArgIndex ? Number(args[delayArgIndex]) : DEFAULT_DELAY_MS;
+		const repeatArgIndex = delayArgIndex + 1;
+		const parsedRepeat = args.length > repeatArgIndex ? Number(args[repeatArgIndex]) : DEFAULT_REPEAT_TIMES;
 		const repeat = parsedRepeat;
 		if (
-			args.length < 1
-			|| args.length > 3
-			|| (direction !== "right" && direction !== "left")
+			args.length > (hasDirection ? 3 : 2)
 			|| !Number.isInteger(delay)
 			|| !Number.isInteger(parsedRepeat)
 		) {

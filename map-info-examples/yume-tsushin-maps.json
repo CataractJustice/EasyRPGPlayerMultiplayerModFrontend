@@ -1,0 +1,4313 @@
+{
+  "1": {
+    "name": "Wormiko's Room",
+    "wiki": "https://yume.wiki/tsushin/Wormiko%27s_Room",
+    "mapIds": [
+      1,
+      3,
+      4,
+      16,
+      63,
+      83,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinRoom.png",
+      "JapaneseName": "現実のマンション",
+      "Name": "Genjitsu no Manshon, Real Mansion, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Catgirl Ambush, Throne of Entrails",
+      "Collectibles": "Photo #5, Photo #20",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Downtown}}, {{Connection|Car|unlock_conditions=Visit the Car at least once}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 50.ogg|label=Wormiko's Dream Room|speed=50}}",
+      "Map ID": "0001, 0003, 0004, 0016, 0063, 0083, 0097",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "'''Wormiko's Room''' is where the game starts, and is a room within the apartment where Wormiko resides."
+  },
+  "3": {
+    "name": "Wormiko's Room",
+    "wiki": "https://yume.wiki/tsushin/Wormiko%27s_Room",
+    "mapIds": [
+      1,
+      3,
+      4,
+      16,
+      63,
+      83,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinRoom.png",
+      "JapaneseName": "現実のマンション",
+      "Name": "Genjitsu no Manshon, Real Mansion, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Catgirl Ambush, Throne of Entrails",
+      "Collectibles": "Photo #5, Photo #20",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Downtown}}, {{Connection|Car|unlock_conditions=Visit the Car at least once}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 50.ogg|label=Wormiko's Dream Room|speed=50}}",
+      "Map ID": "0001, 0003, 0004, 0016, 0063, 0083, 0097",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "'''Wormiko's Room''' is where the game starts, and is a room within the apartment where Wormiko resides."
+  },
+  "4": {
+    "name": "Wormiko's Room",
+    "wiki": "https://yume.wiki/tsushin/Wormiko%27s_Room",
+    "mapIds": [
+      1,
+      3,
+      4,
+      16,
+      63,
+      83,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinRoom.png",
+      "JapaneseName": "現実のマンション",
+      "Name": "Genjitsu no Manshon, Real Mansion, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Catgirl Ambush, Throne of Entrails",
+      "Collectibles": "Photo #5, Photo #20",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Downtown}}, {{Connection|Car|unlock_conditions=Visit the Car at least once}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 50.ogg|label=Wormiko's Dream Room|speed=50}}",
+      "Map ID": "0001, 0003, 0004, 0016, 0063, 0083, 0097",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "'''Wormiko's Room''' is where the game starts, and is a room within the apartment where Wormiko resides."
+  },
+  "5": {
+    "name": "Snowy Avenue",
+    "wiki": "https://yume.wiki/tsushin/Snowy_Avenue",
+    "mapIds": [
+      5,
+      19,
+      22,
+      151
+    ],
+    "metadata": {
+      "headercolor": "#e7ebff",
+      "headerfontcolor": "#316584",
+      "image": "snowsnowsnowsnow.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "雪世界",
+      "Name": "Yuki Sekai, Snow World",
+      "Effects": "Snow Globe",
+      "Collectibles": "Photo #10, Photo #17",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Festive Clouds}}",
+      "BGM": "{{BGM|title=BGM006|filename=Yume Tsushin BGM006 60.ogg|label=First Area|soundroom=0003|speed=60}}, {{BGM|title=BGM006|filename=Yume Tsushin BGM006 100.ogg|label=Second Area|soundroom=0014|speed=100}}, {{BGM|title=BGM027|filename=Yume Tsushin BGM027 70.ogg|label=Convenience Store|soundroom=0015|speed=70}}",
+      "Map ID": "0005, 0019, 0022, 0151",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": null
+  },
+  "6": {
+    "name": "Meat World",
+    "wiki": "https://yume.wiki/tsushin/Meat_World",
+    "mapIds": [
+      6,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#B22028",
+      "headerfontcolor": "#FBEFEF",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h25m00s.png",
+      "JapaneseName": "肉世界",
+      "Name": "Niku Sekai, Meat World",
+      "Effects": "Baby",
+      "NPCS": "Egg, Egg Babysitter, Meating, Pigs, Red Heart",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Red Totem Passage}}, {{Connection|Cake Tower}}",
+      "BGM": "{{BGM|title=BGM001|filename=Yume Tsushin BGM001 100.ogg|speed=100|soundroom=0002}}",
+      "Map ID": "0006, 0028",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Meat World is an area accessible from the rotating heart in the Nexus."
+  },
+  "7": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/tsushin/Nexus",
+    "mapIds": [
+      7,
+      52,
+      71,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinNexus.jpg",
+      "JapaneseName": "扉部屋",
+      "Name": "Tobirabeya, Door Room",
+      "Effects": "Cellphone",
+      "Events": "Ending #1",
+      "Collectibles": "Photo #7, Photo #8, Photo #18, Photo #48",
+      "NPCS": "Model N3K-0",
+      "Connections": "{{Connection|Wormiko's Room}}, {{Connection|Snowy Avenue}}, {{Connection|Spring World}}, {{Connection|Meat World}}, {{Connection|Swamp World}}, {{Connection|Ancient Civilization}}, {{Connection|White Desert}}, {{Connection|Majestic Garden}}, {{Connection|Moon}}, {{Connection|Library}}, {{Connection|Deep Forest A}}, {{Connection|Cubic Lamp Meadow}}, {{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 100.ogg|speed=100}}",
+      "Map ID": "0007, 0052, 0071, 0081",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.00a, 0.01 }}"
+    },
+    "description": "The Nexus is the dream world's starting area and is accessible from Wormiko's Dream Room."
+  },
+  "8": {
+    "name": "Swamp World",
+    "wiki": "https://yume.wiki/tsushin/Swamp_World",
+    "mapIds": [
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#004c16",
+      "headerfontcolor": "#DEDEDE",
+      "image": "Tsushin SW Entrance.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "湿地",
+      "Name": "Shitchi, Wetland",
+      "Effects": "Funnel",
+      "NPCS": "Drinking Animals, Furless Animal, Weird Bird subarea NPCs,",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Warehouse}}, {{Connection|Forest Bus Stop}}",
+      "BGM": "{{BGM|title=BGM034|filename=Yume Tsushin BGM034 50.ogg|speed=50|soundroom=0004}}",
+      "Map ID": "0008, 0009",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "Swamp World is an area accessible from the yellow object that resembles an insect in the Nexus."
+  },
+  "9": {
+    "name": "Swamp World",
+    "wiki": "https://yume.wiki/tsushin/Swamp_World",
+    "mapIds": [
+      8,
+      9
+    ],
+    "metadata": {
+      "headercolor": "#004c16",
+      "headerfontcolor": "#DEDEDE",
+      "image": "Tsushin SW Entrance.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "湿地",
+      "Name": "Shitchi, Wetland",
+      "Effects": "Funnel",
+      "NPCS": "Drinking Animals, Furless Animal, Weird Bird subarea NPCs,",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Warehouse}}, {{Connection|Forest Bus Stop}}",
+      "BGM": "{{BGM|title=BGM034|filename=Yume Tsushin BGM034 50.ogg|speed=50|soundroom=0004}}",
+      "Map ID": "0008, 0009",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "Swamp World is an area accessible from the yellow object that resembles an insect in the Nexus."
+  },
+  "10": {
+    "name": "Underpass",
+    "wiki": "https://yume.wiki/tsushin/Underpass",
+    "mapIds": [
+      10,
+      99
+    ],
+    "metadata": {
+      "headercolor": "#4a484f",
+      "headerfontcolor": "#c0b9c0",
+      "image": "LocationImage-YT Underpass.png",
+      "JapaneseName": "肉工場",
+      "Name": "Niku Kōjō, Flesh Factory",
+      "Effects": "Long Hair",
+      "Connections": "{{Connection|City Building}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 50.ogg|speed=50}}",
+      "Map ID": "0010, 0099",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Underpass is an area accessible from one of the rooms in the City Building."
+  },
+  "11": {
+    "name": "Majestic Garden",
+    "wiki": "https://yume.wiki/tsushin/Majestic_Garden",
+    "mapIds": [
+      11
+    ],
+    "metadata": {
+      "headercolor": "#718B94",
+      "headerfontcolor": "#000000",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-13h28m14s.png",
+      "JapaneseName": "庭園世界",
+      "Name": "Teien Sekai, Garden World",
+      "Effects": "Maid",
+      "NPCS": "Slime Catgirl",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Deep Blue Park}}, {{Connection|Lakeside Dock}}",
+      "BGM": "{{BGM|title=BGM036|filename=Yume Tsushin BGM036 60.ogg|soundroom=0009|speed=60}}",
+      "Map ID": "0011",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Majestic Garden is an area accessible from the blue-green kiwi bird in the Nexus."
+  },
+  "12": {
+    "name": "Seaside",
+    "wiki": "https://yume.wiki/tsushin/Seaside",
+    "mapIds": [
+      12,
+      13
+    ],
+    "metadata": {
+      "headercolor": "#dededa",
+      "headerfontcolor": "#666560",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h18m41s.png",
+      "JapaneseName": "貝殻砂漠",
+      "Name": "Kaigara Sabaku, Seashell Desert",
+      "Effects": "Hand Puppet",
+      "Collectibles": "Photo #46",
+      "NPCS": "Striped Fish, Teleporter Fish, White Snake",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Tropics}}, {{Connection|Old Apartment Building}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 100.ogg|label=Day|soundroom=0006|speed=100}}, {{BGM|title=BGM028|filename=Yume Tsushin BGM028 70.ogg|label=Night|soundroom=0019|speed=70}}",
+      "Map ID": "0012, 0013",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Seaside is an area accessible from the fish in the Nexus."
+  },
+  "13": {
+    "name": "Seaside",
+    "wiki": "https://yume.wiki/tsushin/Seaside",
+    "mapIds": [
+      12,
+      13
+    ],
+    "metadata": {
+      "headercolor": "#dededa",
+      "headerfontcolor": "#666560",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h18m41s.png",
+      "JapaneseName": "貝殻砂漠",
+      "Name": "Kaigara Sabaku, Seashell Desert",
+      "Effects": "Hand Puppet",
+      "Collectibles": "Photo #46",
+      "NPCS": "Striped Fish, Teleporter Fish, White Snake",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Tropics}}, {{Connection|Old Apartment Building}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 100.ogg|label=Day|soundroom=0006|speed=100}}, {{BGM|title=BGM028|filename=Yume Tsushin BGM028 70.ogg|label=Night|soundroom=0019|speed=70}}",
+      "Map ID": "0012, 0013",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Seaside is an area accessible from the fish in the Nexus."
+  },
+  "14": {
+    "name": "Zombie Apartment",
+    "wiki": "https://yume.wiki/tsushin/Zombie_Apartment",
+    "mapIds": [
+      14,
+      20,
+      29,
+      43,
+      57,
+      58,
+      59,
+      60,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#364356",
+      "headerfontcolor": "#9c9ca0",
+      "image": "zombieapartment.png",
+      "JapaneseName": "ゾンビアパート",
+      "Name": "Zonbi Apāto, Zombie Apartment",
+      "Effects": "Zombie",
+      "NPCS": "Black Cat, Giant Catgirl, Zombies,",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Concrete Building}}",
+      "BGM": "{{BGM|title=BGM025|filename=Yume Tsushin BGM025 100.ogg|speed=100|soundroom=0026}}",
+      "Map ID": "0014, 0020, 0029, 0043, 0057, 0058, 0059, 0060, 0072",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Zombie Apartment is an area accessible from the staircase in Ancient Civilization."
+  },
+  "15": {
+    "name": "Artsy Apartments",
+    "wiki": "https://yume.wiki/tsushin/Artsy_Apartments",
+    "mapIds": [
+      15,
+      37
+    ],
+    "metadata": {
+      "headercolor": "#472800",
+      "headerfontcolor": "#ffe85a",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h56m16s.png",
+      "JapaneseName": "部屋迷路",
+      "Name": "Heya Meiro, Rooms Maze",
+      "Collectibles": "Photo #12",
+      "Connections": "{{Connection|Red Totem Passage}}, {{Connection|City Building}}, {{Connection|Factory}}, {{Connection|Moon}}, {{Connection|Body Part Exhibition}}",
+      "BGM": "{{BGM|title=BGM018|filename=Yume_Tsushin_BGM018_100.ogg|soundroom=0040|speed=100}}",
+      "Map ID": "0015, 0037",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Artsy Apartments is an area accessible from the passage in the Moon upon interacting with the alien."
+  },
+  "16": {
+    "name": "Wormiko's Room",
+    "wiki": "https://yume.wiki/tsushin/Wormiko%27s_Room",
+    "mapIds": [
+      1,
+      3,
+      4,
+      16,
+      63,
+      83,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinRoom.png",
+      "JapaneseName": "現実のマンション",
+      "Name": "Genjitsu no Manshon, Real Mansion, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Catgirl Ambush, Throne of Entrails",
+      "Collectibles": "Photo #5, Photo #20",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Downtown}}, {{Connection|Car|unlock_conditions=Visit the Car at least once}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 50.ogg|label=Wormiko's Dream Room|speed=50}}",
+      "Map ID": "0001, 0003, 0004, 0016, 0063, 0083, 0097",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "'''Wormiko's Room''' is where the game starts, and is a room within the apartment where Wormiko resides."
+  },
+  "17": {
+    "name": "Concrete Building",
+    "wiki": "https://yume.wiki/tsushin/Concrete_Building",
+    "mapIds": [
+      17
+    ],
+    "metadata": {
+      "headercolor": "#1f2528",
+      "headerfontcolor": "#d2d6d6",
+      "image": "concretebuilding.png",
+      "JapaneseName": "ゾンビアパート：コンクリ部屋",
+      "Name": "Zonbi Apāto: Konkuri-beya, Zombie Apartment: Concrete Room",
+      "Connections": "{{Connection|Zombie Apartment}}",
+      "BGM": "{{BGM|title=BGM025|filename=Yume Tsushin BGM025 100.ogg|speed=100}}",
+      "Map ID": "0017",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Concrete Building is an area accessible from the Zombie Apartment."
+  },
+  "18": {
+    "name": "White Desert",
+    "wiki": "https://yume.wiki/tsushin/White_Desert",
+    "mapIds": [
+      18,
+      24,
+      101,
+      141
+    ],
+    "metadata": {
+      "headercolor": "#cbd7d6",
+      "headerfontcolor": "#1d212c",
+      "image": "tsushinwhitedesert.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "白い砂漠",
+      "Name": "Shiroi Sabaku, White Desert",
+      "Map Type": "Large, Looping",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Beach}}, {{Connection|Penguin Land|effects_needed=Sponge}}, {{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM019|filename=Yume_Tsushin_BGM019_100.ogg|speed=100|soundroom=0012}}, {{BGM|title=BGM019|filename=Yume_Tsushin_BGM019_150.ogg|soundroom=0023|label=Asteroid Path (On Fire)|speed=150}}",
+      "Map ID": "0018, 0024, 0101, 0141",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The White Desert is an area accessible from the stone block in the Nexus."
+  },
+  "19": {
+    "name": "Snowy Avenue",
+    "wiki": "https://yume.wiki/tsushin/Snowy_Avenue",
+    "mapIds": [
+      5,
+      19,
+      22,
+      151
+    ],
+    "metadata": {
+      "headercolor": "#e7ebff",
+      "headerfontcolor": "#316584",
+      "image": "snowsnowsnowsnow.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "雪世界",
+      "Name": "Yuki Sekai, Snow World",
+      "Effects": "Snow Globe",
+      "Collectibles": "Photo #10, Photo #17",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Festive Clouds}}",
+      "BGM": "{{BGM|title=BGM006|filename=Yume Tsushin BGM006 60.ogg|label=First Area|soundroom=0003|speed=60}}, {{BGM|title=BGM006|filename=Yume Tsushin BGM006 100.ogg|label=Second Area|soundroom=0014|speed=100}}, {{BGM|title=BGM027|filename=Yume Tsushin BGM027 70.ogg|label=Convenience Store|soundroom=0015|speed=70}}",
+      "Map ID": "0005, 0019, 0022, 0151",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": null
+  },
+  "20": {
+    "name": "Zombie Apartment",
+    "wiki": "https://yume.wiki/tsushin/Zombie_Apartment",
+    "mapIds": [
+      14,
+      20,
+      29,
+      43,
+      57,
+      58,
+      59,
+      60,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#364356",
+      "headerfontcolor": "#9c9ca0",
+      "image": "zombieapartment.png",
+      "JapaneseName": "ゾンビアパート",
+      "Name": "Zonbi Apāto, Zombie Apartment",
+      "Effects": "Zombie",
+      "NPCS": "Black Cat, Giant Catgirl, Zombies,",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Concrete Building}}",
+      "BGM": "{{BGM|title=BGM025|filename=Yume Tsushin BGM025 100.ogg|speed=100|soundroom=0026}}",
+      "Map ID": "0014, 0020, 0029, 0043, 0057, 0058, 0059, 0060, 0072",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Zombie Apartment is an area accessible from the staircase in Ancient Civilization."
+  },
+  "21": {
+    "name": "Rooftop",
+    "wiki": "https://yume.wiki/tsushin/Rooftop",
+    "mapIds": [
+      21,
+      32
+    ],
+    "metadata": {
+      "headercolor": "#102021",
+      "headerfontcolor": "#ffda8c",
+      "image": "Rooftop YumeTsushin.png",
+      "JapaneseName": "町並みと屋上",
+      "Name": "Machinami to Okujō, Townscape and Rooftop",
+      "Collectibles": "Photo #14, Photo #33",
+      "Connections": "{{Connection|Factory}}",
+      "BGM": "{{BGM|title=BGM003|filename=Yume Tsushin BGM003 70.ogg|soundroom=0042|speed=70}}, {{BGM|title=BGM027|filename=Yume Tsushin BGM027 120.ogg|label=Power Supply Room|speed=120}} {{BGM|title=BGM008|filename=Yume Tsushin BGM008 100.ogg|label=Lights off|soundroom=0043|speed=100}}",
+      "Map ID": "0021, 0032",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Rooftop is an area accessible from the Factory."
+  },
+  "22": {
+    "name": "Snowy Avenue",
+    "wiki": "https://yume.wiki/tsushin/Snowy_Avenue",
+    "mapIds": [
+      5,
+      19,
+      22,
+      151
+    ],
+    "metadata": {
+      "headercolor": "#e7ebff",
+      "headerfontcolor": "#316584",
+      "image": "snowsnowsnowsnow.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "雪世界",
+      "Name": "Yuki Sekai, Snow World",
+      "Effects": "Snow Globe",
+      "Collectibles": "Photo #10, Photo #17",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Festive Clouds}}",
+      "BGM": "{{BGM|title=BGM006|filename=Yume Tsushin BGM006 60.ogg|label=First Area|soundroom=0003|speed=60}}, {{BGM|title=BGM006|filename=Yume Tsushin BGM006 100.ogg|label=Second Area|soundroom=0014|speed=100}}, {{BGM|title=BGM027|filename=Yume Tsushin BGM027 70.ogg|label=Convenience Store|soundroom=0015|speed=70}}",
+      "Map ID": "0005, 0019, 0022, 0151",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": null
+  },
+  "23": {
+    "name": "Abandoned Swimming Pool",
+    "wiki": "https://yume.wiki/tsushin/Abandoned_Swimming_Pool",
+    "mapIds": [
+      23
+    ],
+    "metadata": {
+      "headercolor": "#0e1212",
+      "headerfontcolor": "#f1eec5",
+      "image": "abandonedswimmingpool.png",
+      "JapaneseName": "廃棄されたプール",
+      "Name": "Haiki-sareta Pūru, Abandoned Pool",
+      "Effects": "School Uniform",
+      "Map Type": "Medium, Non-looping",
+      "Connections": "{{Connection|Beach}}",
+      "BGM": "{{BGM|title=BGM039|filename=Yume_Tsushin_BGM039_80.ogg|speed=80}}",
+      "Map ID": "0023",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Abandoned Swimming Pool is an area accessible by walking between two frogs at the eastern section of the Beach."
+  },
+  "24": {
+    "name": "White Desert",
+    "wiki": "https://yume.wiki/tsushin/White_Desert",
+    "mapIds": [
+      18,
+      24,
+      101,
+      141
+    ],
+    "metadata": {
+      "headercolor": "#cbd7d6",
+      "headerfontcolor": "#1d212c",
+      "image": "tsushinwhitedesert.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "白い砂漠",
+      "Name": "Shiroi Sabaku, White Desert",
+      "Map Type": "Large, Looping",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Beach}}, {{Connection|Penguin Land|effects_needed=Sponge}}, {{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM019|filename=Yume_Tsushin_BGM019_100.ogg|speed=100|soundroom=0012}}, {{BGM|title=BGM019|filename=Yume_Tsushin_BGM019_150.ogg|soundroom=0023|label=Asteroid Path (On Fire)|speed=150}}",
+      "Map ID": "0018, 0024, 0101, 0141",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The White Desert is an area accessible from the stone block in the Nexus."
+  },
+  "25": {
+    "name": "Deep Forest C",
+    "wiki": "https://yume.wiki/tsushin/Deep_Forest_C",
+    "mapIds": [
+      25,
+      88,
+      95
+    ],
+    "metadata": {
+      "headercolor": "#091b12",
+      "headerfontcolor": "#7FB5A5",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-07h33m22s.png",
+      "JapaneseName": "樹海：マンション前",
+      "Name": "Jukai: Manshon-mae, Sea of Trees: Front of Mansion",
+      "Connections": "{{Connection|Deep Forest A}}, {{Connection|Stairs and Sundries}}, {{Connection|Docks}}",
+      "BGM": "{{BGM|title=BGM013|filename=Yume Tsushin BGM013 100.ogg|speed=100}}",
+      "Map ID": "0025, 0088, 0095",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Deep Forest C is an area accessible from the small clearing with a pit in the Deep Forest A."
+  },
+  "26": {
+    "name": "Beach",
+    "wiki": "https://yume.wiki/tsushin/Beach",
+    "mapIds": [
+      26
+    ],
+    "metadata": {
+      "headercolor": "#dfdedc",
+      "headerfontcolor": "#363636",
+      "image": "YTBeach.png",
+      "JapaneseName": "食べ物ビーチ",
+      "Name": "Tabemono Bīchi, Food Beach",
+      "Map Type": "Small, Non-looping",
+      "Connections": "{{Connection|Abandoned Swimming Pool}}, {{Connection|White Desert}}",
+      "BGM": "{{BGM|title=BGM039|filename=Yume_Tsushin_BGM039_80.ogg|speed=80|soundroom=0025}}",
+      "Map ID": "0026",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Beach is an area accessible from going between the pair of tetrapods in White Desert."
+  },
+  "27": {
+    "name": "Floating Triangle Attic",
+    "wiki": "https://yume.wiki/tsushin/Floating_Triangle_Attic",
+    "mapIds": [
+      27
+    ],
+    "metadata": {
+      "headercolor": "#a6d9b5",
+      "headerfontcolor": "#224121",
+      "image": "floatingtriangleattic.png",
+      "JapaneseName": "屋根裏ワープ迷路",
+      "Name": "Yane-ura Wāpu Meiro, Attic Warp Maze",
+      "Effects": "Classic Dress",
+      "Connections": "{{Connection|Warehouse}}",
+      "BGM": "{{BGM|title=BGM042|filename=Yume Tsushin BGM042 100.ogg|soundroom=0013|speed=100}}",
+      "Map ID": "0027",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.00a-ef, 0.01 }}"
+    },
+    "description": "The Floating Triangle Attic is an area accessible from a ladder in the Warehouse."
+  },
+  "28": {
+    "name": "Meat World",
+    "wiki": "https://yume.wiki/tsushin/Meat_World",
+    "mapIds": [
+      6,
+      28
+    ],
+    "metadata": {
+      "headercolor": "#B22028",
+      "headerfontcolor": "#FBEFEF",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h25m00s.png",
+      "JapaneseName": "肉世界",
+      "Name": "Niku Sekai, Meat World",
+      "Effects": "Baby",
+      "NPCS": "Egg, Egg Babysitter, Meating, Pigs, Red Heart",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Red Totem Passage}}, {{Connection|Cake Tower}}",
+      "BGM": "{{BGM|title=BGM001|filename=Yume Tsushin BGM001 100.ogg|speed=100|soundroom=0002}}",
+      "Map ID": "0006, 0028",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Meat World is an area accessible from the rotating heart in the Nexus."
+  },
+  "29": {
+    "name": "Zombie Apartment",
+    "wiki": "https://yume.wiki/tsushin/Zombie_Apartment",
+    "mapIds": [
+      14,
+      20,
+      29,
+      43,
+      57,
+      58,
+      59,
+      60,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#364356",
+      "headerfontcolor": "#9c9ca0",
+      "image": "zombieapartment.png",
+      "JapaneseName": "ゾンビアパート",
+      "Name": "Zonbi Apāto, Zombie Apartment",
+      "Effects": "Zombie",
+      "NPCS": "Black Cat, Giant Catgirl, Zombies,",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Concrete Building}}",
+      "BGM": "{{BGM|title=BGM025|filename=Yume Tsushin BGM025 100.ogg|speed=100|soundroom=0026}}",
+      "Map ID": "0014, 0020, 0029, 0043, 0057, 0058, 0059, 0060, 0072",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Zombie Apartment is an area accessible from the staircase in Ancient Civilization."
+  },
+  "30": {
+    "name": "Stairs and Sundries",
+    "wiki": "https://yume.wiki/tsushin/Stairs_and_Sundries",
+    "mapIds": [
+      30,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#221511",
+      "headerfontcolor": "#dddba4",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h43m05s (1).png",
+      "JapaneseName": "マンション",
+      "Name": "Manshon, Mansion",
+      "Effects": "Fire Axe",
+      "Collectibles": "Photo #2, Photo #4, Photo #9",
+      "Connections": "{{Connection|Deep Forest C}}",
+      "BGM": "{{BGM|title=BGM013|filename=Yume Tsushin BGM013 50.ogg|soundroom=0036|speed=50}}",
+      "Map ID": "0030, 0066",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Stairs and Sundries is an area accessible from the mansion in the Deep Forest C."
+  },
+  "31": {
+    "name": "Deep Blue Park",
+    "wiki": "https://yume.wiki/tsushin/Deep_Blue_Park",
+    "mapIds": [
+      31
+    ],
+    "metadata": {
+      "headercolor": "#002587",
+      "headerfontcolor": "#96E4CA",
+      "image": "LocationImage-YT Deep Blue Park.png",
+      "caption": "Entrance to Majestic Garden.",
+      "JapaneseName": "青色庭園",
+      "Name": "Aoiro Teien, Blue Garden",
+      "Connections": "{{Connection|Majestic Garden}}, {{Connection|Deep Forest B}}",
+      "BGM": "{{BGM|title=BGM035|filename=Yume Tsushin BGM035 80.ogg|label=|soundroom=0016|speed=80}}",
+      "Map ID": "0031",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Deep Blue Park is an area accessible from the flowing fountain in the Majestic Garden."
+  },
+  "32": {
+    "name": "Rooftop",
+    "wiki": "https://yume.wiki/tsushin/Rooftop",
+    "mapIds": [
+      21,
+      32
+    ],
+    "metadata": {
+      "headercolor": "#102021",
+      "headerfontcolor": "#ffda8c",
+      "image": "Rooftop YumeTsushin.png",
+      "JapaneseName": "町並みと屋上",
+      "Name": "Machinami to Okujō, Townscape and Rooftop",
+      "Collectibles": "Photo #14, Photo #33",
+      "Connections": "{{Connection|Factory}}",
+      "BGM": "{{BGM|title=BGM003|filename=Yume Tsushin BGM003 70.ogg|soundroom=0042|speed=70}}, {{BGM|title=BGM027|filename=Yume Tsushin BGM027 120.ogg|label=Power Supply Room|speed=120}} {{BGM|title=BGM008|filename=Yume Tsushin BGM008 100.ogg|label=Lights off|soundroom=0043|speed=100}}",
+      "Map ID": "0021, 0032",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Rooftop is an area accessible from the Factory."
+  },
+  "33": {
+    "name": "Deep Forest A",
+    "wiki": "https://yume.wiki/tsushin/Deep_Forest_A",
+    "mapIds": [
+      33,
+      40,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#091b12",
+      "headerfontcolor": "#efcbc5",
+      "image": "Ynoproject_tsushin_screenshot_2024-02-15-06h42m28s.png",
+      "JapaneseName": "樹海",
+      "Name": "Jukai, Sea of Trees",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Plush Grave}}, {{Connection|Deep Forest B|isolation_type=Return}}, {{Connection|Deep Forest C}}, {{Connection|Hothouse|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=BGM013|filename=Yume Tsushin BGM013 100.ogg|speed=100|soundroom=0007}}",
+      "Map ID": "0033, 0040, 0108",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Deep Forest A is an area accessible from the red and blue cone in the Nexus."
+  },
+  "34": {
+    "name": "Warehouse",
+    "wiki": "https://yume.wiki/tsushin/Warehouse",
+    "mapIds": [
+      34
+    ],
+    "metadata": {
+      "headercolor": "#262a33",
+      "headerfontcolor": "#CFCFCF",
+      "image": "LocationImage-YT Warehouse.png",
+      "caption": "Entrance from Swamp World.",
+      "JapaneseName": "倉庫",
+      "Name": "Sōko, Warehouse",
+      "Collectibles": "Photo #34",
+      "NPCS": "Chairs",
+      "Connections": "{{Connection|Swamp World}}, {{Connection|Floating Triangle Attic}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 80.ogg|speed=80}}",
+      "Map ID": "0034",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Warehouse is an area accessible from the well in Swamp World."
+  },
+  "35": {
+    "name": "Deep Forest B",
+    "wiki": "https://yume.wiki/tsushin/Deep_Forest_B",
+    "mapIds": [
+      35,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#091B12",
+      "headerfontcolor": "#B0C1E3",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h30m32s.png",
+      "JapaneseName": "雨の樹海",
+      "Name": "Ame no Jukai, Rainy Sea of Trees",
+      "Effects": "Egg Tart",
+      "Collectibles": "Photo #19",
+      "Connections": "{{Connection|Deep Blue Park}}, {{Connection|Moon Ornament}}, {{Connection|Rainy Islands}}, {{Connection|Deep Forest A|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=BGM013|filename=Yume Tsushin BGM013 100.ogg|speed=100}}",
+      "Map ID": "0035, 0061",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Deep Forest B is an area accessible from a pair of round streetlamps with a string of lights in the Deep Blue Park."
+  },
+  "36": {
+    "name": "Cake Tower",
+    "wiki": "https://yume.wiki/tsushin/Cake_Tower",
+    "mapIds": [
+      36,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#ffcfc6",
+      "headerfontcolor": "#5a3800",
+      "image": "CakeTower.png",
+      "caption": "Entrance from Meat World.",
+      "JapaneseName": "ケーキ世界",
+      "Name": "Kēki Sekai, Cake World",
+      "Effects": "Dining Table",
+      "Collectibles": "Photo #7, Photo #26, Photo #29",
+      "NPCS": "Tōmeiko",
+      "Connections": "{{Connection|Meat World}}",
+      "BGM": "{{BGM|title=BGM028|filename=Yume Tsushin BGM028 150.ogg|soundroom=0021|speed=150}}",
+      "Map ID": "0036, 0068",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Cake Tower is an area accessible from the cake in Meat World."
+  },
+  "37": {
+    "name": "Artsy Apartments",
+    "wiki": "https://yume.wiki/tsushin/Artsy_Apartments",
+    "mapIds": [
+      15,
+      37
+    ],
+    "metadata": {
+      "headercolor": "#472800",
+      "headerfontcolor": "#ffe85a",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h56m16s.png",
+      "JapaneseName": "部屋迷路",
+      "Name": "Heya Meiro, Rooms Maze",
+      "Collectibles": "Photo #12",
+      "Connections": "{{Connection|Red Totem Passage}}, {{Connection|City Building}}, {{Connection|Factory}}, {{Connection|Moon}}, {{Connection|Body Part Exhibition}}",
+      "BGM": "{{BGM|title=BGM018|filename=Yume_Tsushin_BGM018_100.ogg|soundroom=0040|speed=100}}",
+      "Map ID": "0015, 0037",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Artsy Apartments is an area accessible from the passage in the Moon upon interacting with the alien."
+  },
+  "38": {
+    "name": "Moon Ornament",
+    "wiki": "https://yume.wiki/tsushin/Moon_Ornament",
+    "mapIds": [
+      38,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#08172f",
+      "headerfontcolor": "#d3a778",
+      "image": "moon_ornament_top_floor.png",
+      "JapaneseName": "満月の展望台",
+      "Name": "Mangetsu no Tenbōdai, Full Moon Viewing Platform",
+      "Events": "Flight of Human Fireworks",
+      "Collectibles": "Photo #11",
+      "NPCS": "Mimi",
+      "Connections": "{{Connection|Deep Forest B}}",
+      "BGM": "{{BGM|title=BGM007|filename=Yume Tsushin BGM007 60.ogg|soundroom=0017|speed=60}}, {{BGM|title=BGM031|filename=Yume Tsushin BGM031 100.ogg|label=Flight of Human Fireworks|soundroom=0018|speed=100}}",
+      "Map ID": "0038, 0041",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Moon Ornament is an area accessible from the stairway in the Deep Forest B."
+  },
+  "40": {
+    "name": "Deep Forest A",
+    "wiki": "https://yume.wiki/tsushin/Deep_Forest_A",
+    "mapIds": [
+      33,
+      40,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#091b12",
+      "headerfontcolor": "#efcbc5",
+      "image": "Ynoproject_tsushin_screenshot_2024-02-15-06h42m28s.png",
+      "JapaneseName": "樹海",
+      "Name": "Jukai, Sea of Trees",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Plush Grave}}, {{Connection|Deep Forest B|isolation_type=Return}}, {{Connection|Deep Forest C}}, {{Connection|Hothouse|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=BGM013|filename=Yume Tsushin BGM013 100.ogg|speed=100|soundroom=0007}}",
+      "Map ID": "0033, 0040, 0108",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Deep Forest A is an area accessible from the red and blue cone in the Nexus."
+  },
+  "41": {
+    "name": "Moon Ornament",
+    "wiki": "https://yume.wiki/tsushin/Moon_Ornament",
+    "mapIds": [
+      38,
+      41
+    ],
+    "metadata": {
+      "headercolor": "#08172f",
+      "headerfontcolor": "#d3a778",
+      "image": "moon_ornament_top_floor.png",
+      "JapaneseName": "満月の展望台",
+      "Name": "Mangetsu no Tenbōdai, Full Moon Viewing Platform",
+      "Events": "Flight of Human Fireworks",
+      "Collectibles": "Photo #11",
+      "NPCS": "Mimi",
+      "Connections": "{{Connection|Deep Forest B}}",
+      "BGM": "{{BGM|title=BGM007|filename=Yume Tsushin BGM007 60.ogg|soundroom=0017|speed=60}}, {{BGM|title=BGM031|filename=Yume Tsushin BGM031 100.ogg|label=Flight of Human Fireworks|soundroom=0018|speed=100}}",
+      "Map ID": "0038, 0041",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Moon Ornament is an area accessible from the stairway in the Deep Forest B."
+  },
+  "42": {
+    "name": "Old Apartment Building",
+    "wiki": "https://yume.wiki/tsushin/Old_Apartment_Building",
+    "mapIds": [
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#435224",
+      "headerfontcolor": "#9ab86d",
+      "image": "oldapartmentbuilding.png",
+      "JapaneseName": "雨のアパート",
+      "Name": "Ame no Apāto, Rainy Apartment",
+      "Effects": "Sponge",
+      "Collectibles": "Photo #31, Photo #41",
+      "NPCS": "Sponge, Teleporter Fish",
+      "Connections": "{{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM023|filename=Yume Tsushin BGM023 80.ogg|soundroom=0020|speed=80}}",
+      "Map ID": "0042, 0044, 0045, 0046, 0047, 0048, 0049, 0050, 0051",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Old Apartment Building is an area accessible from the fish-like rune in the night version of the Seaside."
+  },
+  "43": {
+    "name": "Zombie Apartment",
+    "wiki": "https://yume.wiki/tsushin/Zombie_Apartment",
+    "mapIds": [
+      14,
+      20,
+      29,
+      43,
+      57,
+      58,
+      59,
+      60,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#364356",
+      "headerfontcolor": "#9c9ca0",
+      "image": "zombieapartment.png",
+      "JapaneseName": "ゾンビアパート",
+      "Name": "Zonbi Apāto, Zombie Apartment",
+      "Effects": "Zombie",
+      "NPCS": "Black Cat, Giant Catgirl, Zombies,",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Concrete Building}}",
+      "BGM": "{{BGM|title=BGM025|filename=Yume Tsushin BGM025 100.ogg|speed=100|soundroom=0026}}",
+      "Map ID": "0014, 0020, 0029, 0043, 0057, 0058, 0059, 0060, 0072",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Zombie Apartment is an area accessible from the staircase in Ancient Civilization."
+  },
+  "44": {
+    "name": "Old Apartment Building",
+    "wiki": "https://yume.wiki/tsushin/Old_Apartment_Building",
+    "mapIds": [
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#435224",
+      "headerfontcolor": "#9ab86d",
+      "image": "oldapartmentbuilding.png",
+      "JapaneseName": "雨のアパート",
+      "Name": "Ame no Apāto, Rainy Apartment",
+      "Effects": "Sponge",
+      "Collectibles": "Photo #31, Photo #41",
+      "NPCS": "Sponge, Teleporter Fish",
+      "Connections": "{{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM023|filename=Yume Tsushin BGM023 80.ogg|soundroom=0020|speed=80}}",
+      "Map ID": "0042, 0044, 0045, 0046, 0047, 0048, 0049, 0050, 0051",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Old Apartment Building is an area accessible from the fish-like rune in the night version of the Seaside."
+  },
+  "45": {
+    "name": "Old Apartment Building",
+    "wiki": "https://yume.wiki/tsushin/Old_Apartment_Building",
+    "mapIds": [
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#435224",
+      "headerfontcolor": "#9ab86d",
+      "image": "oldapartmentbuilding.png",
+      "JapaneseName": "雨のアパート",
+      "Name": "Ame no Apāto, Rainy Apartment",
+      "Effects": "Sponge",
+      "Collectibles": "Photo #31, Photo #41",
+      "NPCS": "Sponge, Teleporter Fish",
+      "Connections": "{{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM023|filename=Yume Tsushin BGM023 80.ogg|soundroom=0020|speed=80}}",
+      "Map ID": "0042, 0044, 0045, 0046, 0047, 0048, 0049, 0050, 0051",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Old Apartment Building is an area accessible from the fish-like rune in the night version of the Seaside."
+  },
+  "46": {
+    "name": "Old Apartment Building",
+    "wiki": "https://yume.wiki/tsushin/Old_Apartment_Building",
+    "mapIds": [
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#435224",
+      "headerfontcolor": "#9ab86d",
+      "image": "oldapartmentbuilding.png",
+      "JapaneseName": "雨のアパート",
+      "Name": "Ame no Apāto, Rainy Apartment",
+      "Effects": "Sponge",
+      "Collectibles": "Photo #31, Photo #41",
+      "NPCS": "Sponge, Teleporter Fish",
+      "Connections": "{{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM023|filename=Yume Tsushin BGM023 80.ogg|soundroom=0020|speed=80}}",
+      "Map ID": "0042, 0044, 0045, 0046, 0047, 0048, 0049, 0050, 0051",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Old Apartment Building is an area accessible from the fish-like rune in the night version of the Seaside."
+  },
+  "47": {
+    "name": "Old Apartment Building",
+    "wiki": "https://yume.wiki/tsushin/Old_Apartment_Building",
+    "mapIds": [
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#435224",
+      "headerfontcolor": "#9ab86d",
+      "image": "oldapartmentbuilding.png",
+      "JapaneseName": "雨のアパート",
+      "Name": "Ame no Apāto, Rainy Apartment",
+      "Effects": "Sponge",
+      "Collectibles": "Photo #31, Photo #41",
+      "NPCS": "Sponge, Teleporter Fish",
+      "Connections": "{{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM023|filename=Yume Tsushin BGM023 80.ogg|soundroom=0020|speed=80}}",
+      "Map ID": "0042, 0044, 0045, 0046, 0047, 0048, 0049, 0050, 0051",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Old Apartment Building is an area accessible from the fish-like rune in the night version of the Seaside."
+  },
+  "48": {
+    "name": "Old Apartment Building",
+    "wiki": "https://yume.wiki/tsushin/Old_Apartment_Building",
+    "mapIds": [
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#435224",
+      "headerfontcolor": "#9ab86d",
+      "image": "oldapartmentbuilding.png",
+      "JapaneseName": "雨のアパート",
+      "Name": "Ame no Apāto, Rainy Apartment",
+      "Effects": "Sponge",
+      "Collectibles": "Photo #31, Photo #41",
+      "NPCS": "Sponge, Teleporter Fish",
+      "Connections": "{{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM023|filename=Yume Tsushin BGM023 80.ogg|soundroom=0020|speed=80}}",
+      "Map ID": "0042, 0044, 0045, 0046, 0047, 0048, 0049, 0050, 0051",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Old Apartment Building is an area accessible from the fish-like rune in the night version of the Seaside."
+  },
+  "49": {
+    "name": "Old Apartment Building",
+    "wiki": "https://yume.wiki/tsushin/Old_Apartment_Building",
+    "mapIds": [
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#435224",
+      "headerfontcolor": "#9ab86d",
+      "image": "oldapartmentbuilding.png",
+      "JapaneseName": "雨のアパート",
+      "Name": "Ame no Apāto, Rainy Apartment",
+      "Effects": "Sponge",
+      "Collectibles": "Photo #31, Photo #41",
+      "NPCS": "Sponge, Teleporter Fish",
+      "Connections": "{{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM023|filename=Yume Tsushin BGM023 80.ogg|soundroom=0020|speed=80}}",
+      "Map ID": "0042, 0044, 0045, 0046, 0047, 0048, 0049, 0050, 0051",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Old Apartment Building is an area accessible from the fish-like rune in the night version of the Seaside."
+  },
+  "50": {
+    "name": "Old Apartment Building",
+    "wiki": "https://yume.wiki/tsushin/Old_Apartment_Building",
+    "mapIds": [
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#435224",
+      "headerfontcolor": "#9ab86d",
+      "image": "oldapartmentbuilding.png",
+      "JapaneseName": "雨のアパート",
+      "Name": "Ame no Apāto, Rainy Apartment",
+      "Effects": "Sponge",
+      "Collectibles": "Photo #31, Photo #41",
+      "NPCS": "Sponge, Teleporter Fish",
+      "Connections": "{{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM023|filename=Yume Tsushin BGM023 80.ogg|soundroom=0020|speed=80}}",
+      "Map ID": "0042, 0044, 0045, 0046, 0047, 0048, 0049, 0050, 0051",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Old Apartment Building is an area accessible from the fish-like rune in the night version of the Seaside."
+  },
+  "51": {
+    "name": "Old Apartment Building",
+    "wiki": "https://yume.wiki/tsushin/Old_Apartment_Building",
+    "mapIds": [
+      42,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "metadata": {
+      "headercolor": "#435224",
+      "headerfontcolor": "#9ab86d",
+      "image": "oldapartmentbuilding.png",
+      "JapaneseName": "雨のアパート",
+      "Name": "Ame no Apāto, Rainy Apartment",
+      "Effects": "Sponge",
+      "Collectibles": "Photo #31, Photo #41",
+      "NPCS": "Sponge, Teleporter Fish",
+      "Connections": "{{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM023|filename=Yume Tsushin BGM023 80.ogg|soundroom=0020|speed=80}}",
+      "Map ID": "0042, 0044, 0045, 0046, 0047, 0048, 0049, 0050, 0051",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Old Apartment Building is an area accessible from the fish-like rune in the night version of the Seaside."
+  },
+  "52": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/tsushin/Nexus",
+    "mapIds": [
+      7,
+      52,
+      71,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinNexus.jpg",
+      "JapaneseName": "扉部屋",
+      "Name": "Tobirabeya, Door Room",
+      "Effects": "Cellphone",
+      "Events": "Ending #1",
+      "Collectibles": "Photo #7, Photo #8, Photo #18, Photo #48",
+      "NPCS": "Model N3K-0",
+      "Connections": "{{Connection|Wormiko's Room}}, {{Connection|Snowy Avenue}}, {{Connection|Spring World}}, {{Connection|Meat World}}, {{Connection|Swamp World}}, {{Connection|Ancient Civilization}}, {{Connection|White Desert}}, {{Connection|Majestic Garden}}, {{Connection|Moon}}, {{Connection|Library}}, {{Connection|Deep Forest A}}, {{Connection|Cubic Lamp Meadow}}, {{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 100.ogg|speed=100}}",
+      "Map ID": "0007, 0052, 0071, 0081",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.00a, 0.01 }}"
+    },
+    "description": "The Nexus is the dream world's starting area and is accessible from Wormiko's Dream Room."
+  },
+  "53": {
+    "name": "Penguin Land",
+    "wiki": "https://yume.wiki/tsushin/Penguin_Land",
+    "mapIds": [
+      53
+    ],
+    "metadata": {
+      "headercolor": "#0038e3",
+      "headerfontcolor": "#92ffdb",
+      "image": "LocationImage-YT Penguin Land.png",
+      "JapaneseName": "宝石の世界",
+      "Name": "Hōseki no Sekai, Gemstone World",
+      "NPCS": "Penguins",
+      "Connections": "{{Connection|White Desert}}",
+      "BGM": "{{BGM|title=BGM017|filename=Yume Tsushin BGM017 100.ogg|soundroom=0024|speed=100}}",
+      "Map ID": "0053",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Penguin Land is an area accessible from the White Desert through the tunnel, upon quenching the fire engulfing the bed there with the Sponge effect."
+  },
+  "55": {
+    "name": "Ancient Civilization",
+    "wiki": "https://yume.wiki/tsushin/Ancient_Civilization",
+    "mapIds": [
+      55,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#5a5a5a",
+      "headerfontcolor": "#c0c0c0",
+      "image": "ancientguys.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "遺跡世界",
+      "Name": "Iseki Sekai, Ruins World",
+      "Effects": "Detective",
+      "NPCS": "Moving Fence, Zombie",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Zombie Apartment}}, {{Connection|Sofa Maze}}",
+      "BGM": "{{BGM|title=BGM043|filename=Yume_Tsushin_BGM043_50.ogg|speed=50|soundroom=0010}}",
+      "Map ID": "0055, 0056",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Ancient Civilization is an area accessible from the dumbbell-like relic in the Nexus."
+  },
+  "56": {
+    "name": "Ancient Civilization",
+    "wiki": "https://yume.wiki/tsushin/Ancient_Civilization",
+    "mapIds": [
+      55,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#5a5a5a",
+      "headerfontcolor": "#c0c0c0",
+      "image": "ancientguys.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "遺跡世界",
+      "Name": "Iseki Sekai, Ruins World",
+      "Effects": "Detective",
+      "NPCS": "Moving Fence, Zombie",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Zombie Apartment}}, {{Connection|Sofa Maze}}",
+      "BGM": "{{BGM|title=BGM043|filename=Yume_Tsushin_BGM043_50.ogg|speed=50|soundroom=0010}}",
+      "Map ID": "0055, 0056",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Ancient Civilization is an area accessible from the dumbbell-like relic in the Nexus."
+  },
+  "57": {
+    "name": "Zombie Apartment",
+    "wiki": "https://yume.wiki/tsushin/Zombie_Apartment",
+    "mapIds": [
+      14,
+      20,
+      29,
+      43,
+      57,
+      58,
+      59,
+      60,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#364356",
+      "headerfontcolor": "#9c9ca0",
+      "image": "zombieapartment.png",
+      "JapaneseName": "ゾンビアパート",
+      "Name": "Zonbi Apāto, Zombie Apartment",
+      "Effects": "Zombie",
+      "NPCS": "Black Cat, Giant Catgirl, Zombies,",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Concrete Building}}",
+      "BGM": "{{BGM|title=BGM025|filename=Yume Tsushin BGM025 100.ogg|speed=100|soundroom=0026}}",
+      "Map ID": "0014, 0020, 0029, 0043, 0057, 0058, 0059, 0060, 0072",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Zombie Apartment is an area accessible from the staircase in Ancient Civilization."
+  },
+  "58": {
+    "name": "Zombie Apartment",
+    "wiki": "https://yume.wiki/tsushin/Zombie_Apartment",
+    "mapIds": [
+      14,
+      20,
+      29,
+      43,
+      57,
+      58,
+      59,
+      60,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#364356",
+      "headerfontcolor": "#9c9ca0",
+      "image": "zombieapartment.png",
+      "JapaneseName": "ゾンビアパート",
+      "Name": "Zonbi Apāto, Zombie Apartment",
+      "Effects": "Zombie",
+      "NPCS": "Black Cat, Giant Catgirl, Zombies,",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Concrete Building}}",
+      "BGM": "{{BGM|title=BGM025|filename=Yume Tsushin BGM025 100.ogg|speed=100|soundroom=0026}}",
+      "Map ID": "0014, 0020, 0029, 0043, 0057, 0058, 0059, 0060, 0072",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Zombie Apartment is an area accessible from the staircase in Ancient Civilization."
+  },
+  "59": {
+    "name": "Zombie Apartment",
+    "wiki": "https://yume.wiki/tsushin/Zombie_Apartment",
+    "mapIds": [
+      14,
+      20,
+      29,
+      43,
+      57,
+      58,
+      59,
+      60,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#364356",
+      "headerfontcolor": "#9c9ca0",
+      "image": "zombieapartment.png",
+      "JapaneseName": "ゾンビアパート",
+      "Name": "Zonbi Apāto, Zombie Apartment",
+      "Effects": "Zombie",
+      "NPCS": "Black Cat, Giant Catgirl, Zombies,",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Concrete Building}}",
+      "BGM": "{{BGM|title=BGM025|filename=Yume Tsushin BGM025 100.ogg|speed=100|soundroom=0026}}",
+      "Map ID": "0014, 0020, 0029, 0043, 0057, 0058, 0059, 0060, 0072",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Zombie Apartment is an area accessible from the staircase in Ancient Civilization."
+  },
+  "60": {
+    "name": "Zombie Apartment",
+    "wiki": "https://yume.wiki/tsushin/Zombie_Apartment",
+    "mapIds": [
+      14,
+      20,
+      29,
+      43,
+      57,
+      58,
+      59,
+      60,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#364356",
+      "headerfontcolor": "#9c9ca0",
+      "image": "zombieapartment.png",
+      "JapaneseName": "ゾンビアパート",
+      "Name": "Zonbi Apāto, Zombie Apartment",
+      "Effects": "Zombie",
+      "NPCS": "Black Cat, Giant Catgirl, Zombies,",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Concrete Building}}",
+      "BGM": "{{BGM|title=BGM025|filename=Yume Tsushin BGM025 100.ogg|speed=100|soundroom=0026}}",
+      "Map ID": "0014, 0020, 0029, 0043, 0057, 0058, 0059, 0060, 0072",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Zombie Apartment is an area accessible from the staircase in Ancient Civilization."
+  },
+  "61": {
+    "name": "Deep Forest B",
+    "wiki": "https://yume.wiki/tsushin/Deep_Forest_B",
+    "mapIds": [
+      35,
+      61
+    ],
+    "metadata": {
+      "headercolor": "#091B12",
+      "headerfontcolor": "#B0C1E3",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h30m32s.png",
+      "JapaneseName": "雨の樹海",
+      "Name": "Ame no Jukai, Rainy Sea of Trees",
+      "Effects": "Egg Tart",
+      "Collectibles": "Photo #19",
+      "Connections": "{{Connection|Deep Blue Park}}, {{Connection|Moon Ornament}}, {{Connection|Rainy Islands}}, {{Connection|Deep Forest A|isolation_type=DeadEnd}}",
+      "BGM": "{{BGM|title=BGM013|filename=Yume Tsushin BGM013 100.ogg|speed=100}}",
+      "Map ID": "0035, 0061",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Deep Forest B is an area accessible from a pair of round streetlamps with a string of lights in the Deep Blue Park."
+  },
+  "62": {
+    "name": "Rainy Islands",
+    "wiki": "https://yume.wiki/tsushin/Rainy_Islands",
+    "mapIds": [
+      62,
+      65
+    ],
+    "metadata": {
+      "headercolor": "#263240",
+      "headerfontcolor": "#b1c3e2",
+      "image": "LocationImage-YT Rainy Islands.png",
+      "JapaneseName": "雨の小島",
+      "Name": "Ame no Kojima, Rainy Islets, 小島の家, Kojima no Ie, Islets House",
+      "Effects": "White Dress",
+      "Events": "Grayscale Room Event",
+      "Collectibles": "Photo #7, Photo #24, Photo #43",
+      "NPCS": "Nini",
+      "Connections": "{{Connection|Deep Forest B}}",
+      "BGM": "{{BGM|title=BGM033|filename=Yume Tsushin BGM033 100.ogg|soundroom=0032|speed=100}}, {{BGM|title=BGM044|filename=Yume Tsushin BGM044 100.ogg|label=Nini's House (Lights off)|soundroom=0033|speed=100}}, {{BGM|title=BGM030|filename=Yume Tsushin BGM030 110.ogg|label=Nini's House (Lights on)|soundroom=0034|speed=110}}, {{BGM|title=BGM002|filename=Yume Tsushin BGM002 100.ogg|label=Grayscale Room Event|soundroom=0035|speed=100}}",
+      "Map ID": "0062, 0065",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Rainy Islands is an area accessible from the western exit of the Deep Forest B."
+  },
+  "63": {
+    "name": "Wormiko's Room",
+    "wiki": "https://yume.wiki/tsushin/Wormiko%27s_Room",
+    "mapIds": [
+      1,
+      3,
+      4,
+      16,
+      63,
+      83,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinRoom.png",
+      "JapaneseName": "現実のマンション",
+      "Name": "Genjitsu no Manshon, Real Mansion, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Catgirl Ambush, Throne of Entrails",
+      "Collectibles": "Photo #5, Photo #20",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Downtown}}, {{Connection|Car|unlock_conditions=Visit the Car at least once}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 50.ogg|label=Wormiko's Dream Room|speed=50}}",
+      "Map ID": "0001, 0003, 0004, 0016, 0063, 0083, 0097",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "'''Wormiko's Room''' is where the game starts, and is a room within the apartment where Wormiko resides."
+  },
+  "65": {
+    "name": "Rainy Islands",
+    "wiki": "https://yume.wiki/tsushin/Rainy_Islands",
+    "mapIds": [
+      62,
+      65
+    ],
+    "metadata": {
+      "headercolor": "#263240",
+      "headerfontcolor": "#b1c3e2",
+      "image": "LocationImage-YT Rainy Islands.png",
+      "JapaneseName": "雨の小島",
+      "Name": "Ame no Kojima, Rainy Islets, 小島の家, Kojima no Ie, Islets House",
+      "Effects": "White Dress",
+      "Events": "Grayscale Room Event",
+      "Collectibles": "Photo #7, Photo #24, Photo #43",
+      "NPCS": "Nini",
+      "Connections": "{{Connection|Deep Forest B}}",
+      "BGM": "{{BGM|title=BGM033|filename=Yume Tsushin BGM033 100.ogg|soundroom=0032|speed=100}}, {{BGM|title=BGM044|filename=Yume Tsushin BGM044 100.ogg|label=Nini's House (Lights off)|soundroom=0033|speed=100}}, {{BGM|title=BGM030|filename=Yume Tsushin BGM030 110.ogg|label=Nini's House (Lights on)|soundroom=0034|speed=110}}, {{BGM|title=BGM002|filename=Yume Tsushin BGM002 100.ogg|label=Grayscale Room Event|soundroom=0035|speed=100}}",
+      "Map ID": "0062, 0065",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Rainy Islands is an area accessible from the western exit of the Deep Forest B."
+  },
+  "66": {
+    "name": "Stairs and Sundries",
+    "wiki": "https://yume.wiki/tsushin/Stairs_and_Sundries",
+    "mapIds": [
+      30,
+      66
+    ],
+    "metadata": {
+      "headercolor": "#221511",
+      "headerfontcolor": "#dddba4",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h43m05s (1).png",
+      "JapaneseName": "マンション",
+      "Name": "Manshon, Mansion",
+      "Effects": "Fire Axe",
+      "Collectibles": "Photo #2, Photo #4, Photo #9",
+      "Connections": "{{Connection|Deep Forest C}}",
+      "BGM": "{{BGM|title=BGM013|filename=Yume Tsushin BGM013 50.ogg|soundroom=0036|speed=50}}",
+      "Map ID": "0030, 0066",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Stairs and Sundries is an area accessible from the mansion in the Deep Forest C."
+  },
+  "67": {
+    "name": "Moon",
+    "wiki": "https://yume.wiki/tsushin/Moon",
+    "mapIds": [
+      67,
+      69,
+      98,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#edecef",
+      "headerfontcolor": "#535665",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h52m39s.png",
+      "JapaneseName": "月面",
+      "Name": "Getsumen, Moon's Surface",
+      "Effects": "Pajamas",
+      "Collectibles": "Photo #16, Photo #25",
+      "NPCS": "Guiding Alien",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Artsy Apartments}}, {{Connection|Head Space}}",
+      "BGM": "{{BGM|title=BGM016|filename=Yume Tsushin BGM016 50.ogg|soundroom=0005|speed=50}}, {{BGM|title=BGM015|filename=Yume Tsushin BGM015 100.ogg|label=Path to Artsy Apartments|soundroom=0027|speed=100}}, {{BGM|title=maomaoyuzhouBYzahyo|filename=Yume Tsushin maomaoyuzhouBYzahyo 100.ogg|label=Monochrome Planet Path|speed=100|author=Zahyo}}",
+      "Map ID": "0067, 0069, 0098, 0100",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Moon is an area accessible from a stone in the Nexus."
+  },
+  "68": {
+    "name": "Cake Tower",
+    "wiki": "https://yume.wiki/tsushin/Cake_Tower",
+    "mapIds": [
+      36,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#ffcfc6",
+      "headerfontcolor": "#5a3800",
+      "image": "CakeTower.png",
+      "caption": "Entrance from Meat World.",
+      "JapaneseName": "ケーキ世界",
+      "Name": "Kēki Sekai, Cake World",
+      "Effects": "Dining Table",
+      "Collectibles": "Photo #7, Photo #26, Photo #29",
+      "NPCS": "Tōmeiko",
+      "Connections": "{{Connection|Meat World}}",
+      "BGM": "{{BGM|title=BGM028|filename=Yume Tsushin BGM028 150.ogg|soundroom=0021|speed=150}}",
+      "Map ID": "0036, 0068",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Cake Tower is an area accessible from the cake in Meat World."
+  },
+  "69": {
+    "name": "Moon",
+    "wiki": "https://yume.wiki/tsushin/Moon",
+    "mapIds": [
+      67,
+      69,
+      98,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#edecef",
+      "headerfontcolor": "#535665",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h52m39s.png",
+      "JapaneseName": "月面",
+      "Name": "Getsumen, Moon's Surface",
+      "Effects": "Pajamas",
+      "Collectibles": "Photo #16, Photo #25",
+      "NPCS": "Guiding Alien",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Artsy Apartments}}, {{Connection|Head Space}}",
+      "BGM": "{{BGM|title=BGM016|filename=Yume Tsushin BGM016 50.ogg|soundroom=0005|speed=50}}, {{BGM|title=BGM015|filename=Yume Tsushin BGM015 100.ogg|label=Path to Artsy Apartments|soundroom=0027|speed=100}}, {{BGM|title=maomaoyuzhouBYzahyo|filename=Yume Tsushin maomaoyuzhouBYzahyo 100.ogg|label=Monochrome Planet Path|speed=100|author=Zahyo}}",
+      "Map ID": "0067, 0069, 0098, 0100",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Moon is an area accessible from a stone in the Nexus."
+  },
+  "70": {
+    "name": "Spring World",
+    "wiki": "https://yume.wiki/tsushin/Spring_World",
+    "mapIds": [
+      70
+    ],
+    "metadata": {
+      "headercolor": "#1197AC",
+      "headerfontcolor": "#ffffff",
+      "image": "springtrap.png",
+      "caption": "The worm that leads to the Nexus.",
+      "JapaneseName": "微生物世界",
+      "Name": "Biseibutsu Sekai, Microbes World",
+      "Effects": "Piggy Bank",
+      "Collectibles": "Photo #22, Photo #35",
+      "NPCS": "Corpse, Green Butterfly, Mutilated Bodies, Worm",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Hothouse}}",
+      "BGM": "{{BGM|title=BGM030|filename=Yume Tsushin BGM030 100.ogg|speed=100|soundroom=0008}}",
+      "Map ID": "0070",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Spring World is an area accessible from the jarred worm in the Nexus."
+  },
+  "71": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/tsushin/Nexus",
+    "mapIds": [
+      7,
+      52,
+      71,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinNexus.jpg",
+      "JapaneseName": "扉部屋",
+      "Name": "Tobirabeya, Door Room",
+      "Effects": "Cellphone",
+      "Events": "Ending #1",
+      "Collectibles": "Photo #7, Photo #8, Photo #18, Photo #48",
+      "NPCS": "Model N3K-0",
+      "Connections": "{{Connection|Wormiko's Room}}, {{Connection|Snowy Avenue}}, {{Connection|Spring World}}, {{Connection|Meat World}}, {{Connection|Swamp World}}, {{Connection|Ancient Civilization}}, {{Connection|White Desert}}, {{Connection|Majestic Garden}}, {{Connection|Moon}}, {{Connection|Library}}, {{Connection|Deep Forest A}}, {{Connection|Cubic Lamp Meadow}}, {{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 100.ogg|speed=100}}",
+      "Map ID": "0007, 0052, 0071, 0081",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.00a, 0.01 }}"
+    },
+    "description": "The Nexus is the dream world's starting area and is accessible from Wormiko's Dream Room."
+  },
+  "72": {
+    "name": "Zombie Apartment",
+    "wiki": "https://yume.wiki/tsushin/Zombie_Apartment",
+    "mapIds": [
+      14,
+      20,
+      29,
+      43,
+      57,
+      58,
+      59,
+      60,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#364356",
+      "headerfontcolor": "#9c9ca0",
+      "image": "zombieapartment.png",
+      "JapaneseName": "ゾンビアパート",
+      "Name": "Zonbi Apāto, Zombie Apartment",
+      "Effects": "Zombie",
+      "NPCS": "Black Cat, Giant Catgirl, Zombies,",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Concrete Building}}",
+      "BGM": "{{BGM|title=BGM025|filename=Yume Tsushin BGM025 100.ogg|speed=100|soundroom=0026}}",
+      "Map ID": "0014, 0020, 0029, 0043, 0057, 0058, 0059, 0060, 0072",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Zombie Apartment is an area accessible from the staircase in Ancient Civilization."
+  },
+  "73": {
+    "name": "Hothouse",
+    "wiki": "https://yume.wiki/tsushin/Hothouse",
+    "mapIds": [
+      73
+    ],
+    "metadata": {
+      "headercolor": "#599b72",
+      "headerfontcolor": "#f7fcfc",
+      "image": "LocationImage-YT Hothouse.png",
+      "JapaneseName": "温室",
+      "Name": "Onshitsu, Hothouse",
+      "Collectibles": "Photo #7, Photo #28",
+      "NPCS": "Butterflies, Slime Catgirl",
+      "Connections": "{{Connection|Spring World}}, {{Connection|Dark Screaming Maze|one_way_type=NoReturn}}, {{Connection|Deep Forest A|chaser_type=Catch}}, {{Connection|Cubic Lamp Meadow|chaser_type=Catch}}, {{Connection|Concrete Building|chaser_type=Catch}}, {{Connection|Underpass|chaser_type=Catch}}, {{Connection|Rainy Islands|chaser_type=Catch}}, {{Connection|Artsy Apartments|chaser_type=Catch}}",
+      "BGM": "{{BGM|title=BGM012|filename=Yume Tsushin BGM012 50.ogg|soundroom=0029|speed=50}}",
+      "Map ID": "0073",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Hothouse is an area accessible from a green butterfly in Spring World."
+  },
+  "74": {
+    "name": "Red Totem Passage",
+    "wiki": "https://yume.wiki/tsushin/Red_Totem_Passage",
+    "mapIds": [
+      74,
+      75
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#EA332A",
+      "image": "RedTotemPassage.png",
+      "caption": "Entrance from Meat World.",
+      "JapaneseName": "赤トーテム通路",
+      "Name": "Aka Tōtemu Tsūro, Red Totem Passage",
+      "Collectibles": "Photo #7",
+      "NPCS": "Slime Catgirl",
+      "Connections": "{{Connection|Meat World}}, {{Connection|Artsy Apartments}}",
+      "BGM": "{{BGM|title=BGM043|filename=Yume Tsushin BGM043 100.ogg|soundroom=0022|speed=100}}",
+      "Map ID": "0074, 0075",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Red Totem Passage is an area accessible from the red glowing tile in Meat World."
+  },
+  "75": {
+    "name": "Red Totem Passage",
+    "wiki": "https://yume.wiki/tsushin/Red_Totem_Passage",
+    "mapIds": [
+      74,
+      75
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#EA332A",
+      "image": "RedTotemPassage.png",
+      "caption": "Entrance from Meat World.",
+      "JapaneseName": "赤トーテム通路",
+      "Name": "Aka Tōtemu Tsūro, Red Totem Passage",
+      "Collectibles": "Photo #7",
+      "NPCS": "Slime Catgirl",
+      "Connections": "{{Connection|Meat World}}, {{Connection|Artsy Apartments}}",
+      "BGM": "{{BGM|title=BGM043|filename=Yume Tsushin BGM043 100.ogg|soundroom=0022|speed=100}}",
+      "Map ID": "0074, 0075",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Red Totem Passage is an area accessible from the red glowing tile in Meat World."
+  },
+  "76": {
+    "name": "Docks",
+    "wiki": "https://yume.wiki/tsushin/Docks",
+    "mapIds": [
+      76
+    ],
+    "metadata": {
+      "headercolor": "#3a3929",
+      "headerfontcolor": "#d2cec6",
+      "image": "LocationImage-YT Docks.png",
+      "caption": "Staircase to Deep Forest C.",
+      "JapaneseName": "セピア桟橋",
+      "Name": "Sepia Sanbashi, Sepia Pier",
+      "Collectibles": "Photo #21, Photo #47",
+      "NPCS": "Slime Catgirl",
+      "Connections": "{{Connection|Deep Forest C}}, {{Connection|Lotus Marsh}}",
+      "BGM": "{{BGM|title=BGM010|filename=Yume Tsushin BGM010 100.ogg|soundroom=0037|speed=100}}",
+      "Map ID": "0076",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Docks is an area accessible from the tunnel in Deep Forest C."
+  },
+  "77": {
+    "name": "Dark Screaming Maze",
+    "wiki": "https://yume.wiki/tsushin/Dark_Screaming_Maze",
+    "mapIds": [
+      77
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "LocationImage-YT Dark Screaming Maze.png",
+      "JapaneseName": "暗闇顔迷路",
+      "Name": "Kurayami Kao Meiro, Dark Face Maze",
+      "Connections": "{{Connection|Hothouse|one_way_type=NoEntry}}, {{Connection|Cheese Maze}}",
+      "BGM": "{{BGM|title=BGM009|filename=Yume_Tsushin_BGM009_50.ogg|speed=50|soundroom=0030}}",
+      "Map ID": "0077",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Dark Screaming Maze is an area accessible from the monochrome, butterfly-shaped symbol in the Hothouse."
+  },
+  "78": {
+    "name": "Library",
+    "wiki": "https://yume.wiki/tsushin/Library",
+    "mapIds": [
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#e8e0c8",
+      "headerfontcolor": "#533532",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h22m19s.png",
+      "JapaneseName": "図書館",
+      "Name": "Toshokan, Library",
+      "Effects": "Sweeping Robot, Microwave Oven",
+      "Collectibles": "Photo #13",
+      "NPCS": "Library Robot",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "None",
+      "Map ID": "0078, 0079, 0080",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Library is an area accessible from the pudding in the Nexus."
+  },
+  "79": {
+    "name": "Library",
+    "wiki": "https://yume.wiki/tsushin/Library",
+    "mapIds": [
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#e8e0c8",
+      "headerfontcolor": "#533532",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h22m19s.png",
+      "JapaneseName": "図書館",
+      "Name": "Toshokan, Library",
+      "Effects": "Sweeping Robot, Microwave Oven",
+      "Collectibles": "Photo #13",
+      "NPCS": "Library Robot",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "None",
+      "Map ID": "0078, 0079, 0080",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Library is an area accessible from the pudding in the Nexus."
+  },
+  "80": {
+    "name": "Library",
+    "wiki": "https://yume.wiki/tsushin/Library",
+    "mapIds": [
+      78,
+      79,
+      80
+    ],
+    "metadata": {
+      "headercolor": "#e8e0c8",
+      "headerfontcolor": "#533532",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h22m19s.png",
+      "JapaneseName": "図書館",
+      "Name": "Toshokan, Library",
+      "Effects": "Sweeping Robot, Microwave Oven",
+      "Collectibles": "Photo #13",
+      "NPCS": "Library Robot",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "None",
+      "Map ID": "0078, 0079, 0080",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Library is an area accessible from the pudding in the Nexus."
+  },
+  "81": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/tsushin/Nexus",
+    "mapIds": [
+      7,
+      52,
+      71,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinNexus.jpg",
+      "JapaneseName": "扉部屋",
+      "Name": "Tobirabeya, Door Room",
+      "Effects": "Cellphone",
+      "Events": "Ending #1",
+      "Collectibles": "Photo #7, Photo #8, Photo #18, Photo #48",
+      "NPCS": "Model N3K-0",
+      "Connections": "{{Connection|Wormiko's Room}}, {{Connection|Snowy Avenue}}, {{Connection|Spring World}}, {{Connection|Meat World}}, {{Connection|Swamp World}}, {{Connection|Ancient Civilization}}, {{Connection|White Desert}}, {{Connection|Majestic Garden}}, {{Connection|Moon}}, {{Connection|Library}}, {{Connection|Deep Forest A}}, {{Connection|Cubic Lamp Meadow}}, {{Connection|Seaside}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 100.ogg|speed=100}}",
+      "Map ID": "0007, 0052, 0071, 0081",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.00a, 0.01 }}"
+    },
+    "description": "The Nexus is the dream world's starting area and is accessible from Wormiko's Dream Room."
+  },
+  "82": {
+    "name": "City Building",
+    "wiki": "https://yume.wiki/tsushin/City_Building",
+    "mapIds": [
+      82,
+      87,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#b5c3de",
+      "headerfontcolor": "#4a4142",
+      "image": "CityBuildingTsushin.png",
+      "JapaneseName": "団地廊下",
+      "Name": "Danchi Rōka, Apartment Complex Hallway",
+      "Collectibles": "Photo #32",
+      "Connections": "{{Connection|Artsy Apartments}}, {{Connection|Port}}, {{Connection|Underpass}}",
+      "BGM": "{{BGM|title=BGM028|filename=Yume Tsushin BGM028 50.ogg|label=Deck|soundroom=0046|speed=50}}, {{BGM|title=BGM025|filename=Yume Tsushin BGM025 70.ogg|soundroom=0045|speed=70}}",
+      "Map ID": "0082, 0087, 0092",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The City Building is an area accessible from the Artsy Apartments."
+  },
+  "83": {
+    "name": "Wormiko's Room",
+    "wiki": "https://yume.wiki/tsushin/Wormiko%27s_Room",
+    "mapIds": [
+      1,
+      3,
+      4,
+      16,
+      63,
+      83,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinRoom.png",
+      "JapaneseName": "現実のマンション",
+      "Name": "Genjitsu no Manshon, Real Mansion, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Catgirl Ambush, Throne of Entrails",
+      "Collectibles": "Photo #5, Photo #20",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Downtown}}, {{Connection|Car|unlock_conditions=Visit the Car at least once}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 50.ogg|label=Wormiko's Dream Room|speed=50}}",
+      "Map ID": "0001, 0003, 0004, 0016, 0063, 0083, 0097",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "'''Wormiko's Room''' is where the game starts, and is a room within the apartment where Wormiko resides."
+  },
+  "84": {
+    "name": "Cubic Lamp Meadow",
+    "wiki": "https://yume.wiki/tsushin/Cubic_Lamp_Meadow",
+    "mapIds": [
+      84,
+      91,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#0d42b6",
+      "headerfontcolor": "#fff58f",
+      "image": "cubelamp.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "ランプ草原",
+      "Name": "Ranpu Sōgen, Lamp Meadow",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Streetlight Wetlands}}, {{Connection|Office Building}}, {{Connection|Hothouse|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=BGM014|filename=tsushin_BGM014_100.ogg|soundroom=0011|speed=100}}",
+      "Map ID": "0084, 0091, 0102",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Cubic Lamp Meadow is an area accessible from the pudding-colored cube in the Nexus."
+  },
+  "85": {
+    "name": "Body Part Exhibition",
+    "wiki": "https://yume.wiki/tsushin/Body_Part_Exhibition",
+    "mapIds": [
+      85
+    ],
+    "metadata": {
+      "headercolor": "#222118",
+      "headerfontcolor": "#adbbbc",
+      "image": "LocationImage-YT Body Part Exhibition.png",
+      "JapaneseName": "人体展示場",
+      "Name": "Jintai Tenjijō, Human Body Exhibition Hall",
+      "Effects": "Goth Dress",
+      "NPCS": "Crawling Hand",
+      "Connections": "{{Connection|Artsy Apartments}}",
+      "BGM": "{{BGM|title=BGM011|filename=Yume Tsushin BGM011 100.ogg|soundroom=0044|speed=100}}",
+      "Map ID": "0085",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Body Part Exhibition is an area accessible from the Artsy Apartments."
+  },
+  "86": {
+    "name": "Port",
+    "wiki": "https://yume.wiki/tsushin/Port",
+    "mapIds": [
+      86,
+      89
+    ],
+    "metadata": {
+      "headercolor": "#182829",
+      "headerfontcolor": "#e7df6b",
+      "image": "LocationImage-YT Port.png",
+      "caption": "Entrance from City Building.",
+      "JapaneseName": "船着き場",
+      "Name": "Funatsuki-ba, Port",
+      "Effects": "Hat and Scarf",
+      "Collectibles": "Photo #10, Photo #27, Photo #32",
+      "Connections": "{{Connection|City Building}}",
+      "BGM": "{{BGM|title=BGM039|filename=Yume Tsushin BGM039 70.ogg|soundroom=0047|speed=70}}",
+      "Map ID": "0086, 0089",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Port is an area accessible from one of the doors in the City Building."
+  },
+  "87": {
+    "name": "City Building",
+    "wiki": "https://yume.wiki/tsushin/City_Building",
+    "mapIds": [
+      82,
+      87,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#b5c3de",
+      "headerfontcolor": "#4a4142",
+      "image": "CityBuildingTsushin.png",
+      "JapaneseName": "団地廊下",
+      "Name": "Danchi Rōka, Apartment Complex Hallway",
+      "Collectibles": "Photo #32",
+      "Connections": "{{Connection|Artsy Apartments}}, {{Connection|Port}}, {{Connection|Underpass}}",
+      "BGM": "{{BGM|title=BGM028|filename=Yume Tsushin BGM028 50.ogg|label=Deck|soundroom=0046|speed=50}}, {{BGM|title=BGM025|filename=Yume Tsushin BGM025 70.ogg|soundroom=0045|speed=70}}",
+      "Map ID": "0082, 0087, 0092",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The City Building is an area accessible from the Artsy Apartments."
+  },
+  "88": {
+    "name": "Deep Forest C",
+    "wiki": "https://yume.wiki/tsushin/Deep_Forest_C",
+    "mapIds": [
+      25,
+      88,
+      95
+    ],
+    "metadata": {
+      "headercolor": "#091b12",
+      "headerfontcolor": "#7FB5A5",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-07h33m22s.png",
+      "JapaneseName": "樹海：マンション前",
+      "Name": "Jukai: Manshon-mae, Sea of Trees: Front of Mansion",
+      "Connections": "{{Connection|Deep Forest A}}, {{Connection|Stairs and Sundries}}, {{Connection|Docks}}",
+      "BGM": "{{BGM|title=BGM013|filename=Yume Tsushin BGM013 100.ogg|speed=100}}",
+      "Map ID": "0025, 0088, 0095",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Deep Forest C is an area accessible from the small clearing with a pit in the Deep Forest A."
+  },
+  "89": {
+    "name": "Port",
+    "wiki": "https://yume.wiki/tsushin/Port",
+    "mapIds": [
+      86,
+      89
+    ],
+    "metadata": {
+      "headercolor": "#182829",
+      "headerfontcolor": "#e7df6b",
+      "image": "LocationImage-YT Port.png",
+      "caption": "Entrance from City Building.",
+      "JapaneseName": "船着き場",
+      "Name": "Funatsuki-ba, Port",
+      "Effects": "Hat and Scarf",
+      "Collectibles": "Photo #10, Photo #27, Photo #32",
+      "Connections": "{{Connection|City Building}}",
+      "BGM": "{{BGM|title=BGM039|filename=Yume Tsushin BGM039 70.ogg|soundroom=0047|speed=70}}",
+      "Map ID": "0086, 0089",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Port is an area accessible from one of the doors in the City Building."
+  },
+  "90": {
+    "name": "Downtown",
+    "wiki": "https://yume.wiki/tsushin/Downtown",
+    "mapIds": [
+      90
+    ],
+    "metadata": {
+      "headercolor": "#101029",
+      "headerfontcolor": "#a3a2dd",
+      "image": "TsushinDowntown.png",
+      "JapaneseName": "雪の街",
+      "Name": "Yuki no Machi, Snowy Town",
+      "Events": "Ending #2",
+      "Collectibles": "Photo #36",
+      "Connections": "{{Connection|Wormiko's Room}}, {{Connection|Car}}",
+      "BGM": "{{BGM|title=BGM026|filename=BGM026.ogg|speed=100}}",
+      "Map ID": "0090",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": null
+  },
+  "91": {
+    "name": "Cubic Lamp Meadow",
+    "wiki": "https://yume.wiki/tsushin/Cubic_Lamp_Meadow",
+    "mapIds": [
+      84,
+      91,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#0d42b6",
+      "headerfontcolor": "#fff58f",
+      "image": "cubelamp.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "ランプ草原",
+      "Name": "Ranpu Sōgen, Lamp Meadow",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Streetlight Wetlands}}, {{Connection|Office Building}}, {{Connection|Hothouse|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=BGM014|filename=tsushin_BGM014_100.ogg|soundroom=0011|speed=100}}",
+      "Map ID": "0084, 0091, 0102",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Cubic Lamp Meadow is an area accessible from the pudding-colored cube in the Nexus."
+  },
+  "92": {
+    "name": "City Building",
+    "wiki": "https://yume.wiki/tsushin/City_Building",
+    "mapIds": [
+      82,
+      87,
+      92
+    ],
+    "metadata": {
+      "headercolor": "#b5c3de",
+      "headerfontcolor": "#4a4142",
+      "image": "CityBuildingTsushin.png",
+      "JapaneseName": "団地廊下",
+      "Name": "Danchi Rōka, Apartment Complex Hallway",
+      "Collectibles": "Photo #32",
+      "Connections": "{{Connection|Artsy Apartments}}, {{Connection|Port}}, {{Connection|Underpass}}",
+      "BGM": "{{BGM|title=BGM028|filename=Yume Tsushin BGM028 50.ogg|label=Deck|soundroom=0046|speed=50}}, {{BGM|title=BGM025|filename=Yume Tsushin BGM025 70.ogg|soundroom=0045|speed=70}}",
+      "Map ID": "0082, 0087, 0092",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The City Building is an area accessible from the Artsy Apartments."
+  },
+  "93": {
+    "name": "Streetlight Wetlands",
+    "wiki": "https://yume.wiki/tsushin/Streetlight_Wetlands",
+    "mapIds": [
+      93,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#2f3e41",
+      "headerfontcolor": "#fff539",
+      "image": "streetlightwetlands.png",
+      "caption": "Entrance from the Cubic Lamp Meadow.",
+      "JapaneseName": "電灯湿地",
+      "Name": "Dentō Shitchi, Lamp Wetlands",
+      "Effects": "Light Bug",
+      "Collectibles": "Photo #15, Photo #23, Photo #45",
+      "Connections": "{{Connection|Cubic Lamp Meadow}}",
+      "BGM": "{{BGM|title=BGM040|filename=tsushin_BGM040_50.ogg|soundroom=0039|speed=50}}",
+      "Map ID": "0093, 0094",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Streetlight Wetlands is an area accessible from the lamp tunnel in Cubic Lamp Meadow."
+  },
+  "94": {
+    "name": "Streetlight Wetlands",
+    "wiki": "https://yume.wiki/tsushin/Streetlight_Wetlands",
+    "mapIds": [
+      93,
+      94
+    ],
+    "metadata": {
+      "headercolor": "#2f3e41",
+      "headerfontcolor": "#fff539",
+      "image": "streetlightwetlands.png",
+      "caption": "Entrance from the Cubic Lamp Meadow.",
+      "JapaneseName": "電灯湿地",
+      "Name": "Dentō Shitchi, Lamp Wetlands",
+      "Effects": "Light Bug",
+      "Collectibles": "Photo #15, Photo #23, Photo #45",
+      "Connections": "{{Connection|Cubic Lamp Meadow}}",
+      "BGM": "{{BGM|title=BGM040|filename=tsushin_BGM040_50.ogg|soundroom=0039|speed=50}}",
+      "Map ID": "0093, 0094",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Streetlight Wetlands is an area accessible from the lamp tunnel in Cubic Lamp Meadow."
+  },
+  "95": {
+    "name": "Deep Forest C",
+    "wiki": "https://yume.wiki/tsushin/Deep_Forest_C",
+    "mapIds": [
+      25,
+      88,
+      95
+    ],
+    "metadata": {
+      "headercolor": "#091b12",
+      "headerfontcolor": "#7FB5A5",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-07h33m22s.png",
+      "JapaneseName": "樹海：マンション前",
+      "Name": "Jukai: Manshon-mae, Sea of Trees: Front of Mansion",
+      "Connections": "{{Connection|Deep Forest A}}, {{Connection|Stairs and Sundries}}, {{Connection|Docks}}",
+      "BGM": "{{BGM|title=BGM013|filename=Yume Tsushin BGM013 100.ogg|speed=100}}",
+      "Map ID": "0025, 0088, 0095",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Deep Forest C is an area accessible from the small clearing with a pit in the Deep Forest A."
+  },
+  "96": {
+    "name": "Cheese Maze",
+    "wiki": "https://yume.wiki/tsushin/Cheese_Maze",
+    "mapIds": [
+      96
+    ],
+    "metadata": {
+      "headercolor": "#efe9b4",
+      "headerfontcolor": "#46403c",
+      "image": "LocationImage-YT Cheese Maze.png",
+      "caption": "Ladder to the Dark Screaming Maze.",
+      "JapaneseName": "黄色いホール",
+      "Name": "Kiiroi Hōru, Yellow Hall",
+      "Effects": "Drum",
+      "Collectibles": "Photo #7",
+      "NPCS": "Cheese Maze NPCs, Drummer Pig",
+      "Connections": "{{Connection|Dark Screaming Maze}}",
+      "BGM": "{{BGM|title=BGM024|filename=Yume_Tsushin_BGM024_110.ogg|soundroom=0031|speed=110}}",
+      "Map ID": "0096",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Cheese Maze is an area accessible from the well in the Dark Screaming Maze when it appears."
+  },
+  "97": {
+    "name": "Wormiko's Room",
+    "wiki": "https://yume.wiki/tsushin/Wormiko%27s_Room",
+    "mapIds": [
+      1,
+      3,
+      4,
+      16,
+      63,
+      83,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#b5b3b5",
+      "headerfontcolor": "#423c31",
+      "image": "TsushinRoom.png",
+      "JapaneseName": "現実のマンション",
+      "Name": "Genjitsu no Manshon, Real Mansion, 夢部屋, Yume Heya, Dream Room",
+      "Events": "Catgirl Ambush, Throne of Entrails",
+      "Collectibles": "Photo #5, Photo #20",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Downtown}}, {{Connection|Car|unlock_conditions=Visit the Car at least once}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 50.ogg|label=Wormiko's Dream Room|speed=50}}",
+      "Map ID": "0001, 0003, 0004, 0016, 0063, 0083, 0097",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "'''Wormiko's Room''' is where the game starts, and is a room within the apartment where Wormiko resides."
+  },
+  "98": {
+    "name": "Moon",
+    "wiki": "https://yume.wiki/tsushin/Moon",
+    "mapIds": [
+      67,
+      69,
+      98,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#edecef",
+      "headerfontcolor": "#535665",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h52m39s.png",
+      "JapaneseName": "月面",
+      "Name": "Getsumen, Moon's Surface",
+      "Effects": "Pajamas",
+      "Collectibles": "Photo #16, Photo #25",
+      "NPCS": "Guiding Alien",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Artsy Apartments}}, {{Connection|Head Space}}",
+      "BGM": "{{BGM|title=BGM016|filename=Yume Tsushin BGM016 50.ogg|soundroom=0005|speed=50}}, {{BGM|title=BGM015|filename=Yume Tsushin BGM015 100.ogg|label=Path to Artsy Apartments|soundroom=0027|speed=100}}, {{BGM|title=maomaoyuzhouBYzahyo|filename=Yume Tsushin maomaoyuzhouBYzahyo 100.ogg|label=Monochrome Planet Path|speed=100|author=Zahyo}}",
+      "Map ID": "0067, 0069, 0098, 0100",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Moon is an area accessible from a stone in the Nexus."
+  },
+  "99": {
+    "name": "Underpass",
+    "wiki": "https://yume.wiki/tsushin/Underpass",
+    "mapIds": [
+      10,
+      99
+    ],
+    "metadata": {
+      "headercolor": "#4a484f",
+      "headerfontcolor": "#c0b9c0",
+      "image": "LocationImage-YT Underpass.png",
+      "JapaneseName": "肉工場",
+      "Name": "Niku Kōjō, Flesh Factory",
+      "Effects": "Long Hair",
+      "Connections": "{{Connection|City Building}}",
+      "BGM": "{{BGM|title=BGM027|filename=Yume Tsushin BGM027 50.ogg|speed=50}}",
+      "Map ID": "0010, 0099",
+      "VersionAdded": "0.00 }}"
+    },
+    "description": "The Underpass is an area accessible from one of the rooms in the City Building."
+  },
+  "100": {
+    "name": "Moon",
+    "wiki": "https://yume.wiki/tsushin/Moon",
+    "mapIds": [
+      67,
+      69,
+      98,
+      100
+    ],
+    "metadata": {
+      "headercolor": "#edecef",
+      "headerfontcolor": "#535665",
+      "image": "ynoproject_tsushin_screenshot_2024-02-15-12h52m39s.png",
+      "JapaneseName": "月面",
+      "Name": "Getsumen, Moon's Surface",
+      "Effects": "Pajamas",
+      "Collectibles": "Photo #16, Photo #25",
+      "NPCS": "Guiding Alien",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Artsy Apartments}}, {{Connection|Head Space}}",
+      "BGM": "{{BGM|title=BGM016|filename=Yume Tsushin BGM016 50.ogg|soundroom=0005|speed=50}}, {{BGM|title=BGM015|filename=Yume Tsushin BGM015 100.ogg|label=Path to Artsy Apartments|soundroom=0027|speed=100}}, {{BGM|title=maomaoyuzhouBYzahyo|filename=Yume Tsushin maomaoyuzhouBYzahyo 100.ogg|label=Monochrome Planet Path|speed=100|author=Zahyo}}",
+      "Map ID": "0067, 0069, 0098, 0100",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Moon is an area accessible from a stone in the Nexus."
+  },
+  "101": {
+    "name": "White Desert",
+    "wiki": "https://yume.wiki/tsushin/White_Desert",
+    "mapIds": [
+      18,
+      24,
+      101,
+      141
+    ],
+    "metadata": {
+      "headercolor": "#cbd7d6",
+      "headerfontcolor": "#1d212c",
+      "image": "tsushinwhitedesert.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "白い砂漠",
+      "Name": "Shiroi Sabaku, White Desert",
+      "Map Type": "Large, Looping",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Beach}}, {{Connection|Penguin Land|effects_needed=Sponge}}, {{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM019|filename=Yume_Tsushin_BGM019_100.ogg|speed=100|soundroom=0012}}, {{BGM|title=BGM019|filename=Yume_Tsushin_BGM019_150.ogg|soundroom=0023|label=Asteroid Path (On Fire)|speed=150}}",
+      "Map ID": "0018, 0024, 0101, 0141",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The White Desert is an area accessible from the stone block in the Nexus."
+  },
+  "102": {
+    "name": "Cubic Lamp Meadow",
+    "wiki": "https://yume.wiki/tsushin/Cubic_Lamp_Meadow",
+    "mapIds": [
+      84,
+      91,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#0d42b6",
+      "headerfontcolor": "#fff58f",
+      "image": "cubelamp.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "ランプ草原",
+      "Name": "Ranpu Sōgen, Lamp Meadow",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Streetlight Wetlands}}, {{Connection|Office Building}}, {{Connection|Hothouse|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=BGM014|filename=tsushin_BGM014_100.ogg|soundroom=0011|speed=100}}",
+      "Map ID": "0084, 0091, 0102",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Cubic Lamp Meadow is an area accessible from the pudding-colored cube in the Nexus."
+  },
+  "104": {
+    "name": "Monitor Realm",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Monitor_Realm",
+    "mapIds": [
+      104,
+      148
+    ],
+    "metadata": {
+      "headercolor": "#242528",
+      "headerfontcolor": "#0061fd",
+      "image": "MonitorRealm toCurtainWorld.png",
+      "caption": "Monitor leading to Curtain World.",
+      "JapaneseName": "テレビの世界",
+      "Name": "Terebi no Sekai, TV World",
+      "Connections": "{{Connection|Curtain World}}, {{Connection|Residential Building}}",
+      "BGM": "{{BGM|title=BGM005|filename=Yume Tsushin BGM005 100.ogg|soundroom=0048|speed=100}}",
+      "Map ID": "0104, 0148",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Monitor Realm is an area accessible from the monitor in Curtain World."
+  },
+  "105": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "106": {
+    "name": "Residential Building",
+    "wiki": "https://yume.wiki/tsushin/Residential_Building",
+    "mapIds": [
+      106,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#25282f",
+      "headerfontcolor": "#40bca0",
+      "image": "Residential Building main.png",
+      "JapaneseName": "雑居ビル",
+      "Name": "Zakkyo Biru, Residential Building",
+      "Effects": "Eyeball Foot",
+      "NPCS": "Foot Blob",
+      "Connections": "{{Connection|Monitor Realm}}",
+      "BGM": "{{BGM|title=BGM067|filename=Yume Tsushin BGM067 50.ogg|speed=50|soundroom=0049}}, {{BGM|title=BGM068|filename=Yume Tsushin BGM068 50.ogg|label=Aquarium Visible|speed=50|soundroom=0050}}",
+      "Map ID": "0106, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Residential Building is an area accessible by interacting with the monitor displaying a red fish in Monitor Realm."
+  },
+  "107": {
+    "name": "Lotus Marsh",
+    "wiki": "https://yume.wiki/tsushin/Lotus_Marsh",
+    "mapIds": [
+      107
+    ],
+    "metadata": {
+      "headercolor": "#242d23",
+      "headerfontcolor": "#dbe1c6",
+      "image": "Lotus Marsh bench.png",
+      "JapaneseName": "睡蓮の街",
+      "Name": "Suiren no Machi, Water Lily Town",
+      "Collectibles": "Photo #38, Photo #47",
+      "NPCS": "Slime Catgirl",
+      "Connections": "{{Connection|Forest Bus Stop}}, {{Connection|Docks}}, {{Connection|Office Building}}",
+      "BGM": "{{BGM|filename=Yume Tsushin BGM036 50.ogg|soundroom=0038}}",
+      "Map ID": "0107",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Lotus Marsh is an area accessible from the Forest Bus Stop and the Docks."
+  },
+  "108": {
+    "name": "Deep Forest A",
+    "wiki": "https://yume.wiki/tsushin/Deep_Forest_A",
+    "mapIds": [
+      33,
+      40,
+      108
+    ],
+    "metadata": {
+      "headercolor": "#091b12",
+      "headerfontcolor": "#efcbc5",
+      "image": "Ynoproject_tsushin_screenshot_2024-02-15-06h42m28s.png",
+      "JapaneseName": "樹海",
+      "Name": "Jukai, Sea of Trees",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Plush Grave}}, {{Connection|Deep Forest B|isolation_type=Return}}, {{Connection|Deep Forest C}}, {{Connection|Hothouse|chaser_type=Trap}}",
+      "BGM": "{{BGM|title=BGM013|filename=Yume Tsushin BGM013 100.ogg|speed=100|soundroom=0007}}",
+      "Map ID": "0033, 0040, 0108",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Deep Forest A is an area accessible from the red and blue cone in the Nexus."
+  },
+  "109": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "110": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "111": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "112": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "113": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "114": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "115": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "117": {
+    "name": "Sofa Maze",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Sofa_Maze",
+    "mapIds": [
+      117,
+      178,
+      179
+    ],
+    "metadata": {
+      "headercolor": "#4c4c8e",
+      "headerfontcolor": "#EEEEF7",
+      "image": "SofaMaze toAncientCivilization.png",
+      "caption": "Entrance from Ancient Civilization.",
+      "JapaneseName": "ソファ通路",
+      "Name": "Sofa Tsūro, Sofa Passage",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Curtain World}}",
+      "BGM": "{{BGM|title=silentbyzahyo|filename=Yume Tsushin silentbyzahyo 50.ogg|soundroom=0051|speed=50|author=Zahyo}}",
+      "Map ID": "0117, 0178, 0179",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Sofa Maze is an area accessible from the stone wall that resembles an electrical plug in Ancient Civilization."
+  },
+  "120": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "121": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "122": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "123": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "124": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "125": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "126": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "127": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "128": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "129": {
+    "name": "Tropics",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Tropics",
+    "mapIds": [
+      129,
+      133
+    ],
+    "metadata": {
+      "headerfontcolor": "#1D2A1D",
+      "headercolor": "#eeeabe",
+      "image": "Tropics.png",
+      "caption": "Entrance to Seaside.",
+      "JapaneseName": "南の島",
+      "Name": "Minami no Shima , Southern Island",
+      "Collectibles": "Photo #37",
+      "Connections": "{{Connection|Seaside}}, {{Connection|Amusement Park}}",
+      "BGM": "{{BGM|title=BGM075|filename=Yume Tsushin BGM075 100.ogg|soundroom=0056|speed=100}}",
+      "Map ID": "0129, 0133",
+      "VersionAdded": "0.01",
+      "VersionsUpdated": "}}"
+    },
+    "description": "The Tropics is an area accessible from the wavy yellow pillars in Seaside."
+  },
+  "130": {
+    "name": "Low-poly Town",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Low-poly_Town",
+    "mapIds": [
+      130
+    ],
+    "metadata": {
+      "headercolor": "#2e5d2d",
+      "headerfontcolor": "#e7be68",
+      "image": "Low-polyTown toOfficeBuilding.png",
+      "caption": "Clock to the Office Building.",
+      "JapaneseName": "PS世界",
+      "Name": "PS Sekai, PS World",
+      "Effects": "Magic Cube",
+      "NPCS": "Cubic Cat, Rubik's Cube",
+      "Connections": "{{Connection|Office Building}}",
+      "BGM": "{{BGM|title=BGM062|filename=Yume Tsushin BGM062 100.ogg|soundroom=0058|speed=100}}",
+      "Map ID": "0130",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Low-poly Town is an area accessible from the white circular pole in the Office Building."
+  },
+  "132": {
+    "name": "Dead Woods",
+    "wiki": "https://yume.wiki/tsushin/Dead_Woods",
+    "mapIds": [
+      132
+    ],
+    "metadata": {
+      "headercolor": "#1f2947",
+      "headerfontcolor": "#B9C2C6",
+      "image": "Dead Woods.png",
+      "caption": "Lamp to Azure Park.",
+      "JapaneseName": "枯木林",
+      "Name": "Kareki Bayashi, Dead Woods",
+      "Connections": "{{Connection|Dollhouse Village}}, {{Connection|Azure Park}}",
+      "BGM": "{{BGM|title=BGM063|filename=Yume Tsushin BGM063 60.ogg|soundroom=0055|speed=60}}",
+      "Map ID": "0132",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Dead Woods is a world accessible from either Azure Park or Dollhouse Village."
+  },
+  "133": {
+    "name": "Tropics",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Tropics",
+    "mapIds": [
+      129,
+      133
+    ],
+    "metadata": {
+      "headerfontcolor": "#1D2A1D",
+      "headercolor": "#eeeabe",
+      "image": "Tropics.png",
+      "caption": "Entrance to Seaside.",
+      "JapaneseName": "南の島",
+      "Name": "Minami no Shima , Southern Island",
+      "Collectibles": "Photo #37",
+      "Connections": "{{Connection|Seaside}}, {{Connection|Amusement Park}}",
+      "BGM": "{{BGM|title=BGM075|filename=Yume Tsushin BGM075 100.ogg|soundroom=0056|speed=100}}",
+      "Map ID": "0129, 0133",
+      "VersionAdded": "0.01",
+      "VersionsUpdated": "}}"
+    },
+    "description": "The Tropics is an area accessible from the wavy yellow pillars in Seaside."
+  },
+  "134": {
+    "name": "Office Building",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Office_Building",
+    "mapIds": [
+      134
+    ],
+    "metadata": {
+      "headercolor": "#bae0ff",
+      "headerfontcolor": "#000000",
+      "image": "OfficeBuilding1.png",
+      "JapaneseName": "ホロオフィス",
+      "Name": "Horo Ofisu, Holographic Office",
+      "Connections": "{{Connection|Cubic Lamp Meadow}}, {{Connection|Lotus Marsh}}, {{Connection|Low-poly Town}}",
+      "BGM": "{{BGM|title=BGM072|filename=Yume Tsushin BGM072 100.ogg|soundroom=0057|speed=100}}",
+      "Map ID": "0134",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Office Building is an area accessible from the blue cubic lamp in the Cubic Lamp Meadow."
+  },
+  "135": {
+    "name": "Amusement Park",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Amusement_Park",
+    "mapIds": [
+      135,
+      139,
+      155
+    ],
+    "metadata": {
+      "headercolor": "#edcb20",
+      "headerfontcolor": "#402C03",
+      "image": "Amusementpark.png",
+      "caption": "Entrance from Tropics.",
+      "JapaneseName": "トロピカルパーク",
+      "Name": "Toropikaru Pāku, Tropical Park",
+      "Effects": "Mascot Costume",
+      "NPCS": "Amusement Park workers",
+      "Connections": "{{Connection|Tropics}}",
+      "BGM": "{{BGM|title=BGM069|filename=Yume Tsushin BGM069 100.ogg|soundroom=0060|speed=100}}",
+      "Map ID": "0135, 0139, 0155",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Amusement Park is an area accessible from the pink archway in the Tropics."
+  },
+  "136": {
+    "name": "Car",
+    "wiki": "https://yume.wiki/tsushin/Car",
+    "mapIds": [
+      136
+    ],
+    "metadata": {
+      "headercolor": "#9f9fad",
+      "headerfontcolor": "#000000",
+      "image": "Tsushin Car.png",
+      "Connections": "{{Connection|Downtown}}, {{Connection|Wormiko's Room|unlock_conditions=Visit the Car at least once}}",
+      "BGM": "None (See Soundtrack)",
+      "Map ID": "0136",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Car is an area accessible from Downtown and, after being visited once, Wormiko's Room."
+  },
+  "137": {
+    "name": "Lakeside Dock",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Lakeside_Dock",
+    "mapIds": [
+      137
+    ],
+    "metadata": {
+      "headercolor": "#040937",
+      "headerfontcolor": "#83a4f1",
+      "image": "LakesideDock1.png",
+      "JapaneseName": "夜の散歩道",
+      "Name": "Yoru no Sanpomichi, Evening Promenade",
+      "Connections": "{{Connection|Majestic Garden}}, {{Connection|Azure Park}}",
+      "BGM": "{{BGM|title=BGM075|filename=Yume Tsushin BGM075 60.ogg|soundroom=|speed=60}}",
+      "Map ID": "0137",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Lakeside Dock is an area accessible from the Majestic Garden by entering a doorway between two round streetlamps."
+  },
+  "138": {
+    "name": "Azure Park",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Azure_Park",
+    "mapIds": [
+      138
+    ],
+    "metadata": {
+      "headercolor": "#589afd",
+      "headerfontcolor": "#eef2ff",
+      "image": "AzurePark1.png",
+      "JapaneseName": "薄明の園",
+      "Name": "Hakumei no Sono, Twilight Park",
+      "Connections": "{{Connection|Lakeside Dock}}, {{Connection|Dead Woods}}",
+      "BGM": "{{BGM|title=BGM075|filename=Yume Tsushin BGM075 60.ogg|soundroom=0059|speed=60}}",
+      "Map ID": "0138",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Azure Park is an area accessible from the eastern end of the Lakeside Dock and a lamp in the Dead Woods."
+  },
+  "139": {
+    "name": "Amusement Park",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Amusement_Park",
+    "mapIds": [
+      135,
+      139,
+      155
+    ],
+    "metadata": {
+      "headercolor": "#edcb20",
+      "headerfontcolor": "#402C03",
+      "image": "Amusementpark.png",
+      "caption": "Entrance from Tropics.",
+      "JapaneseName": "トロピカルパーク",
+      "Name": "Toropikaru Pāku, Tropical Park",
+      "Effects": "Mascot Costume",
+      "NPCS": "Amusement Park workers",
+      "Connections": "{{Connection|Tropics}}",
+      "BGM": "{{BGM|title=BGM069|filename=Yume Tsushin BGM069 100.ogg|soundroom=0060|speed=100}}",
+      "Map ID": "0135, 0139, 0155",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Amusement Park is an area accessible from the pink archway in the Tropics."
+  },
+  "141": {
+    "name": "White Desert",
+    "wiki": "https://yume.wiki/tsushin/White_Desert",
+    "mapIds": [
+      18,
+      24,
+      101,
+      141
+    ],
+    "metadata": {
+      "headercolor": "#cbd7d6",
+      "headerfontcolor": "#1d212c",
+      "image": "tsushinwhitedesert.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "白い砂漠",
+      "Name": "Shiroi Sabaku, White Desert",
+      "Map Type": "Large, Looping",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Beach}}, {{Connection|Penguin Land|effects_needed=Sponge}}, {{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM019|filename=Yume_Tsushin_BGM019_100.ogg|speed=100|soundroom=0012}}, {{BGM|title=BGM019|filename=Yume_Tsushin_BGM019_150.ogg|soundroom=0023|label=Asteroid Path (On Fire)|speed=150}}",
+      "Map ID": "0018, 0024, 0101, 0141",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The White Desert is an area accessible from the stone block in the Nexus."
+  },
+  "143": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "144": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/tsushin/Factory",
+    "mapIds": [
+      144,
+      169
+    ],
+    "metadata": {
+      "headercolor": "#313031",
+      "headerfontcolor": "#e7d7c6",
+      "image": "LocationImage-YT Factory 2.png",
+      "caption": "Entrance from Artsy Apartments.",
+      "JapaneseName": "工場",
+      "Name": "Kōjō, Factory",
+      "Effects": "Robot",
+      "Collectibles": "Photo #40",
+      "NPCS": "Hanfuko",
+      "Connections": "{{Connection|Artsy Apartments}}, {{Connection|Rooftop}}",
+      "BGM": "{{BGM|title=BGM007|filename=Yume Tsushin BGM007 100.ogg|speed=100|soundroom=0041}}",
+      "Map ID": "0144, 0169",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Factory is an area accessible from the Artsy Apartments."
+  },
+  "145": {
+    "name": "Curtain World",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Curtain_World",
+    "mapIds": [
+      145
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#3B3A40",
+      "image": "CurtainWorld toSofaMaze.png",
+      "caption": "Lamp to the Sofa Maze.",
+      "JapaneseName": "カーテンの世界",
+      "Name": "Kāten no Sekai, Curtain World",
+      "Connections": "{{Connection|Sofa Maze}}, {{Connection|Monitor Realm}}",
+      "BGM": "{{BGM|title=BGM059|filename=Yume Tsushin BGM059 50.ogg|soundroom=0061|speed=50}}",
+      "Map ID": "0145",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Curtain World is an area accessible from the switch in the Sofa Maze."
+  },
+  "146": {
+    "name": "Plush Grave",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Plush_Grave",
+    "mapIds": [
+      146
+    ],
+    "metadata": {
+      "headercolor": "#24201f",
+      "headerfontcolor": "#ae95ac",
+      "image": "Plush Grace.png",
+      "caption": "Entrance from Deep Forest A.",
+      "JapaneseName": "ぬいぐるみの墓場",
+      "Name": "Nuigurumi no Hakaba, Plush Graveyard",
+      "Effects": "Doll",
+      "NPCS": "Rowboat Girl",
+      "Connections": "Deep Forest A",
+      "BGM": "{{BGM|title=dididadabyzahyo|filename=Yume Tsushin dididadabyzahyo 50.ogg|soundroom=0062|speed=50|author=Zahyo}}",
+      "Map ID": "0146",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Plush Grave is an area accessible from Deep Forest A, after following the footprints and going through a small transitional path."
+  },
+  "147": {
+    "name": "Festive Clouds",
+    "wiki": "https://yume.wiki/tsushin/Festive_Clouds",
+    "mapIds": [
+      147
+    ],
+    "metadata": {
+      "headercolor": "#7e8858",
+      "headerfontcolor": "#f9bbce",
+      "image": "Festive Clouds MainImage.png",
+      "JapaneseName": "夢見の木",
+      "Name": "Yumemi no Ki, Dreaming Trees",
+      "Connections": "{{Connection|Snowy Avenue}}, {{Connection|Dollhouse Village}}",
+      "BGM": "{{BGM|title=dididadabyzahyo|filename=Yume Tsushin dididadabyzahyo 80.ogg|soundroom=0063|speed=80|author=zahyo}}",
+      "Map ID": "0147",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Festive Clouds is an area accessible by interacting with the tree festooned with lights in the first area of the Snowy Avenue."
+  },
+  "148": {
+    "name": "Monitor Realm",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Monitor_Realm",
+    "mapIds": [
+      104,
+      148
+    ],
+    "metadata": {
+      "headercolor": "#242528",
+      "headerfontcolor": "#0061fd",
+      "image": "MonitorRealm toCurtainWorld.png",
+      "caption": "Monitor leading to Curtain World.",
+      "JapaneseName": "テレビの世界",
+      "Name": "Terebi no Sekai, TV World",
+      "Connections": "{{Connection|Curtain World}}, {{Connection|Residential Building}}",
+      "BGM": "{{BGM|title=BGM005|filename=Yume Tsushin BGM005 100.ogg|soundroom=0048|speed=100}}",
+      "Map ID": "0104, 0148",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Monitor Realm is an area accessible from the monitor in Curtain World."
+  },
+  "150": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "151": {
+    "name": "Snowy Avenue",
+    "wiki": "https://yume.wiki/tsushin/Snowy_Avenue",
+    "mapIds": [
+      5,
+      19,
+      22,
+      151
+    ],
+    "metadata": {
+      "headercolor": "#e7ebff",
+      "headerfontcolor": "#316584",
+      "image": "snowsnowsnowsnow.png",
+      "caption": "Entrance to the Nexus.",
+      "JapaneseName": "雪世界",
+      "Name": "Yuki Sekai, Snow World",
+      "Effects": "Snow Globe",
+      "Collectibles": "Photo #10, Photo #17",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Festive Clouds}}",
+      "BGM": "{{BGM|title=BGM006|filename=Yume Tsushin BGM006 60.ogg|label=First Area|soundroom=0003|speed=60}}, {{BGM|title=BGM006|filename=Yume Tsushin BGM006 100.ogg|label=Second Area|soundroom=0014|speed=100}}, {{BGM|title=BGM027|filename=Yume Tsushin BGM027 70.ogg|label=Convenience Store|soundroom=0015|speed=70}}",
+      "Map ID": "0005, 0019, 0022, 0151",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": null
+  },
+  "153": {
+    "name": "Head Space",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Head_Space",
+    "mapIds": [
+      153
+    ],
+    "metadata": {
+      "headercolor": "#1e2ad6",
+      "headerfontcolor": "#ff5b99",
+      "image": "HeadSpace1.png",
+      "JapaneseName": "頭宙",
+      "Name": "Zuchū, Head Space",
+      "Connections": "{{Connection|Moon}}",
+      "BGM": "{{BGM|title=maomaoyuzhouBYzahyo|filename=Yume Tsushin maomaoyuzhouBYzahyo 100.ogg|soundroom=0028|speed=100|author=Zahyo}}",
+      "Map ID": "0153",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Head Space is an area accessible from the Monochrome Planet Path subarea of the Moon."
+  },
+  "154": {
+    "name": "Dollhouse Village",
+    "wiki": "https://yume.wiki/tsushin/Dollhouse_Village",
+    "mapIds": [
+      154
+    ],
+    "metadata": {
+      "headercolor": "#377a8a",
+      "headerfontcolor": "#cbddb9",
+      "image": "Dollhouse Village closedhouses.png",
+      "JapaneseName": "人形村",
+      "Name": "Ningyō Mura, Doll Village",
+      "Connections": "{{Connection|Festive Clouds}}, {{Connection|Dead Woods}}",
+      "BGM": "{{BGM|title=BGM074|filename=Yume Tsushin BGM074 100.ogg|soundroom=0064|speed=100}}",
+      "Map ID": "0154",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Dollhouse Village is a world accessed from the tree with a window light in Festive Clouds."
+  },
+  "155": {
+    "name": "Amusement Park",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Amusement_Park",
+    "mapIds": [
+      135,
+      139,
+      155
+    ],
+    "metadata": {
+      "headercolor": "#edcb20",
+      "headerfontcolor": "#402C03",
+      "image": "Amusementpark.png",
+      "caption": "Entrance from Tropics.",
+      "JapaneseName": "トロピカルパーク",
+      "Name": "Toropikaru Pāku, Tropical Park",
+      "Effects": "Mascot Costume",
+      "NPCS": "Amusement Park workers",
+      "Connections": "{{Connection|Tropics}}",
+      "BGM": "{{BGM|title=BGM069|filename=Yume Tsushin BGM069 100.ogg|soundroom=0060|speed=100}}",
+      "Map ID": "0135, 0139, 0155",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Amusement Park is an area accessible from the pink archway in the Tropics."
+  },
+  "157": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "158": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "159": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "160": {
+    "name": "Residential Building",
+    "wiki": "https://yume.wiki/tsushin/Residential_Building",
+    "mapIds": [
+      106,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#25282f",
+      "headerfontcolor": "#40bca0",
+      "image": "Residential Building main.png",
+      "JapaneseName": "雑居ビル",
+      "Name": "Zakkyo Biru, Residential Building",
+      "Effects": "Eyeball Foot",
+      "NPCS": "Foot Blob",
+      "Connections": "{{Connection|Monitor Realm}}",
+      "BGM": "{{BGM|title=BGM067|filename=Yume Tsushin BGM067 50.ogg|speed=50|soundroom=0049}}, {{BGM|title=BGM068|filename=Yume Tsushin BGM068 50.ogg|label=Aquarium Visible|speed=50|soundroom=0050}}",
+      "Map ID": "0106, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Residential Building is an area accessible by interacting with the monitor displaying a red fish in Monitor Realm."
+  },
+  "161": {
+    "name": "Residential Building",
+    "wiki": "https://yume.wiki/tsushin/Residential_Building",
+    "mapIds": [
+      106,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#25282f",
+      "headerfontcolor": "#40bca0",
+      "image": "Residential Building main.png",
+      "JapaneseName": "雑居ビル",
+      "Name": "Zakkyo Biru, Residential Building",
+      "Effects": "Eyeball Foot",
+      "NPCS": "Foot Blob",
+      "Connections": "{{Connection|Monitor Realm}}",
+      "BGM": "{{BGM|title=BGM067|filename=Yume Tsushin BGM067 50.ogg|speed=50|soundroom=0049}}, {{BGM|title=BGM068|filename=Yume Tsushin BGM068 50.ogg|label=Aquarium Visible|speed=50|soundroom=0050}}",
+      "Map ID": "0106, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Residential Building is an area accessible by interacting with the monitor displaying a red fish in Monitor Realm."
+  },
+  "162": {
+    "name": "Residential Building",
+    "wiki": "https://yume.wiki/tsushin/Residential_Building",
+    "mapIds": [
+      106,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#25282f",
+      "headerfontcolor": "#40bca0",
+      "image": "Residential Building main.png",
+      "JapaneseName": "雑居ビル",
+      "Name": "Zakkyo Biru, Residential Building",
+      "Effects": "Eyeball Foot",
+      "NPCS": "Foot Blob",
+      "Connections": "{{Connection|Monitor Realm}}",
+      "BGM": "{{BGM|title=BGM067|filename=Yume Tsushin BGM067 50.ogg|speed=50|soundroom=0049}}, {{BGM|title=BGM068|filename=Yume Tsushin BGM068 50.ogg|label=Aquarium Visible|speed=50|soundroom=0050}}",
+      "Map ID": "0106, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Residential Building is an area accessible by interacting with the monitor displaying a red fish in Monitor Realm."
+  },
+  "163": {
+    "name": "Residential Building",
+    "wiki": "https://yume.wiki/tsushin/Residential_Building",
+    "mapIds": [
+      106,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#25282f",
+      "headerfontcolor": "#40bca0",
+      "image": "Residential Building main.png",
+      "JapaneseName": "雑居ビル",
+      "Name": "Zakkyo Biru, Residential Building",
+      "Effects": "Eyeball Foot",
+      "NPCS": "Foot Blob",
+      "Connections": "{{Connection|Monitor Realm}}",
+      "BGM": "{{BGM|title=BGM067|filename=Yume Tsushin BGM067 50.ogg|speed=50|soundroom=0049}}, {{BGM|title=BGM068|filename=Yume Tsushin BGM068 50.ogg|label=Aquarium Visible|speed=50|soundroom=0050}}",
+      "Map ID": "0106, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Residential Building is an area accessible by interacting with the monitor displaying a red fish in Monitor Realm."
+  },
+  "164": {
+    "name": "Residential Building",
+    "wiki": "https://yume.wiki/tsushin/Residential_Building",
+    "mapIds": [
+      106,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#25282f",
+      "headerfontcolor": "#40bca0",
+      "image": "Residential Building main.png",
+      "JapaneseName": "雑居ビル",
+      "Name": "Zakkyo Biru, Residential Building",
+      "Effects": "Eyeball Foot",
+      "NPCS": "Foot Blob",
+      "Connections": "{{Connection|Monitor Realm}}",
+      "BGM": "{{BGM|title=BGM067|filename=Yume Tsushin BGM067 50.ogg|speed=50|soundroom=0049}}, {{BGM|title=BGM068|filename=Yume Tsushin BGM068 50.ogg|label=Aquarium Visible|speed=50|soundroom=0050}}",
+      "Map ID": "0106, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Residential Building is an area accessible by interacting with the monitor displaying a red fish in Monitor Realm."
+  },
+  "165": {
+    "name": "Residential Building",
+    "wiki": "https://yume.wiki/tsushin/Residential_Building",
+    "mapIds": [
+      106,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#25282f",
+      "headerfontcolor": "#40bca0",
+      "image": "Residential Building main.png",
+      "JapaneseName": "雑居ビル",
+      "Name": "Zakkyo Biru, Residential Building",
+      "Effects": "Eyeball Foot",
+      "NPCS": "Foot Blob",
+      "Connections": "{{Connection|Monitor Realm}}",
+      "BGM": "{{BGM|title=BGM067|filename=Yume Tsushin BGM067 50.ogg|speed=50|soundroom=0049}}, {{BGM|title=BGM068|filename=Yume Tsushin BGM068 50.ogg|label=Aquarium Visible|speed=50|soundroom=0050}}",
+      "Map ID": "0106, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Residential Building is an area accessible by interacting with the monitor displaying a red fish in Monitor Realm."
+  },
+  "166": {
+    "name": "Residential Building",
+    "wiki": "https://yume.wiki/tsushin/Residential_Building",
+    "mapIds": [
+      106,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#25282f",
+      "headerfontcolor": "#40bca0",
+      "image": "Residential Building main.png",
+      "JapaneseName": "雑居ビル",
+      "Name": "Zakkyo Biru, Residential Building",
+      "Effects": "Eyeball Foot",
+      "NPCS": "Foot Blob",
+      "Connections": "{{Connection|Monitor Realm}}",
+      "BGM": "{{BGM|title=BGM067|filename=Yume Tsushin BGM067 50.ogg|speed=50|soundroom=0049}}, {{BGM|title=BGM068|filename=Yume Tsushin BGM068 50.ogg|label=Aquarium Visible|speed=50|soundroom=0050}}",
+      "Map ID": "0106, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Residential Building is an area accessible by interacting with the monitor displaying a red fish in Monitor Realm."
+  },
+  "167": {
+    "name": "Residential Building",
+    "wiki": "https://yume.wiki/tsushin/Residential_Building",
+    "mapIds": [
+      106,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167
+    ],
+    "metadata": {
+      "headercolor": "#25282f",
+      "headerfontcolor": "#40bca0",
+      "image": "Residential Building main.png",
+      "JapaneseName": "雑居ビル",
+      "Name": "Zakkyo Biru, Residential Building",
+      "Effects": "Eyeball Foot",
+      "NPCS": "Foot Blob",
+      "Connections": "{{Connection|Monitor Realm}}",
+      "BGM": "{{BGM|title=BGM067|filename=Yume Tsushin BGM067 50.ogg|speed=50|soundroom=0049}}, {{BGM|title=BGM068|filename=Yume Tsushin BGM068 50.ogg|label=Aquarium Visible|speed=50|soundroom=0050}}",
+      "Map ID": "0106, 0160, 0161, 0162, 0163, 0164, 0165, 0166, 0167",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Residential Building is an area accessible by interacting with the monitor displaying a red fish in Monitor Realm."
+  },
+  "168": {
+    "name": "Forest Bus Stop",
+    "wiki": "https://yume.wiki/tsushin/Forest_Bus_Stop",
+    "mapIds": [
+      168
+    ],
+    "metadata": {
+      "headercolor": "#202a1f",
+      "headerfontcolor": "#fefefe",
+      "image": "Forest Bus Stop Entrance.png",
+      "JapaneseName": "暗いバス停",
+      "Name": "Kurai Basutei, Dark Bus Stop",
+      "Connections": "{{Connection|Swamp World}}, {{Connection|Lotus Marsh}}",
+      "BGM": "{{BGM|title=BGM036|filename=Yume Tsushin BGM036 50.ogg|speed=50}}",
+      "Map ID": "0168",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Forest Bus Stop is a world accessible from the pale signpost found in Swamp World."
+  },
+  "169": {
+    "name": "Factory",
+    "wiki": "https://yume.wiki/tsushin/Factory",
+    "mapIds": [
+      144,
+      169
+    ],
+    "metadata": {
+      "headercolor": "#313031",
+      "headerfontcolor": "#e7d7c6",
+      "image": "LocationImage-YT Factory 2.png",
+      "caption": "Entrance from Artsy Apartments.",
+      "JapaneseName": "工場",
+      "Name": "Kōjō, Factory",
+      "Effects": "Robot",
+      "Collectibles": "Photo #40",
+      "NPCS": "Hanfuko",
+      "Connections": "{{Connection|Artsy Apartments}}, {{Connection|Rooftop}}",
+      "BGM": "{{BGM|title=BGM007|filename=Yume Tsushin BGM007 100.ogg|speed=100|soundroom=0041}}",
+      "Map ID": "0144, 0169",
+      "VersionAdded": "0.00",
+      "VersionsUpdated": "0.01 }}"
+    },
+    "description": "The Factory is an area accessible from the Artsy Apartments."
+  },
+  "170": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "171": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "172": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "173": {
+    "name": "Urban Cityscape",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Urban_Cityscape",
+    "mapIds": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      150,
+      170,
+      171,
+      172,
+      173
+    ],
+    "metadata": {
+      "headercolor": "#092326",
+      "headerfontcolor": "#0ee6d5",
+      "image": "UrbanCityscape1.png",
+      "caption": "Entrance from the White Desert.",
+      "JapaneseName": "都会の海",
+      "Name": "Tokai no Umi, Sea of City",
+      "Connections": "{{Connection|White Desert}}, {{Connection|Oceanfront Architecture}}",
+      "BGM": "{{BGM|title=BGM071|filename=Yume Tsushin BGM071 100.ogg|soundroom=0052|speed=100}}",
+      "Map ID": "0120, 0121, 0122, 0123, 0124, 0125, 0126, 0127, 0128, 0150, 0170, 0171, 0172, 0173",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Urban Cityscape is an area accessible from the elevator in the White Desert."
+  },
+  "174": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "175": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "176": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "177": {
+    "name": "Oceanfront Architecture",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Oceanfront_Architecture",
+    "mapIds": [
+      105,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      143,
+      157,
+      158,
+      159,
+      174,
+      175,
+      176,
+      177
+    ],
+    "metadata": {
+      "headercolor": "#33434c",
+      "headerfontcolor": "#66D3FA",
+      "image": "OceanfrontArchitecture2.png",
+      "JapaneseName": "海沿いの商店街",
+      "Name": "Umi-zoi no Shōten-gai, Seaside Shopping District",
+      "Effects": "Summer Outfit",
+      "Collectibles": "Photo #39",
+      "Connections": "{{Connection|Urban Cityscape}}",
+      "BGM": "{{BGM|title=BGM029|filename=Yume Tsushin BGM029 70.ogg|soundroom=0053|speed=70}}, {{BGM|title=glassbyzahyo|filename=Yume Tsushin glassbyzahyo 50.ogg|label=Hair Salon|soundroom=0054|speed=50|author=zahyo}}",
+      "Map ID": "0105, 0109, 0110, 0111, 0112, 0113, 0114, 0115, 0143, 0157, 0158, 0159, 0174, 0175, 0176, 0177",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Oceanfront Architecture is an area accessible by entering the structure inside one of the beach billboards of the Urban Cityscape."
+  },
+  "178": {
+    "name": "Sofa Maze",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Sofa_Maze",
+    "mapIds": [
+      117,
+      178,
+      179
+    ],
+    "metadata": {
+      "headercolor": "#4c4c8e",
+      "headerfontcolor": "#EEEEF7",
+      "image": "SofaMaze toAncientCivilization.png",
+      "caption": "Entrance from Ancient Civilization.",
+      "JapaneseName": "ソファ通路",
+      "Name": "Sofa Tsūro, Sofa Passage",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Curtain World}}",
+      "BGM": "{{BGM|title=silentbyzahyo|filename=Yume Tsushin silentbyzahyo 50.ogg|soundroom=0051|speed=50|author=Zahyo}}",
+      "Map ID": "0117, 0178, 0179",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Sofa Maze is an area accessible from the stone wall that resembles an electrical plug in Ancient Civilization."
+  },
+  "179": {
+    "name": "Sofa Maze",
+    "wiki": "https://yume.wiki/Yume_Tsushin:Sofa_Maze",
+    "mapIds": [
+      117,
+      178,
+      179
+    ],
+    "metadata": {
+      "headercolor": "#4c4c8e",
+      "headerfontcolor": "#EEEEF7",
+      "image": "SofaMaze toAncientCivilization.png",
+      "caption": "Entrance from Ancient Civilization.",
+      "JapaneseName": "ソファ通路",
+      "Name": "Sofa Tsūro, Sofa Passage",
+      "Connections": "{{Connection|Ancient Civilization}}, {{Connection|Curtain World}}",
+      "BGM": "{{BGM|title=silentbyzahyo|filename=Yume Tsushin silentbyzahyo 50.ogg|soundroom=0051|speed=50|author=Zahyo}}",
+      "Map ID": "0117, 0178, 0179",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Sofa Maze is an area accessible from the stone wall that resembles an electrical plug in Ancient Civilization."
+  }
+}

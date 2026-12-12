@@ -1,0 +1,2613 @@
+{
+  "1": {
+    "name": "Memory Room",
+    "wiki": "https://yume.wiki/muma/Memory_Room",
+    "mapIds": [
+      1,
+      2,
+      9,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "MemoryRoom.png",
+      "Effects": "Muma Heart, Empty #1",
+      "Collectibles": "Coin #1",
+      "Map ID": "0001 (Main Area), 0002 (Hallway), 0009 (Fake Start), 0100 (Tutorial Room), 0101 (Door Tutorial)",
+      "VersionAdded": "1.0",
+      "VersionsUpdated": "2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 30.0, 31.1",
+      "Connections": "{{Connection|First Steps}}",
+      "RemovedConnections": "{{Connection|Cave Game|is_removed=true|one_way_type=NoReturn}}, {{Connection|Lamp World|is_removed=true}}, {{Connection|Red Sands A|is_removed=true}}, {{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Memory Room|filename=MumaRope_MemoryRoom.mp3}}, {{BGM|title=Memory Room (Hallway)|filename=MumaRope_MemoryRoom_Hallway.mp3}}, {{BGM|title=Menu|filename=MumaRope_Menu.mp3|label=When on the path to Empty #1.}} }}"
+    },
+    "description": "The Memory Room is where the game starts and ends. This world also acts as a return point from anywhere in the game, and can be accessed at any time."
+  },
+  "2": {
+    "name": "Memory Room",
+    "wiki": "https://yume.wiki/muma/Memory_Room",
+    "mapIds": [
+      1,
+      2,
+      9,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "MemoryRoom.png",
+      "Effects": "Muma Heart, Empty #1",
+      "Collectibles": "Coin #1",
+      "Map ID": "0001 (Main Area), 0002 (Hallway), 0009 (Fake Start), 0100 (Tutorial Room), 0101 (Door Tutorial)",
+      "VersionAdded": "1.0",
+      "VersionsUpdated": "2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 30.0, 31.1",
+      "Connections": "{{Connection|First Steps}}",
+      "RemovedConnections": "{{Connection|Cave Game|is_removed=true|one_way_type=NoReturn}}, {{Connection|Lamp World|is_removed=true}}, {{Connection|Red Sands A|is_removed=true}}, {{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Memory Room|filename=MumaRope_MemoryRoom.mp3}}, {{BGM|title=Memory Room (Hallway)|filename=MumaRope_MemoryRoom_Hallway.mp3}}, {{BGM|title=Menu|filename=MumaRope_Menu.mp3|label=When on the path to Empty #1.}} }}"
+    },
+    "description": "The Memory Room is where the game starts and ends. This world also acts as a return point from anywhere in the game, and can be accessed at any time."
+  },
+  "3": {
+    "name": "First Steps",
+    "wiki": "https://yume.wiki/muma/First_Steps",
+    "mapIds": [
+      3,
+      76
+    ],
+    "metadata": {
+      "headercolor": "#74dc63",
+      "headerfontcolor": "#ffffff",
+      "image": "MumaFirstSteps.png",
+      "Effects": "Rose",
+      "Collectibles": "Coin #2",
+      "Map ID": "0003 (Main area), 0076 (Cliff to Black Waters)",
+      "VersionAdded": "1.0",
+      "VersionsUpdated": "3.0, 5.0, 7.0, 15.0, 20.0, 30.0, 30.1, 30.4",
+      "Connections": "{{Connection|Memory Room}}, {{Connection|Black Waters}}, {{Connection|Retro Dungeon|one_way_type=NoReturn}}, {{Connection|Dark Stairways}}",
+      "RemovedConnections": "{{Connection|Sugar Maze|is_removed=true}}, {{Connection|R-Maze|chance_description=1/25 upon creating a new save|is_removed=true}}",
+      "BGM": "{{BGM|title=Marionette|filename=MumaRope_Marionette.mp3}} }}"
+    },
+    "description": "First Steps is an area accessible from the Memory Room."
+  },
+  "4": {
+    "name": "Retro Dungeon",
+    "wiki": "https://yume.wiki/muma/Retro_Dungeon",
+    "mapIds": [
+      4,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "RetroDungeon.png",
+      "Effects": "Retro Dungeon's Empty",
+      "Map ID": "0004 (Retro Dungeon), 0081 (Inversed Retro Dungeon)",
+      "Connections": "{{Connection|First Steps|one_way_type=NoEntry}}, {{Connection|White Shores|one_way_type=NoReturn}}, {{Connection|Owl Swamp}}, {{Connection|Weird Forest|one_way_type=NoReturn|misc_label=from Inversed Retro Dungeon}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Lower Totem Hill|misc_label=from Inversed Retro Dungeon|is_removed=true}}, {{Connection|Swimming Pool|misc_label=from Inversed Retro Dungeon|is_removed=true}}, {{Connection|Overgrown Rust|misc_label=from Inversed Retro Dungeon|is_removed=true}}",
+      "VersionAdded": "1.0",
+      "VersionsUpdated": "4.0, 4.2, 5.0, 30.1, 30.3, 31.1, 33.2",
+      "BGM": "{{BGM|title=Retro Dungeon|filename=MumaRope_RetroDungeon.mp3}}, {{BGM|title=Inversed Retro Dungeon|filename=MumaRope_InversedRetroDungeon.mp3}} }}"
+    },
+    "description": "The Retro Dungeon is an area accessible from a computer in First Steps."
+  },
+  "5": {
+    "name": "White Shores",
+    "wiki": "https://yume.wiki/muma/White_Shores",
+    "mapIds": [
+      5
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "MumaWhiteShores.png",
+      "Effects": "White Square",
+      "Map ID": "0005",
+      "VersionAdded": "1.0",
+      "VersionsUpdated": "2.0, 4.2, 5.0, 7.0, 9.0, 31.1, 33.2",
+      "Connections": "{{Connection|Memory Room|one_way_type=NoReturn}}, {{Connection|Retro Dungeon|one_way_type=NoEntry}}, {{Connection|White Passage}}, {{Connection|Undersea Expanse}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=White Shores|filename=MumaRope_WhiteShores.mp3}} }}"
+    },
+    "description": "The White Shores are an area accessible from the Retro Dungeon."
+  },
+  "7": {
+    "name": "Undersea Expanse",
+    "wiki": "https://yume.wiki/muma/Undersea_Expanse",
+    "mapIds": [
+      7
+    ],
+    "metadata": {
+      "headercolor": "#529eb2",
+      "headerfontcolor": "#c6e8f2",
+      "image": "Muma-undersea.png",
+      "Effects": "Coral",
+      "Connections": "{{Connection|White Shores}}, {{Connection|Sands of Time|one_way_type=NoReturn}}, {{Connection|Yin Yang Lake}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Bluob Bluob|filename=MumaRope_UnderseaExpanse.wav}}",
+      "Map ID": "0007",
+      "VersionAdded": "2.0",
+      "VersionsUpdated": "4.2, 5.0, 12.0, 15.0, 16.0, 19.0, 19.1, 21.0, 30.1, 31.1, 33.2 }}"
+    },
+    "description": "The Undersea Expanse is an area accessible by plunging into the waters of White Shores from a diving board."
+  },
+  "8": {
+    "name": "Puzzle Chamber",
+    "wiki": "https://yume.wiki/muma/Puzzle_Chamber",
+    "mapIds": [
+      8,
+      11,
+      54
+    ],
+    "metadata": {
+      "headercolor": "#027575",
+      "headerfontcolor": "#ffffff",
+      "image": "MumaPuzzleChamber.png",
+      "Effects": "Glove",
+      "Collectibles": "Coin #4",
+      "Map ID": "0008 (Puzzle Basics), 0011 (Main Puzzle Room), 0054 (Puzzle Crossroads)",
+      "Connections": "{{Connection|Owl Swamp}}, {{Connection|Glowing Meadow}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Chicago|chaser_type=Trap|is_removed=true}}, {{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Vent|filename=Muma_vent.mp3|label=Puzzle Crossroads}}, {{BGM|title=Puzzle Basics|filename=Boucle1.mp3}}, {{BGM|title=Once Again|filename=encore_une_fois.mp3|label=Puzzle Room}}",
+      "VersionAdded": "5.0",
+      "VersionsUpdated": "8.0, 8.1, 9.0, 15.0, 19.1, 20.0, 25.0, 28.0, 30.1, 31.1, 33.2 }}"
+    },
+    "description": "The Puzzle Chamber is an area accessible from the Owl Swamp."
+  },
+  "9": {
+    "name": "Memory Room",
+    "wiki": "https://yume.wiki/muma/Memory_Room",
+    "mapIds": [
+      1,
+      2,
+      9,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "MemoryRoom.png",
+      "Effects": "Muma Heart, Empty #1",
+      "Collectibles": "Coin #1",
+      "Map ID": "0001 (Main Area), 0002 (Hallway), 0009 (Fake Start), 0100 (Tutorial Room), 0101 (Door Tutorial)",
+      "VersionAdded": "1.0",
+      "VersionsUpdated": "2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 30.0, 31.1",
+      "Connections": "{{Connection|First Steps}}",
+      "RemovedConnections": "{{Connection|Cave Game|is_removed=true|one_way_type=NoReturn}}, {{Connection|Lamp World|is_removed=true}}, {{Connection|Red Sands A|is_removed=true}}, {{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Memory Room|filename=MumaRope_MemoryRoom.mp3}}, {{BGM|title=Memory Room (Hallway)|filename=MumaRope_MemoryRoom_Hallway.mp3}}, {{BGM|title=Menu|filename=MumaRope_Menu.mp3|label=When on the path to Empty #1.}} }}"
+    },
+    "description": "The Memory Room is where the game starts and ends. This world also acts as a return point from anywhere in the game, and can be accessed at any time."
+  },
+  "10": {
+    "name": "Sugar Maze",
+    "wiki": "https://yume.wiki/muma/Sugar_Maze",
+    "mapIds": [
+      10
+    ],
+    "metadata": {
+      "headercolor": "#ff92cc",
+      "headerfontcolor": "#ffffff",
+      "image": "Muma-sugarmaze.png",
+      "Events": "Bunny Tea Time",
+      "Connections": "{{Connection|SUGAR}}, {{Connection|Greenhouse}}, {{Connection|Memory Room|one_way_type=NoReturn}}",
+      "RemovedConnections": "{{Connection|First Steps|is_removed=true}}, {{Connection|Moon|is_removed=true}}",
+      "BGM": "{{BGM|title=Berlingot|filename=crea bonbon.wav}}",
+      "Map ID": "0010",
+      "VersionAdded": "3.0",
+      "VersionGaps": "19.0-30.5",
+      "VersionsUpdated": "7.0, 15.0, 31.1, 33.2 }}"
+    },
+    "description": "Sugar Maze is an area accessible in between two strawberries in SUGAR."
+  },
+  "11": {
+    "name": "Puzzle Chamber",
+    "wiki": "https://yume.wiki/muma/Puzzle_Chamber",
+    "mapIds": [
+      8,
+      11,
+      54
+    ],
+    "metadata": {
+      "headercolor": "#027575",
+      "headerfontcolor": "#ffffff",
+      "image": "MumaPuzzleChamber.png",
+      "Effects": "Glove",
+      "Collectibles": "Coin #4",
+      "Map ID": "0008 (Puzzle Basics), 0011 (Main Puzzle Room), 0054 (Puzzle Crossroads)",
+      "Connections": "{{Connection|Owl Swamp}}, {{Connection|Glowing Meadow}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Chicago|chaser_type=Trap|is_removed=true}}, {{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Vent|filename=Muma_vent.mp3|label=Puzzle Crossroads}}, {{BGM|title=Puzzle Basics|filename=Boucle1.mp3}}, {{BGM|title=Once Again|filename=encore_une_fois.mp3|label=Puzzle Room}}",
+      "VersionAdded": "5.0",
+      "VersionsUpdated": "8.0, 8.1, 9.0, 15.0, 19.1, 20.0, 25.0, 28.0, 30.1, 31.1, 33.2 }}"
+    },
+    "description": "The Puzzle Chamber is an area accessible from the Owl Swamp."
+  },
+  "12": {
+    "name": "Moon",
+    "wiki": "https://yume.wiki/Muma_Rope:Moon",
+    "mapIds": [
+      12
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#f8fc34",
+      "image": "Muma-moon.png",
+      "Effects": "Star Wand",
+      "Events": "Bunny Boom",
+      "Connections": "{{Connection|Upper Totem Hill}}",
+      "RemovedConnections": "{{Connection|Sugar Maze|is_removed=true}}",
+      "BGM": "{{BGM|title=Moon|filename=MumaRope_Moon.mp3}}",
+      "Map ID": "0012",
+      "VersionAdded": "3.0",
+      "VersionsUpdated": "7.0, 15.0, 19.0, 19.1, 33.2 }}"
+    },
+    "description": "Moon is an area accessible by going into the rocket in Upper Totem Hill."
+  },
+  "13": {
+    "name": "Owl Swamp",
+    "wiki": "https://yume.wiki/muma/Owl_Swamp",
+    "mapIds": [
+      13
+    ],
+    "metadata": {
+      "headercolor": "#3c3062",
+      "headerfontcolor": "#5e903c",
+      "image": "MumaOwlSwamp.png",
+      "Effects": "Flute",
+      "Map ID": "0013",
+      "Connections": "{{Connection|Retro Dungeon}}, {{Connection|Tree Trunk Complex}}, {{Connection|Puzzle Chamber}}, {{Connection|Sheet Music|unlock_conditions=Get two distinctive owls to squawk together}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Sands of Time|is_removed=true}}",
+      "BGM": "{{BGM|title=Owl Swamp|filename=MumaRope marais 100.ogg}}",
+      "VersionAdded": "4.0",
+      "VersionsUpdated": "11.0, 12.0, 23.0, 30.1, 33.2 }}"
+    },
+    "description": "The Owl Swamp is an area accessible from the Retro Dungeon."
+  },
+  "15": {
+    "name": "Cave Game",
+    "wiki": "https://yume.wiki/muma/Cave_Game",
+    "mapIds": [
+      15,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#192852",
+      "headerfontcolor": "#ffffff",
+      "image": "Muma cave game.png",
+      "Effects": "Winged Boots",
+      "Collectibles": "Coin #10",
+      "Events": "Your Turn",
+      "VersionAdded": "10.0",
+      "VersionsUpdated": "12.0, 12.1, 30.1, 30.4, 31.1, 32.2, 33.2",
+      "Map ID": "0015, 0025",
+      "Connections": "{{Connection|Jarred Rose}}, {{Connection|Monochrome Building}}",
+      "RemovedConnections": "{{Connection|Red Sands B Settlement|one_way_type=NoEntry|is_removed=true}}",
+      "BGM": "{{BGM|title=Caveat|filename=Caveat.mp3}}, {{BGM|title=Cavetoo|filename=Cavetoo.mp3|label=After obtaining the Winged Boots memory}} }}"
+    },
+    "description": "Cave Game is an area accessible from a game console in Monochrome Building and a door in Jarred Rose."
+  },
+  "16": {
+    "name": "Lamp World",
+    "wiki": "https://yume.wiki/muma/Lamp_World",
+    "mapIds": [
+      16
+    ],
+    "metadata": {
+      "headercolor": "#292b29",
+      "headerfontcolor": "#cfcfcf",
+      "image": "MumaLampWorld.png",
+      "VersionAdded": "6.0",
+      "VersionsUpdated": "6.2, 7.0, 11.0, 12.0, 13.0, 19.0, 19.1, 30.0, 31.1, 33.2",
+      "Collectibles": "Coin #5",
+      "NPCS": "Retro Muma",
+      "Map ID": "0016",
+      "Connections": "{{Connection|Black Waters}}, {{Connection|Monochrome Building}}, {{Connection|Occult Basement}}, {{Connection|Bus Stop}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Memory Room|is_removed=true}}, {{Connection|Stare's Stairs|is_removed=true}}",
+      "BGM": "{{BGM|title=Lamp World|filename=LampWorld.mp3}} }}"
+    },
+    "description": "Lamp World is an area accessible from Black Waters."
+  },
+  "17": {
+    "name": "Red Sands B Settlement",
+    "wiki": "https://yume.wiki/Muma_Rope:Red_Sands_B_Settlement",
+    "mapIds": [
+      17,
+      30
+    ],
+    "metadata": {
+      "headercolor": "#b11313",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Red Sands B Settlement.png",
+      "Effects": "Beach Ball",
+      "NPCS": "Kema, Big Shad",
+      "Connections": "{{Connection|Red Sands B}}, {{Connection|Overgrown Rust}}, {{Connection|Great Rope|one_way_type=NoEntry|isolation_type=DeadEnd}}, {{Connection|The Grinder|unlock_conditions=Access Red Sands B Settlement Through Great Rope|isolation_type=DeadEnd}}, {{Connection|R-Maze||chance_description= 1/50 upon creating a new save}}",
+      "RemovedConnections": "{{Connection|Cave Game|is_removed=true}}",
+      "BGM": "{{BGM|title=Red Sands|filename=Muma-redsands.mp3|label=Outside}}, {{BGM|title=Vent|filename=Muma_vent.mp3|label=Inside cabins}}",
+      "Map ID": "0017 (Red Sands B Settlement), 0030 (Inside of the cabins)",
+      "VersionAdded": "12.0",
+      "VersionsUpdated": "13.0, 30.1, 30.4, 31.1, 32.1, 33.2 }}"
+    },
+    "description": "Red Sands B Settlement is an isolated section of Red Sands B accessible through a hole in the fence or from a building in Overgrown Rust."
+  },
+  "20": {
+    "name": "Unicorn Woods",
+    "wiki": "https://yume.wiki/muma/Unicorn_Woods",
+    "mapIds": [
+      20
+    ],
+    "metadata": {
+      "headercolor": "#F3A0C0",
+      "headerfontcolor": "#7F2454",
+      "image": "Muma Unicorn Woods.png",
+      "Effects": "Sword",
+      "Events": "Unicorn Slayer RPG",
+      "Collectibles": "Coin #7",
+      "Connections": "{{Connection|Above the Clouds|one_way_type=NoEntry}}, {{Connection|Monochrome Building}}, {{Connection|SUGAR|unlock_type=Unlock}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Memory Room|is_removed=true}}, {{Connection|Micro World|is_removed=true}}, {{Connection|Puzzle Chamber|is_removed=true}}, {{Connection|Sugar Maze|is_removed=true}}",
+      "BGM": "{{BGM|title=Unicorn Woods|filename=MumaRope_UnicornWoods.wav}}",
+      "Map ID": "0020",
+      "VersionAdded": "8.0",
+      "VersionsUpdated": "9.0, 15.0, 16.0, 19.0, 25.0, 33.2 }}"
+    },
+    "description": "The Unicorn Woods is an area accessible from a portrait in the Monochrome Building or through an entryway in SUGAR."
+  },
+  "22": {
+    "name": "Micro World",
+    "wiki": "https://yume.wiki/muma/Micro_World",
+    "mapIds": [
+      22,
+      24,
+      31
+    ],
+    "metadata": {
+      "image": "MicroWorld_Entrance.png",
+      "VersionAdded": "9.0",
+      "VersionsUpdated": "12.0, 13.0, 15.0, 19.0, 21.0, 27.0, 29.0, 30.1, 31.1, 33.2",
+      "Effects": "Pixels",
+      "Events": "Flying Unicorns",
+      "Map ID": "0022 (Main Area), 0024 (Inside Cube Ruins), 0031 (To Orange Mausoleum)",
+      "Connections": "{{Connection|White Passage}}, {{Connection|Swimming Pool}}, {{Connection|Orange Mausoleum}}, {{Connection|Weird Forest}}, {{Connection|Isle of Seasons}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Micro|filename=MumaRope Muma-micro2 100.ogg}}, {{BGM|title=Vent|filename=Muma_vent.mp3|label=to White Passage}}",
+      "headercolor": "#80be74",
+      "headerfontcolor": "#e2eda9 }}"
+    },
+    "description": "Micro World is an area accessible from the White Passage."
+  },
+  "23": {
+    "name": "White Passage",
+    "wiki": "https://yume.wiki/muma/White_Passage",
+    "mapIds": [
+      23,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "MumaWhitePassage.png",
+      "VersionAdded": "9.0",
+      "VersionsUpdated": "13.0, 25.0, 30.2, 33.2",
+      "Map ID": "0023 (To Micro World), 0034 (To Pink Snowscape or Projector Room)",
+      "Connections": "{{Connection|White Shores}}, {{Connection|Micro World}}, {{Connection|Pink Snowscape}}, {{Connection|Projector Room}}",
+      "BGM": "{{BGM|title=White Passage|filename=MumaRope_WhitePassage.mp3}} }}"
+    },
+    "description": "The White Passage is an area accessible from White Shores."
+  },
+  "24": {
+    "name": "Micro World",
+    "wiki": "https://yume.wiki/muma/Micro_World",
+    "mapIds": [
+      22,
+      24,
+      31
+    ],
+    "metadata": {
+      "image": "MicroWorld_Entrance.png",
+      "VersionAdded": "9.0",
+      "VersionsUpdated": "12.0, 13.0, 15.0, 19.0, 21.0, 27.0, 29.0, 30.1, 31.1, 33.2",
+      "Effects": "Pixels",
+      "Events": "Flying Unicorns",
+      "Map ID": "0022 (Main Area), 0024 (Inside Cube Ruins), 0031 (To Orange Mausoleum)",
+      "Connections": "{{Connection|White Passage}}, {{Connection|Swimming Pool}}, {{Connection|Orange Mausoleum}}, {{Connection|Weird Forest}}, {{Connection|Isle of Seasons}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Micro|filename=MumaRope Muma-micro2 100.ogg}}, {{BGM|title=Vent|filename=Muma_vent.mp3|label=to White Passage}}",
+      "headercolor": "#80be74",
+      "headerfontcolor": "#e2eda9 }}"
+    },
+    "description": "Micro World is an area accessible from the White Passage."
+  },
+  "25": {
+    "name": "Cave Game",
+    "wiki": "https://yume.wiki/muma/Cave_Game",
+    "mapIds": [
+      15,
+      25
+    ],
+    "metadata": {
+      "headercolor": "#192852",
+      "headerfontcolor": "#ffffff",
+      "image": "Muma cave game.png",
+      "Effects": "Winged Boots",
+      "Collectibles": "Coin #10",
+      "Events": "Your Turn",
+      "VersionAdded": "10.0",
+      "VersionsUpdated": "12.0, 12.1, 30.1, 30.4, 31.1, 32.2, 33.2",
+      "Map ID": "0015, 0025",
+      "Connections": "{{Connection|Jarred Rose}}, {{Connection|Monochrome Building}}",
+      "RemovedConnections": "{{Connection|Red Sands B Settlement|one_way_type=NoEntry|is_removed=true}}",
+      "BGM": "{{BGM|title=Caveat|filename=Caveat.mp3}}, {{BGM|title=Cavetoo|filename=Cavetoo.mp3|label=After obtaining the Winged Boots memory}} }}"
+    },
+    "description": "Cave Game is an area accessible from a game console in Monochrome Building and a door in Jarred Rose."
+  },
+  "27": {
+    "name": "Sands of Time",
+    "wiki": "https://yume.wiki/muma/Sands_of_Time",
+    "mapIds": [
+      27
+    ],
+    "metadata": {
+      "headercolor": "#a68e4b",
+      "headerfontcolor": "#fff1c4",
+      "image": "Muma Sands of Time.png",
+      "Effects": "Hourglass",
+      "Connections": "{{Connection|Undersea Expanse|one_way_type=NoEntry}}, {{Connection|Weird Forest}}, {{Connection|Orange Mausoleum}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Owl Swamp|is_removed=true}}",
+      "BGM": "{{BGM|title=Slow Motion|filename=MumaRope_SandsOfTime.mp3}}",
+      "Map ID": "0027",
+      "VersionAdded": "11.0",
+      "VersionsUpdated": "12.0, 13.0, 24.0, 30.0, 30.1 }}"
+    },
+    "description": "The Sands of Time is an area accessible from the Undersea Expanse by interacting with the white monolith."
+  },
+  "28": {
+    "name": "Red Sands A",
+    "wiki": "https://yume.wiki/muma/Red_Sands_A",
+    "mapIds": [
+      28
+    ],
+    "metadata": {
+      "headercolor": "#e35630",
+      "headerfontcolor": "#000",
+      "image": "RedsandsA.png",
+      "Connections": "{{Connection|Orange Mausoleum}}, {{Connection|Tree Trunk Complex}}, {{Connection|Red Sands B}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Memory Room|is_removed=true}}",
+      "BGM": "{{BGM|title=Red Sands|filename=Muma-redsands.mp3}}",
+      "Map ID": "0028",
+      "VersionAdded": "12.0",
+      "VersionsUpdated": "13.0, 30.0, 30.1 }}"
+    },
+    "description": "Red Sands A is an area accessible from the Tree Trunk Complex."
+  },
+  "29": {
+    "name": "Stare's Stairs",
+    "wiki": "https://yume.wiki/muma/Stare%27s_Stairs",
+    "mapIds": [
+      29
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffe0c0",
+      "image": "Stares stairs.png",
+      "VersionAdded": "7.0",
+      "VersionsUpdated": "12.0, 13.0, 30.0, 30.5, 31.1, 32.2, 33.2",
+      "Effects": "Darkness",
+      "Connections": "{{Connection|Monochrome Building|isolation_type=Return}}, {{Connection|Jarred Rose}}, {{Connection|Mushroom Cathedral}}, {{Connection|R-Maze|one_way_type=NoReturn}}",
+      "RemovedConnections": "{{Connection|Lamp World|one_way_type=NoReturn|is_removed=true}}, {{Connection|Memory Room|one_way_type=NoReturn|is_removed=true}}, {{Connection|Overgrown Rust|is_removed=true}}, {{Connection|Yin Yang Lake|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=a2|filename=a2.wav}},",
+      "Map ID": "0029 }}"
+    },
+    "description": "'''Stare's Stairs''' is an area accessible through the Jarred Rose, with its main section exclusively accessible from the Monochrome Building."
+  },
+  "30": {
+    "name": "Pink Snowscape",
+    "wiki": "https://yume.wiki/muma/Pink_Snowscape",
+    "mapIds": [
+      30,
+      33
+    ],
+    "metadata": {
+      "headercolor": "#e087ee",
+      "headerfontcolor": "#edf4f6",
+      "image": "Muma-pinksnow.png",
+      "Effects": "Snowglobe",
+      "Events": "Snow Muma",
+      "Connections": "{{Connection|Rainforest Road}}, {{Connection|White Passage}}, {{Connection|Red Sands B}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Pink Snowscape|filename=MumaRope_PinkSnowscapes.wav}}",
+      "Map ID": "0030 (Inside Cabin), 0033 (Main Area)",
+      "VersionAdded": "13.0",
+      "VersionsUpdated": "15.0, 30.1, 31.1, 33.2 }}"
+    },
+    "description": "Pink Snowscape is an area accessible from the igloo in Rainforest Road."
+  },
+  "31": {
+    "name": "Micro World",
+    "wiki": "https://yume.wiki/muma/Micro_World",
+    "mapIds": [
+      22,
+      24,
+      31
+    ],
+    "metadata": {
+      "image": "MicroWorld_Entrance.png",
+      "VersionAdded": "9.0",
+      "VersionsUpdated": "12.0, 13.0, 15.0, 19.0, 21.0, 27.0, 29.0, 30.1, 31.1, 33.2",
+      "Effects": "Pixels",
+      "Events": "Flying Unicorns",
+      "Map ID": "0022 (Main Area), 0024 (Inside Cube Ruins), 0031 (To Orange Mausoleum)",
+      "Connections": "{{Connection|White Passage}}, {{Connection|Swimming Pool}}, {{Connection|Orange Mausoleum}}, {{Connection|Weird Forest}}, {{Connection|Isle of Seasons}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Micro|filename=MumaRope Muma-micro2 100.ogg}}, {{BGM|title=Vent|filename=Muma_vent.mp3|label=to White Passage}}",
+      "headercolor": "#80be74",
+      "headerfontcolor": "#e2eda9 }}"
+    },
+    "description": "Micro World is an area accessible from the White Passage."
+  },
+  "32": {
+    "name": "R-Maze",
+    "wiki": "https://yume.wiki/muma/R-Maze",
+    "mapIds": [
+      32,
+      35,
+      36,
+      165,
+      189,
+      190,
+      213
+    ],
+    "metadata": {
+      "headercolor": ";background:linear-gradient(to right, red, orange, yellow, green, blue, purple);",
+      "headerfontcolor": "#000000",
+      "image": "R-Maze.png",
+      "Effects": "Dice",
+      "Collectibles": "Coin #11",
+      "Connections": "{{Connection|Stare's Stairs|one_way_type=NoEntry}}",
+      "RemovedConnections": "{{Connection|First Steps|is_removed=true}}, {{Connection|Upper Totem Hill|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=Incrementality 1/6|filename=MumaRope_Incrementality-1of6.mp3|label=When first arriving}}, {{BGM|title=Incrementality 2/6|filename=MumaRope_Incrementality-2of6.mp3|label=After clearing 1 floor}}, {{BGM|title=Incrementality 3/6|filename=MumaRope_Incrementality-3of6.mp3|label=After clearing 2 floors}}, {{BGM|title=Incrementality 4/6|filename=MumaRope_Incrementality-4of6.mp3|label=After clearing 3 floors}}, {{BGM|title=Incrementality 5/6|filename=MumaRope_Incrementality-5of6.mp3|label=After clearing 4 floors}}, {{BGM|title=Incrementality-6/6|filename=MumaRope_Incrementality-6of6.mp3|label=After clearing 5 floors}}",
+      "Map ID": "0032 (Large Maze), 0035 (Small Maze), 0036 (Dice Room), 0165 (Lower bound for pre-gen larger mazes), 0189 (Upper bound for pre-gen larger mazes), 0190 (Lower bound for pre-gen small mazes), 0213 (Upper bound for pre-gen small mazes)",
+      "VersionAdded": "13.0",
+      "VersionsUpdated": "19.0, 30.1, 30.3, 30.5, 31.1, 33.2 }}"
+    },
+    "description": "The R-Maze is an area accessible from Stare's Stairs and an alternate entrance world predetermined when starting a new game."
+  },
+  "33": {
+    "name": "Pink Snowscape",
+    "wiki": "https://yume.wiki/muma/Pink_Snowscape",
+    "mapIds": [
+      30,
+      33
+    ],
+    "metadata": {
+      "headercolor": "#e087ee",
+      "headerfontcolor": "#edf4f6",
+      "image": "Muma-pinksnow.png",
+      "Effects": "Snowglobe",
+      "Events": "Snow Muma",
+      "Connections": "{{Connection|Rainforest Road}}, {{Connection|White Passage}}, {{Connection|Red Sands B}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Pink Snowscape|filename=MumaRope_PinkSnowscapes.wav}}",
+      "Map ID": "0030 (Inside Cabin), 0033 (Main Area)",
+      "VersionAdded": "13.0",
+      "VersionsUpdated": "15.0, 30.1, 31.1, 33.2 }}"
+    },
+    "description": "Pink Snowscape is an area accessible from the igloo in Rainforest Road."
+  },
+  "34": {
+    "name": "White Passage",
+    "wiki": "https://yume.wiki/muma/White_Passage",
+    "mapIds": [
+      23,
+      34
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "MumaWhitePassage.png",
+      "VersionAdded": "9.0",
+      "VersionsUpdated": "13.0, 25.0, 30.2, 33.2",
+      "Map ID": "0023 (To Micro World), 0034 (To Pink Snowscape or Projector Room)",
+      "Connections": "{{Connection|White Shores}}, {{Connection|Micro World}}, {{Connection|Pink Snowscape}}, {{Connection|Projector Room}}",
+      "BGM": "{{BGM|title=White Passage|filename=MumaRope_WhitePassage.mp3}} }}"
+    },
+    "description": "The White Passage is an area accessible from White Shores."
+  },
+  "35": {
+    "name": "R-Maze",
+    "wiki": "https://yume.wiki/muma/R-Maze",
+    "mapIds": [
+      32,
+      35,
+      36,
+      165,
+      189,
+      190,
+      213
+    ],
+    "metadata": {
+      "headercolor": ";background:linear-gradient(to right, red, orange, yellow, green, blue, purple);",
+      "headerfontcolor": "#000000",
+      "image": "R-Maze.png",
+      "Effects": "Dice",
+      "Collectibles": "Coin #11",
+      "Connections": "{{Connection|Stare's Stairs|one_way_type=NoEntry}}",
+      "RemovedConnections": "{{Connection|First Steps|is_removed=true}}, {{Connection|Upper Totem Hill|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=Incrementality 1/6|filename=MumaRope_Incrementality-1of6.mp3|label=When first arriving}}, {{BGM|title=Incrementality 2/6|filename=MumaRope_Incrementality-2of6.mp3|label=After clearing 1 floor}}, {{BGM|title=Incrementality 3/6|filename=MumaRope_Incrementality-3of6.mp3|label=After clearing 2 floors}}, {{BGM|title=Incrementality 4/6|filename=MumaRope_Incrementality-4of6.mp3|label=After clearing 3 floors}}, {{BGM|title=Incrementality 5/6|filename=MumaRope_Incrementality-5of6.mp3|label=After clearing 4 floors}}, {{BGM|title=Incrementality-6/6|filename=MumaRope_Incrementality-6of6.mp3|label=After clearing 5 floors}}",
+      "Map ID": "0032 (Large Maze), 0035 (Small Maze), 0036 (Dice Room), 0165 (Lower bound for pre-gen larger mazes), 0189 (Upper bound for pre-gen larger mazes), 0190 (Lower bound for pre-gen small mazes), 0213 (Upper bound for pre-gen small mazes)",
+      "VersionAdded": "13.0",
+      "VersionsUpdated": "19.0, 30.1, 30.3, 30.5, 31.1, 33.2 }}"
+    },
+    "description": "The R-Maze is an area accessible from Stare's Stairs and an alternate entrance world predetermined when starting a new game."
+  },
+  "36": {
+    "name": "R-Maze",
+    "wiki": "https://yume.wiki/muma/R-Maze",
+    "mapIds": [
+      32,
+      35,
+      36,
+      165,
+      189,
+      190,
+      213
+    ],
+    "metadata": {
+      "headercolor": ";background:linear-gradient(to right, red, orange, yellow, green, blue, purple);",
+      "headerfontcolor": "#000000",
+      "image": "R-Maze.png",
+      "Effects": "Dice",
+      "Collectibles": "Coin #11",
+      "Connections": "{{Connection|Stare's Stairs|one_way_type=NoEntry}}",
+      "RemovedConnections": "{{Connection|First Steps|is_removed=true}}, {{Connection|Upper Totem Hill|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=Incrementality 1/6|filename=MumaRope_Incrementality-1of6.mp3|label=When first arriving}}, {{BGM|title=Incrementality 2/6|filename=MumaRope_Incrementality-2of6.mp3|label=After clearing 1 floor}}, {{BGM|title=Incrementality 3/6|filename=MumaRope_Incrementality-3of6.mp3|label=After clearing 2 floors}}, {{BGM|title=Incrementality 4/6|filename=MumaRope_Incrementality-4of6.mp3|label=After clearing 3 floors}}, {{BGM|title=Incrementality 5/6|filename=MumaRope_Incrementality-5of6.mp3|label=After clearing 4 floors}}, {{BGM|title=Incrementality-6/6|filename=MumaRope_Incrementality-6of6.mp3|label=After clearing 5 floors}}",
+      "Map ID": "0032 (Large Maze), 0035 (Small Maze), 0036 (Dice Room), 0165 (Lower bound for pre-gen larger mazes), 0189 (Upper bound for pre-gen larger mazes), 0190 (Lower bound for pre-gen small mazes), 0213 (Upper bound for pre-gen small mazes)",
+      "VersionAdded": "13.0",
+      "VersionsUpdated": "19.0, 30.1, 30.3, 30.5, 31.1, 33.2 }}"
+    },
+    "description": "The R-Maze is an area accessible from Stare's Stairs and an alternate entrance world predetermined when starting a new game."
+  },
+  "37": {
+    "name": "Weird Forest",
+    "wiki": "https://yume.wiki/muma/Weird_Forest",
+    "mapIds": [
+      37
+    ],
+    "metadata": {
+      "headercolor": "#efebc6",
+      "headerfontcolor": "#000000",
+      "image": "Weird Forest.png",
+      "Collectibles": "Coin #13",
+      "Connections": "{{Connection|Retro Dungeon|alias=Inversed Retro Dungeon|one_way_type=NoEntry}}, {{Connection|Micro World}}, {{Connection|Sands of Time}}, {{Connection|Great Rope}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Weird Forest|filename=Muma-weirdForest.mp3}}",
+      "Map ID": "0037",
+      "VersionAdded": "14.0",
+      "VersionsUpdated": "15.0, 30.1, 30.3, 30.4, 31.1, 32.1 }}"
+    },
+    "description": "The Weird Forest is an area made accessible from a hole in the Inversed Retro Dungeon after killing every slime."
+  },
+  "39": {
+    "name": "Flesh n' Blood",
+    "wiki": "https://yume.wiki/muma/Flesh_n%27_Blood",
+    "mapIds": [
+      39
+    ],
+    "metadata": {
+      "headercolor": "#490000",
+      "headerfontcolor": "#f6786a",
+      "image": "MumaFleshNBlood.png",
+      "Effects": "Living Heart",
+      "Collectibles": "Coin #12",
+      "Connections": "{{Connection|Depths|one_way_type=NoEntry}}, {{Connection|The Grinder|one_way_type=NoEntry|unlock_conditions=If Blood n' Blood's empty has been collected}}, {{Connection|Realm of the Orb}}, {{Connection|Thorny Vine World}}, {{Connection|Occult Basement}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Memory Room|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=Flesh n' Blood|filename=MumaRope_FleshNBlood.mp3}}",
+      "Map ID": "0039",
+      "VersionAdded": "15.0",
+      "VersionsUpdated": "17.0, 25.0, 30.1, 31.1 }}"
+    },
+    "description": "'''Flesh n' Blood''' is an area accessible from the red monster at the end of the Depths."
+  },
+  "40": {
+    "name": "Depths",
+    "wiki": "https://yume.wiki/muma/Depths",
+    "mapIds": [
+      40
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#aaf",
+      "image": "MumaDepths.png",
+      "Connections": "{{Connection|Dark Stairways|one_way_type=NoEntry}}, {{Connection|Flesh n' Blood|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=The Depths|filename=MumaRope_TheDepths.mp3}}",
+      "Map ID": "0040",
+      "VersionAdded": "15.0",
+      "VersionsUpdated": "30.1, 31.1 }}"
+    },
+    "description": "The Depths is an area accessible from a pit in the bottom of Dark Stairways."
+  },
+  "42": {
+    "name": "Windy Canyon",
+    "wiki": "https://yume.wiki/muma/Windy_Canyon",
+    "mapIds": [
+      42,
+      44,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#d4c4b2",
+      "headerfontcolor": "#5a929c",
+      "image": "Muma_windy_canyon.png",
+      "Effects": "Sun and Moon",
+      "Collectibles": "Coin #14",
+      "Connections": "{{Connection|Dark Stairways}}, {{Connection|Flower Field}}, {{Connection|Sunset Cliff}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Vent_canyon|filename=Vent_canyon.mp3}}",
+      "Map ID": "0042 (Main Area), 0044 (Moon Puzzle Cave), 0062 (To Sunset Cliff)",
+      "VersionAdded": "16.0",
+      "VersionsUpdated": "21.0, 22.0, 30.1, 31.1 }}"
+    },
+    "description": "The Windy Canyon is an area accessible from a door in Dark Stairways."
+  },
+  "43": {
+    "name": "Dark Stairways",
+    "wiki": "https://yume.wiki/muma/Dark_Stairways",
+    "mapIds": [
+      43
+    ],
+    "metadata": {
+      "headercolor": "#1A1A1A",
+      "headerfontcolor": "#5D79F4",
+      "image": "MumaDarkStairways.png",
+      "Connections": "{{Connection|First Steps}}, {{Connection|Windy Canyon}}, {{Connection|Depths|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Realm of the Orb|is_removed=true}}",
+      "BGM": "{{BGM|title=Dark Stairways|filename=MumaRope Muma Tenebre 90.mp3}}",
+      "Map ID": "0043",
+      "VersionAdded": "15.0",
+      "VersionsUpdated": "16.0, 20.0, 25.0, 30.0, 30.1, 31.1, 33.2 }}"
+    },
+    "description": "The Dark Stairways is an area accessible from the northern cave of the First Steps."
+  },
+  "44": {
+    "name": "Windy Canyon",
+    "wiki": "https://yume.wiki/muma/Windy_Canyon",
+    "mapIds": [
+      42,
+      44,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#d4c4b2",
+      "headerfontcolor": "#5a929c",
+      "image": "Muma_windy_canyon.png",
+      "Effects": "Sun and Moon",
+      "Collectibles": "Coin #14",
+      "Connections": "{{Connection|Dark Stairways}}, {{Connection|Flower Field}}, {{Connection|Sunset Cliff}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Vent_canyon|filename=Vent_canyon.mp3}}",
+      "Map ID": "0042 (Main Area), 0044 (Moon Puzzle Cave), 0062 (To Sunset Cliff)",
+      "VersionAdded": "16.0",
+      "VersionsUpdated": "21.0, 22.0, 30.1, 31.1 }}"
+    },
+    "description": "The Windy Canyon is an area accessible from a door in Dark Stairways."
+  },
+  "45": {
+    "name": "Occult Basement",
+    "wiki": "https://yume.wiki/muma/Occult_Basement",
+    "mapIds": [
+      45,
+      46,
+      47
+    ],
+    "metadata": {
+      "headercolor": "#ada183",
+      "headerfontcolor": "#8e3922",
+      "image": "OccultBasement2.png",
+      "Effects": "Cassette Tape",
+      "Connections": "{{Connection|Flesh n' Blood}}, {{Connection|Chicago}}, {{Connection|Lamp World}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Occult Basement|filename=MumaRope_Basement.mp3}}",
+      "Map ID": "0045 (Main Area), 0046 (Cassette Tape room), 0047 (To Chicago or Lamp World)",
+      "VersionAdded": "17.0",
+      "VersionsUpdated": "19.0, 30.1, 31.1 }}"
+    },
+    "description": "The Occult Basement is an area accessible from a manhole with a ladder in Lamp World."
+  },
+  "46": {
+    "name": "Occult Basement",
+    "wiki": "https://yume.wiki/muma/Occult_Basement",
+    "mapIds": [
+      45,
+      46,
+      47
+    ],
+    "metadata": {
+      "headercolor": "#ada183",
+      "headerfontcolor": "#8e3922",
+      "image": "OccultBasement2.png",
+      "Effects": "Cassette Tape",
+      "Connections": "{{Connection|Flesh n' Blood}}, {{Connection|Chicago}}, {{Connection|Lamp World}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Occult Basement|filename=MumaRope_Basement.mp3}}",
+      "Map ID": "0045 (Main Area), 0046 (Cassette Tape room), 0047 (To Chicago or Lamp World)",
+      "VersionAdded": "17.0",
+      "VersionsUpdated": "19.0, 30.1, 31.1 }}"
+    },
+    "description": "The Occult Basement is an area accessible from a manhole with a ladder in Lamp World."
+  },
+  "47": {
+    "name": "Occult Basement",
+    "wiki": "https://yume.wiki/muma/Occult_Basement",
+    "mapIds": [
+      45,
+      46,
+      47
+    ],
+    "metadata": {
+      "headercolor": "#ada183",
+      "headerfontcolor": "#8e3922",
+      "image": "OccultBasement2.png",
+      "Effects": "Cassette Tape",
+      "Connections": "{{Connection|Flesh n' Blood}}, {{Connection|Chicago}}, {{Connection|Lamp World}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Occult Basement|filename=MumaRope_Basement.mp3}}",
+      "Map ID": "0045 (Main Area), 0046 (Cassette Tape room), 0047 (To Chicago or Lamp World)",
+      "VersionAdded": "17.0",
+      "VersionsUpdated": "19.0, 30.1, 31.1 }}"
+    },
+    "description": "The Occult Basement is an area accessible from a manhole with a ladder in Lamp World."
+  },
+  "48": {
+    "name": "Glowing Meadow",
+    "wiki": "https://yume.wiki/muma/Glowing_Meadow",
+    "mapIds": [
+      48,
+      49
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00ff00",
+      "image": "Glowing Meadow.png",
+      "Effects": "Autumn Leaf",
+      "Connections": "{{Connection|Puzzle Chamber}}, {{Connection|Lower Totem Hill}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Glowing Meadow|filename=MumaRope_GlowingMeadow.mp3}}",
+      "Map ID": "0048 (Main Area), 0049 (To Puzzle Chamber or Lower Totem Hill)",
+      "VersionAdded": "18.0",
+      "VersionsUpdated": "19.0, 31.1 }}"
+    },
+    "description": "The Glowing Meadow is an area accessible from a ladder in the Puzzle Chamber."
+  },
+  "49": {
+    "name": "Glowing Meadow",
+    "wiki": "https://yume.wiki/muma/Glowing_Meadow",
+    "mapIds": [
+      48,
+      49
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#00ff00",
+      "image": "Glowing Meadow.png",
+      "Effects": "Autumn Leaf",
+      "Connections": "{{Connection|Puzzle Chamber}}, {{Connection|Lower Totem Hill}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Glowing Meadow|filename=MumaRope_GlowingMeadow.mp3}}",
+      "Map ID": "0048 (Main Area), 0049 (To Puzzle Chamber or Lower Totem Hill)",
+      "VersionAdded": "18.0",
+      "VersionsUpdated": "19.0, 31.1 }}"
+    },
+    "description": "The Glowing Meadow is an area accessible from a ladder in the Puzzle Chamber."
+  },
+  "50": {
+    "name": "Totem Hill",
+    "wiki": "https://yume.wiki/Muma_Rope:Totem_Hill",
+    "mapIds": [
+      50
+    ],
+    "metadata": {
+      "headercolor": "#AF1B37",
+      "headerfontcolor": "#000000",
+      "image": "Muma-uppertotem.png",
+      "Effects": "Totem Egg",
+      "Collectibles": "Coin #15",
+      "Connections": "{{Connection|SUGAR}}, {{Connection|Moon|unlock_conditions=Obtain 3 rocket parts across the world.}}, {{Connection|Thorny Vine World}}, {{Connection|Glowing Meadow}}, {{Connection|Neon Zone}}, {{Connection|Memory Room|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Sheet Music|one_way_type=NoReturn|is_removed=true}},",
+      "BGM": "{{BGM|title=Totem Hill|filename=MumaRope_TotemHill.wav}}",
+      "Map ID": "0050",
+      "VersionAdded": "19.0",
+      "VersionsUpdated": "19.1, 24.0, 26.0, 30.0, 30.1, 30.5, 31.0, 32.1, 33.2 }}"
+    },
+    "description": "Totem Hill is a world that is seperated into two isolated layers of colored grassy hills scattered about with black totem poles, with the upper layer being accessible from SUGAR and the lower layer being accessible from Glowing Meadow."
+  },
+  "51": {
+    "name": "SUGAR",
+    "wiki": "https://yume.wiki/muma/SUGAR",
+    "mapIds": [
+      51
+    ],
+    "metadata": {
+      "image": "MumaSUGAR.png",
+      "Collectibles": "Coin #6",
+      "NPCS": "Gingerbread Men",
+      "Map ID": "0051",
+      "Connections": "{{Connection|Unicorn Woods|unlock_type=Locked}}, {{Connection|Sugar Maze}}, {{Connection|Tree Trunk Complex}}, {{Connection|Upper Totem Hill}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Berlingot|filename=crea bonbon.wav}}",
+      "headercolor": "#ff92cc",
+      "headerfontcolor": "#ffffff",
+      "VersionAdded": "19.0",
+      "VersionsUpdated": "24.0, 31.1, 33.2 }}"
+    },
+    "description": "SUGAR is an area accessible from a doorway in Tree Trunk Complex."
+  },
+  "52": {
+    "name": "Monochrome Building",
+    "wiki": "https://yume.wiki/muma/Monochrome_Building",
+    "mapIds": [
+      52,
+      53,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#aaaaaa",
+      "headerfontcolor": "#000000",
+      "image": "Muma monochrome.png",
+      "Effects": "BalloonMonochrome Building's Empty",
+      "Events": "Red Building, Monochrome Girl",
+      "Connections": "{{Connection|Lamp World}}, {{Connection|Unicorn Woods}}, {{Connection|Stare's Stairs|isolation_type=DeadEnd}}, {{Connection|Cave Game}}, {{Connection|Secret Lab|unlock_conditions=In the Red Building.}}, {{Connection|Broken Passageway|unlock_conditions=If entered using the out-of-bounds glitch in Lamp World|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Monochrome Building|filename=MumaRope_MonochromeBuilding.mp3}}, {{BGM|title=Red Building|filename=MumaRope_RedBuilding.mp3}}",
+      "Map ID": "0052 (Main Area), 0053 (Elevator), 0056 (Balcony)",
+      "VersionAdded": "19.0",
+      "VersionsUpdated": "30.1, 30.3, 31.1, 33.2 }}"
+    },
+    "description": "The Monochrome Building is an area accessible from a building in the Lamp World."
+  },
+  "53": {
+    "name": "Monochrome Building",
+    "wiki": "https://yume.wiki/muma/Monochrome_Building",
+    "mapIds": [
+      52,
+      53,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#aaaaaa",
+      "headerfontcolor": "#000000",
+      "image": "Muma monochrome.png",
+      "Effects": "BalloonMonochrome Building's Empty",
+      "Events": "Red Building, Monochrome Girl",
+      "Connections": "{{Connection|Lamp World}}, {{Connection|Unicorn Woods}}, {{Connection|Stare's Stairs|isolation_type=DeadEnd}}, {{Connection|Cave Game}}, {{Connection|Secret Lab|unlock_conditions=In the Red Building.}}, {{Connection|Broken Passageway|unlock_conditions=If entered using the out-of-bounds glitch in Lamp World|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Monochrome Building|filename=MumaRope_MonochromeBuilding.mp3}}, {{BGM|title=Red Building|filename=MumaRope_RedBuilding.mp3}}",
+      "Map ID": "0052 (Main Area), 0053 (Elevator), 0056 (Balcony)",
+      "VersionAdded": "19.0",
+      "VersionsUpdated": "30.1, 30.3, 31.1, 33.2 }}"
+    },
+    "description": "The Monochrome Building is an area accessible from a building in the Lamp World."
+  },
+  "54": {
+    "name": "Puzzle Chamber",
+    "wiki": "https://yume.wiki/muma/Puzzle_Chamber",
+    "mapIds": [
+      8,
+      11,
+      54
+    ],
+    "metadata": {
+      "headercolor": "#027575",
+      "headerfontcolor": "#ffffff",
+      "image": "MumaPuzzleChamber.png",
+      "Effects": "Glove",
+      "Collectibles": "Coin #4",
+      "Map ID": "0008 (Puzzle Basics), 0011 (Main Puzzle Room), 0054 (Puzzle Crossroads)",
+      "Connections": "{{Connection|Owl Swamp}}, {{Connection|Glowing Meadow}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Chicago|chaser_type=Trap|is_removed=true}}, {{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Vent|filename=Muma_vent.mp3|label=Puzzle Crossroads}}, {{BGM|title=Puzzle Basics|filename=Boucle1.mp3}}, {{BGM|title=Once Again|filename=encore_une_fois.mp3|label=Puzzle Room}}",
+      "VersionAdded": "5.0",
+      "VersionsUpdated": "8.0, 8.1, 9.0, 15.0, 19.1, 20.0, 25.0, 28.0, 30.1, 31.1, 33.2 }}"
+    },
+    "description": "The Puzzle Chamber is an area accessible from the Owl Swamp."
+  },
+  "55": {
+    "name": "Realm of the Orb",
+    "wiki": "https://yume.wiki/muma/Realm_of_the_Orb",
+    "mapIds": [
+      55,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#000c56",
+      "headerfontcolor": "#ffffff",
+      "image": "Muma Realm.png",
+      "Effects": "RGB, Realm of the Orb's Empty",
+      "Events": "Shattered Realm of the Orb",
+      "Collectibles": "Coin #16",
+      "Connections": "{{Connection|Flesh n' Blood|unlock_conditions=If the area is red.}}, {{Connection|Projector Room|unlock_conditions=if the area is blue.}}, {{Connection|Tree Trunk Complex|unlock_conditions=If the area is green.}}",
+      "RemovedConnections": "{{Connection|Dark Stairways|is_removed=true}}",
+      "BGM": "{{BGM|title=Realm of the Orb|filename=MumaRope_RealmOfTheOrb.mp3}}, {{BGM|title=Shattered Realm of the Orb|filename=MumaRope missing 100.ogg|label=After starting the Shattered Realm of the Orb event}}",
+      "Map ID": "0055 (Main Area), 0068 (Shattered Realm of the Orb)",
+      "VersionAdded": "20.0",
+      "VersionsUpdated": "25.0, 30.0, 31.1 }}"
+    },
+    "description": "The Realm of the Orb is an area accessible from Flesh n' Blood."
+  },
+  "56": {
+    "name": "Monochrome Building",
+    "wiki": "https://yume.wiki/muma/Monochrome_Building",
+    "mapIds": [
+      52,
+      53,
+      56
+    ],
+    "metadata": {
+      "headercolor": "#aaaaaa",
+      "headerfontcolor": "#000000",
+      "image": "Muma monochrome.png",
+      "Effects": "BalloonMonochrome Building's Empty",
+      "Events": "Red Building, Monochrome Girl",
+      "Connections": "{{Connection|Lamp World}}, {{Connection|Unicorn Woods}}, {{Connection|Stare's Stairs|isolation_type=DeadEnd}}, {{Connection|Cave Game}}, {{Connection|Secret Lab|unlock_conditions=In the Red Building.}}, {{Connection|Broken Passageway|unlock_conditions=If entered using the out-of-bounds glitch in Lamp World|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Monochrome Building|filename=MumaRope_MonochromeBuilding.mp3}}, {{BGM|title=Red Building|filename=MumaRope_RedBuilding.mp3}}",
+      "Map ID": "0052 (Main Area), 0053 (Elevator), 0056 (Balcony)",
+      "VersionAdded": "19.0",
+      "VersionsUpdated": "30.1, 30.3, 31.1, 33.2 }}"
+    },
+    "description": "The Monochrome Building is an area accessible from a building in the Lamp World."
+  },
+  "58": {
+    "name": "Isle of Seasons",
+    "wiki": "https://yume.wiki/muma/Isle_of_Seasons",
+    "mapIds": [
+      58,
+      59,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#3e92a2",
+      "headerfontcolor": "#312125",
+      "image": "Muma Isle.png",
+      "Effects": "White Carrot",
+      "Collectibles": "Coin #17",
+      "Connections": "{{Connection|Sunset Cliff|season=Fall}}, {{Connection|Micro World|season=Spring}}, {{Connection|Succubus Grotto|season=Summer}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Seasons (Out)|filename=MumaRope P musifond 100.ogg|label=Outside}}, {{BGM|title=Seasons (In)|filename=MumaRope P musifond rev 100.ogg|label=Inside}}",
+      "Map ID": "0058 (Main Area), 0059 (House), 0060 (Basement)",
+      "VersionAdded": "21.0",
+      "VersionsUpdated": "22.0, 27.0, 29.0, 30.1, 33.2 }}"
+    },
+    "description": "The Isle of Seasons is an area accessible from a hole in the Sunset Cliff."
+  },
+  "59": {
+    "name": "Isle of Seasons",
+    "wiki": "https://yume.wiki/muma/Isle_of_Seasons",
+    "mapIds": [
+      58,
+      59,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#3e92a2",
+      "headerfontcolor": "#312125",
+      "image": "Muma Isle.png",
+      "Effects": "White Carrot",
+      "Collectibles": "Coin #17",
+      "Connections": "{{Connection|Sunset Cliff|season=Fall}}, {{Connection|Micro World|season=Spring}}, {{Connection|Succubus Grotto|season=Summer}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Seasons (Out)|filename=MumaRope P musifond 100.ogg|label=Outside}}, {{BGM|title=Seasons (In)|filename=MumaRope P musifond rev 100.ogg|label=Inside}}",
+      "Map ID": "0058 (Main Area), 0059 (House), 0060 (Basement)",
+      "VersionAdded": "21.0",
+      "VersionsUpdated": "22.0, 27.0, 29.0, 30.1, 33.2 }}"
+    },
+    "description": "The Isle of Seasons is an area accessible from a hole in the Sunset Cliff."
+  },
+  "60": {
+    "name": "Isle of Seasons",
+    "wiki": "https://yume.wiki/muma/Isle_of_Seasons",
+    "mapIds": [
+      58,
+      59,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#3e92a2",
+      "headerfontcolor": "#312125",
+      "image": "Muma Isle.png",
+      "Effects": "White Carrot",
+      "Collectibles": "Coin #17",
+      "Connections": "{{Connection|Sunset Cliff|season=Fall}}, {{Connection|Micro World|season=Spring}}, {{Connection|Succubus Grotto|season=Summer}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Seasons (Out)|filename=MumaRope P musifond 100.ogg|label=Outside}}, {{BGM|title=Seasons (In)|filename=MumaRope P musifond rev 100.ogg|label=Inside}}",
+      "Map ID": "0058 (Main Area), 0059 (House), 0060 (Basement)",
+      "VersionAdded": "21.0",
+      "VersionsUpdated": "22.0, 27.0, 29.0, 30.1, 33.2 }}"
+    },
+    "description": "The Isle of Seasons is an area accessible from a hole in the Sunset Cliff."
+  },
+  "61": {
+    "name": "Sunset Cliff",
+    "wiki": "https://yume.wiki/muma/Sunset_Cliff",
+    "mapIds": [
+      61,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#335a88",
+      "headerfontcolor": "#faf441",
+      "image": "SunsetCliff.png",
+      "Events": "True Sunset",
+      "Collectibles": "Coin #18",
+      "Connections": "{{Connection|Windy Canyon}}, {{Connection|Isle of Seasons}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Sunset Cliff|filename=Muma_Sunset_MouettesZic.wav}}, {{BGM|title=True Sunset|filename=Muma_Sunset_tru.mp3}}, {{BGM|title=True Sunset (Aftermath)|filename=Muma_Sunset_Mouettes.mp3}}",
+      "Map ID": "0061 (Main Area), 0062 (To Windy Canyon)",
+      "VersionAdded": "22.0",
+      "VersionsUpdated": "23.0, 23.1, 24.0, 30.2, 31.1, 33.2 }}"
+    },
+    "description": "The Sunset Cliff is an area accessible from a cave in the Windy Canyon."
+  },
+  "62": {
+    "name": "Windy Canyon",
+    "wiki": "https://yume.wiki/muma/Windy_Canyon",
+    "mapIds": [
+      42,
+      44,
+      62
+    ],
+    "metadata": {
+      "headercolor": "#d4c4b2",
+      "headerfontcolor": "#5a929c",
+      "image": "Muma_windy_canyon.png",
+      "Effects": "Sun and Moon",
+      "Collectibles": "Coin #14",
+      "Connections": "{{Connection|Dark Stairways}}, {{Connection|Flower Field}}, {{Connection|Sunset Cliff}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Vent_canyon|filename=Vent_canyon.mp3}}",
+      "Map ID": "0042 (Main Area), 0044 (Moon Puzzle Cave), 0062 (To Sunset Cliff)",
+      "VersionAdded": "16.0",
+      "VersionsUpdated": "21.0, 22.0, 30.1, 31.1 }}"
+    },
+    "description": "The Windy Canyon is an area accessible from a door in Dark Stairways."
+  },
+  "63": {
+    "name": "Tree Trunk Complex",
+    "wiki": "https://yume.wiki/muma/Tree_Trunk_Complex",
+    "mapIds": [
+      63,
+      64,
+      65,
+      69
+    ],
+    "metadata": {
+      "image": "MumaTreeTrunkComplex.png",
+      "Map ID": "0063 (To Owl Swamp), 0064 (Main Area), 0065 (To SUGAR), 0069 (To Red Sands A)",
+      "Connections": "{{Connection|Owl Swamp}}, {{Connection|SUGAR}}, {{Connection|Red Sands A}}, {{Connection|Realm of the Orb}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Sheet Music|is_removed=true}}",
+      "BGM": "{{BGM|title=Tree Trunk Complex|filename=muma trunk.wav|label=While in the main area}}",
+      "headercolor": "#633c31",
+      "headerfontcolor": "#e8b873",
+      "VersionAdded": "24.0",
+      "VersionsUpdated": "26.0, 30.0, 33.2 }}"
+    },
+    "description": "Tree Trunk Complex is an area accessible from the ladder in Owl Swamp."
+  },
+  "64": {
+    "name": "Tree Trunk Complex",
+    "wiki": "https://yume.wiki/muma/Tree_Trunk_Complex",
+    "mapIds": [
+      63,
+      64,
+      65,
+      69
+    ],
+    "metadata": {
+      "image": "MumaTreeTrunkComplex.png",
+      "Map ID": "0063 (To Owl Swamp), 0064 (Main Area), 0065 (To SUGAR), 0069 (To Red Sands A)",
+      "Connections": "{{Connection|Owl Swamp}}, {{Connection|SUGAR}}, {{Connection|Red Sands A}}, {{Connection|Realm of the Orb}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Sheet Music|is_removed=true}}",
+      "BGM": "{{BGM|title=Tree Trunk Complex|filename=muma trunk.wav|label=While in the main area}}",
+      "headercolor": "#633c31",
+      "headerfontcolor": "#e8b873",
+      "VersionAdded": "24.0",
+      "VersionsUpdated": "26.0, 30.0, 33.2 }}"
+    },
+    "description": "Tree Trunk Complex is an area accessible from the ladder in Owl Swamp."
+  },
+  "65": {
+    "name": "Tree Trunk Complex",
+    "wiki": "https://yume.wiki/muma/Tree_Trunk_Complex",
+    "mapIds": [
+      63,
+      64,
+      65,
+      69
+    ],
+    "metadata": {
+      "image": "MumaTreeTrunkComplex.png",
+      "Map ID": "0063 (To Owl Swamp), 0064 (Main Area), 0065 (To SUGAR), 0069 (To Red Sands A)",
+      "Connections": "{{Connection|Owl Swamp}}, {{Connection|SUGAR}}, {{Connection|Red Sands A}}, {{Connection|Realm of the Orb}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Sheet Music|is_removed=true}}",
+      "BGM": "{{BGM|title=Tree Trunk Complex|filename=muma trunk.wav|label=While in the main area}}",
+      "headercolor": "#633c31",
+      "headerfontcolor": "#e8b873",
+      "VersionAdded": "24.0",
+      "VersionsUpdated": "26.0, 30.0, 33.2 }}"
+    },
+    "description": "Tree Trunk Complex is an area accessible from the ladder in Owl Swamp."
+  },
+  "66": {
+    "name": "Projector Room",
+    "wiki": "https://yume.wiki/muma/Projector_Room",
+    "mapIds": [
+      66
+    ],
+    "metadata": {
+      "headercolor": "#969284",
+      "headerfontcolor": "#ffffff",
+      "image": "MumaProjectorRoom.png",
+      "Map ID": "0066",
+      "Connections": "{{Connection|White Passage}}, {{Connection|Realm of the Orb}}, {{Connection|Above the Clouds|one_way_type=NoReturn|unlock_conditions=Electrocute yourself or the bunny}}, {{Connection|Glitch|one_way_type=NoReturn|unlock_conditions=Electrocute yourself or the bunny}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Projections|filename=MumaRope_Projections.mp3}}, {{BGM|title=Projector Entertainment|filename=MumaRope_Projector_Entertaining.mp3|label=When the projector is turned on}}, {{BGM|title=Short Circuit|filename=MumaRope_ShortCircuit_50.mp3|label=After short circuiting the projector}}",
+      "VersionAdded": "25.0",
+      "VersionsUpdated": "28.0, 30.1, 31.1, 32.1, 32.2, 33.2 }}"
+    },
+    "description": "The Projector Room is a room entered from White Passage."
+  },
+  "67": {
+    "name": "Sheet Music",
+    "wiki": "https://yume.wiki/muma/Sheet_Music",
+    "mapIds": [
+      67
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "MumaSheetMusic.png",
+      "Connections": "{{Connection|Owl Swamp}}, {{Connection|Empty Museum}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Tree Trunk Complex|is_removed=true}}, {{Connection|Totem Hill|one_way_type=NoReturn|is_removed=true}}, {{Connection|Pink Snowscape|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=Sheet Music|filename=MumaRope_SheetMusic.mp3}}",
+      "Map ID": "0067",
+      "VersionAdded": "26.0",
+      "VersionsUpdated": "30.0, 30.1, 31.1 }}"
+    },
+    "description": "Sheet Music is an area accessible from the Owl Swamp upon getting two squawking owls to sing."
+  },
+  "68": {
+    "name": "Realm of the Orb",
+    "wiki": "https://yume.wiki/muma/Realm_of_the_Orb",
+    "mapIds": [
+      55,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#000c56",
+      "headerfontcolor": "#ffffff",
+      "image": "Muma Realm.png",
+      "Effects": "RGB, Realm of the Orb's Empty",
+      "Events": "Shattered Realm of the Orb",
+      "Collectibles": "Coin #16",
+      "Connections": "{{Connection|Flesh n' Blood|unlock_conditions=If the area is red.}}, {{Connection|Projector Room|unlock_conditions=if the area is blue.}}, {{Connection|Tree Trunk Complex|unlock_conditions=If the area is green.}}",
+      "RemovedConnections": "{{Connection|Dark Stairways|is_removed=true}}",
+      "BGM": "{{BGM|title=Realm of the Orb|filename=MumaRope_RealmOfTheOrb.mp3}}, {{BGM|title=Shattered Realm of the Orb|filename=MumaRope missing 100.ogg|label=After starting the Shattered Realm of the Orb event}}",
+      "Map ID": "0055 (Main Area), 0068 (Shattered Realm of the Orb)",
+      "VersionAdded": "20.0",
+      "VersionsUpdated": "25.0, 30.0, 31.1 }}"
+    },
+    "description": "The Realm of the Orb is an area accessible from Flesh n' Blood."
+  },
+  "69": {
+    "name": "Tree Trunk Complex",
+    "wiki": "https://yume.wiki/muma/Tree_Trunk_Complex",
+    "mapIds": [
+      63,
+      64,
+      65,
+      69
+    ],
+    "metadata": {
+      "image": "MumaTreeTrunkComplex.png",
+      "Map ID": "0063 (To Owl Swamp), 0064 (Main Area), 0065 (To SUGAR), 0069 (To Red Sands A)",
+      "Connections": "{{Connection|Owl Swamp}}, {{Connection|SUGAR}}, {{Connection|Red Sands A}}, {{Connection|Realm of the Orb}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Sheet Music|is_removed=true}}",
+      "BGM": "{{BGM|title=Tree Trunk Complex|filename=muma trunk.wav|label=While in the main area}}",
+      "headercolor": "#633c31",
+      "headerfontcolor": "#e8b873",
+      "VersionAdded": "24.0",
+      "VersionsUpdated": "26.0, 30.0, 33.2 }}"
+    },
+    "description": "Tree Trunk Complex is an area accessible from the ladder in Owl Swamp."
+  },
+  "70": {
+    "name": "Succubus Grotto",
+    "wiki": "https://yume.wiki/muma/Succubus_Grotto",
+    "mapIds": [
+      70,
+      71,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#2E1634",
+      "headerfontcolor": "#8F735E",
+      "image": "Muma-succubus.png",
+      "Events": "Scribbled Drawings",
+      "Connections": "{{Connection|Isle of Seasons}}, {{Connection|Memory Room|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Drip Drop|filename=MumaRope_SuccubusGrotto.mp3}}, {{BGM|title=Menu|filename=MumaRope_Menu.mp3}}, {{BGM|title=Succubus Grotto (Bedroom)|filename=MumaRope_Vent_150.mp3}}",
+      "Map ID": "0070 (Main Area), 0071 (Bedroom), 0072 (Transition Area)",
+      "VersionAdded": "27.0",
+      "VersionsUpdated": "29.0, 31.1, 33.2 }}"
+    },
+    "description": "The Succubus Grotto is an area accessible from a secret passage in the basement of Isle of Seasons during summer."
+  },
+  "71": {
+    "name": "Succubus Grotto",
+    "wiki": "https://yume.wiki/muma/Succubus_Grotto",
+    "mapIds": [
+      70,
+      71,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#2E1634",
+      "headerfontcolor": "#8F735E",
+      "image": "Muma-succubus.png",
+      "Events": "Scribbled Drawings",
+      "Connections": "{{Connection|Isle of Seasons}}, {{Connection|Memory Room|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Drip Drop|filename=MumaRope_SuccubusGrotto.mp3}}, {{BGM|title=Menu|filename=MumaRope_Menu.mp3}}, {{BGM|title=Succubus Grotto (Bedroom)|filename=MumaRope_Vent_150.mp3}}",
+      "Map ID": "0070 (Main Area), 0071 (Bedroom), 0072 (Transition Area)",
+      "VersionAdded": "27.0",
+      "VersionsUpdated": "29.0, 31.1, 33.2 }}"
+    },
+    "description": "The Succubus Grotto is an area accessible from a secret passage in the basement of Isle of Seasons during summer."
+  },
+  "72": {
+    "name": "Succubus Grotto",
+    "wiki": "https://yume.wiki/muma/Succubus_Grotto",
+    "mapIds": [
+      70,
+      71,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#2E1634",
+      "headerfontcolor": "#8F735E",
+      "image": "Muma-succubus.png",
+      "Events": "Scribbled Drawings",
+      "Connections": "{{Connection|Isle of Seasons}}, {{Connection|Memory Room|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Drip Drop|filename=MumaRope_SuccubusGrotto.mp3}}, {{BGM|title=Menu|filename=MumaRope_Menu.mp3}}, {{BGM|title=Succubus Grotto (Bedroom)|filename=MumaRope_Vent_150.mp3}}",
+      "Map ID": "0070 (Main Area), 0071 (Bedroom), 0072 (Transition Area)",
+      "VersionAdded": "27.0",
+      "VersionsUpdated": "29.0, 31.1, 33.2 }}"
+    },
+    "description": "The Succubus Grotto is an area accessible from a secret passage in the basement of Isle of Seasons during summer."
+  },
+  "73": {
+    "name": "Above the Clouds",
+    "wiki": "https://yume.wiki/muma/Above_the_Clouds",
+    "mapIds": [
+      73
+    ],
+    "metadata": {
+      "headercolor": "#1f3354",
+      "headerfontcolor": "#fff595",
+      "image": "Muma-above-the-clouds.png",
+      "Effects": "Above the Clouds' Empty",
+      "Collectibles": "Coin #20",
+      "Connections": "{{Connection|Projector Room|one_way_type=NoEntry}}, {{Connection|Memory Room|one_way_type=NoReturn}}, {{Connection|Unicorn Woods|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=It's Not Raining Here At Least|filename=MumaRope_ItsNotRainingInHereAtLeast.mp3}}",
+      "Map ID": "0073",
+      "VersionAdded": "28.0",
+      "VersionsUpdated": "30.1, 31.1 }}"
+    },
+    "description": "Above the Clouds is an area accessible by going into the smoke emitted by the projector in the Projector Room after short-circuiting it."
+  },
+  "74": {
+    "name": "Swimming Pool",
+    "wiki": "https://yume.wiki/muma/Swimming_Pool",
+    "mapIds": [
+      74
+    ],
+    "metadata": {
+      "headercolor": "#1f8cff",
+      "headerfontcolor": "#e5ebd1",
+      "image": "Muma Pool.png",
+      "Effects": "OK Soda",
+      "Events": "Diamond Robbery",
+      "Collectibles": "Coin #21",
+      "Connections": "{{Connection|Blue Flow}}, {{Connection|Micro World}}, {{Connection|Chicago|unlock_type=Unlock}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Pool|filename=MumaRope_SwimmingPool.mp3}}",
+      "Map ID": "0074",
+      "VersionAdded": "29.0",
+      "VersionsUpdated": "30.0, 30.1, 30.4, 31.1, 33.2 }}"
+    },
+    "description": "Swimming Pool is an area accessible from a doorway in Blue Flow."
+  },
+  "76": {
+    "name": "First Steps",
+    "wiki": "https://yume.wiki/muma/First_Steps",
+    "mapIds": [
+      3,
+      76
+    ],
+    "metadata": {
+      "headercolor": "#74dc63",
+      "headerfontcolor": "#ffffff",
+      "image": "MumaFirstSteps.png",
+      "Effects": "Rose",
+      "Collectibles": "Coin #2",
+      "Map ID": "0003 (Main area), 0076 (Cliff to Black Waters)",
+      "VersionAdded": "1.0",
+      "VersionsUpdated": "3.0, 5.0, 7.0, 15.0, 20.0, 30.0, 30.1, 30.4",
+      "Connections": "{{Connection|Memory Room}}, {{Connection|Black Waters}}, {{Connection|Retro Dungeon|one_way_type=NoReturn}}, {{Connection|Dark Stairways}}",
+      "RemovedConnections": "{{Connection|Sugar Maze|is_removed=true}}, {{Connection|R-Maze|chance_description=1/25 upon creating a new save|is_removed=true}}",
+      "BGM": "{{BGM|title=Marionette|filename=MumaRope_Marionette.mp3}} }}"
+    },
+    "description": "First Steps is an area accessible from the Memory Room."
+  },
+  "77": {
+    "name": "Black Waters",
+    "wiki": "https://yume.wiki/muma/Black_Waters",
+    "mapIds": [
+      77,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#dfdfdf",
+      "image": "MumaBlackWaters.png",
+      "Map ID": "0077 (Main Area), 0142 (Transition to Rainforest Road)",
+      "Connections": "{{Connection|First Steps}}, {{Connection|Lamp World}}, {{Connection|Rainforest Road}}, {{Connection|Overgrown Rust}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}, {{Connection|Glitch Grid|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Black Waters|filename=MumaRope_BlackWaters.mp3}}",
+      "VersionAdded": "30.0",
+      "VersionsUpdated": "30.3, 31.1, 33.2 }}"
+    },
+    "description": "Black Waters is an area accessible by jumping off the cliff in First Steps."
+  },
+  "78": {
+    "name": "Overgrown Rust",
+    "wiki": "https://yume.wiki/muma/Overgrown_Rust",
+    "mapIds": [
+      78
+    ],
+    "metadata": {
+      "headercolor": "#BFB672",
+      "headerfontcolor": "#000000",
+      "image": "OvergrownRust.png",
+      "Collectibles": "Coin #22",
+      "Connections": "{{Connection|Black Waters}}, {{Connection|Blue Flow}}, {{Connection|Decrepit Facility}}, {{Connection|Red Sands B Settlement}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Stare's Stairs|is_removed=true}}",
+      "BGM": "{{BGM|title=Hell House|filename=hell_house.wav}}",
+      "Map ID": "0078",
+      "VersionAdded": "30.0",
+      "VersionsUpdated": "30.2, 31.1 }}"
+    },
+    "description": "Overgrown Rust is an area accessible by going to a tunnel on the west side of Black Waters."
+  },
+  "79": {
+    "name": "Great Rope",
+    "wiki": "https://yume.wiki/muma/Great_Rope",
+    "mapIds": [
+      79
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#e19a76",
+      "image": "Muma-greatrope.png",
+      "Connections": "{{Connection|Weird Forest}}, {{Connection|Red Sands B Settlement|one_way_type=NoReturn|isolation_type=Return}}",
+      "BGM": "{{BGM|title=Great Rope|filename=MumaRope_GreatRope.mp3}}",
+      "Map ID": "0079",
+      "VersionAdded": "30.1 }}"
+    },
+    "description": "The Great Rope is an area accessible from the Weird Forest."
+  },
+  "80": {
+    "name": "Blue Flow",
+    "wiki": "https://yume.wiki/muma/Blue_Flow",
+    "mapIds": [
+      80
+    ],
+    "metadata": {
+      "headercolor": "#1036D8",
+      "headerfontcolor": "#FBD157",
+      "image": "Muma-blue-flow.png",
+      "Events": "Dead Reflection",
+      "Collectibles": "Coin #23",
+      "Connections": "{{Connection|Overgrown Rust}}, {{Connection|Neon Zone}}, {{Connection|Swimming Pool}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Reflections|filename=MumaRope Reflexions 100.ogg}}",
+      "Map ID": "0080",
+      "VersionAdded": "30.4",
+      "VersionsUpdated": "31.1, 33.2 }}"
+    },
+    "description": "Blue Flow is an area accessible from a wooden stairway in Overgrown Rust."
+  },
+  "81": {
+    "name": "Retro Dungeon",
+    "wiki": "https://yume.wiki/muma/Retro_Dungeon",
+    "mapIds": [
+      4,
+      81
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "RetroDungeon.png",
+      "Effects": "Retro Dungeon's Empty",
+      "Map ID": "0004 (Retro Dungeon), 0081 (Inversed Retro Dungeon)",
+      "Connections": "{{Connection|First Steps|one_way_type=NoEntry}}, {{Connection|White Shores|one_way_type=NoReturn}}, {{Connection|Owl Swamp}}, {{Connection|Weird Forest|one_way_type=NoReturn|misc_label=from Inversed Retro Dungeon}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Lower Totem Hill|misc_label=from Inversed Retro Dungeon|is_removed=true}}, {{Connection|Swimming Pool|misc_label=from Inversed Retro Dungeon|is_removed=true}}, {{Connection|Overgrown Rust|misc_label=from Inversed Retro Dungeon|is_removed=true}}",
+      "VersionAdded": "1.0",
+      "VersionsUpdated": "4.0, 4.2, 5.0, 30.1, 30.3, 31.1, 33.2",
+      "BGM": "{{BGM|title=Retro Dungeon|filename=MumaRope_RetroDungeon.mp3}}, {{BGM|title=Inversed Retro Dungeon|filename=MumaRope_InversedRetroDungeon.mp3}} }}"
+    },
+    "description": "The Retro Dungeon is an area accessible from a computer in First Steps."
+  },
+  "82": {
+    "name": "The Grinder",
+    "wiki": "https://yume.wiki/muma/The_Grinder",
+    "mapIds": [
+      82,
+      83
+    ],
+    "metadata": {
+      "headercolor": "#2e0000",
+      "headerfontcolor": "#f91212",
+      "image": "Muma-grinder.png",
+      "NPCS": "Muma Clones",
+      "Connections": "{{Connection|Red Sands B Settlement|isolation_type=Return|one_way_type=NoReturn}}, {{Connection|Blood n' Blood|one_way_type=NoReturn}}, {{Connection|Flesh n' Blood|one_way_type=NoReturn|unlock_conditions=After obtaining Blood n' Blood's Empty}}, {{Connection|Memory Room|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Dismemberment|filename=MumaRope_Dismemberment.mp3}}",
+      "Map ID": "0082 (Main Area), 0083 (The Vault)",
+      "VersionAdded": "30.5",
+      "VersionsUpdated": "31.1 }}"
+    },
+    "description": "The Grinder is an area accessible from an isolated section in Red Sands B Settlement that is accessible by Great Rope."
+  },
+  "83": {
+    "name": "The Grinder",
+    "wiki": "https://yume.wiki/muma/The_Grinder",
+    "mapIds": [
+      82,
+      83
+    ],
+    "metadata": {
+      "headercolor": "#2e0000",
+      "headerfontcolor": "#f91212",
+      "image": "Muma-grinder.png",
+      "NPCS": "Muma Clones",
+      "Connections": "{{Connection|Red Sands B Settlement|isolation_type=Return|one_way_type=NoReturn}}, {{Connection|Blood n' Blood|one_way_type=NoReturn}}, {{Connection|Flesh n' Blood|one_way_type=NoReturn|unlock_conditions=After obtaining Blood n' Blood's Empty}}, {{Connection|Memory Room|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Dismemberment|filename=MumaRope_Dismemberment.mp3}}",
+      "Map ID": "0082 (Main Area), 0083 (The Vault)",
+      "VersionAdded": "30.5",
+      "VersionsUpdated": "31.1 }}"
+    },
+    "description": "The Grinder is an area accessible from an isolated section in Red Sands B Settlement that is accessible by Great Rope."
+  },
+  "84": {
+    "name": "Blood n' Blood",
+    "wiki": "https://yume.wiki/muma/Blood_n%27_Blood",
+    "mapIds": [
+      84
+    ],
+    "metadata": {
+      "headercolor": "#490000",
+      "headerfontcolor": "#f6786a",
+      "image": "Muma-bloodnblood.png",
+      "Effects": "Blood n' Blood's Empty",
+      "Connections": "{{Connection|The Grinder|one_way_type=NoEntry}}, {{Connection|Memory Room|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Blood n' Blood|filename=MumaRope_BloodNBlood.ogg}}",
+      "Map ID": "0084",
+      "VersionAdded": "30.5",
+      "VersionsUpdated": "31.1 }}"
+    },
+    "description": "'''Blood n' Blood''' is an area accessible by falling into the hole in The Grinder."
+  },
+  "85": {
+    "name": "Neon Zone",
+    "wiki": "https://yume.wiki/muma/Neon_Zone",
+    "mapIds": [
+      87,
+      85,
+      88
+    ],
+    "metadata": {
+      "headercolor": "#737380",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Muma-neon.png",
+      "Effects": "Neon Heart",
+      "Collectibles": "Coin #24",
+      "Connections": "{{Connection|Blue Flow|unlock_conditions=If the world is blue.}}, {{Connection|Lower Totem Hill|unlock_conditions=If the world is red.}}, {{Connection|Pink Block Sea|unlock_conditions=If the world is purple.}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Neons|filename=Neons.mp3}}",
+      "Map ID": "0087, 0085, 0088",
+      "VersionAdded": "}}"
+    },
+    "description": "The Neon Zone is an area accessible from a neon door in Blue Flow."
+  },
+  "86": {
+    "name": "Rainforest Road",
+    "wiki": "https://yume.wiki/muma/Rainforest_Road",
+    "mapIds": [
+      86
+    ],
+    "metadata": {
+      "headercolor": "#102600",
+      "headerfontcolor": "#44A277",
+      "image": "RainforestRoad2.png",
+      "Effects": "Umbrella",
+      "Collectibles": "Coin #25",
+      "Connections": "{{Connection|Black Waters}}, {{Connection|Pink Snowscape}}, {{Connection|Chicago}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Rainforest Road|filename=muma_Rain_Fhorest.mp3}}, {{BGM|title=Rainforest Road (Raining)|filename=MumaRope muma Rain Fhorest Raining 100.ogg}}",
+      "Map ID": "0086",
+      "VersionAdded": "}}"
+    },
+    "description": "The Rainforest Road is an area accessible from Black Waters' eastern path."
+  },
+  "87": {
+    "name": "Neon Zone",
+    "wiki": "https://yume.wiki/muma/Neon_Zone",
+    "mapIds": [
+      87,
+      85,
+      88
+    ],
+    "metadata": {
+      "headercolor": "#737380",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Muma-neon.png",
+      "Effects": "Neon Heart",
+      "Collectibles": "Coin #24",
+      "Connections": "{{Connection|Blue Flow|unlock_conditions=If the world is blue.}}, {{Connection|Lower Totem Hill|unlock_conditions=If the world is red.}}, {{Connection|Pink Block Sea|unlock_conditions=If the world is purple.}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Neons|filename=Neons.mp3}}",
+      "Map ID": "0087, 0085, 0088",
+      "VersionAdded": "}}"
+    },
+    "description": "The Neon Zone is an area accessible from a neon door in Blue Flow."
+  },
+  "88": {
+    "name": "Neon Zone",
+    "wiki": "https://yume.wiki/muma/Neon_Zone",
+    "mapIds": [
+      87,
+      85,
+      88
+    ],
+    "metadata": {
+      "headercolor": "#737380",
+      "headerfontcolor": "#FFFFFF",
+      "image": "Muma-neon.png",
+      "Effects": "Neon Heart",
+      "Collectibles": "Coin #24",
+      "Connections": "{{Connection|Blue Flow|unlock_conditions=If the world is blue.}}, {{Connection|Lower Totem Hill|unlock_conditions=If the world is red.}}, {{Connection|Pink Block Sea|unlock_conditions=If the world is purple.}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Neons|filename=Neons.mp3}}",
+      "Map ID": "0087, 0085, 0088",
+      "VersionAdded": "}}"
+    },
+    "description": "The Neon Zone is an area accessible from a neon door in Blue Flow."
+  },
+  "89": {
+    "name": "Decrepit Facility",
+    "wiki": "https://yume.wiki/Muma_Rope:Decrepit_Facility",
+    "mapIds": [
+      89
+    ],
+    "metadata": {
+      "headercolor": "#ABA193",
+      "headerfontcolor": "#402000",
+      "image": "Muma-decrepitfacility.png",
+      "Collectibles": "Coin #26",
+      "Connections": "{{Connection|Overgrown Rust}}, {{Connection|Particle World|one_way_type=NoReturn}}, {{Connection|Block Galaxy}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Hell House|filename=Hell_house.wav}}",
+      "Map ID": "0089",
+      "VersionAdded": "31.1",
+      "VersionsUpdated": "33.2 }}"
+    },
+    "description": "Decrepit Facility is an area accessible from two buildings in Overgrown Rust."
+  },
+  "90": {
+    "name": "Greenhouse",
+    "wiki": "https://yume.wiki/muma/Greenhouse",
+    "mapIds": [
+      90
+    ],
+    "metadata": {
+      "headercolor": "#69D685",
+      "headerfontcolor": "#40352E",
+      "image": "Muma Greenhouse.png",
+      "Connections": "{{Connection|Thorny Vine World}}, {{Connection|Sugar Maze}}, {{Connection|The Rabbit Hole}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Greenhouse|filename=MumaRope_Greenhouse.mp3}}",
+      "Map ID": "0090",
+      "VersionAdded": "}}"
+    },
+    "description": "The Greenhouse is an area accessible from the Thorny Vine World."
+  },
+  "92": {
+    "name": "Another White",
+    "wiki": "https://yume.wiki/muma/Another_White",
+    "mapIds": [
+      92,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "Muma-another-white.png",
+      "Connections": "{{Connection|Block Galaxy}}, {{Connection|Yin Yang Lake}}, {{Connection|Flower Field}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Chicago|chaser_type=Trap|is_removed=true}}, {{Connection|Monochrome Building|is_removed=true}}",
+      "BGM": "{{BGM|title=Another White|filename=MumaRope Muma Anotehr white AGAIN AGAIN.mp3}}",
+      "Map ID": "0092 (Main Area), 0093 (Staircase to Flower Field)",
+      "VersionAdded": "31.1 }}"
+    },
+    "description": "Another White is an area accessible from the stairs in the Flower Field."
+  },
+  "93": {
+    "name": "Another White",
+    "wiki": "https://yume.wiki/muma/Another_White",
+    "mapIds": [
+      92,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#000000",
+      "image": "Muma-another-white.png",
+      "Connections": "{{Connection|Block Galaxy}}, {{Connection|Yin Yang Lake}}, {{Connection|Flower Field}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Chicago|chaser_type=Trap|is_removed=true}}, {{Connection|Monochrome Building|is_removed=true}}",
+      "BGM": "{{BGM|title=Another White|filename=MumaRope Muma Anotehr white AGAIN AGAIN.mp3}}",
+      "Map ID": "0092 (Main Area), 0093 (Staircase to Flower Field)",
+      "VersionAdded": "31.1 }}"
+    },
+    "description": "Another White is an area accessible from the stairs in the Flower Field."
+  },
+  "94": {
+    "name": "Flower Field",
+    "wiki": "https://yume.wiki/muma/Flower_Field",
+    "mapIds": [
+      94
+    ],
+    "metadata": {
+      "headercolor": "#178a5a",
+      "headerfontcolor": "#ffe400",
+      "image": "Muma_flower_field.png",
+      "Collectibles": "Coin #8",
+      "Connections": "{{Connection|Another White}}, {{Connection|Windy Canyon}}, {{Connection|Block Galaxy B}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Memory Room|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=Flowers|filename=tasslehoffpercu2.mp3}}",
+      "Map ID": "0094",
+      "VersionAdded": "31.1",
+      "VersionsUpdated": "31.1.3 }}"
+    },
+    "description": "Flower Field is an area accessible from a pinwheel in Windy Canyon."
+  },
+  "95": {
+    "name": "Particle World",
+    "wiki": "https://yume.wiki/muma/Particle_World",
+    "mapIds": [
+      95
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#999093",
+      "image": "Muma-particleworld.png",
+      "Collectibles": "Coin #3",
+      "Connections": "{{Connection|Decrepit Facility|one_way_type=NoEntry}}, {{Connection|Block Galaxy|one_way_type=NoReturn}}, {{Connection|Yin Yang Lake|one_way_type=NoReturn}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Particle World|filename=MumaRope_ParticleWorld.mp3}}",
+      "Map ID": "0095",
+      "VersionAdded": "}}"
+    },
+    "description": "Particle World is an area accessed from a dripping pipe in the Decrepit Facility."
+  },
+  "98": {
+    "name": "Chicago",
+    "wiki": "https://yume.wiki/muma/Chicago",
+    "mapIds": [
+      98,
+      99,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#363345",
+      "headerfontcolor": "#cfdce4",
+      "image": "Chicago.png",
+      "Effects": "Diamond",
+      "Events": "Diamond Robbery",
+      "Connections": "{{Connection|Rainforest Road}}, {{Connection|Occult Basement}}, {{Connection|Swimming Pool|unlock_type=Unlock}}, {{Connection|Jail|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Another White|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Blue Flow|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Dark Stairways|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Puzzle Chamber|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Rainforest Road|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Yin Yang Lake|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}",
+      "BGM": "{{BGM|title=Chicago|filename=muma chicago pas de sirene.wav}}, {{BGM|title=Chicago (sirenes)|filename=muma chicago.wav|label=Police}}",
+      "Map ID": "0098 (Jewellery Area), 0099 (OK Soda Area), 0102 (Jewellery Area after starting Diamond Robbery event)",
+      "VersionAdded": "31.1",
+      "VersionsUpdated": "33.2 }}"
+    },
+    "description": "Chicago is an area accessible from a manhole in the Rainforest Road."
+  },
+  "99": {
+    "name": "Chicago",
+    "wiki": "https://yume.wiki/muma/Chicago",
+    "mapIds": [
+      98,
+      99,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#363345",
+      "headerfontcolor": "#cfdce4",
+      "image": "Chicago.png",
+      "Effects": "Diamond",
+      "Events": "Diamond Robbery",
+      "Connections": "{{Connection|Rainforest Road}}, {{Connection|Occult Basement}}, {{Connection|Swimming Pool|unlock_type=Unlock}}, {{Connection|Jail|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Another White|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Blue Flow|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Dark Stairways|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Puzzle Chamber|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Rainforest Road|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Yin Yang Lake|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}",
+      "BGM": "{{BGM|title=Chicago|filename=muma chicago pas de sirene.wav}}, {{BGM|title=Chicago (sirenes)|filename=muma chicago.wav|label=Police}}",
+      "Map ID": "0098 (Jewellery Area), 0099 (OK Soda Area), 0102 (Jewellery Area after starting Diamond Robbery event)",
+      "VersionAdded": "31.1",
+      "VersionsUpdated": "33.2 }}"
+    },
+    "description": "Chicago is an area accessible from a manhole in the Rainforest Road."
+  },
+  "100": {
+    "name": "Memory Room",
+    "wiki": "https://yume.wiki/muma/Memory_Room",
+    "mapIds": [
+      1,
+      2,
+      9,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "MemoryRoom.png",
+      "Effects": "Muma Heart, Empty #1",
+      "Collectibles": "Coin #1",
+      "Map ID": "0001 (Main Area), 0002 (Hallway), 0009 (Fake Start), 0100 (Tutorial Room), 0101 (Door Tutorial)",
+      "VersionAdded": "1.0",
+      "VersionsUpdated": "2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 30.0, 31.1",
+      "Connections": "{{Connection|First Steps}}",
+      "RemovedConnections": "{{Connection|Cave Game|is_removed=true|one_way_type=NoReturn}}, {{Connection|Lamp World|is_removed=true}}, {{Connection|Red Sands A|is_removed=true}}, {{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Memory Room|filename=MumaRope_MemoryRoom.mp3}}, {{BGM|title=Memory Room (Hallway)|filename=MumaRope_MemoryRoom_Hallway.mp3}}, {{BGM|title=Menu|filename=MumaRope_Menu.mp3|label=When on the path to Empty #1.}} }}"
+    },
+    "description": "The Memory Room is where the game starts and ends. This world also acts as a return point from anywhere in the game, and can be accessed at any time."
+  },
+  "101": {
+    "name": "Memory Room",
+    "wiki": "https://yume.wiki/muma/Memory_Room",
+    "mapIds": [
+      1,
+      2,
+      9,
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#ffffff",
+      "image": "MemoryRoom.png",
+      "Effects": "Muma Heart, Empty #1",
+      "Collectibles": "Coin #1",
+      "Map ID": "0001 (Main Area), 0002 (Hallway), 0009 (Fake Start), 0100 (Tutorial Room), 0101 (Door Tutorial)",
+      "VersionAdded": "1.0",
+      "VersionsUpdated": "2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 30.0, 31.1",
+      "Connections": "{{Connection|First Steps}}",
+      "RemovedConnections": "{{Connection|Cave Game|is_removed=true|one_way_type=NoReturn}}, {{Connection|Lamp World|is_removed=true}}, {{Connection|Red Sands A|is_removed=true}}, {{Connection|Unicorn Woods|is_removed=true}}",
+      "BGM": "{{BGM|title=Memory Room|filename=MumaRope_MemoryRoom.mp3}}, {{BGM|title=Memory Room (Hallway)|filename=MumaRope_MemoryRoom_Hallway.mp3}}, {{BGM|title=Menu|filename=MumaRope_Menu.mp3|label=When on the path to Empty #1.}} }}"
+    },
+    "description": "The Memory Room is where the game starts and ends. This world also acts as a return point from anywhere in the game, and can be accessed at any time."
+  },
+  "102": {
+    "name": "Chicago",
+    "wiki": "https://yume.wiki/muma/Chicago",
+    "mapIds": [
+      98,
+      99,
+      102
+    ],
+    "metadata": {
+      "headercolor": "#363345",
+      "headerfontcolor": "#cfdce4",
+      "image": "Chicago.png",
+      "Effects": "Diamond",
+      "Events": "Diamond Robbery",
+      "Connections": "{{Connection|Rainforest Road}}, {{Connection|Occult Basement}}, {{Connection|Swimming Pool|unlock_type=Unlock}}, {{Connection|Jail|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "RemovedConnections": "{{Connection|Another White|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Blue Flow|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Dark Stairways|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Puzzle Chamber|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Rainforest Road|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}, {{Connection|Yin Yang Lake|unlock_conditions=Enter through Swimming Pool at least once.|chaser_type=Catch|is_removed=true}}",
+      "BGM": "{{BGM|title=Chicago|filename=muma chicago pas de sirene.wav}}, {{BGM|title=Chicago (sirenes)|filename=muma chicago.wav|label=Police}}",
+      "Map ID": "0098 (Jewellery Area), 0099 (OK Soda Area), 0102 (Jewellery Area after starting Diamond Robbery event)",
+      "VersionAdded": "31.1",
+      "VersionsUpdated": "33.2 }}"
+    },
+    "description": "Chicago is an area accessible from a manhole in the Rainforest Road."
+  },
+  "103": {
+    "name": "Secret Lab",
+    "wiki": "https://yume.wiki/Muma_Rope:Secret_Lab",
+    "mapIds": [
+      103,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#202020",
+      "headerfontcolor": "#76d15c",
+      "image": "Muma-lab.png",
+      "NPCS": "Other Muma",
+      "Connections": "{{Connection|Monochrome Building}}",
+      "BGM": "{{BGM|title=Secret Lab|filename=MumaRope_SecretLab.mp3}}",
+      "Map ID": "0103, 0104",
+      "VersionAdded": "}}"
+    },
+    "description": "The Secret Lab is an area accessible from the Red Building."
+  },
+  "104": {
+    "name": "Secret Lab",
+    "wiki": "https://yume.wiki/Muma_Rope:Secret_Lab",
+    "mapIds": [
+      103,
+      104
+    ],
+    "metadata": {
+      "headercolor": "#202020",
+      "headerfontcolor": "#76d15c",
+      "image": "Muma-lab.png",
+      "NPCS": "Other Muma",
+      "Connections": "{{Connection|Monochrome Building}}",
+      "BGM": "{{BGM|title=Secret Lab|filename=MumaRope_SecretLab.mp3}}",
+      "Map ID": "0103, 0104",
+      "VersionAdded": "}}"
+    },
+    "description": "The Secret Lab is an area accessible from the Red Building."
+  },
+  "105": {
+    "name": "Yin Yang Lake",
+    "wiki": "https://yume.wiki/Muma_Rope:Yin_Yang_Lake",
+    "mapIds": [
+      105,
+      106
+    ],
+    "metadata": {
+      "headercolor": "#addddc",
+      "headerfontcolor": "#cb3441",
+      "image": "Muma-yinyang1.png",
+      "Effects": "Bloody Knife",
+      "Events": "Bunny Wedding",
+      "Collectibles": "Coin #19",
+      "Connections": "{{Connection|Pink Block Sea}}, {{Connection|Block Galaxy B}}, {{Connection|Another White}}, {{Connection|Undersea Expanse}}, {{Connection|Bus Stop|one_way_type=NoReturn}}, {{Connection|Particle World|one_way_type=NoEntry}}, {{Connection|R-Maze|chance_description=1/25 upon creating a new save (there are two possible entrances)|chance_percentage=4%}}",
+      "RemovedConnections": "{{Connection|Above the Clouds|one_way_type=NoEntry|is_removed=true}}, {{Connection|Stare's Stairs|one_way_type=NoEntry|is_removed=true}}",
+      "BGM": "{{BGM|title=YinYang Lake - In scale|filename=MumaRope - YinYang Lake - In scale - 8.wav|label=Yin version}}, {{BGM|title=YinYang Lake - Yo scale|filename=MumaRope - YinYang Lake - Yo scale - 8.wav|label=Yang version}}",
+      "Map ID": "0105 (Yang Lake), 0106 (Yin Lake)",
+      "VersionAdded": "31.1",
+      "VersionsUpdated": "33.2 }}"
+    },
+    "description": "The Yin Yang Lake is an area accessible from Undersea Expanse through climbing a ladder."
+  },
+  "106": {
+    "name": "Yin Yang Lake",
+    "wiki": "https://yume.wiki/Muma_Rope:Yin_Yang_Lake",
+    "mapIds": [
+      105,
+      106
+    ],
+    "metadata": {
+      "headercolor": "#addddc",
+      "headerfontcolor": "#cb3441",
+      "image": "Muma-yinyang1.png",
+      "Effects": "Bloody Knife",
+      "Events": "Bunny Wedding",
+      "Collectibles": "Coin #19",
+      "Connections": "{{Connection|Pink Block Sea}}, {{Connection|Block Galaxy B}}, {{Connection|Another White}}, {{Connection|Undersea Expanse}}, {{Connection|Bus Stop|one_way_type=NoReturn}}, {{Connection|Particle World|one_way_type=NoEntry}}, {{Connection|R-Maze|chance_description=1/25 upon creating a new save (there are two possible entrances)|chance_percentage=4%}}",
+      "RemovedConnections": "{{Connection|Above the Clouds|one_way_type=NoEntry|is_removed=true}}, {{Connection|Stare's Stairs|one_way_type=NoEntry|is_removed=true}}",
+      "BGM": "{{BGM|title=YinYang Lake - In scale|filename=MumaRope - YinYang Lake - In scale - 8.wav|label=Yin version}}, {{BGM|title=YinYang Lake - Yo scale|filename=MumaRope - YinYang Lake - Yo scale - 8.wav|label=Yang version}}",
+      "Map ID": "0105 (Yang Lake), 0106 (Yin Lake)",
+      "VersionAdded": "31.1",
+      "VersionsUpdated": "33.2 }}"
+    },
+    "description": "The Yin Yang Lake is an area accessible from Undersea Expanse through climbing a ladder."
+  },
+  "107": {
+    "name": "Jarred Rose",
+    "wiki": "https://yume.wiki/Muma_Rope:Jarred_Rose",
+    "mapIds": [
+      107
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#68a05a",
+      "image": "Muma Jarred Rose.png",
+      "Events": "Bloody Rose",
+      "Connections": "{{Connection|Jail|one_way_type=NoEntry}}, {{Connection|Cave Game}}, {{Connection|Stare's Stairs}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Jarred Rose|filename=MumaRope Muma Rope - Jarred Rose2 - 8 100.ogg}}",
+      "Map ID": "0107",
+      "VersionAdded": "}}"
+    },
+    "description": "The Jarred Rose is an area accessible either from the hole within the Jail or the Cave Game."
+  },
+  "109": {
+    "name": "Empty Museum",
+    "wiki": "https://yume.wiki/Muma_Rope:Empty_Museum",
+    "mapIds": [
+      109
+    ],
+    "metadata": {
+      "headercolor": "#400000",
+      "headerfontcolor": "#D6D1CC",
+      "image": "EmptyMuseum.png",
+      "Events": "Cannot Open Muma",
+      "Connections": "{{Connection|Sheet Music}}, {{Connection|R-Maze||chance_description= 1/50 upon creating a new save}}",
+      "BGM": "{{BGM|title=Empty Museum (Incomplete)|filename=MumaRope_EmptyMuseum_Incomplete.wav}}, {{BGM|title=Empty Museum (Complete)|filename=MumaRope_EmptyMuseum_Complete.wav}}, {{BGM|title=Erased Museum|filename=MumaRope_ErasedMuseum.mp3|label=Ending #4 route}}",
+      "Map ID": "0109",
+      "VersionAdded": "}}"
+    },
+    "description": "The Empty Museum is an area accessible from Sheet Music."
+  },
+  "110": {
+    "name": "Bus Stop",
+    "wiki": "https://yume.wiki/Muma_Rope:Bus_Stop",
+    "mapIds": [
+      110,
+      111
+    ],
+    "metadata": {
+      "headercolor": "#4e5eae",
+      "headerfontcolor": "#cccccc",
+      "image": "BusStop.png",
+      "Connections": "{{Connection|Block Galaxy|one_way_type=NoEntry}}, {{Connection|Yin Yang Lake|one_way_type=NoEntry}}, {{Connection|Lamp World|one_way_type=NoEntry}}, {{Connection|Bedroom|one_way_type=NoEntry}}, {{Connection|Faraway Place|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Vent|filename=MumaRope_Muma_vent_100.mp3}}",
+      "Map ID": "0110, 0111",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bus Stop is an area accessible from sitting in the bench in Block Galaxy."
+  },
+  "111": {
+    "name": "Bus Stop",
+    "wiki": "https://yume.wiki/Muma_Rope:Bus_Stop",
+    "mapIds": [
+      110,
+      111
+    ],
+    "metadata": {
+      "headercolor": "#4e5eae",
+      "headerfontcolor": "#cccccc",
+      "image": "BusStop.png",
+      "Connections": "{{Connection|Block Galaxy|one_way_type=NoEntry}}, {{Connection|Yin Yang Lake|one_way_type=NoEntry}}, {{Connection|Lamp World|one_way_type=NoEntry}}, {{Connection|Bedroom|one_way_type=NoEntry}}, {{Connection|Faraway Place|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Vent|filename=MumaRope_Muma_vent_100.mp3}}",
+      "Map ID": "0110, 0111",
+      "VersionAdded": "}}"
+    },
+    "description": "The Bus Stop is an area accessible from sitting in the bench in Block Galaxy."
+  },
+  "121": {
+    "name": "Jail",
+    "wiki": "https://yume.wiki/Muma_Rope:Jail",
+    "mapIds": [
+      121
+    ],
+    "metadata": {
+      "headercolor": "#45433b",
+      "headerfontcolor": "#ffffff",
+      "image": "muma rope jail.png",
+      "Connections": "{{Connection|Chicago|one_way_type=NoEntry}}, {{Connection|Jarred Rose|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Zonzon|filename=MumaRope_Zonzon.mp3}}, {{BGM|title=Zonzon (Overflow)|filename=MumaRope_Zonzon_Overflow.mp3|label=After going to jail more than 255 times}}",
+      "Map ID": "0121",
+      "VersionAdded": "}}"
+    },
+    "description": "The Jail is an area accessible upon getting caught by any of the police in Chicago after stealing the diamond."
+  },
+  "122": {
+    "name": "Thorny Vine World",
+    "wiki": "https://yume.wiki/Muma_Rope:Thorny_Vine_World",
+    "mapIds": [
+      122,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#66123F",
+      "headerfontcolor": "#6BA656",
+      "image": "Muma-thornyvine.png",
+      "Collectibles": "Coin #28",
+      "Connections": "{{Connection|Flesh n' Blood}}, {{Connection|Upper Totem Hill}}, {{Connection|Greenhouse}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}, {{Connection|Mushroom Cathedral|unlock_conditions=Kill Muma in Blue Flow}}",
+      "BGM": "{{BGM|title=Thorns|filename=MumaRope_ThornyVineWorld.mp3}}",
+      "Map ID": "0122, 0124",
+      "VersionAdded": "}}"
+    },
+    "description": "Thorny Vine World is an area accessible from a thorny plant in Flesh n' Blood."
+  },
+  "123": {
+    "name": "Glitch",
+    "wiki": "https://yume.wiki/Muma_Rope:Glitch",
+    "mapIds": [
+      123
+    ],
+    "metadata": {
+      "headercolor": "#4b0e20",
+      "headerfontcolor": "#f05eee",
+      "image": "Muma Glitch.png",
+      "Connections": "{{Connection|Projector Room|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Short Circuit|filename=MumaRope_ShortCircuit_50.mp3}}",
+      "Map ID": "0123",
+      "VersionAdded": "}}"
+    },
+    "description": "Glitch is an area accessible by going behind the screen after maxing out every switch in the Projector Room."
+  },
+  "124": {
+    "name": "Thorny Vine World",
+    "wiki": "https://yume.wiki/Muma_Rope:Thorny_Vine_World",
+    "mapIds": [
+      122,
+      124
+    ],
+    "metadata": {
+      "headercolor": "#66123F",
+      "headerfontcolor": "#6BA656",
+      "image": "Muma-thornyvine.png",
+      "Collectibles": "Coin #28",
+      "Connections": "{{Connection|Flesh n' Blood}}, {{Connection|Upper Totem Hill}}, {{Connection|Greenhouse}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}, {{Connection|Mushroom Cathedral|unlock_conditions=Kill Muma in Blue Flow}}",
+      "BGM": "{{BGM|title=Thorns|filename=MumaRope_ThornyVineWorld.mp3}}",
+      "Map ID": "0122, 0124",
+      "VersionAdded": "}}"
+    },
+    "description": "Thorny Vine World is an area accessible from a thorny plant in Flesh n' Blood."
+  },
+  "125": {
+    "name": "Faraway Place",
+    "wiki": "https://yume.wiki/Muma_Rope:Faraway_Place",
+    "mapIds": [
+      125
+    ],
+    "metadata": {
+      "headercolor": "#B3519E",
+      "headerfontcolor": "#000000",
+      "image": "FarawayPlace.png",
+      "Effects": "Faraway Place's Empty",
+      "Events": "Corrupted Faraway Place",
+      "Connections": "{{Connection|Bus Stop|one_way_type=NoEntry}} {{Connection|Memory Room|one_way_type=NoReturn}} {{Connection|Bedroom|one_way_type=NoReturn|unlock_conditions=After Obtain Faraway Place's Empty}}",
+      "BGM": "{{BGM|title=Peaceful Place|filename=MumaRope_PeacefulPlace.mp3}}, {{BGM|title=Not Peaceful Place|filename=MumaRope_NotPeacefulPlace.mp3}}",
+      "Map ID": "0125",
+      "VersionAdded": "}}"
+    },
+    "description": "Faraway Place is an area accessible by taking the bus in the Bus Stop."
+  },
+  "131": {
+    "name": "Block Galaxy",
+    "wiki": "https://yume.wiki/Muma_Rope:Block_Galaxy",
+    "mapIds": [
+      131,
+      132
+    ],
+    "metadata": {
+      "headercolor": "#15262f",
+      "headerfontcolor": "#cbf5e4",
+      "image": "BlockGalaxy.png",
+      "Collectibles": "Coin #27",
+      "Connections": "{{Connection|Decrepit Facility}}, {{Connection|Particle World|one_way_type=NoEntry}}, {{Connection|Another White}}, {{Connection|Bus Stop|one_way_type=NoReturn}}, {{Connection|Block Galaxy B|unlock_conditions=Push the red ladder.}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Pattern Blocks|filename=MumaRope_PatternBlocks.wav}}",
+      "Map ID": "0131, 0132",
+      "VersionAdded": "}}"
+    },
+    "description": "The Block Galaxy is an area accessible from the Decrepit Facility."
+  },
+  "132": {
+    "name": "Block Galaxy",
+    "wiki": "https://yume.wiki/Muma_Rope:Block_Galaxy",
+    "mapIds": [
+      131,
+      132
+    ],
+    "metadata": {
+      "headercolor": "#15262f",
+      "headerfontcolor": "#cbf5e4",
+      "image": "BlockGalaxy.png",
+      "Collectibles": "Coin #27",
+      "Connections": "{{Connection|Decrepit Facility}}, {{Connection|Particle World|one_way_type=NoEntry}}, {{Connection|Another White}}, {{Connection|Bus Stop|one_way_type=NoReturn}}, {{Connection|Block Galaxy B|unlock_conditions=Push the red ladder.}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Pattern Blocks|filename=MumaRope_PatternBlocks.wav}}",
+      "Map ID": "0131, 0132",
+      "VersionAdded": "}}"
+    },
+    "description": "The Block Galaxy is an area accessible from the Decrepit Facility."
+  },
+  "135": {
+    "name": "Orange Mausoleum",
+    "wiki": "https://yume.wiki/muma/Orange_Mausoleum",
+    "mapIds": [
+      31,
+      135
+    ],
+    "metadata": {
+      "headercolor": "#310000",
+      "headerfontcolor": "#FFA349",
+      "image": "Muma-orange-redsands.png",
+      "Collectibles": "Coin #9",
+      "Connections": "{{Connection|Micro World}}, {{Connection|Sands of Time}}, {{Connection|Red Sands A}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Orange Mausoleum|filename=MumaRope_OrangeMausoleum.wav}}",
+      "Map ID": "0031 (To Micro World), 0135 (Main Area)",
+      "VersionAdded": "12.0",
+      "VersionsUpdated": "13.0, 30.0, 31.1, 32.1, 33.2 }}"
+    },
+    "description": "The Orange Mausoleum is an area accessible from an orange structure in Red Sands A or a broken hourglass in Sands of Time."
+  },
+  "141": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/Muma_Rope:Bedroom",
+    "mapIds": [
+      131,
+      141,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#DE63AF",
+      "headerfontcolor": "#3B1A2F",
+      "image": "Muma bedroom.png",
+      "Events": "Star Surfing",
+      "Connections": "{{Connection|Faraway Place|one_way_type=NoEntry}} {{Connection|Bus Stop|one_way_type=NoReturn|unlock_conditions=Have a Star Memory}}",
+      "BGM": "{{BGM|title=Corridor|filename=MumaRope Marionette Corridor 50.ogg}} {{BGM|title=Music Box|filename=MumaRope_MumaMusicBox.mp3}}, {{BGM|title=Balcony|filename=MumaRope_Balcony.mp3}}, {{BGM|title=Balcony (Flight)|filename=MumaRope_BalconyFlight.mp3}}",
+      "Map ID": "0131, 0141, 0147",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "The Bedroom is an area accessible from the corrupt version of Faraway Place if you already have Faraway Place's Empty."
+  },
+  "142": {
+    "name": "Black Waters",
+    "wiki": "https://yume.wiki/muma/Black_Waters",
+    "mapIds": [
+      77,
+      142
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#dfdfdf",
+      "image": "MumaBlackWaters.png",
+      "Map ID": "0077 (Main Area), 0142 (Transition to Rainforest Road)",
+      "Connections": "{{Connection|First Steps}}, {{Connection|Lamp World}}, {{Connection|Rainforest Road}}, {{Connection|Overgrown Rust}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}, {{Connection|Glitch Grid|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Black Waters|filename=MumaRope_BlackWaters.mp3}}",
+      "VersionAdded": "30.0",
+      "VersionsUpdated": "30.3, 31.1, 33.2 }}"
+    },
+    "description": "Black Waters is an area accessible by jumping off the cliff in First Steps."
+  },
+  "144": {
+    "name": "Glitch Grid",
+    "wiki": "https://yume.wiki/Muma_Rope:Glitch_Grid",
+    "mapIds": [
+      144
+    ],
+    "metadata": {
+      "headercolor": "#D1CBD7",
+      "headerfontcolor": "#000000",
+      "image": "Muma_glitch144.png",
+      "Connections": "{{Connection|Black Waters|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=Glitch Grid|filename=MumaRope_Glitch144.mp3}}",
+      "Map ID": "0144",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "WARNING: If you suffer from an epileptic condition, do NOT spam movement keys while exploring this world. It will constantly flash the screen."
+  },
+  "147": {
+    "name": "Bedroom",
+    "wiki": "https://yume.wiki/Muma_Rope:Bedroom",
+    "mapIds": [
+      131,
+      141,
+      147
+    ],
+    "metadata": {
+      "headercolor": "#DE63AF",
+      "headerfontcolor": "#3B1A2F",
+      "image": "Muma bedroom.png",
+      "Events": "Star Surfing",
+      "Connections": "{{Connection|Faraway Place|one_way_type=NoEntry}} {{Connection|Bus Stop|one_way_type=NoReturn|unlock_conditions=Have a Star Memory}}",
+      "BGM": "{{BGM|title=Corridor|filename=MumaRope Marionette Corridor 50.ogg}} {{BGM|title=Music Box|filename=MumaRope_MumaMusicBox.mp3}}, {{BGM|title=Balcony|filename=MumaRope_Balcony.mp3}}, {{BGM|title=Balcony (Flight)|filename=MumaRope_BalconyFlight.mp3}}",
+      "Map ID": "0131, 0141, 0147",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "The Bedroom is an area accessible from the corrupt version of Faraway Place if you already have Faraway Place's Empty."
+  },
+  "148": {
+    "name": "Mushroom Cathedral",
+    "wiki": "https://yume.wiki/Muma_Rope:Mushroom_Cathedral",
+    "mapIds": [
+      148
+    ],
+    "metadata": {
+      "headercolor": "#000000",
+      "headerfontcolor": "#e65630",
+      "image": "Muma_mushroomcathedral.png",
+      "Events": "Broken Egg",
+      "Connections": "{{Connection|Stare's Stairs}}, {{Connection|Reverse Space Station}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}, {{Connection|Thorny Vine World|unlock_conditions=Kill Muma in Blue Flow}}",
+      "BGM": "{{BGM|title=Mushroom Cathedral (Day)|filename=MumaRope_MushroomCathedral.wav}}, {{BGM|title=Mushroom Cathedral (Night)|filename=MumaRope_MushroomCathedral_Night.wav}} {{BGM|title=Erased Cathedral|filename=MumaRope_MushroomCathedral_Erased.wav|label=After killing Muma in Blue Flow}}",
+      "Map ID": "0148",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "Mushroom Cathedral is an area accessible from Stare's Stairs."
+  },
+  "151": {
+    "name": "The Nothingness",
+    "wiki": "https://yume.wiki/Muma_Rope:The_Nothingness",
+    "mapIds": [
+      151
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#beb5bc",
+      "image": "The_Nothingness_Spawn2.png",
+      "Connections": "{{Connection|Broken Passageway|one_way_type=NoEntry}}, {{Connection|House|unlock_conditions=Obtain All Memories and Empties}}",
+      "BGM": "{{BGM|title=Nothingness|filename=MumaRope birds-19624 Pixbay 100.ogg}}",
+      "Map ID": "0151",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "The Nothingness is an area accessible from the great rope at the end of Broken Passageway."
+  },
+  "152": {
+    "name": "Pink Block Sea",
+    "wiki": "https://yume.wiki/Muma_Rope:Pink_Block_Sea",
+    "mapIds": [
+      152
+    ],
+    "metadata": {
+      "headercolor": "#ffffff",
+      "headerfontcolor": "#f2c7e9",
+      "image": "Muma_pinkblocksea.png",
+      "Connections": "{{Connection|Reverse Space Station}}, {{Connection|Neon Zone}}, {{Connection|Yin Yang Lake}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Pink Block Sea|filename=MumaRope_PinkBlockSea.wav}}",
+      "Map ID": "0152",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "Pink Block Sea is an area accessible from Reverse Space Station."
+  },
+  "155": {
+    "name": "Reverse Space Station",
+    "wiki": "https://yume.wiki/Muma_Rope:Reverse_Space_Station",
+    "mapIds": [
+      155,
+      158,
+      159,
+      160,
+      161
+    ],
+    "metadata": {
+      "headercolor": "#000028",
+      "headerfontcolor": "#fcfbfc",
+      "image": "Muma_reversespacestation.png",
+      "Connections": "{{Connection|Mushroom Cathedral}}, {{Connection|Pink Block Sea}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Resonance|filename=MumaRope_ReverseSpaceStation.mp3}}",
+      "Map ID": "0155, 0158, 0159, 0160, 0161",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "Reverse Space Station is an area accessible from Mushroom Cathedral."
+  },
+  "158": {
+    "name": "Reverse Space Station",
+    "wiki": "https://yume.wiki/Muma_Rope:Reverse_Space_Station",
+    "mapIds": [
+      155,
+      158,
+      159,
+      160,
+      161
+    ],
+    "metadata": {
+      "headercolor": "#000028",
+      "headerfontcolor": "#fcfbfc",
+      "image": "Muma_reversespacestation.png",
+      "Connections": "{{Connection|Mushroom Cathedral}}, {{Connection|Pink Block Sea}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Resonance|filename=MumaRope_ReverseSpaceStation.mp3}}",
+      "Map ID": "0155, 0158, 0159, 0160, 0161",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "Reverse Space Station is an area accessible from Mushroom Cathedral."
+  },
+  "159": {
+    "name": "Reverse Space Station",
+    "wiki": "https://yume.wiki/Muma_Rope:Reverse_Space_Station",
+    "mapIds": [
+      155,
+      158,
+      159,
+      160,
+      161
+    ],
+    "metadata": {
+      "headercolor": "#000028",
+      "headerfontcolor": "#fcfbfc",
+      "image": "Muma_reversespacestation.png",
+      "Connections": "{{Connection|Mushroom Cathedral}}, {{Connection|Pink Block Sea}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Resonance|filename=MumaRope_ReverseSpaceStation.mp3}}",
+      "Map ID": "0155, 0158, 0159, 0160, 0161",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "Reverse Space Station is an area accessible from Mushroom Cathedral."
+  },
+  "160": {
+    "name": "Reverse Space Station",
+    "wiki": "https://yume.wiki/Muma_Rope:Reverse_Space_Station",
+    "mapIds": [
+      155,
+      158,
+      159,
+      160,
+      161
+    ],
+    "metadata": {
+      "headercolor": "#000028",
+      "headerfontcolor": "#fcfbfc",
+      "image": "Muma_reversespacestation.png",
+      "Connections": "{{Connection|Mushroom Cathedral}}, {{Connection|Pink Block Sea}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Resonance|filename=MumaRope_ReverseSpaceStation.mp3}}",
+      "Map ID": "0155, 0158, 0159, 0160, 0161",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "Reverse Space Station is an area accessible from Mushroom Cathedral."
+  },
+  "161": {
+    "name": "Reverse Space Station",
+    "wiki": "https://yume.wiki/Muma_Rope:Reverse_Space_Station",
+    "mapIds": [
+      155,
+      158,
+      159,
+      160,
+      161
+    ],
+    "metadata": {
+      "headercolor": "#000028",
+      "headerfontcolor": "#fcfbfc",
+      "image": "Muma_reversespacestation.png",
+      "Connections": "{{Connection|Mushroom Cathedral}}, {{Connection|Pink Block Sea}}, {{Connection|R-Maze|chance_description=1/50 upon creating a new save|chance_percentage=2%}}",
+      "BGM": "{{BGM|title=Resonance|filename=MumaRope_ReverseSpaceStation.mp3}}",
+      "Map ID": "0155, 0158, 0159, 0160, 0161",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "Reverse Space Station is an area accessible from Mushroom Cathedral."
+  },
+  "162": {
+    "name": "Broken Passageway",
+    "wiki": "https://yume.wiki/Muma_Rope:Broken_Passageway",
+    "mapIds": [
+      162
+    ],
+    "metadata": {
+      "headercolor": "#16001c",
+      "headerfontcolor": "#A0A0A0",
+      "image": "Muma_brokenpassageway.png",
+      "Connections": "{{Connection|Monochrome Building|one_way_type=NoEntry}}, {{Connection|The Nothingness|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=Sad song|filename=MumaRope_BrokenPassageway.mp3}}",
+      "Map ID": "0162",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "Broken Passageway is an area accessible from the out-of-bounds version of Monochrome Building, which can be reached with a glitch that is triggered in Lamp World."
+  },
+  "163": {
+    "name": "House",
+    "wiki": "https://yume.wiki/Muma_Rope:House",
+    "mapIds": [
+      163
+    ],
+    "metadata": {
+      "headercolor": "#FFFFFF",
+      "headerfontcolor": "#beb5bc",
+      "image": "MumaRope_House.png",
+      "Connections": "{{Connection|The Nothingness}}",
+      "BGM": "{{BGM|title=House|filename=MumaRope_HouseClock.mp3}}",
+      "Map ID": "0163",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "House is a location that can only be accessed through the full version of The Nothingness."
+  },
+  "165": {
+    "name": "R-Maze",
+    "wiki": "https://yume.wiki/muma/R-Maze",
+    "mapIds": [
+      32,
+      35,
+      36,
+      165,
+      189,
+      190,
+      213
+    ],
+    "metadata": {
+      "headercolor": ";background:linear-gradient(to right, red, orange, yellow, green, blue, purple);",
+      "headerfontcolor": "#000000",
+      "image": "R-Maze.png",
+      "Effects": "Dice",
+      "Collectibles": "Coin #11",
+      "Connections": "{{Connection|Stare's Stairs|one_way_type=NoEntry}}",
+      "RemovedConnections": "{{Connection|First Steps|is_removed=true}}, {{Connection|Upper Totem Hill|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=Incrementality 1/6|filename=MumaRope_Incrementality-1of6.mp3|label=When first arriving}}, {{BGM|title=Incrementality 2/6|filename=MumaRope_Incrementality-2of6.mp3|label=After clearing 1 floor}}, {{BGM|title=Incrementality 3/6|filename=MumaRope_Incrementality-3of6.mp3|label=After clearing 2 floors}}, {{BGM|title=Incrementality 4/6|filename=MumaRope_Incrementality-4of6.mp3|label=After clearing 3 floors}}, {{BGM|title=Incrementality 5/6|filename=MumaRope_Incrementality-5of6.mp3|label=After clearing 4 floors}}, {{BGM|title=Incrementality-6/6|filename=MumaRope_Incrementality-6of6.mp3|label=After clearing 5 floors}}",
+      "Map ID": "0032 (Large Maze), 0035 (Small Maze), 0036 (Dice Room), 0165 (Lower bound for pre-gen larger mazes), 0189 (Upper bound for pre-gen larger mazes), 0190 (Lower bound for pre-gen small mazes), 0213 (Upper bound for pre-gen small mazes)",
+      "VersionAdded": "13.0",
+      "VersionsUpdated": "19.0, 30.1, 30.3, 30.5, 31.1, 33.2 }}"
+    },
+    "description": "The R-Maze is an area accessible from Stare's Stairs and an alternate entrance world predetermined when starting a new game."
+  },
+  "189": {
+    "name": "R-Maze",
+    "wiki": "https://yume.wiki/muma/R-Maze",
+    "mapIds": [
+      32,
+      35,
+      36,
+      165,
+      189,
+      190,
+      213
+    ],
+    "metadata": {
+      "headercolor": ";background:linear-gradient(to right, red, orange, yellow, green, blue, purple);",
+      "headerfontcolor": "#000000",
+      "image": "R-Maze.png",
+      "Effects": "Dice",
+      "Collectibles": "Coin #11",
+      "Connections": "{{Connection|Stare's Stairs|one_way_type=NoEntry}}",
+      "RemovedConnections": "{{Connection|First Steps|is_removed=true}}, {{Connection|Upper Totem Hill|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=Incrementality 1/6|filename=MumaRope_Incrementality-1of6.mp3|label=When first arriving}}, {{BGM|title=Incrementality 2/6|filename=MumaRope_Incrementality-2of6.mp3|label=After clearing 1 floor}}, {{BGM|title=Incrementality 3/6|filename=MumaRope_Incrementality-3of6.mp3|label=After clearing 2 floors}}, {{BGM|title=Incrementality 4/6|filename=MumaRope_Incrementality-4of6.mp3|label=After clearing 3 floors}}, {{BGM|title=Incrementality 5/6|filename=MumaRope_Incrementality-5of6.mp3|label=After clearing 4 floors}}, {{BGM|title=Incrementality-6/6|filename=MumaRope_Incrementality-6of6.mp3|label=After clearing 5 floors}}",
+      "Map ID": "0032 (Large Maze), 0035 (Small Maze), 0036 (Dice Room), 0165 (Lower bound for pre-gen larger mazes), 0189 (Upper bound for pre-gen larger mazes), 0190 (Lower bound for pre-gen small mazes), 0213 (Upper bound for pre-gen small mazes)",
+      "VersionAdded": "13.0",
+      "VersionsUpdated": "19.0, 30.1, 30.3, 30.5, 31.1, 33.2 }}"
+    },
+    "description": "The R-Maze is an area accessible from Stare's Stairs and an alternate entrance world predetermined when starting a new game."
+  },
+  "190": {
+    "name": "R-Maze",
+    "wiki": "https://yume.wiki/muma/R-Maze",
+    "mapIds": [
+      32,
+      35,
+      36,
+      165,
+      189,
+      190,
+      213
+    ],
+    "metadata": {
+      "headercolor": ";background:linear-gradient(to right, red, orange, yellow, green, blue, purple);",
+      "headerfontcolor": "#000000",
+      "image": "R-Maze.png",
+      "Effects": "Dice",
+      "Collectibles": "Coin #11",
+      "Connections": "{{Connection|Stare's Stairs|one_way_type=NoEntry}}",
+      "RemovedConnections": "{{Connection|First Steps|is_removed=true}}, {{Connection|Upper Totem Hill|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=Incrementality 1/6|filename=MumaRope_Incrementality-1of6.mp3|label=When first arriving}}, {{BGM|title=Incrementality 2/6|filename=MumaRope_Incrementality-2of6.mp3|label=After clearing 1 floor}}, {{BGM|title=Incrementality 3/6|filename=MumaRope_Incrementality-3of6.mp3|label=After clearing 2 floors}}, {{BGM|title=Incrementality 4/6|filename=MumaRope_Incrementality-4of6.mp3|label=After clearing 3 floors}}, {{BGM|title=Incrementality 5/6|filename=MumaRope_Incrementality-5of6.mp3|label=After clearing 4 floors}}, {{BGM|title=Incrementality-6/6|filename=MumaRope_Incrementality-6of6.mp3|label=After clearing 5 floors}}",
+      "Map ID": "0032 (Large Maze), 0035 (Small Maze), 0036 (Dice Room), 0165 (Lower bound for pre-gen larger mazes), 0189 (Upper bound for pre-gen larger mazes), 0190 (Lower bound for pre-gen small mazes), 0213 (Upper bound for pre-gen small mazes)",
+      "VersionAdded": "13.0",
+      "VersionsUpdated": "19.0, 30.1, 30.3, 30.5, 31.1, 33.2 }}"
+    },
+    "description": "The R-Maze is an area accessible from Stare's Stairs and an alternate entrance world predetermined when starting a new game."
+  },
+  "213": {
+    "name": "R-Maze",
+    "wiki": "https://yume.wiki/muma/R-Maze",
+    "mapIds": [
+      32,
+      35,
+      36,
+      165,
+      189,
+      190,
+      213
+    ],
+    "metadata": {
+      "headercolor": ";background:linear-gradient(to right, red, orange, yellow, green, blue, purple);",
+      "headerfontcolor": "#000000",
+      "image": "R-Maze.png",
+      "Effects": "Dice",
+      "Collectibles": "Coin #11",
+      "Connections": "{{Connection|Stare's Stairs|one_way_type=NoEntry}}",
+      "RemovedConnections": "{{Connection|First Steps|is_removed=true}}, {{Connection|Upper Totem Hill|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=Incrementality 1/6|filename=MumaRope_Incrementality-1of6.mp3|label=When first arriving}}, {{BGM|title=Incrementality 2/6|filename=MumaRope_Incrementality-2of6.mp3|label=After clearing 1 floor}}, {{BGM|title=Incrementality 3/6|filename=MumaRope_Incrementality-3of6.mp3|label=After clearing 2 floors}}, {{BGM|title=Incrementality 4/6|filename=MumaRope_Incrementality-4of6.mp3|label=After clearing 3 floors}}, {{BGM|title=Incrementality 5/6|filename=MumaRope_Incrementality-5of6.mp3|label=After clearing 4 floors}}, {{BGM|title=Incrementality-6/6|filename=MumaRope_Incrementality-6of6.mp3|label=After clearing 5 floors}}",
+      "Map ID": "0032 (Large Maze), 0035 (Small Maze), 0036 (Dice Room), 0165 (Lower bound for pre-gen larger mazes), 0189 (Upper bound for pre-gen larger mazes), 0190 (Lower bound for pre-gen small mazes), 0213 (Upper bound for pre-gen small mazes)",
+      "VersionAdded": "13.0",
+      "VersionsUpdated": "19.0, 30.1, 30.3, 30.5, 31.1, 33.2 }}"
+    },
+    "description": "The R-Maze is an area accessible from Stare's Stairs and an alternate entrance world predetermined when starting a new game."
+  },
+  "217": {
+    "name": "The Rabbit Hole",
+    "wiki": "https://yume.wiki/Muma_Rope:The_Rabbit_Hole",
+    "mapIds": [
+      217,
+      220
+    ],
+    "metadata": {
+      "headercolor": "#032948",
+      "headerfontcolor": "#87DCD9",
+      "image": "Muma rabbithole.png",
+      "Events": "Static Music Room",
+      "Connections": "{{Connection|Greenhouse}}",
+      "BGM": "{{BGM|title=Lounge Bar|filename=MumaRope_TheRabbitHole.wav}}",
+      "Map ID": "0217, 0220",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "The Rabbit Hole is an area accessible from the back of the large tree in the Greenhouse."
+  },
+  "220": {
+    "name": "The Rabbit Hole",
+    "wiki": "https://yume.wiki/Muma_Rope:The_Rabbit_Hole",
+    "mapIds": [
+      217,
+      220
+    ],
+    "metadata": {
+      "headercolor": "#032948",
+      "headerfontcolor": "#87DCD9",
+      "image": "Muma rabbithole.png",
+      "Events": "Static Music Room",
+      "Connections": "{{Connection|Greenhouse}}",
+      "BGM": "{{BGM|title=Lounge Bar|filename=MumaRope_TheRabbitHole.wav}}",
+      "Map ID": "0217, 0220",
+      "VersionAdded": "33.2 }}"
+    },
+    "description": "The Rabbit Hole is an area accessible from the back of the large tree in the Greenhouse."
+  }
+}

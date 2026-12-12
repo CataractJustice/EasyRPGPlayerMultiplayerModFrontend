@@ -1,0 +1,1943 @@
+{
+  "1": {
+    "name": "Paper Plane World",
+    "wiki": "https://yume.wiki/nostalgic/Paper_Plane_World",
+    "mapIds": [
+      1,
+      13,
+      14
+    ],
+    "metadata": {
+      "headercolor": "#7698fe",
+      "headerfontcolor": "#eef7ff",
+      "image": "NostAlgic-Paper Plane World.png",
+      "Effects": "Drawing",
+      "NPCS": "Graffiti Girl",
+      "Connections": "{{Connection|Juice Sea}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=karan|filename=nostAlgic_karan_90.ogg|speed=90}}, {{BGM|title=writing in a pencil|filename=nostAlgic_writing_in_a_pencil_50.ogg|label=Drawing Girl's room|speed=50}}",
+      "Map ID": "0001, 0013, 0014",
+      "VersionAdded": "}}"
+    },
+    "description": "Paper Plane World is an area accessible from the floating paper plane in the Juice Sea."
+  },
+  "2": {
+    "name": "Clock World",
+    "wiki": "https://yume.wiki/nostalgic/Clock_World",
+    "mapIds": [
+      2,
+      51,
+      56
+    ],
+    "metadata": {
+      "headercolor": "black",
+      "headerfontcolor": "white",
+      "image": "NostAlgic0.04 ClW1.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Fruit Tiles Path}}, {{Connection|Pink Seabed}}",
+      "RemovedConnections": "{{Connection|Bright School|is_removed=true}}",
+      "BGM": "{{BGM|title=chime1l|filename=NostAlgic_Chime1l_50.ogg|speed=50|label=0.03}} {{BGM|title=loop9|filename=NostAlgic_loop9_50.ogg|speed=50|label=0.03 (Calendar Room)}}, {{BGM|title=loop14|speed=50|label=0.03 (Stairs)}}, {{BGM|title=sutare|speed=100|label=0.04}}, {{BGM|title=b_088|speed=50|label=0.05}}, {{BGM|title=haikyo|speed=150|label=0.04 + 0.05 (Calendar Room)}}",
+      "Map ID": "0002, 0051, 0056",
+      "VersionAdded": "0.01",
+      "VersionRemoved": "0.06 }}"
+    },
+    "description": "The Clock World was an area accessible from the Nexus."
+  },
+  "3": {
+    "name": "Waving Hands World",
+    "wiki": "https://yume.wiki/nostalgic/Waving_Hands_World",
+    "mapIds": [
+      3,
+      1,
+      43,
+      7
+    ],
+    "metadata": {
+      "headercolor": "black",
+      "headerfontcolor": "red",
+      "image": "NostAlgic0.07 WHW.png",
+      "Connections": "{{Connection|Pink Seabed|one_way_type=NoEntry}}, {{Connection|Psychedelic Mirror World|one_way_type=NoReturn}}",
+      "RemovedConnections": "{{Connection|Nexus|is_removed=true}}",
+      "BGM": "{{BGM|title=Dream_Land|filename=NostAlgic_Dream_Land_50.ogg|speed=50|label=0.07}} {{BGM|title=loop15|filename=NostAlgic_loop15_50.ogg|speed=50|label=0.01}}",
+      "Map ID": "0003 (0.01), 0043 (0.07)",
+      "VersionAdded": "0.01",
+      "VersionRemoved": "0.08 }}"
+    },
+    "description": "The Waving Hands World was an area accessible from the Pink Seabed."
+  },
+  "4": {
+    "name": "Clock Tower Restaurant",
+    "wiki": "https://yume.wiki/nostalgic/Clock_Tower_Restaurant",
+    "mapIds": [
+      4,
+      63,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#3366ff",
+      "headerfontcolor": "#fff7c6",
+      "image": "nostalgic_ctr_entrance.png",
+      "caption": "To Pastel Space",
+      "NPCS": "Bell Woman",
+      "Connections": "{{Connection|Pastel Space}}, {{Connection|Confection World|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm_274|filename=nostAlgic_bgm_274_70.ogg|speed=70}}, {{BGM|title=kachikachi|filename=nostAlgic_kachikachi_100.ogg|label=Purple and Magenta Room|speed=100}}",
+      "Map ID": "0004, 0063, 0068",
+      "VersionAdded": "}}"
+    },
+    "description": "The Clock Tower Restaurant is an area accessible from the clock tower in Pastel Space."
+  },
+  "5": {
+    "name": "Glass Forest",
+    "wiki": "https://yume.wiki/nostalgic/Glass_Forest",
+    "mapIds": [
+      5
+    ],
+    "metadata": {
+      "headercolor": "#ffeee8",
+      "headerfontcolor": "#34b4fe",
+      "image": "nostalgic_gf_entrance.png",
+      "caption": "To Cold Forest",
+      "NPCS": "Penguins",
+      "Connections": "{{Connection|Cold Forest}}, {{Connection|Star Dome}}, {{Connection|Pink Seabed}}",
+      "BGM": "{{BGM|title=loop18|filename=nostAlgic_loop18_50.ogg|speed=50}}",
+      "Map ID": "0005",
+      "VersionAdded": "0.06 }}"
+    },
+    "description": "Glass Forest is an area accessible from a triangular doorway in Cold Forest."
+  },
+  "6": {
+    "name": "Breakfast World",
+    "wiki": "https://yume.wiki/nostalgic/Breakfast_World",
+    "mapIds": [
+      6,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#fef1e2",
+      "headerfontcolor": "#d08617",
+      "image": "nostalgic_bw_entrance.png",
+      "caption": "To the Nursery Room",
+      "Effects": "Fry Pan, Cow Hat",
+      "NPCS": "Chicks, Cow",
+      "Connections": "{{Connection|Nursery Room}}",
+      "BGM": "{{BGM|title=tamago|filename=nostAlgic_tamago_100.ogg|speed=100}}, {{BGM|title=radio3|filename=nostAlgic_radio3_100.ogg|label=Milk Room|speed=100}}, {{BGM|title=radio2|filename=nostAlgic_radio2_100.ogg|label=Milk Room|speed=100}}, {{BGM|title=radio|filename=nostAlgic_radio_100.ogg|label=Milk Room|speed=100}}",
+      "Map ID": "0006, 0074",
+      "VersionAdded": "0.06 }}"
+    },
+    "description": "The Breakfast World is an area accessible from the Easter egg in the Nursery Room."
+  },
+  "7": {
+    "name": "Waving Hands World",
+    "wiki": "https://yume.wiki/nostalgic/Waving_Hands_World",
+    "mapIds": [
+      3,
+      1,
+      43,
+      7
+    ],
+    "metadata": {
+      "headercolor": "black",
+      "headerfontcolor": "red",
+      "image": "NostAlgic0.07 WHW.png",
+      "Connections": "{{Connection|Pink Seabed|one_way_type=NoEntry}}, {{Connection|Psychedelic Mirror World|one_way_type=NoReturn}}",
+      "RemovedConnections": "{{Connection|Nexus|is_removed=true}}",
+      "BGM": "{{BGM|title=Dream_Land|filename=NostAlgic_Dream_Land_50.ogg|speed=50|label=0.07}} {{BGM|title=loop15|filename=NostAlgic_loop15_50.ogg|speed=50|label=0.01}}",
+      "Map ID": "0003 (0.01), 0043 (0.07)",
+      "VersionAdded": "0.01",
+      "VersionRemoved": "0.08 }}"
+    },
+    "description": "The Waving Hands World was an area accessible from the Pink Seabed."
+  },
+  "10": {
+    "name": "Tricolor Park",
+    "wiki": "https://yume.wiki/nostalgic/Tricolor_Park",
+    "mapIds": [
+      10,
+      12,
+      17
+    ],
+    "metadata": {
+      "headercolor": "#b6d9e2",
+      "headerfontcolor": "#50a6b9",
+      "image": "NostAlgic-TricolorPark.png",
+      "caption": "To the Nexus",
+      "NPCS": "Orgel",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Pastel Space}}",
+      "BGM": "{{BGM|title=kouen|filename=nostAlgic_kouen_100.ogg|speed=100}}, {{BGM|title=goodnight|filename=nostAlgic_goodnight_100.ogg|label=Orgel House|speed=100}}",
+      "Map ID": "0010, 0012, 0017",
+      "VersionAdded": "}}"
+    },
+    "description": "The Tricolor Park is an area accessible from the dark pink door with three colored circles in the Nexus."
+  },
+  "12": {
+    "name": "Tricolor Park",
+    "wiki": "https://yume.wiki/nostalgic/Tricolor_Park",
+    "mapIds": [
+      10,
+      12,
+      17
+    ],
+    "metadata": {
+      "headercolor": "#b6d9e2",
+      "headerfontcolor": "#50a6b9",
+      "image": "NostAlgic-TricolorPark.png",
+      "caption": "To the Nexus",
+      "NPCS": "Orgel",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Pastel Space}}",
+      "BGM": "{{BGM|title=kouen|filename=nostAlgic_kouen_100.ogg|speed=100}}, {{BGM|title=goodnight|filename=nostAlgic_goodnight_100.ogg|label=Orgel House|speed=100}}",
+      "Map ID": "0010, 0012, 0017",
+      "VersionAdded": "}}"
+    },
+    "description": "The Tricolor Park is an area accessible from the dark pink door with three colored circles in the Nexus."
+  },
+  "13": {
+    "name": "Paper Plane World",
+    "wiki": "https://yume.wiki/nostalgic/Paper_Plane_World",
+    "mapIds": [
+      1,
+      13,
+      14
+    ],
+    "metadata": {
+      "headercolor": "#7698fe",
+      "headerfontcolor": "#eef7ff",
+      "image": "NostAlgic-Paper Plane World.png",
+      "Effects": "Drawing",
+      "NPCS": "Graffiti Girl",
+      "Connections": "{{Connection|Juice Sea}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=karan|filename=nostAlgic_karan_90.ogg|speed=90}}, {{BGM|title=writing in a pencil|filename=nostAlgic_writing_in_a_pencil_50.ogg|label=Drawing Girl's room|speed=50}}",
+      "Map ID": "0001, 0013, 0014",
+      "VersionAdded": "}}"
+    },
+    "description": "Paper Plane World is an area accessible from the floating paper plane in the Juice Sea."
+  },
+  "14": {
+    "name": "Paper Plane World",
+    "wiki": "https://yume.wiki/nostalgic/Paper_Plane_World",
+    "mapIds": [
+      1,
+      13,
+      14
+    ],
+    "metadata": {
+      "headercolor": "#7698fe",
+      "headerfontcolor": "#eef7ff",
+      "image": "NostAlgic-Paper Plane World.png",
+      "Effects": "Drawing",
+      "NPCS": "Graffiti Girl",
+      "Connections": "{{Connection|Juice Sea}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=karan|filename=nostAlgic_karan_90.ogg|speed=90}}, {{BGM|title=writing in a pencil|filename=nostAlgic_writing_in_a_pencil_50.ogg|label=Drawing Girl's room|speed=50}}",
+      "Map ID": "0001, 0013, 0014",
+      "VersionAdded": "}}"
+    },
+    "description": "Paper Plane World is an area accessible from the floating paper plane in the Juice Sea."
+  },
+  "16": {
+    "name": "Full Moon Desert",
+    "wiki": "https://yume.wiki/nostalgic/Full_Moon_Desert",
+    "mapIds": [
+      16,
+      73
+    ],
+    "metadata": {
+      "headercolor": "#322346",
+      "headerfontcolor": "#f7fba8",
+      "image": "NostAlgic-Full Moon Desert.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Clock Giant's House}}",
+      "BGM": "{{BGM|title=sabaku|filename=nostAlgic_sabaku_100.ogg|speed=100}}, {{BGM|title=ambient7|filename=nostAlgic_ambient7_70.ogg|label=Shining Passage|speed=70}}",
+      "Map ID": "0016, 0073",
+      "VersionAdded": "0.07 }}"
+    },
+    "description": "The Full Moon Desert is an area accessible from the dark blue door with a moon in the Nexus."
+  },
+  "17": {
+    "name": "Tricolor Park",
+    "wiki": "https://yume.wiki/nostalgic/Tricolor_Park",
+    "mapIds": [
+      10,
+      12,
+      17
+    ],
+    "metadata": {
+      "headercolor": "#b6d9e2",
+      "headerfontcolor": "#50a6b9",
+      "image": "NostAlgic-TricolorPark.png",
+      "caption": "To the Nexus",
+      "NPCS": "Orgel",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Pastel Space}}",
+      "BGM": "{{BGM|title=kouen|filename=nostAlgic_kouen_100.ogg|speed=100}}, {{BGM|title=goodnight|filename=nostAlgic_goodnight_100.ogg|label=Orgel House|speed=100}}",
+      "Map ID": "0010, 0012, 0017",
+      "VersionAdded": "}}"
+    },
+    "description": "The Tricolor Park is an area accessible from the dark pink door with three colored circles in the Nexus."
+  },
+  "19": {
+    "name": "Cold Forest",
+    "wiki": "https://yume.wiki/nostalgic/Cold_Forest",
+    "mapIds": [
+      19
+    ],
+    "metadata": {
+      "headercolor": "#665cc8",
+      "headerfontcolor": "#e7eaf0",
+      "image": "NostAlgic-ColdForest.png",
+      "caption": "To the Nexus",
+      "Effects": "Comet",
+      "NPCS": "Turquoise Comet",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Azure Abode}}, {{Connection|Glass Forest}}",
+      "RemovedConnections": "{{Connection|Star Dome|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=loop18|filename=nostAlgic_loop18_50.ogg|speed=50}}, {{BGM|title=b_022|label=(0.01-0.03)|filename=nostAlgic_b_022_50.ogg|speed=50}}, {{BGM|title=samui|label=(0.04)|filename=nostAlgic_samui_90.ogg|speed=90}}",
+      "Map ID": "0019",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Cold Forest is an area accessible from the light-blue door with a tree decoration in the Nexus."
+  },
+  "20": {
+    "name": "Juice Sea",
+    "wiki": "https://yume.wiki/nostalgic/Juice_Sea",
+    "mapIds": [
+      20,
+      21,
+      49
+    ],
+    "metadata": {
+      "headercolor": "#ffd9e0",
+      "headerfontcolor": "#4600f4",
+      "image": "NostAlgic-Juice Sea.png",
+      "caption": "To the Nexus",
+      "Effects": "Fruit Knife",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Peaceful Bus Stop}}, {{Connection|Paper Plane World}}",
+      "RemovedConnections": "{{Connection|Needle Patchwork|is_removed=true}}",
+      "BGM": "{{BGM|title=loop14|filename=nostAlgic_loop14_100.ogg|speed=100}}, {{BGM|title=tookukara|filename=nostAlgic_tookukara_90.ogg|label=Windmill Path|speed=90}}",
+      "Map ID": "0020, 0021, 0049",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Juice Sea is an area accessible from the pink door with two crossed straws in the Nexus."
+  },
+  "21": {
+    "name": "Juice Sea",
+    "wiki": "https://yume.wiki/nostalgic/Juice_Sea",
+    "mapIds": [
+      20,
+      21,
+      49
+    ],
+    "metadata": {
+      "headercolor": "#ffd9e0",
+      "headerfontcolor": "#4600f4",
+      "image": "NostAlgic-Juice Sea.png",
+      "caption": "To the Nexus",
+      "Effects": "Fruit Knife",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Peaceful Bus Stop}}, {{Connection|Paper Plane World}}",
+      "RemovedConnections": "{{Connection|Needle Patchwork|is_removed=true}}",
+      "BGM": "{{BGM|title=loop14|filename=nostAlgic_loop14_100.ogg|speed=100}}, {{BGM|title=tookukara|filename=nostAlgic_tookukara_90.ogg|label=Windmill Path|speed=90}}",
+      "Map ID": "0020, 0021, 0049",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Juice Sea is an area accessible from the pink door with two crossed straws in the Nexus."
+  },
+  "22": {
+    "name": "Sleeping Flowers",
+    "wiki": "https://yume.wiki/nostalgic/Sleeping_Flowers",
+    "mapIds": [
+      22,
+      25,
+      53
+    ],
+    "metadata": {
+      "headercolor": "#99ffde",
+      "headerfontcolor": "#00e6e6",
+      "image": "nostalgic_sf_entrance.png",
+      "Effects": "Pillow & Nightcap",
+      "NPCS": "Butterfly Woman",
+      "Connections": "{{Connection|Peaceful Bus Stop|one_way_type=NoEntry}}, {{Connection|Sleeping Garden}}",
+      "RemovedConnections": "{{Connection|Azure Abode|is_removed=true}},",
+      "BGM": "{{BGM|title=loop15|filename=nostAlgic_loop15_70.ogg|speed=70}}, {{BGM|title=oyasumi|filename=nostAlgic_oyasumi_90.ogg|label=Tree of Dreams|speed=90}}",
+      "Map ID": "0022, 0025, 0053",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sleeping Flowers is an area accessible by taking the bus in the Peaceful Bus Stop."
+  },
+  "23": {
+    "name": "Azure Abode",
+    "wiki": "https://yume.wiki/nostalgic/Azure_Abode",
+    "mapIds": [
+      23,
+      24,
+      26
+    ],
+    "metadata": {
+      "headercolor": "#0a1487",
+      "headerfontcolor": "#c7eaff",
+      "image": "Azure Abode.png",
+      "caption": "To Cold Forest",
+      "Events": "Menu Theme Change",
+      "Connections": "{{Connection|Cold Forest}}, {{Connection|Garden Chair World}}",
+      "RemovedConnections": "{{Connection|Sleeping Flowers|is_removed=true}}",
+      "BGM": "{{BGM|title=bgm_296|filename=Bgm 296-50.ogg|speed=50}} {{BGM|title=omoi(echo|filename=nostAlgic_omoi(echo_100.ogg|label=(0.04)|speed=100}}",
+      "Map ID": "0023, 0024, 0026",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Azure Abode is an area accessible from the house in Cold Forest."
+  },
+  "24": {
+    "name": "Azure Abode",
+    "wiki": "https://yume.wiki/nostalgic/Azure_Abode",
+    "mapIds": [
+      23,
+      24,
+      26
+    ],
+    "metadata": {
+      "headercolor": "#0a1487",
+      "headerfontcolor": "#c7eaff",
+      "image": "Azure Abode.png",
+      "caption": "To Cold Forest",
+      "Events": "Menu Theme Change",
+      "Connections": "{{Connection|Cold Forest}}, {{Connection|Garden Chair World}}",
+      "RemovedConnections": "{{Connection|Sleeping Flowers|is_removed=true}}",
+      "BGM": "{{BGM|title=bgm_296|filename=Bgm 296-50.ogg|speed=50}} {{BGM|title=omoi(echo|filename=nostAlgic_omoi(echo_100.ogg|label=(0.04)|speed=100}}",
+      "Map ID": "0023, 0024, 0026",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Azure Abode is an area accessible from the house in Cold Forest."
+  },
+  "25": {
+    "name": "Sleeping Flowers",
+    "wiki": "https://yume.wiki/nostalgic/Sleeping_Flowers",
+    "mapIds": [
+      22,
+      25,
+      53
+    ],
+    "metadata": {
+      "headercolor": "#99ffde",
+      "headerfontcolor": "#00e6e6",
+      "image": "nostalgic_sf_entrance.png",
+      "Effects": "Pillow & Nightcap",
+      "NPCS": "Butterfly Woman",
+      "Connections": "{{Connection|Peaceful Bus Stop|one_way_type=NoEntry}}, {{Connection|Sleeping Garden}}",
+      "RemovedConnections": "{{Connection|Azure Abode|is_removed=true}},",
+      "BGM": "{{BGM|title=loop15|filename=nostAlgic_loop15_70.ogg|speed=70}}, {{BGM|title=oyasumi|filename=nostAlgic_oyasumi_90.ogg|label=Tree of Dreams|speed=90}}",
+      "Map ID": "0022, 0025, 0053",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sleeping Flowers is an area accessible by taking the bus in the Peaceful Bus Stop."
+  },
+  "26": {
+    "name": "Azure Abode",
+    "wiki": "https://yume.wiki/nostalgic/Azure_Abode",
+    "mapIds": [
+      23,
+      24,
+      26
+    ],
+    "metadata": {
+      "headercolor": "#0a1487",
+      "headerfontcolor": "#c7eaff",
+      "image": "Azure Abode.png",
+      "caption": "To Cold Forest",
+      "Events": "Menu Theme Change",
+      "Connections": "{{Connection|Cold Forest}}, {{Connection|Garden Chair World}}",
+      "RemovedConnections": "{{Connection|Sleeping Flowers|is_removed=true}}",
+      "BGM": "{{BGM|title=bgm_296|filename=Bgm 296-50.ogg|speed=50}} {{BGM|title=omoi(echo|filename=nostAlgic_omoi(echo_100.ogg|label=(0.04)|speed=100}}",
+      "Map ID": "0023, 0024, 0026",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Azure Abode is an area accessible from the house in Cold Forest."
+  },
+  "27": {
+    "name": "Crystal Caves",
+    "wiki": "https://yume.wiki/nostalgic/Crystal_Caves",
+    "mapIds": [
+      27
+    ],
+    "metadata": {
+      "headercolor": "#004080",
+      "headerfontcolor": "#B3E3F7",
+      "image": "NostAlgic0.01 CC.png",
+      "Effects": "Box Cutter",
+      "NPCS": "Shadowy Figure",
+      "Connections": "{{Connection|Nexus}}{{Connection|Garden Chair World}}",
+      "BGM": "{{BGM|title=loop18|filename=nostAlgic_loop18_50.ogg|speed=50}}",
+      "Map ID": "0027",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Crystal Caves was an area accessible from the Nexus."
+  },
+  "28": {
+    "name": "Garden Chair World",
+    "wiki": "https://yume.wiki/nostalgic/Garden_Chair_World",
+    "mapIds": [
+      28,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#4940e6",
+      "headerfontcolor": "#b4e1ff",
+      "image": "nostalgic_gcw_entrance.png",
+      "caption": "To the Azure Abode",
+      "Connections": "{{Connection|Azure Abode}}, {{Connection|Nursery Room|one_way_type=NoReturn}}",
+      "RemovedConnections": "{{Connection|Crystal Caves|is_removed=true}}",
+      "BGM": "{{BGM|title=haikyo|filename=nostAlgic_haikyo_90.ogg|speed=90}}",
+      "Map ID": "0028, 0040",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Garden Chair World is an area accessible from a fallen chair in Azure Abode."
+  },
+  "29": {
+    "name": "A's Room",
+    "wiki": "https://yume.wiki/nostalgic/A%27s_Room",
+    "mapIds": [
+      29,
+      30,
+      34,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#2e6997",
+      "headerfontcolor": "#b2f1ce",
+      "image": "NostAlgic-Awake-A-Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=yume|filename=nostAlgic_yume_100.ogg|label=Dream Bedroom|speed=100}}",
+      "Map ID": "0029, 0030, 0034, 0036",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "'''A's Room''' is where the game begins, and where A resides."
+  },
+  "30": {
+    "name": "A's Room",
+    "wiki": "https://yume.wiki/nostalgic/A%27s_Room",
+    "mapIds": [
+      29,
+      30,
+      34,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#2e6997",
+      "headerfontcolor": "#b2f1ce",
+      "image": "NostAlgic-Awake-A-Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=yume|filename=nostAlgic_yume_100.ogg|label=Dream Bedroom|speed=100}}",
+      "Map ID": "0029, 0030, 0034, 0036",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "'''A's Room''' is where the game begins, and where A resides."
+  },
+  "32": {
+    "name": "Jewelry Road",
+    "wiki": "https://yume.wiki/nostalgic/Jewelry_Road",
+    "mapIds": [
+      32,
+      43,
+      44
+    ],
+    "metadata": {
+      "headercolor": "#1C8875",
+      "headerfontcolor": "#80D984",
+      "image": "NostAlgic0.01 JR.png",
+      "NPCS": "Blue-haired girl",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=風 弱|filename=nostAlgic_風 弱_150.ogg}} {{BGM|title=森|filename=nostAlgic_森_50.ogg|label=Oasis}}",
+      "Map ID": "0032, 0043, 0044",
+      "VersionAdded": "0.01",
+      "VersionRemoved": "0.03 }}"
+    },
+    "description": "The Jewelry Road was an area accessible from the Nexus."
+  },
+  "34": {
+    "name": "A's Room",
+    "wiki": "https://yume.wiki/nostalgic/A%27s_Room",
+    "mapIds": [
+      29,
+      30,
+      34,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#2e6997",
+      "headerfontcolor": "#b2f1ce",
+      "image": "NostAlgic-Awake-A-Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=yume|filename=nostAlgic_yume_100.ogg|label=Dream Bedroom|speed=100}}",
+      "Map ID": "0029, 0030, 0034, 0036",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "'''A's Room''' is where the game begins, and where A resides."
+  },
+  "35": {
+    "name": "Clock Giant's House",
+    "wiki": "https://yume.wiki/nostalgic/Clock_Giant%27s_House",
+    "mapIds": [
+      35
+    ],
+    "metadata": {
+      "headercolor": "#420000",
+      "headerfontcolor": "#ffefc8",
+      "image": "nostalgic_cgh_entrance_(not_really).png",
+      "Effects": "Clock Hand",
+      "NPCS": "Clock Giant",
+      "Connections": "{{Connection|Full Moon Desert}}",
+      "BGM": "{{BGM|title=oodokei|filename=nostAlgic_oodokei_80.ogg|speed=80}}",
+      "Map ID": "0035",
+      "VersionAdded": "}}"
+    },
+    "description": "The '''Clock Giant's House''' is an area accessible from the northern building in the Shining Passage of Full Moon Desert."
+  },
+  "36": {
+    "name": "A's Room",
+    "wiki": "https://yume.wiki/nostalgic/A%27s_Room",
+    "mapIds": [
+      29,
+      30,
+      34,
+      36
+    ],
+    "metadata": {
+      "headercolor": "#2e6997",
+      "headerfontcolor": "#b2f1ce",
+      "image": "NostAlgic-Awake-A-Room.png",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=yume|filename=nostAlgic_yume_100.ogg|label=Dream Bedroom|speed=100}}",
+      "Map ID": "0029, 0030, 0034, 0036",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "'''A's Room''' is where the game begins, and where A resides."
+  },
+  "37": {
+    "name": "Planaria Crib",
+    "wiki": "https://yume.wiki/nostalgic/Planaria_Crib",
+    "mapIds": [
+      37,
+      38
+    ],
+    "metadata": {
+      "headercolor": "black",
+      "headerfontcolor": "#FFE0FF",
+      "image": "NostAlgic0.01 PC.png",
+      "Events": "Crib Murder",
+      "NPCS": "Flatworms",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=haikyo|filename=NostAlgic0point01_haikyo_100.ogg|speed=100}}, {{BGM|title=baby|filename=NostAlgic_baby_150.ogg|speed=150}}",
+      "Map ID": "0037, 0038",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Planaria Crib was an area accessible from the Nexus."
+  },
+  "38": {
+    "name": "Planaria Crib",
+    "wiki": "https://yume.wiki/nostalgic/Planaria_Crib",
+    "mapIds": [
+      37,
+      38
+    ],
+    "metadata": {
+      "headercolor": "black",
+      "headerfontcolor": "#FFE0FF",
+      "image": "NostAlgic0.01 PC.png",
+      "Events": "Crib Murder",
+      "NPCS": "Flatworms",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=haikyo|filename=NostAlgic0point01_haikyo_100.ogg|speed=100}}, {{BGM|title=baby|filename=NostAlgic_baby_150.ogg|speed=150}}",
+      "Map ID": "0037, 0038",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Planaria Crib was an area accessible from the Nexus."
+  },
+  "40": {
+    "name": "Garden Chair World",
+    "wiki": "https://yume.wiki/nostalgic/Garden_Chair_World",
+    "mapIds": [
+      28,
+      40
+    ],
+    "metadata": {
+      "headercolor": "#4940e6",
+      "headerfontcolor": "#b4e1ff",
+      "image": "nostalgic_gcw_entrance.png",
+      "caption": "To the Azure Abode",
+      "Connections": "{{Connection|Azure Abode}}, {{Connection|Nursery Room|one_way_type=NoReturn}}",
+      "RemovedConnections": "{{Connection|Crystal Caves|is_removed=true}}",
+      "BGM": "{{BGM|title=haikyo|filename=nostAlgic_haikyo_90.ogg|speed=90}}",
+      "Map ID": "0028, 0040",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "Garden Chair World is an area accessible from a fallen chair in Azure Abode."
+  },
+  "43": {
+    "name": "Waving Hands World",
+    "wiki": "https://yume.wiki/nostalgic/Waving_Hands_World",
+    "mapIds": [
+      3,
+      1,
+      43,
+      7
+    ],
+    "metadata": {
+      "headercolor": "black",
+      "headerfontcolor": "red",
+      "image": "NostAlgic0.07 WHW.png",
+      "Connections": "{{Connection|Pink Seabed|one_way_type=NoEntry}}, {{Connection|Psychedelic Mirror World|one_way_type=NoReturn}}",
+      "RemovedConnections": "{{Connection|Nexus|is_removed=true}}",
+      "BGM": "{{BGM|title=Dream_Land|filename=NostAlgic_Dream_Land_50.ogg|speed=50|label=0.07}} {{BGM|title=loop15|filename=NostAlgic_loop15_50.ogg|speed=50|label=0.01}}",
+      "Map ID": "0003 (0.01), 0043 (0.07)",
+      "VersionAdded": "0.01",
+      "VersionRemoved": "0.08 }}"
+    },
+    "description": "The Waving Hands World was an area accessible from the Pink Seabed."
+  },
+  "44": {
+    "name": "Jewelry Road",
+    "wiki": "https://yume.wiki/nostalgic/Jewelry_Road",
+    "mapIds": [
+      32,
+      43,
+      44
+    ],
+    "metadata": {
+      "headercolor": "#1C8875",
+      "headerfontcolor": "#80D984",
+      "image": "NostAlgic0.01 JR.png",
+      "NPCS": "Blue-haired girl",
+      "Connections": "{{Connection|Nexus}}",
+      "BGM": "{{BGM|title=風 弱|filename=nostAlgic_風 弱_150.ogg}} {{BGM|title=森|filename=nostAlgic_森_50.ogg|label=Oasis}}",
+      "Map ID": "0032, 0043, 0044",
+      "VersionAdded": "0.01",
+      "VersionRemoved": "0.03 }}"
+    },
+    "description": "The Jewelry Road was an area accessible from the Nexus."
+  },
+  "45": {
+    "name": "Nexus",
+    "wiki": "https://yume.wiki/nostalgic/Nexus",
+    "mapIds": [
+      45
+    ],
+    "metadata": {
+      "headercolor": "#0d648c",
+      "headerfontcolor": "#ecf1f2",
+      "image": "NostAlgic-Nexus.png",
+      "Connections": "{{Connection|A's Room}}, {{Connection|Cold Forest}}, {{Connection|Juice Sea}}, {{Connection|Full Moon Desert}}, {{Connection|Tricolor Park}}",
+      "RemovedConnections": "{{Connection|Waving Hands World|is_removed=true}}, {{Connection|Jewelry Road|is_removed=true}}, {{Connection|Crystal Caves|is_removed=true}}, {{Connection|Footprints World|is_removed=true}}, {{Connection|Clock World|is_removed=true}}, {{Connection|Planaria Crib|is_removed=true}}",
+      "BGM": "{{BGM|title=yume|filename=nostAlgic_yume_100.ogg|speed=100}}",
+      "Map ID": "0045",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Nexus is the starting point of A's dream world, accessible from the door in A's Room while dreaming, or by falling asleep in the bed in A's Room for the first time."
+  },
+  "47": {
+    "name": "Nursery Room",
+    "wiki": "https://yume.wiki/nostalgic/Nursery_Room",
+    "mapIds": [
+      47,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#88fdd1",
+      "headerfontcolor": "#ffff99",
+      "image": "nostalgic_nr_entrance.png",
+      "Effects": "Fork",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Breakfast World}}, {{Connection|Garden Chair World|one_way_type=NoEntry}}",
+      "RemovedConnections": "{{Connection|Psychedelic Mirror World|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=夢で逢えたら|filename=nostAlgic_夢で逢えたら_90.ogg|speed-90}}",
+      "Map ID": "0047, 0058",
+      "VersionAdded": "}}"
+    },
+    "description": "The Nursery Room is an area accessible from the Four Cats Path in Garden Chair World."
+  },
+  "48": {
+    "name": "Peaceful Bus Stop",
+    "wiki": "https://yume.wiki/nostalgic/Peaceful_Bus_Stop",
+    "mapIds": [
+      48,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#d0fddc",
+      "headerfontcolor": "#0fc790",
+      "image": "nostalgic_pbs_entrance.png",
+      "NPCS": "Waiting Man",
+      "Connections": "{{Connection|Sleeping Flowers|one_way_type=NoReturn}}, {{Connection|Juice Sea}}",
+      "RemovedConnections": "{{Connection|Heaven Maze|is_removed=true}}, {{Connection|Pastel Space|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=loop6|filename=nostAlgic_loop6_100.ogg|speed=100}}",
+      "Map ID": "0048, 0050",
+      "VersionAdded": "}}"
+    },
+    "description": "The Peaceful Bus Stop is an area accessible from the Windmill Path in Juice Sea."
+  },
+  "49": {
+    "name": "Juice Sea",
+    "wiki": "https://yume.wiki/nostalgic/Juice_Sea",
+    "mapIds": [
+      20,
+      21,
+      49
+    ],
+    "metadata": {
+      "headercolor": "#ffd9e0",
+      "headerfontcolor": "#4600f4",
+      "image": "NostAlgic-Juice Sea.png",
+      "caption": "To the Nexus",
+      "Effects": "Fruit Knife",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Peaceful Bus Stop}}, {{Connection|Paper Plane World}}",
+      "RemovedConnections": "{{Connection|Needle Patchwork|is_removed=true}}",
+      "BGM": "{{BGM|title=loop14|filename=nostAlgic_loop14_100.ogg|speed=100}}, {{BGM|title=tookukara|filename=nostAlgic_tookukara_90.ogg|label=Windmill Path|speed=90}}",
+      "Map ID": "0020, 0021, 0049",
+      "VersionAdded": "0.01 }}"
+    },
+    "description": "The Juice Sea is an area accessible from the pink door with two crossed straws in the Nexus."
+  },
+  "50": {
+    "name": "Peaceful Bus Stop",
+    "wiki": "https://yume.wiki/nostalgic/Peaceful_Bus_Stop",
+    "mapIds": [
+      48,
+      50
+    ],
+    "metadata": {
+      "headercolor": "#d0fddc",
+      "headerfontcolor": "#0fc790",
+      "image": "nostalgic_pbs_entrance.png",
+      "NPCS": "Waiting Man",
+      "Connections": "{{Connection|Sleeping Flowers|one_way_type=NoReturn}}, {{Connection|Juice Sea}}",
+      "RemovedConnections": "{{Connection|Heaven Maze|is_removed=true}}, {{Connection|Pastel Space|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=loop6|filename=nostAlgic_loop6_100.ogg|speed=100}}",
+      "Map ID": "0048, 0050",
+      "VersionAdded": "}}"
+    },
+    "description": "The Peaceful Bus Stop is an area accessible from the Windmill Path in Juice Sea."
+  },
+  "51": {
+    "name": "Clock World",
+    "wiki": "https://yume.wiki/nostalgic/Clock_World",
+    "mapIds": [
+      2,
+      51,
+      56
+    ],
+    "metadata": {
+      "headercolor": "black",
+      "headerfontcolor": "white",
+      "image": "NostAlgic0.04 ClW1.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Fruit Tiles Path}}, {{Connection|Pink Seabed}}",
+      "RemovedConnections": "{{Connection|Bright School|is_removed=true}}",
+      "BGM": "{{BGM|title=chime1l|filename=NostAlgic_Chime1l_50.ogg|speed=50|label=0.03}} {{BGM|title=loop9|filename=NostAlgic_loop9_50.ogg|speed=50|label=0.03 (Calendar Room)}}, {{BGM|title=loop14|speed=50|label=0.03 (Stairs)}}, {{BGM|title=sutare|speed=100|label=0.04}}, {{BGM|title=b_088|speed=50|label=0.05}}, {{BGM|title=haikyo|speed=150|label=0.04 + 0.05 (Calendar Room)}}",
+      "Map ID": "0002, 0051, 0056",
+      "VersionAdded": "0.01",
+      "VersionRemoved": "0.06 }}"
+    },
+    "description": "The Clock World was an area accessible from the Nexus."
+  },
+  "52": {
+    "name": "Heaven Maze",
+    "wiki": "https://yume.wiki/nostalgic/Heaven_Maze",
+    "mapIds": [
+      52
+    ],
+    "metadata": {
+      "headercolor": "#ddfffa",
+      "headerfontcolor": "#03ba09",
+      "image": "NostAlgic0.03 HM1.png",
+      "Connections": "{{Connection|Peaceful Bus Stop}}, {{Connection|Fruit Tiles Path}}, {{Connection|Hat Aisle}}, {{Connection|Sleeping Flowers}}, {{Connection|Autumn Bricks World}}",
+      "BGM": "{{BGM|title=loop6|filename=nostAlgic_loop6_70.ogg|speed=70}}",
+      "Map ID": "0052",
+      "VersionRemoved": "0.04 }}"
+    },
+    "description": "Heaven Maze was an area accessible from Peaceful Bus Stop."
+  },
+  "53": {
+    "name": "Sleeping Flowers",
+    "wiki": "https://yume.wiki/nostalgic/Sleeping_Flowers",
+    "mapIds": [
+      22,
+      25,
+      53
+    ],
+    "metadata": {
+      "headercolor": "#99ffde",
+      "headerfontcolor": "#00e6e6",
+      "image": "nostalgic_sf_entrance.png",
+      "Effects": "Pillow & Nightcap",
+      "NPCS": "Butterfly Woman",
+      "Connections": "{{Connection|Peaceful Bus Stop|one_way_type=NoEntry}}, {{Connection|Sleeping Garden}}",
+      "RemovedConnections": "{{Connection|Azure Abode|is_removed=true}},",
+      "BGM": "{{BGM|title=loop15|filename=nostAlgic_loop15_70.ogg|speed=70}}, {{BGM|title=oyasumi|filename=nostAlgic_oyasumi_90.ogg|label=Tree of Dreams|speed=90}}",
+      "Map ID": "0022, 0025, 0053",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sleeping Flowers is an area accessible by taking the bus in the Peaceful Bus Stop."
+  },
+  "55": {
+    "name": "Star Dome",
+    "wiki": "https://yume.wiki/nostalgic/Star_Dome",
+    "mapIds": [
+      55,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#45fcb6",
+      "headerfontcolor": "#7575ff",
+      "image": "NostAlgicStarDome.png",
+      "caption": "To Glass Forest",
+      "Events": "Flying Comet",
+      "Connections": "{{Connection|Glass Forest}}",
+      "RemovedConnections": "{{Connection|Cold Forest|is_removed=true}}",
+      "BGM": "{{BGM|title=loop9|filename=loop9-70.ogg|speed=70}}",
+      "Map ID": "0055, 0060",
+      "VersionAdded": "}}"
+    },
+    "description": "The Star Dome is an area accessible from the painting in Glass Forest."
+  },
+  "56": {
+    "name": "Clock World",
+    "wiki": "https://yume.wiki/nostalgic/Clock_World",
+    "mapIds": [
+      2,
+      51,
+      56
+    ],
+    "metadata": {
+      "headercolor": "black",
+      "headerfontcolor": "white",
+      "image": "NostAlgic0.04 ClW1.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Fruit Tiles Path}}, {{Connection|Pink Seabed}}",
+      "RemovedConnections": "{{Connection|Bright School|is_removed=true}}",
+      "BGM": "{{BGM|title=chime1l|filename=NostAlgic_Chime1l_50.ogg|speed=50|label=0.03}} {{BGM|title=loop9|filename=NostAlgic_loop9_50.ogg|speed=50|label=0.03 (Calendar Room)}}, {{BGM|title=loop14|speed=50|label=0.03 (Stairs)}}, {{BGM|title=sutare|speed=100|label=0.04}}, {{BGM|title=b_088|speed=50|label=0.05}}, {{BGM|title=haikyo|speed=150|label=0.04 + 0.05 (Calendar Room)}}",
+      "Map ID": "0002, 0051, 0056",
+      "VersionAdded": "0.01",
+      "VersionRemoved": "0.06 }}"
+    },
+    "description": "The Clock World was an area accessible from the Nexus."
+  },
+  "58": {
+    "name": "Nursery Room",
+    "wiki": "https://yume.wiki/nostalgic/Nursery_Room",
+    "mapIds": [
+      47,
+      58
+    ],
+    "metadata": {
+      "headercolor": "#88fdd1",
+      "headerfontcolor": "#ffff99",
+      "image": "nostalgic_nr_entrance.png",
+      "Effects": "Fork",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Breakfast World}}, {{Connection|Garden Chair World|one_way_type=NoEntry}}",
+      "RemovedConnections": "{{Connection|Psychedelic Mirror World|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=夢で逢えたら|filename=nostAlgic_夢で逢えたら_90.ogg|speed-90}}",
+      "Map ID": "0047, 0058",
+      "VersionAdded": "}}"
+    },
+    "description": "The Nursery Room is an area accessible from the Four Cats Path in Garden Chair World."
+  },
+  "60": {
+    "name": "Star Dome",
+    "wiki": "https://yume.wiki/nostalgic/Star_Dome",
+    "mapIds": [
+      55,
+      60
+    ],
+    "metadata": {
+      "headercolor": "#45fcb6",
+      "headerfontcolor": "#7575ff",
+      "image": "NostAlgicStarDome.png",
+      "caption": "To Glass Forest",
+      "Events": "Flying Comet",
+      "Connections": "{{Connection|Glass Forest}}",
+      "RemovedConnections": "{{Connection|Cold Forest|is_removed=true}}",
+      "BGM": "{{BGM|title=loop9|filename=loop9-70.ogg|speed=70}}",
+      "Map ID": "0055, 0060",
+      "VersionAdded": "}}"
+    },
+    "description": "The Star Dome is an area accessible from the painting in Glass Forest."
+  },
+  "62": {
+    "name": "Pastel Space",
+    "wiki": "https://yume.wiki/nostalgic/Pastel_Space",
+    "mapIds": [
+      62
+    ],
+    "metadata": {
+      "headercolor": "#3366ff",
+      "headerfontcolor": "#fcfcfc",
+      "image": "nostalgic_ps_entrance.png",
+      "caption": "To the Clock Tower Restaurant",
+      "Effects": "Zero Gravity, Unicorn",
+      "NPCS": "Unicorn",
+      "Connections": "{{Connection|Clock Tower Restaurant}}, {{Connection|Tricolor Park}}",
+      "RemovedConnections": "{{Connection|Peaceful Bus Stop|one_way_type=NoEntry|is_removed=true}}",
+      "BGM": "{{BGM|title=時計星|filename=nostAlgic_時計星_80.ogg|speed=80}}",
+      "Map ID": "0062",
+      "VersionAdded": "}}"
+    },
+    "description": "Pastel Space is an area accessible by exiting the Orgel House in the Tricolor Park at night."
+  },
+  "63": {
+    "name": "Clock Tower Restaurant",
+    "wiki": "https://yume.wiki/nostalgic/Clock_Tower_Restaurant",
+    "mapIds": [
+      4,
+      63,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#3366ff",
+      "headerfontcolor": "#fff7c6",
+      "image": "nostalgic_ctr_entrance.png",
+      "caption": "To Pastel Space",
+      "NPCS": "Bell Woman",
+      "Connections": "{{Connection|Pastel Space}}, {{Connection|Confection World|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm_274|filename=nostAlgic_bgm_274_70.ogg|speed=70}}, {{BGM|title=kachikachi|filename=nostAlgic_kachikachi_100.ogg|label=Purple and Magenta Room|speed=100}}",
+      "Map ID": "0004, 0063, 0068",
+      "VersionAdded": "}}"
+    },
+    "description": "The Clock Tower Restaurant is an area accessible from the clock tower in Pastel Space."
+  },
+  "65": {
+    "name": "Arts and Crafts World",
+    "wiki": "https://yume.wiki/nostalgic/Arts_and_Crafts_World",
+    "mapIds": [
+      65,
+      75
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#B7B7E5",
+      "image": "NostAlgic0.03 AaCW.png",
+      "Connections": "{{Connection|Paper Plane World}}, {{Connection|Bright School}}",
+      "BGM": "None",
+      "Map ID": "0065, 0075",
+      "VersionRemoved": "0.04 }}"
+    },
+    "description": "The Arts and Crafts World was an area accessible from Paper Plane World. It was removed in version 0.04."
+  },
+  "66": {
+    "name": "Confection World",
+    "wiki": "https://yume.wiki/nostalgic/Confection_World",
+    "mapIds": [
+      66,
+      69
+    ],
+    "metadata": {
+      "headercolor": "#6a2c78",
+      "headerfontcolor": "#e2b7f4",
+      "image": "NA Confection World Preview.png",
+      "Effects": "Ribbon",
+      "Connections": "{{Connection|Clock Tower Restaurant|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=popopen2|filename=nostAlgic_popopen2_100.ogg|speed=100}}",
+      "Map ID": "0066, 0069",
+      "VersionAdded": "}}"
+    },
+    "description": "Confection World is an area accessible by interacting with an ant-covered confection in a secluded section of the Clock Tower Restaurant."
+  },
+  "68": {
+    "name": "Clock Tower Restaurant",
+    "wiki": "https://yume.wiki/nostalgic/Clock_Tower_Restaurant",
+    "mapIds": [
+      4,
+      63,
+      68
+    ],
+    "metadata": {
+      "headercolor": "#3366ff",
+      "headerfontcolor": "#fff7c6",
+      "image": "nostalgic_ctr_entrance.png",
+      "caption": "To Pastel Space",
+      "NPCS": "Bell Woman",
+      "Connections": "{{Connection|Pastel Space}}, {{Connection|Confection World|one_way_type=NoReturn}}",
+      "BGM": "{{BGM|title=bgm_274|filename=nostAlgic_bgm_274_70.ogg|speed=70}}, {{BGM|title=kachikachi|filename=nostAlgic_kachikachi_100.ogg|label=Purple and Magenta Room|speed=100}}",
+      "Map ID": "0004, 0063, 0068",
+      "VersionAdded": "}}"
+    },
+    "description": "The Clock Tower Restaurant is an area accessible from the clock tower in Pastel Space."
+  },
+  "69": {
+    "name": "Confection World",
+    "wiki": "https://yume.wiki/nostalgic/Confection_World",
+    "mapIds": [
+      66,
+      69
+    ],
+    "metadata": {
+      "headercolor": "#6a2c78",
+      "headerfontcolor": "#e2b7f4",
+      "image": "NA Confection World Preview.png",
+      "Effects": "Ribbon",
+      "Connections": "{{Connection|Clock Tower Restaurant|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=popopen2|filename=nostAlgic_popopen2_100.ogg|speed=100}}",
+      "Map ID": "0066, 0069",
+      "VersionAdded": "}}"
+    },
+    "description": "Confection World is an area accessible by interacting with an ant-covered confection in a secluded section of the Clock Tower Restaurant."
+  },
+  "70": {
+    "name": "Sleeping Garden",
+    "wiki": "https://yume.wiki/nostalgic/Sleeping_Garden",
+    "mapIds": [
+      70
+    ],
+    "metadata": {
+      "headercolor": "#a0ff33",
+      "headerfontcolor": "#50d9d9",
+      "image": "nostalgic_sleeping_garden_cliff.png",
+      "Effects": "Tree",
+      "Connections": "{{Connection|Sleeping Flowers}}",
+      "BGM": "{{BGM|title=bedin|filename=nostAlgic_bedin_50.ogg|speed=50}}",
+      "Map ID": "0070",
+      "VersionAdded": "}}"
+    },
+    "description": "The Sleeping Garden is an area accessible by passing between the plant arch in the day version of Sleeping Flowers."
+  },
+  "71": {
+    "name": "Fruit Tiles Path",
+    "wiki": "https://yume.wiki/nostalgic/Fruit_Tiles_Path",
+    "mapIds": [
+      71,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#424242",
+      "headerfontcolor": "#555FE6",
+      "image": "NostAlgic0.04 FTM1.png",
+      "Effects": "Fruit Knife",
+      "NPCS": "Fruit Heads",
+      "Connections": "{{Connection|Clock World|one_way_type=NoEntry}}, {{Connection|Paper Plane World|one_way_type=NoReturn}}",
+      "RemovedConnections": "{{Connection|Heaven Maze|is_removed=true}}",
+      "BGM": "{{BGM|title=loop9|speed=50|label=0.03}}, {{BGM|title=haikyo|filename=NostAlgic0point04_haikyo_150.ogg|speed=150|label=0.04 + 0.05}}",
+      "Map ID": "0071, 0072",
+      "VersionRemoved": "0.06 }}"
+    },
+    "description": "Fruit Tiles Path was an area accessible from the Calendar Room in Clock World."
+  },
+  "72": {
+    "name": "Fruit Tiles Path",
+    "wiki": "https://yume.wiki/nostalgic/Fruit_Tiles_Path",
+    "mapIds": [
+      71,
+      72
+    ],
+    "metadata": {
+      "headercolor": "#424242",
+      "headerfontcolor": "#555FE6",
+      "image": "NostAlgic0.04 FTM1.png",
+      "Effects": "Fruit Knife",
+      "NPCS": "Fruit Heads",
+      "Connections": "{{Connection|Clock World|one_way_type=NoEntry}}, {{Connection|Paper Plane World|one_way_type=NoReturn}}",
+      "RemovedConnections": "{{Connection|Heaven Maze|is_removed=true}}",
+      "BGM": "{{BGM|title=loop9|speed=50|label=0.03}}, {{BGM|title=haikyo|filename=NostAlgic0point04_haikyo_150.ogg|speed=150|label=0.04 + 0.05}}",
+      "Map ID": "0071, 0072",
+      "VersionRemoved": "0.06 }}"
+    },
+    "description": "Fruit Tiles Path was an area accessible from the Calendar Room in Clock World."
+  },
+  "73": {
+    "name": "Full Moon Desert",
+    "wiki": "https://yume.wiki/nostalgic/Full_Moon_Desert",
+    "mapIds": [
+      16,
+      73
+    ],
+    "metadata": {
+      "headercolor": "#322346",
+      "headerfontcolor": "#f7fba8",
+      "image": "NostAlgic-Full Moon Desert.png",
+      "Connections": "{{Connection|Nexus}}, {{Connection|Clock Giant's House}}",
+      "BGM": "{{BGM|title=sabaku|filename=nostAlgic_sabaku_100.ogg|speed=100}}, {{BGM|title=ambient7|filename=nostAlgic_ambient7_70.ogg|label=Shining Passage|speed=70}}",
+      "Map ID": "0016, 0073",
+      "VersionAdded": "0.07 }}"
+    },
+    "description": "The Full Moon Desert is an area accessible from the dark blue door with a moon in the Nexus."
+  },
+  "74": {
+    "name": "Breakfast World",
+    "wiki": "https://yume.wiki/nostalgic/Breakfast_World",
+    "mapIds": [
+      6,
+      74
+    ],
+    "metadata": {
+      "headercolor": "#fef1e2",
+      "headerfontcolor": "#d08617",
+      "image": "nostalgic_bw_entrance.png",
+      "caption": "To the Nursery Room",
+      "Effects": "Fry Pan, Cow Hat",
+      "NPCS": "Chicks, Cow",
+      "Connections": "{{Connection|Nursery Room}}",
+      "BGM": "{{BGM|title=tamago|filename=nostAlgic_tamago_100.ogg|speed=100}}, {{BGM|title=radio3|filename=nostAlgic_radio3_100.ogg|label=Milk Room|speed=100}}, {{BGM|title=radio2|filename=nostAlgic_radio2_100.ogg|label=Milk Room|speed=100}}, {{BGM|title=radio|filename=nostAlgic_radio_100.ogg|label=Milk Room|speed=100}}",
+      "Map ID": "0006, 0074",
+      "VersionAdded": "0.06 }}"
+    },
+    "description": "The Breakfast World is an area accessible from the Easter egg in the Nursery Room."
+  },
+  "75": {
+    "name": "Christmas World",
+    "wiki": "https://yume.wiki/nostalgic/Christmas_World",
+    "mapIds": [
+      75
+    ],
+    "metadata": {
+      "headercolor": "#e3faff",
+      "headerfontcolor": "#a71b41",
+      "image": "NostAlgic-Christmas World.png",
+      "Connections": "{{Connection|Psychedelic Mirror World|one_way_type=NoReturn}}, {{Connection|Pink Seabed}}",
+      "BGM": "{{BGM|title=christmas-old1|filename=nostAlgic_christmas-old1_90.ogg|speed=90}}",
+      "Map ID": "0075",
+      "VersionAdded": "0.08 }}"
+    },
+    "description": "Christmas World is an area accessible from the Pink Seabed at the peak of the Sunflower Passage."
+  },
+  "76": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "77": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "78": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "79": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "80": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "81": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "82": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "83": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "84": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "85": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "86": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "87": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "88": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "89": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "90": {
+    "name": "Bright School",
+    "wiki": "https://yume.wiki/nostalgic/Bright_School",
+    "mapIds": [
+      69,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90
+    ],
+    "metadata": {
+      "headercolor": "white",
+      "headerfontcolor": "#8bfacb",
+      "image": "NostAlgic0.03 BS1.png",
+      "Effects": "School Uniform",
+      "Events": "The Flight",
+      "NPCS": "School Children",
+      "Connections": "{{Connection|Clock World}}",
+      "RemovedConnections": "{{Connection|Arts and Crafts World|is_removed=true}}",
+      "BGM": "{{BGM|title=ChaimA@11|filename=NostAlgic_ChaimA@11_50.ogg|speed=50|label=0.03}}",
+      "Map ID": "0069, 0076, 0077, 0078, 0079, 0080, 0081, 0082, 0083, 0084, 0085, 0086, 0087, 0088, 0089, 0090",
+      "VersionRemoved": "0.05 }}"
+    },
+    "description": "Bright School was an area accessible from Clock World."
+  },
+  "92": {
+    "name": "Needle Patchwork",
+    "wiki": "https://yume.wiki/nostalgic/Needle_Patchwork",
+    "mapIds": [
+      92,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#0000eb",
+      "headerfontcolor": "#ff4dff",
+      "image": "NostAlgic0.03 NP1.png",
+      "NPCS": "Patchwork Girl",
+      "Connections": "{{Connection|Juice Sea}}",
+      "BGM": "{{BGM|title=Now_Loading|speed=50}}, {{BGM|title=Midnight|speed=100|label=Patchwork Girl's room}}",
+      "Map ID": "0092, 0093",
+      "VersionRemoved": "0.04 }}"
+    },
+    "description": "Needle Patchwork was an area accessible from the two syringes in Juice Sea."
+  },
+  "93": {
+    "name": "Needle Patchwork",
+    "wiki": "https://yume.wiki/nostalgic/Needle_Patchwork",
+    "mapIds": [
+      92,
+      93
+    ],
+    "metadata": {
+      "headercolor": "#0000eb",
+      "headerfontcolor": "#ff4dff",
+      "image": "NostAlgic0.03 NP1.png",
+      "NPCS": "Patchwork Girl",
+      "Connections": "{{Connection|Juice Sea}}",
+      "BGM": "{{BGM|title=Now_Loading|speed=50}}, {{BGM|title=Midnight|speed=100|label=Patchwork Girl's room}}",
+      "Map ID": "0092, 0093",
+      "VersionRemoved": "0.04 }}"
+    },
+    "description": "Needle Patchwork was an area accessible from the two syringes in Juice Sea."
+  },
+  "94": {
+    "name": "Pink Seabed",
+    "wiki": "https://yume.wiki/nostalgic/Pink_Seabed",
+    "mapIds": [
+      94,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#f5a6ff",
+      "headerfontcolor": "#a443ff",
+      "image": "NostAlgic-Pink Seabed.png",
+      "Effects": "Camera",
+      "Connections": "{{Connection|Christmas World}}, {{Connection|Glass Forest}}",
+      "RemovedConnections": "{{Connection|Vegetable Farm|one_way_type=NoReturn|is_removed=true}}, {{Connection|Bright School|is_removed=true}}, {{Connection|Mirror World|one_way_type=NoReturn|is_removed=true}}, {{Connection|Waving Hands World|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=ambient6|filename=nostAlgic_ambient6_100.ogg|speed=100}}, {{BGM|title=tookukara|filename=nostAlgic_tookukara_80.ogg|label=Sunflower Passage|speed=80}}",
+      "Map ID": "0094, 0097",
+      "VersionAdded": "0.03 }}"
+    },
+    "description": "The Pink Seabed is an area accessible by going through the pair of tentacles in Glass Forest."
+  },
+  "97": {
+    "name": "Pink Seabed",
+    "wiki": "https://yume.wiki/nostalgic/Pink_Seabed",
+    "mapIds": [
+      94,
+      97
+    ],
+    "metadata": {
+      "headercolor": "#f5a6ff",
+      "headerfontcolor": "#a443ff",
+      "image": "NostAlgic-Pink Seabed.png",
+      "Effects": "Camera",
+      "Connections": "{{Connection|Christmas World}}, {{Connection|Glass Forest}}",
+      "RemovedConnections": "{{Connection|Vegetable Farm|one_way_type=NoReturn|is_removed=true}}, {{Connection|Bright School|is_removed=true}}, {{Connection|Mirror World|one_way_type=NoReturn|is_removed=true}}, {{Connection|Waving Hands World|one_way_type=NoReturn|is_removed=true}}",
+      "BGM": "{{BGM|title=ambient6|filename=nostAlgic_ambient6_100.ogg|speed=100}}, {{BGM|title=tookukara|filename=nostAlgic_tookukara_80.ogg|label=Sunflower Passage|speed=80}}",
+      "Map ID": "0094, 0097",
+      "VersionAdded": "0.03 }}"
+    },
+    "description": "The Pink Seabed is an area accessible by going through the pair of tentacles in Glass Forest."
+  },
+  "99": {
+    "name": "Mirror World",
+    "wiki": "https://yume.wiki/nostalgic/Mirror_World",
+    "mapIds": [
+      99
+    ],
+    "metadata": {
+      "headercolor": "#D1D5F5",
+      "headerfontcolor": "#A881D4",
+      "image": "NostAlgic0.06 MW.png",
+      "Connections": "{{Connection|Pink Seabed|one_way_type=NoEntry}}, {{Connection|Psychedelic Mirror World|one_way_type=NoReturn}}",
+      "RemovedConnections": "{{Connection|Wavy Mirror Hallway|is_removed=true}}",
+      "BGM": "{{BGM|title=nostAlgic2|speed=100|label=0.04 + 0.05}}, {{BGM|title=haikyo|speed=150|label=0.06}}",
+      "Map ID": "0099",
+      "VersionRemoved": "0.07 }}"
+    },
+    "description": "The Mirror World was an area accessible from the Pink Seabed. It was removed in version 0.07."
+  },
+  "100": {
+    "name": "Wavy Mirror Hallway",
+    "wiki": "https://yume.wiki/nostalgic/Wavy_Mirror_Hallway",
+    "mapIds": [
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#26ffef",
+      "headerfontcolor": "white",
+      "image": "NostAlgic0.03 WMH1.png",
+      "Effects": "Long Hair",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Mirror World}}",
+      "Map ID": "0100, 0101",
+      "VersionRemoved": "0.04 }}"
+    },
+    "description": "Wavy Mirror Hallway was an area accessible from Mirror World."
+  },
+  "101": {
+    "name": "Wavy Mirror Hallway",
+    "wiki": "https://yume.wiki/nostalgic/Wavy_Mirror_Hallway",
+    "mapIds": [
+      100,
+      101
+    ],
+    "metadata": {
+      "headercolor": "#26ffef",
+      "headerfontcolor": "white",
+      "image": "NostAlgic0.03 WMH1.png",
+      "Effects": "Long Hair",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Mirror World}}",
+      "Map ID": "0100, 0101",
+      "VersionRemoved": "0.04 }}"
+    },
+    "description": "Wavy Mirror Hallway was an area accessible from Mirror World."
+  },
+  "102": {
+    "name": "Vegetable Farm",
+    "wiki": "https://yume.wiki/nostalgic/Vegetable_Farm",
+    "mapIds": [
+      102
+    ],
+    "metadata": {
+      "headercolor": "#FFD0FF",
+      "headerfontcolor": "#95C7E6",
+      "image": "nostAlgic0.03 VF1.png",
+      "Effects": "Ribbon",
+      "Connections": "{{Connection|Pink Seabed|one_way_type=NoEntry}}",
+      "BGM": "{{BGM|title=loop15|speed=50}}",
+      "Map ID": "0102",
+      "VersionRemoved": "0.04 }}"
+    },
+    "description": "Vegetable Farm was an area accessible from the turquoise room in Pink Seabed."
+  },
+  "105": {
+    "name": "Scarred Mirror World",
+    "wiki": "https://yume.wiki/nostalgic/Scarred_Mirror_World",
+    "mapIds": [
+      105,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#ffebd7",
+      "headerfontcolor": "#c30014",
+      "image": "NostAlgic-Scarred Mirror World.png",
+      "Effects": "Carnation",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Psychedelic Mirror World|one_way_type=NoEntry}}",
+      "BGM": "None",
+      "Map ID": "0105, 0109",
+      "VersionAdded": "}}"
+    },
+    "description": "The Scarred Mirror World is an area accessible from the rotting book in Psychedelic Mirror World."
+  },
+  "108": {
+    "name": "Psychedelic Mirror World",
+    "wiki": "https://yume.wiki/nostalgic/Psychedelic_Mirror_World",
+    "mapIds": [
+      108
+    ],
+    "metadata": {
+      "headercolor": "#6699ff",
+      "headerfontcolor": "#bfffff",
+      "image": "NostAlgic-Psychedelic Mirror World.png",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Scarred Mirror World|one_way_type=NoReturn}}, {{Connection|Christmas World|one_way_type=NoEntry}}",
+      "RemovedConnections": "{{Connection|Waving Hands World|one_way_type=NoEntry|is_removed=true}}, {{Connection|Nursery Room|one_way_type=NoEntry|is_removed=true}}",
+      "BGM": "{{BGM|title=夢で逢えたら|filename=nostAlgic_夢で逢えたら_90.ogg|speed=90}}",
+      "Map ID": "0108",
+      "VersionAdded": "0.04 }}"
+    },
+    "description": "The Psychedelic Mirror World is an area accessible from the house with a lit window in Christmas World."
+  },
+  "109": {
+    "name": "Scarred Mirror World",
+    "wiki": "https://yume.wiki/nostalgic/Scarred_Mirror_World",
+    "mapIds": [
+      105,
+      109
+    ],
+    "metadata": {
+      "headercolor": "#ffebd7",
+      "headerfontcolor": "#c30014",
+      "image": "NostAlgic-Scarred Mirror World.png",
+      "Effects": "Carnation",
+      "NPCS": "Mother",
+      "Connections": "{{Connection|Psychedelic Mirror World|one_way_type=NoEntry}}",
+      "BGM": "None",
+      "Map ID": "0105, 0109",
+      "VersionAdded": "}}"
+    },
+    "description": "The Scarred Mirror World is an area accessible from the rotting book in Psychedelic Mirror World."
+  }
+}
