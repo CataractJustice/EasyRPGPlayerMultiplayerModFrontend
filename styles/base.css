@@ -364,8 +364,7 @@ html.light #theme-toggle .theme-icon--dark {
 .footer-menu-toggle {
 	margin: 0px;
 	padding: 0px;
-	font-size: 32px;
-	line-height: 1;
+	font-size: 24px;
 	background: none !important;
 	border: none !important;
 	outline: none !important;
