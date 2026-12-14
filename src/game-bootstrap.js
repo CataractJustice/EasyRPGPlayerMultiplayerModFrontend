@@ -28,6 +28,7 @@ import { AccountSpriteSync } from "./account-sync.js";
 import { ScreenshotsController } from "./screenshots.js";
 import { createMultiplayerApi, forwardChatMessage, forwardName, forwardStartTrackingPlayer, forwardStopTrackingPlayer } from "./multiplayer-api.js";
 import { setupIntegratedChat } from "./integrated-chat.js";
+import { setupChatFocusKeys } from "./chat-focus.js";
 import { setSystemImageStyles } from "./system-theme.js";
 
 import { initPlayerIframe, whenPlayerReady } from "./game-player.js";
@@ -870,6 +871,16 @@ const trackedPlayers = new Set();
 		if (integratedChatEnabled) {
 			initIntegratedChat(playerFrame, chat);
 		}
+		// Tab toggles between the game and the chat (with the in-game chat the player handles the game side)
+		const chatFocus = setupChatFocusKeys({
+			playerFrame,
+			integrated: integratedChatEnabled,
+			elements: {
+				usernamePrompt: document.getElementById("username-prompt"),
+				usernameInput: document.getElementById("username-input"),
+			},
+		});
+		whenPlayerReady(playerFrame, chatFocus.onPlayerReady);
 		chat.showIntroductionMessagesIfEnabled();
 	}
 

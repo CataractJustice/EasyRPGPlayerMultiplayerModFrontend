@@ -93,6 +93,7 @@ export class ChatController {
 
 		this.#elements.chatForm.addEventListener("submit", (event) => this.#onSubmit(event));
 		this.#elements.chatInput.addEventListener("keydown", (event) => this.#onInputKeyDown(event));
+		this.#elements.chatInput.addEventListener("input", () => this.#reportTyping());
 		this.#elements.chatScopeToggle?.addEventListener("click", () => this.toggleScope());
 		this.#elements.showGlobalToggle?.addEventListener("change", () => {
 			this.#showGlobal = this.#elements.showGlobalToggle.checked;
@@ -508,9 +509,25 @@ export class ChatController {
 		}
 
 		this.#elements.chatInput.value = "";
+		this.#reportTyping();
 		this.#elements.chatInput.focus();
 		// Show the conversation again, the own message arrives at the bottom
 		this.#scroller.scrollToBottom();
+	}
+
+	/**
+	 * Tells the game when the player is typing a message, which shows the typing
+	 * bubble above their character (and to the others). Commands don't count.
+	 * Does nothing with a player that doesn't have the typing bubble.
+	 */
+	#reportTyping() {
+		const player = document.getElementById("Player")?.contentWindow?.easyrpgPlayer;
+		const text = this.#elements.chatInput.value.trim();
+		if (text && !text.startsWith("/")) {
+			player?.notifyOwnTyping?.();
+		} else {
+			player?.stopOwnTyping?.();
+		}
 	}
 
 	#onInputKeyDown(event) {

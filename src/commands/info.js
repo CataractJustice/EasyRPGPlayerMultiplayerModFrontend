@@ -2,6 +2,7 @@ export const INTRODUCTION_MESSAGES = [
 	"Type `/help` to show a list of commands.",
 	"Type `/info-messages <on|off>` to toggle introduction messages.",
 	"Type `/info` to show informational messages.",
+	"Press `Tab` to focus the chat and start typing, and press `Tab` again to go back to the game.",
 	"You can add `?integrated-chat` to the URL to enable in-game chat.",
 	"You can add `?test-play` to the URL to enable debug features.",
 	"Press and hold `F` for 3x speed or `G` for 10x speed.",
