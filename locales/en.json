@@ -58,6 +58,7 @@
 	"chat.scope.local": "[L]",
 	"chat.scope.title.global": "Global chat (click to switch to local, or start a message with ! to send it to global)",
 	"chat.scope.title.local": "Local chat (click to switch to global, or start a message with ! to send it to global)",
+	"chat.rateLimited": "You are sending messages too fast, wait {seconds} s.",
 	"chat.author.unknown": "Unknown",
 	"chat.map.wiki.title": "View {name} on the wiki",
 	"chat.capture.show": "Show screenshot",

@@ -487,6 +487,9 @@ export class ChatController {
 
 		let message = this.#elements.chatInput.value.trim();
 		let isGlobal = this.#isGlobal;
+		if (!message.startsWith("/") && this.#tooFastToSend(message)) {
+			return;
+		}
 		if (message.startsWith("/")) {
 			handleChatCommand(message, {
 				showMessage: (line) => this.receiveSystemMessage(line),
@@ -513,6 +516,22 @@ export class ChatController {
 		this.#elements.chatInput.focus();
 		// Show the conversation again, the own message arrives at the bottom
 		this.#scroller.scrollToBottom();
+	}
+
+	/**
+	 * Chat is limited in messages (a burst of 8, then one more every 10 seconds)
+	 * and in characters (1500, then 24 more every second). When the message
+	 * doesn't fit, says how long to wait and keeps the typed text so it can be
+	 * sent a moment later. The game does the counting.
+	 */
+	#tooFastToSend(message) {
+		const withoutScope = message.startsWith("!") ? message.slice(1).trim() : message;
+		if (!withoutScope) return false;
+		const player = document.getElementById("Player")?.contentWindow?.easyrpgPlayer;
+		const wait = player?.getChatCooldownSeconds?.(Array.from(withoutScope).length) ?? 0;
+		if (!(wait > 0)) return false;
+		this.receiveSystemMessage(t("chat.rateLimited", { seconds: Math.max(1, Math.ceil(wait)) }));
+		return true;
 	}
 
 	/**
