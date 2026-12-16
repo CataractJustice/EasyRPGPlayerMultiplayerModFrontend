@@ -186,7 +186,11 @@ EasyRPGMultiplayer.setMapIdStatus(id)
 
 EasyRPGMultiplayer.receiveMessage(data)
   Appends a message to the chat log.
-  Expected shape: { author: string, message: string, mapId: number }
+  Expected shape: { author: string, message: string, mapId: number,
+                    isGlobal?: boolean, authorId?: string }
+  When authorId (the author's account id) is present, the display name is
+  loaded from the server (cached) by id and used instead of author; author
+  is the fallback when the id cannot be resolved.
 
 EasyRPGMultiplayer.clearMessages()
   Removes all messages from the chat log.

@@ -7,6 +7,7 @@ import { t } from "./i18n.js";
 import { EmojiRegistry, appendMessageWithEmojis } from "./emojis.js";
 import { EmojiPickerController } from "./emoji-picker.js";
 import { upgradeChatInputElement } from "./chat-input.js";
+import { fetchUsernameById } from "./api-users.js";
 import { handleChatCommand, showIntroductionMessagesIfEnabled as showEnabledIntroductionMessages } from "./commands/index.js";
 
 // Pixels the message log scrolls per Up/Down key press in the chat input
@@ -14,6 +15,23 @@ const ARROW_SCROLL_STEP = 40;
 
 // Regex to match capture references: [14-char-alphanumeric]
 const CAPTURE_REF_REGEX = /^\[([A-Za-z0-9]{14})\]$/;
+
+/**
+ * Normalize an author id coming from the game/server to a lookup key.
+ *
+ * Ids are 64-bit account ids, so they may arrive as a string or (lossily)
+ * as a number. Zero/empty means "no author" (e.g. system messages).
+ *
+ * @param {*} authorId
+ * @returns {string|null}
+ */
+function normalizeAuthorId(authorId) {
+	if (authorId == null) {
+		return null;
+	}
+	const id = String(authorId).trim();
+	return id === "" || id === "0" ? null : id;
+}
 
 /**
  * Chat UI controller.
@@ -38,6 +56,7 @@ export class ChatController {
 	#selfUsername = null;
 	#selfAccountId = null;
 	#onBanAuthor = null;
+	#getUsernameById = null;
 
 	/** Optional observers, used to mirror the chat into the in-game (integrated) chat */
 	onMessageDisplayed = null;
@@ -62,10 +81,16 @@ export class ChatController {
 	 * @param {boolean} [options.richInput=true]
 	 * @param {boolean} [options.enableEmojis=true]
 	 * @param {EmojiRegistry} [options.emojiRegistry]
+	 * @param {Function} [options.getUsernameById] - Look up a user by account
+	 *   id; defaults to the cached server lookup in api-users.js. Used to
+	 *   resolve a chat message's authorId to a display name.
 	 */
 	constructor(elements, onSend, options = {}) {
 		this.#elements = { ...elements };
 		this.#onSend = onSend;
+		this.#getUsernameById = typeof options.getUsernameById === "function"
+			? options.getUsernameById
+			: fetchUsernameById;
 		this.#emojiRegistry = options.emojiRegistry ?? new EmojiRegistry();
 		void this.#emojiRegistry.load();
 
@@ -173,7 +198,7 @@ export class ChatController {
 		for (const btn of this.#elements.chatMessages.querySelectorAll(".message-ban-btn")) {
 			const msg = btn.closest(".chat-message");
 			const author = msg?.dataset.author || "";
-			const accountId = msg?.dataset.accountId || "";
+			const accountId = msg?.dataset.accountId || msg?.dataset.authorId || "";
 			const isSelf = (this.#selfAccountId && accountId && String(this.#selfAccountId) === accountId)
 				|| (this.#selfUsername && author && this.#selfUsername === author);
 			btn.hidden = !!isSelf;
@@ -193,17 +218,57 @@ export class ChatController {
 		input.focus();
 	}
 
+	/**
+	 * Resolve an author id to a display name via the (cached) account
+	 * lookup, falling back to `fallback` (the nametag carried by the
+	 * message) when there is no id, the lookup fails, or the account has
+	 * no username yet (e.g. an unnamed guest).
+	 *
+	 * @param {string|null} authorId - Normalized author/account id.
+	 * @param {string|null} fallback - Name to use when unresolved.
+	 * @returns {Promise<string|null>}
+	 */
+	async #resolveAuthorName(authorId, fallback) {
+		if (!authorId) {
+			return fallback;
+		}
+		try {
+			const user = await this.#getUsernameById(authorId);
+			if (typeof user?.username === "string" && user.username !== "") {
+				return user.username;
+			}
+		} catch {
+			// Unknown id / server error: keep the fallback name.
+		}
+		return fallback;
+	}
+
 	async receiveMessage(data) {
 		if (!data || typeof data.message !== "string") {
 			return;
 		}
 
 		const isGlobal = !!data.isGlobal;
+		// authorId is the author's account id; accountId is the legacy name
+		// for the same id. Resolve it to a display name (server/cache),
+		// falling back to the nametag the sender carried (data.author).
+		const authorId = normalizeAuthorId(data.authorId ?? data.accountId);
+		const fallbackAuthor = typeof data.author === "string" && data.author !== "" ? data.author : null;
+		const [location, authorName] = await Promise.all([
+			isGlobal
+				? getMapLocationByGameIdAndMapId(getGameName(), data.mapId)
+				: null,
+			this.#resolveAuthorName(authorId, fallbackAuthor),
+		]);
+
 		const messageElement = document.createElement("div");
 		messageElement.className = `chat-message ${isGlobal ? "chat-message--global" : "chat-message--local"}`;
 		messageElement.dataset.global = String(isGlobal);
-		if (data.author) {
-			messageElement.dataset.author = data.author;
+		if (authorId) {
+			messageElement.dataset.authorId = authorId;
+		}
+		if (authorName) {
+			messageElement.dataset.author = authorName;
 		}
 		if (data.accountId != null) {
 			messageElement.dataset.accountId = String(data.accountId);
@@ -219,13 +284,9 @@ export class ChatController {
 
 		const authorElement = document.createElement("span");
 		authorElement.className = "message-author";
-		authorElement.textContent = data.author || t("chat.author.unknown");
+		authorElement.textContent = authorName || t("chat.author.unknown");
 
 		metaElement.append(scopeElement, authorElement);
-
-		const location = isGlobal
-			? await getMapLocationByGameIdAndMapId(getGameName(), data.mapId)
-			: null;
 
 		if (location?.name) {
 			const mapElement = document.createElement("a");
@@ -254,19 +315,20 @@ export class ChatController {
 
 		metaElement.append(timeElement);
 
-		if (data.author || data.accountId != null) {
+		if (authorName || authorId || data.accountId != null) {
 			const banButton = document.createElement("button");
 			banButton.type = "button";
 			banButton.className = "message-ban-btn";
 			banButton.textContent = t("ban.button");
-			banButton.title = t("ban.buttonTitle", { name: data.author || String(data.accountId) });
-			const isSelf = (this.#selfAccountId && data.accountId != null && String(this.#selfAccountId) === String(data.accountId))
-				|| (this.#selfUsername && data.author && this.#selfUsername === data.author);
+			banButton.title = t("ban.buttonTitle", { name: authorName || authorId || String(data.accountId) });
+			const isSelf = (this.#selfAccountId && authorId && String(this.#selfAccountId) === authorId)
+				|| (this.#selfAccountId && data.accountId != null && String(this.#selfAccountId) === String(data.accountId))
+				|| (this.#selfUsername && authorName && this.#selfUsername === authorName);
 			banButton.hidden = !!isSelf;
 			banButton.addEventListener("click", () => {
 				this.#onBanAuthor?.({
-					username: data.author || null,
-					accountId: data.accountId ?? null
+					username: authorName || null,
+					accountId: data.accountId ?? authorId
 				});
 			});
 			metaElement.append(banButton);
