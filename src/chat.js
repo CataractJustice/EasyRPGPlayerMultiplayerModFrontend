@@ -33,6 +33,14 @@ function normalizeAuthorId(authorId) {
 	return id === "" || id === "0" ? null : id;
 }
 
+export function isCurrentUserMessageName(authorId, fallback, username, previousAccountIds) {
+	return !!authorId
+		&& !!fallback
+		&& !!username
+		&& fallback === username
+		&& previousAccountIds.has(authorId);
+}
+
 /**
  * Chat UI controller.
  *
@@ -55,6 +63,7 @@ export class ChatController {
 	#canModerate = false;
 	#selfUsername = null;
 	#selfAccountId = null;
+	#previousSelfAccountIds = new Set();
 	#onBanAuthor = null;
 	#getUsernameById = null;
 
@@ -187,7 +196,12 @@ export class ChatController {
 	setModeration({ enabled, selfUsername = null, selfAccountId = null, onBan = null } = {}) {
 		this.#canModerate = !!enabled;
 		this.#selfUsername = selfUsername ?? null;
-		this.#selfAccountId = selfAccountId ?? null;
+		const nextSelfAccountId = normalizeAuthorId(selfAccountId);
+		const previousSelfAccountId = normalizeAuthorId(this.#selfAccountId);
+		if (previousSelfAccountId && previousSelfAccountId !== nextSelfAccountId) {
+			this.#previousSelfAccountIds.add(previousSelfAccountId);
+		}
+		this.#selfAccountId = nextSelfAccountId;
 		if (typeof onBan === "function") {
 			this.#onBanAuthor = onBan;
 		}
@@ -230,6 +244,14 @@ export class ChatController {
 	 */
 	async #resolveAuthorName(authorId, fallback) {
 		if (!authorId) {
+			return fallback;
+		}
+		if (isCurrentUserMessageName(
+			authorId,
+			fallback,
+			this.#selfUsername,
+			this.#previousSelfAccountIds
+		)) {
 			return fallback;
 		}
 		try {
