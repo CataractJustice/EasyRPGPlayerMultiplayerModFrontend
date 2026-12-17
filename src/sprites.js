@@ -92,8 +92,10 @@ export async function createAnimatedSprite(
 
     container.appendChild(canvas);
 
+    const WALK_FRAMES = [1, 0, 1, 2];
     let direction = 0;
-let frame = 0;
+    let walkStep = 0;
+    let frame = WALK_FRAMES[walkStep];
 
 let lastFrameTime = 0;
 let lastDirectionTime = 0;
@@ -130,7 +132,8 @@ function animate(timestamp) {
     }
 
     if (timestamp - lastFrameTime >= frameDuration) {
-        frame = (frame + 1) % 3;
+        walkStep = (walkStep + 1) % WALK_FRAMES.length;
+        frame = WALK_FRAMES[walkStep];
         lastFrameTime = timestamp;
     }
 
