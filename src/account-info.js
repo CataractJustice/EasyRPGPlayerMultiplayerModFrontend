@@ -55,6 +55,7 @@ export function updateAccountInfoDialog(auth) {
 		profileLink.href = auth.accountId
 			? `/account/${encodeURIComponent(auth.accountId)}`
 			: "/account";
+		profileLink.target = "_blank"
 	}
 
 	loadAccountPlaytime(auth);

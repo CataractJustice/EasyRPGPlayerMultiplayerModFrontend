@@ -1,5 +1,7 @@
 import { authService } from "./auth-service.js";
 import { authSession } from "./auth-session.js";
+import { invalidateUsernameById } from "../api-users.js";
+
 import { t } from "../i18n.js";
 
 export class AuthController {
@@ -177,13 +179,18 @@ export class AuthController {
 			return;
 		}
 
-		const result = await authSession.updateGuestUsername(username);
+		const saved = await authService.setGuestUsername(authSession.guestUuid, username);
+		if (!saved.success) {
+			this.#elements.usernameError.textContent = saved.error || t("auth.usernameSetFailed");
+			return;
+		}
+
+		const result = await authSession.updateGuestUsername(saved.username || username);
 		if (!result.success) {
 			this.#elements.usernameError.textContent = result.error || t("auth.usernameSetFailed");
 			return;
 		}
-
-		await authService.setGuestUsername(authSession.guestUuid, username);
+		invalidateUsernameById(authSession.accountId);
 
 		this.#showChat();
 		this.#enableChat();
@@ -225,6 +232,8 @@ export class AuthController {
 		const result = await authService.login(username, password);
 		if (result.success) {
 			authSession.setUser(result);
+			this.#showChat();
+			this.#enableChat();
 			this.#updateUserInfoName();
 			this.#notify(authSession.buildAuthResult(true));
 			return { success: true };
