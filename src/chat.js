@@ -52,7 +52,7 @@ export function isCurrentUserMessageName(authorId, fallback, username, previousA
  * Up/Down in the chat input.
  */
 export class ChatController {
-	#isGlobal = false;
+	#isGlobal = true;
 	#showGlobal = true;
 	#elements = {};
 	#onSend = null;
@@ -89,6 +89,7 @@ export class ChatController {
 	 * @param {Object} [options]
 	 * @param {boolean} [options.richInput=true]
 	 * @param {boolean} [options.enableEmojis=true]
+	 * @param {boolean} [options.defaultGlobal=true] - Whether messages default to global scope.
 	 * @param {EmojiRegistry} [options.emojiRegistry]
 	 * @param {Function} [options.getUsernameById] - Look up a user by account
 	 *   id; defaults to the cached server lookup in api-users.js. Used to
@@ -97,6 +98,7 @@ export class ChatController {
 	constructor(elements, onSend, options = {}) {
 		this.#elements = { ...elements };
 		this.#onSend = onSend;
+		this.#isGlobal = Boolean(options.defaultGlobal ?? true);
 		this.#getUsernameById = typeof options.getUsernameById === "function"
 			? options.getUsernameById
 			: fetchUsernameById;

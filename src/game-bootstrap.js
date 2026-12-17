@@ -149,6 +149,7 @@ export async function initGamePage() {
 	}, {
 		richInput: !integratedChatEnabled,
 		enableEmojis: !integratedChatEnabled,
+		defaultGlobal: !integratedChatEnabled,
 	});
 
 const chatMessages = document.getElementById("chat-messages");
