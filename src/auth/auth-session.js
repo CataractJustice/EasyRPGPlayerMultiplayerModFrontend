@@ -6,7 +6,6 @@ import {
 	STORAGE_KEY_AUTH_TOKEN
 } from "../config.js";
 import { loadItem, saveItem, removeItem } from "../storage.js";
-import { invalidateUsernameById } from "../api-users.js";
 
 export class AuthSession {
 	#username = null;

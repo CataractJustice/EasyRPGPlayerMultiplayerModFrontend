@@ -46,7 +46,6 @@ export function setupAuthDialogs(auth) {
 		const result = await auth.register(username, password, guestUuid || null);
 		if (result.success) {
 			registerDialog.close();
-			window.reloadPage?.();
 		} else {
 			registerError.textContent = result.error || t("auth.registrationFailed");
 		}
@@ -72,7 +71,6 @@ export function setupAuthDialogs(auth) {
 		const result = await auth.login(username, password);
 		if (result.success) {
 			loginDialog.close();
-			window.reloadPage?.();
 		} else {
 			loginError.textContent = result.error || t("auth.loginFailed");
 		}
@@ -109,7 +107,6 @@ export function setupAuthDialogs(auth) {
 		const result = await auth.loadGuest(guestUuid);
 		if (result.success) {
 			loadGuestDialog.close();
-			window.reloadPage?.();
 		} else {
 			loadGuestError.textContent = result.error || t("auth.loadGuestFailed");
 		}

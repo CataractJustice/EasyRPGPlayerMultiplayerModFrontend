@@ -38,7 +38,7 @@ export function setupAccountMenu(auth, updateAccountMenu) {
 	loadGuestBtn?.addEventListener("click", () => window.openLoadGuestDialog?.());
 	logoutBtn?.addEventListener("click", async () => {
 		await auth.logout();
-		window.reloadPage?.();
+		auth.init();
 	});
 }
 
