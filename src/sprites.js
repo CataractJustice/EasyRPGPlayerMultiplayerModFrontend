@@ -93,7 +93,7 @@ export async function createAnimatedSprite(
     container.appendChild(canvas);
 
     const WALK_FRAMES = [1, 0, 1, 2];
-    let direction = 0;
+    let direction = 2;
     let walkStep = 0;
     let frame = WALK_FRAMES[walkStep];
 
