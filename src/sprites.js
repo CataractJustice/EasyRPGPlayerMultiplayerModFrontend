@@ -7,7 +7,7 @@ import {
 	removeSpriteFavorite
 } from "./api-sprite-favorites.js";
 import { fetchCustomCharsets } from "./api-customcharsets.js";
-import { loadCharsetCatalog, loadCharsetImage, findSheet } from "./charset-catalog.js";
+import { loadCharsetCatalog, loadCharsetImage, findSheet, foldSheetName } from "./charset-catalog.js";
 
 /**
  * Splits the key a favorite is kept under ("sheet:index") into its parts,
@@ -229,6 +229,7 @@ export class SpritePickerController {
     #frameSets = null;
     #indexPromise = null;
     #catalogPromise = null;
+    #searchQuery = "";
     // Cards of the "Frame sets" tab: {set, button, canvas, image, cell}
     #frameSetCards = [];
     #frameSetTimer = null;
@@ -320,6 +321,26 @@ export class SpritePickerController {
             this.#setCategory("custom");
         });
 
+        const sheetSearch = this.#elements.sheetSearch ?? document.getElementById("sprite-sheet-search");
+        const sheetSearchClear = this.#elements.sheetSearchClear ?? document.getElementById("sprite-sheet-search-clear");
+        this.#elements.sheetSearch = sheetSearch;
+        this.#elements.sheetSearchClear = sheetSearchClear;
+        this.#elements.searchWrap = sheetSearch?.closest(".sprite-search") ?? null;
+
+        if (sheetSearch) {
+            sheetSearch.addEventListener("input", () => {
+                this.#searchQuery = sheetSearch.value;
+                this.#pageIndex = 0;
+                this.#updateSearchClear();
+                this.#renderPage();
+            });
+        }
+
+        sheetSearchClear?.addEventListener("click", () => {
+            this.#clearSearch();
+            sheetSearch?.focus();
+        });
+
         this.#elements.modal.addEventListener("click", (event) => {
             if (event.target === this.#elements.modal) {
                 this.close();
@@ -360,7 +381,15 @@ export class SpritePickerController {
     }
 
     async open(gameId, gameIndexPromise) {
+        const gameChanged = this.#gameId !== gameId;
         this.#gameId = gameId;
+        if (gameChanged) {
+            this.#searchQuery = "";
+            if (this.#elements.sheetSearch) {
+                this.#elements.sheetSearch.value = "";
+            }
+            this.#updateSearchClear();
+        }
         if (gameIndexPromise !== this.#indexPromise) {
             this.#catalogPromise = null;
         }
@@ -532,11 +561,13 @@ export class SpritePickerController {
         const empty = document.createElement("p");
 
         empty.textContent =
-            this.#category === "favorites"
-                ? t("sprite.empty.favorites")
-                : this.#category === "custom"
-                    ? t("sprite.empty.custom")
-                    : t("sprite.empty.all");
+            this.#searchQuery.trim()
+                ? t("sheets.none")
+                : this.#category === "favorites"
+                    ? t("sprite.empty.favorites")
+                    : this.#category === "custom"
+                        ? t("sprite.empty.custom")
+                        : t("sprite.empty.all");
 
         this.#elements.grid.appendChild(empty);
         return;
@@ -1106,19 +1137,43 @@ export class SpritePickerController {
         }
     }
 
+    #clearSearch() {
+        if (this.#elements.sheetSearch) {
+            this.#elements.sheetSearch.value = "";
+        }
+        this.#searchQuery = "";
+        this.#pageIndex = 0;
+        this.#updateSearchClear();
+        this.#renderPage();
+    }
+
+    #updateSearchClear() {
+        if (this.#elements.sheetSearchClear) {
+            this.#elements.sheetSearchClear.hidden = !this.#elements.sheetSearch?.value;
+        }
+    }
+
     #getVisibleItems() {
+        let items = this.#items;
+
         if (this.#category === "favorites") {
-            return this.#items.filter(sprite =>
+            items = items.filter(sprite =>
                 sprite.source !== "custom" &&
                 this.#isFavorite(sprite.sheet, sprite.index)
             );
+        } else if (this.#category === "custom") {
+            items = items.filter(sprite => sprite.source === "custom");
         }
 
-        if (this.#category === "custom") {
-            return this.#items.filter(sprite => sprite.source === "custom");
+        const tokens = foldSheetName(this.#searchQuery.trim()).split(/\s+/).filter(Boolean);
+        if (tokens.length > 0) {
+            return items.filter(sprite => {
+                const folded = foldSheetName(sprite.sheet);
+                return tokens.every(token => folded.includes(token));
+            });
         }
 
-        return this.#items;
+        return items;
     }
 
     #setCategory(category) {
@@ -1146,6 +1201,10 @@ export class SpritePickerController {
         // Custom frames and Sprite overrides are opened from the Frame Sets tab
         if (this.#elements.framesToolbar) {
             this.#elements.framesToolbar.hidden = category !== "frames";
+        }
+
+        if (this.#elements.searchWrap) {
+            this.#elements.searchWrap.hidden = category === "frames";
         }
 
         this.#renderPage();

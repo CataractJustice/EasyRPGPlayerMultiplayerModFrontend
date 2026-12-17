@@ -698,7 +698,9 @@ const trackedPlayers = new Set();
 		next: document.getElementById("sprite-next"),
 		close: document.getElementById("sprite-close"),
 		remove: document.getElementById("sprite-remove"),
-		frames: document.getElementById("sprite-frames-open")
+		frames: document.getElementById("sprite-frames-open"),
+		sheetSearch: document.getElementById("sprite-sheet-search"),
+		sheetSearchClear: document.getElementById("sprite-sheet-search-clear")
 	}, () => playerFrame, () => auth.accountId,
 	(sheet, index) => frameEditor.open(gameId, gameIndexReady, sheet ? { sheet, index } : null),
 	// Saved custom frame sets (the "Frame sets" tab)

@@ -157,6 +157,7 @@
 	"sprite.empty.all": "No hay sprites de personajes disponibles.",
 	"sprite.empty.favorites": "No tienes sprites favoritos aún.",
 	"sprite.empty.custom": "No hay conjuntos de caracteres personalizados disponibles.",
+	"sprite.search.clear": "Limpiar búsqueda",
 
 	"frames.open": "Cuadros personalizados",
 	"frames.open.title": "Crea un personaje con cuadros de una hoja. Haz doble clic en un sprite para empezar desde su hoja.",

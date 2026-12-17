@@ -158,6 +158,7 @@
 	"sprite.empty.all": "No character sprites available.",
 	"sprite.empty.favorites": "No favorite sprites yet.",
 	"sprite.empty.custom": "No custom charsets available.",
+	"sprite.search.clear": "Clear search",
 
 	"frames.open": "Custom frames",
 	"frames.open.title": "Make a character from frames of a sheet. Double-click a sprite to start from its sheet.",
