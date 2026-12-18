@@ -261,7 +261,6 @@
 
 	"register.title": "Register Account",
 	"register.description": "Create a registered account to keep your progress permanently. Optionally paste a guest UUID below to convert that guest account instead of creating a new one.",
-	"register.notice": "Submitting will reload the page. Any unsaved game progress will be lost.",
 	"register.label.username": "Username",
 	"register.placeholder.username": "Choose a username",
 	"register.label.password": "Password",
@@ -276,7 +275,6 @@
 	"register.submit": "Register",
 
 	"login.title": "Log In",
-	"login.notice": "Submitting will reload the page. Any unsaved game progress will be lost.",
 	"login.label.username": "Username",
 	"login.placeholder.username": "Username",
 	"login.label.password": "Password",
@@ -289,7 +287,6 @@
 
 	"loadGuest.title": "Load Guest Account",
 	"loadGuest.description": "Paste a guest UUID to switch to that guest account. Your guest name is saved on the server, so it will be restored.",
-	"loadGuest.notice": "Submitting will reload the page. Any unsaved game progress will be lost.",
 	"loadGuest.label.uuid": "Guest UUID",
 	"loadGuest.placeholder.uuid": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
 	"loadGuest.cancel": "Cancel",

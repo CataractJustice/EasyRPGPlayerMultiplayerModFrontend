@@ -260,7 +260,6 @@
 
 	"register.title": "Registrar cuenta",
 	"register.description": "Crea una cuenta registrada para conservar tu progreso permanentemente. Opcionalmente pega un UUID de invitado abajo para convertir esa cuenta de invitado en lugar de crear una nueva.",
-	"register.notice": "Al enviar se recargará la página. Cualquier progreso de juego sin guardar se perderá.",
 	"register.label.username": "Nombre de usuario",
 	"register.placeholder.username": "Elige un nombre de usuario",
 	"register.label.password": "Contraseña",
@@ -275,7 +274,6 @@
 	"register.submit": "Registrar",
 
 	"login.title": "Iniciar sesión",
-	"login.notice": "Al enviar se recargará la página. Cualquier progreso de juego sin guardar se perderá.",
 	"login.label.username": "Nombre de usuario",
 	"login.placeholder.username": "Nombre de usuario",
 	"login.label.password": "Contraseña",
@@ -288,7 +286,6 @@
 
 	"loadGuest.title": "Cargar cuenta de invitado",
 	"loadGuest.description": "Pega un UUID de invitado para cambiar a esa cuenta de invitado. Tu nombre de invitado está guardado en el servidor, así que se restaurará.",
-	"loadGuest.notice": "Al enviar se recargará la página. Cualquier progreso de juego sin guardar se perderá.",
 	"loadGuest.label.uuid": "UUID de invitado",
 	"loadGuest.placeholder.uuid": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
 	"loadGuest.cancel": "Cancelar",
