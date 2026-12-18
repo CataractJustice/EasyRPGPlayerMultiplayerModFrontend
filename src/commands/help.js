@@ -6,6 +6,12 @@ export const helpCommand = {
 		"With no argument, lists all available commands.",
 		"With a command name, shows the manual for that command, e.g. /help info.",
 	],
+	autocomplete: {
+		0: ({ commands }) => commands.map((command) => ({
+			value: command.name,
+			label: command.name,
+		})),
+	},
 	run(context, args) {
 		if (args.length > 1) {
 			context.showMessage(`Usage: ${helpCommand.usage}`);

@@ -18,6 +18,9 @@ export const infoMessagesCommand = {
 		"Introduction messages are shown in the chat when the game page loads.",
 		"With no argument, shows whether introduction messages are currently on or off.",
 	],
+	autocomplete: {
+		0: ["on", "off"],
+	},
 	run(context, args) {
 		if (args.length === 0) {
 			context.showMessage(`Introduction messages are currently ${isIntroductionMessagesEnabled() ? "on" : "off"}.`);

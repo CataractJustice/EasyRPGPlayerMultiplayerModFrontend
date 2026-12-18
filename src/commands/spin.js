@@ -15,6 +15,9 @@ export const spinCommand = {
 		"The optional delay is the time in milliseconds between frames. It defaults to 200 and must be between 100 and 2000.",
 		"The optional repeat count is how many full turns to spin. It defaults to 1 and must be between 1 and 10.",
 	],
+	autocomplete: {
+		0: ["left", "right"],
+	},
 	run(context, args) {
 		const first = args.length >= 1 ? args[0].toLowerCase() : null;
 		const hasDirection = first === "left" || first === "right";

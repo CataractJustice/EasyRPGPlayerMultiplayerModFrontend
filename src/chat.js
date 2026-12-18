@@ -6,6 +6,7 @@ import { saveCapture } from "./api-captures.js";
 import { t } from "./i18n.js";
 import { EmojiRegistry, appendMessageWithEmojis } from "./emojis.js";
 import { EmojiPickerController } from "./emoji-picker.js";
+import { CommandAutocompleteController } from "./command-autocomplete.js";
 import { upgradeChatInputElement } from "./chat-input.js";
 import { fetchUsernameById } from "./api-users.js";
 import { handleChatCommand, showIntroductionMessagesIfEnabled as showEnabledIntroductionMessages } from "./commands/index.js";
@@ -60,6 +61,7 @@ export class ChatController {
 	#scroller = null;
 	#emojiRegistry = null;
 	#emojiPicker = null;
+	#commandAutocomplete = null;
 	#canModerate = false;
 	#selfUsername = null;
 	#selfAccountId = null;
@@ -126,6 +128,11 @@ export class ChatController {
 			);
 			this.#emojiPicker.setDisabled(!!this.#elements.chatInput?.disabled);
 		}
+		this.#commandAutocomplete = new CommandAutocompleteController(
+			this.#elements.chatInput,
+			this.#elements.commandSuggestions
+		);
+		this.#commandAutocomplete.setDisabled(!!this.#elements.chatInput?.disabled);
 
 		this.#scroller = createSmoothScroller(this.#elements.chatMessages);
 
@@ -150,10 +157,12 @@ export class ChatController {
 			this.#elements.chatScopeToggle.disabled = !connected;
 		}
 		this.#emojiPicker?.setDisabled(!connected);
+		this.#commandAutocomplete?.setDisabled(!connected);
 	}
 
 	closeEmojiPopups() {
 		this.#emojiPicker?.closeAll();
+		this.#commandAutocomplete?.close();
 	}
 
 	async setMapId(id) {
@@ -309,6 +318,7 @@ export class ChatController {
 		}
 
 		const isGlobal = !!data.isGlobal;
+		const isPersonal = !!data.isPersonal;
 		// authorId is the author's account id; accountId is the legacy name
 		// for the same id. Resolve it to a display name (server/cache),
 		// falling back to the nametag the sender carried (data.author).
@@ -322,8 +332,11 @@ export class ChatController {
 		]);
 
 		const messageElement = document.createElement("div");
-		messageElement.className = `chat-message ${isGlobal ? "chat-message--global" : "chat-message--local"}`;
+		messageElement.className = `chat-message ${isPersonal
+			? "chat-message--personal"
+			: isGlobal ? "chat-message--global" : "chat-message--local"}`;
 		messageElement.dataset.global = String(isGlobal);
+		messageElement.dataset.personal = String(isPersonal);
 		if (authorId) {
 			messageElement.dataset.authorId = authorId;
 		}
@@ -339,8 +352,12 @@ export class ChatController {
 
 		const scopeElement = document.createElement("span");
 		scopeElement.className = "message-scope";
-		scopeElement.textContent = isGlobal ? t("chat.scope.global") : t("chat.scope.local");
-		scopeElement.title = isGlobal ? t("chat.scope.title.global") : t("chat.scope.title.local");
+		scopeElement.textContent = isPersonal
+			? t("chat.scope.personal")
+			: isGlobal ? t("chat.scope.global") : t("chat.scope.local");
+		scopeElement.title = isPersonal
+			? t("chat.scope.title.personal")
+			: isGlobal ? t("chat.scope.title.global") : t("chat.scope.title.local");
 
 		const authorElement = document.createElement("a");
 		authorElement.className = "message-author";
@@ -444,7 +461,7 @@ export class ChatController {
 		// Follow new messages, unless scrolled up to read older ones
 		const follow = this.#scroller.isAtBottom();
 		this.#elements.chatMessages.appendChild(messageElement);
-		this.onMessageDisplayed?.({ author: authorElement.textContent, message: data.message, isGlobal });
+		this.onMessageDisplayed?.({ author: authorElement.textContent, message: data.message, isGlobal, isPersonal });
 
 		this.#refreshVisibility();
 		if (follow) {
@@ -632,6 +649,7 @@ export class ChatController {
 		event.preventDefault();
 
 		this.#emojiPicker?.closeAll();
+		this.#commandAutocomplete?.close();
 
 		let message = this.#elements.chatInput.value.trim();
 		let isGlobal = this.#isGlobal;
@@ -640,6 +658,7 @@ export class ChatController {
 				showMessage: (line) => this.receiveSystemMessage(line),
 				clearMessages: () => this.clearMessages(),
 				getPlayer: () => document.getElementById("Player")?.contentWindow?.easyrpgPlayer,
+				sendMessage: this.#onSend,
 			});
 		} else {
 			// "!" at the start sends this one message to the global chat
@@ -679,6 +698,9 @@ export class ChatController {
 	}
 
 	#onInputKeyDown(event) {
+		if (this.#commandAutocomplete?.handleInputKeyDown(event)) {
+			return;
+		}
 		if (this.#emojiPicker?.handleInputKeyDown(event)) {
 			return;
 		}

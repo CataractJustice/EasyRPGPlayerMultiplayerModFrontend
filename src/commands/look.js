@@ -12,6 +12,9 @@ export const lookCommand = {
 	details: [
 		"Turns the character to face the given direction: up, right, down or left.",
 	],
+	autocomplete: {
+		0: ["up", "right", "down", "left"],
+	},
 	run(context, args) {
 		const facing = args.length === 1 ? FACINGS[args[0].toLowerCase()] : undefined;
 		if (facing === undefined) {

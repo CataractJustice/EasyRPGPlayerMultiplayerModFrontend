@@ -18,12 +18,44 @@
  * It also provides fullscreen for the player's fullscreen button: the whole
  * game area goes fullscreen, see `fullscreen` below.
  */
+import { getChatInputDisplayState } from "./chat-input.js";
+
 export function setupIntegratedChat({ chat, playerFrame, elements }) {
-	const { chatContainer, chatForm, chatInput, usernamePrompt, usernameInput, usernameError, fullscreenArea } = elements;
+	const {
+		chatContainer,
+		chatForm,
+		chatInput,
+		commandSuggestions,
+		usernamePrompt,
+		usernameInput,
+		usernameError,
+		fullscreenArea
+	} = elements;
 
 	chatContainer.classList.add("visually-hidden");
 	// Clicks always belong to the game; the inputs are focused from code
 	chatContainer.style.pointerEvents = "none";
+	if (commandSuggestions && fullscreenArea && !matchMedia("(pointer: coarse)").matches) {
+		fullscreenArea.append(commandSuggestions);
+		commandSuggestions.classList.add("integrated-command-suggestions");
+		const positionSuggestions = () => {
+			if (commandSuggestions.hidden) {
+				return;
+			}
+			const rect = playerFrame.getBoundingClientRect();
+			const width = Math.min(320, rect.width * 0.4);
+			commandSuggestions.style.left = `${Math.max(0, rect.right - width)}px`;
+			commandSuggestions.style.top = `${Math.max(0, rect.bottom - 64 - Math.min(280, rect.height * 0.5))}px`;
+			commandSuggestions.style.width = `${width}px`;
+			commandSuggestions.style.maxHeight = `${Math.max(80, Math.min(280, rect.height * 0.5))}px`;
+		};
+		new MutationObserver(positionSuggestions).observe(commandSuggestions, {
+			attributes: true,
+			attributeFilter: ["hidden"],
+		});
+		window.addEventListener("resize", positionSuggestions);
+		window.addEventListener("scroll", positionSuggestions, true);
+	}
 	// Up/Down scroll the in-game log instead of the hidden web log
 	chat.arrowKeysScrollLog = false;
 
@@ -42,7 +74,7 @@ export function setupIntegratedChat({ chat, playerFrame, elements }) {
 			pendingMessages.push(entry);
 			return;
 		}
-		player().addChatMessage(entry.author, entry.message, !!entry.isGlobal);
+		player().addChatMessage(entry.author, entry.message, !!entry.isGlobal, !!entry.isPersonal);
 	}
 
 	// Several events fire per keystroke (input, keyup, selectionchange...):
@@ -64,14 +96,11 @@ export function setupIntegratedChat({ chat, playerFrame, elements }) {
 			return;
 		}
 		const input = activeInput();
-		const text = input.value;
-		const start = input.selectionStart ?? text.length;
-		const end = input.selectionEnd ?? text.length;
-		const backward = input.selectionDirection === "backward";
-		const anchor = toCodePoints(text, backward ? end : start);
-		const caret = toCodePoints(text, backward ? start : end);
+		const { text, anchor: anchorOffset, caret: caretOffset } = getChatInputDisplayState(input);
+		const anchor = toCodePoints(text, anchorOffset);
+		const caret = toCodePoints(text, caretOffset);
 		// A message starting with "!" goes to the global chat (see chat.js)
-		const global = chat.isGlobal || text.trimStart().startsWith("!");
+		const global = chat.isGlobal || input.value.trimStart().startsWith("!");
 		const label = promptVisible() ? "Name" : (global ? "[G]" : "[L]");
 		// The username form is always visible in the web chat, so keep it shown in game too
 		const visible = promptVisible();
@@ -112,6 +141,9 @@ export function setupIntegratedChat({ chat, playerFrame, elements }) {
 			input.addEventListener(type, scheduleForward);
 		}
 		input.addEventListener("keydown", (event) => {
+			if (event.defaultPrevented) {
+				return;
+			}
 			if (event.key === "Escape" || event.key === "Tab") {
 				event.preventDefault();
 				returnFocusToGame();

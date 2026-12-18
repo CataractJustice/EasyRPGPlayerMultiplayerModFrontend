@@ -75,6 +75,7 @@ function initIntegratedChat(playerFrame, chat) {
 			chatContainer,
 			chatForm: document.getElementById("chat-form"),
 			chatInput: document.getElementById("chat-input"),
+			commandSuggestions: document.getElementById("command-suggestions"),
 			usernamePrompt: document.getElementById("username-prompt"),
 			usernameInput: document.getElementById("username-input"),
 			usernameError: document.getElementById("username-error"),
@@ -155,10 +156,11 @@ export async function initGamePage() {
 		emojiToggle: document.getElementById("chat-emoji-toggle"),
 		emojiPicker: document.getElementById("emoji-picker"),
 		emojiSearch: document.getElementById("emoji-search"),
+		commandSuggestions: document.getElementById("command-suggestions"),
 	}, (message, isGlobal) => {
 		forwardChatMessage(playerFrame, message, auth.username, isGlobal);
 	}, {
-		richInput: !integratedChatEnabled,
+		richInput: true,
 		enableEmojis: !integratedChatEnabled,
 		defaultGlobal: !integratedChatEnabled,
 	});

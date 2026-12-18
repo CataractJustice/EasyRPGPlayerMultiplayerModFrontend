@@ -43,7 +43,7 @@ export async function fetchPlayerCounts(game = null) {
  *   players in a single map.
  * @param {number|null} [mapId] - Current map id, required when scope is "map".
  * @param {string|null} [game] - Game id; defaults to the current game.
- * @returns {Promise<Array<{id: string, name: string|null}>>}
+ * @returns {Promise<Array<{id: string, name: string|null, accountType: string}>>}
  */
 export async function getPlayerList(scope = "game", mapId = null, game = null) {
 	const base = getApiBaseUrl();

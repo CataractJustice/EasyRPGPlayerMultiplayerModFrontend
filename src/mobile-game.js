@@ -643,7 +643,7 @@ function setupMobileGame() {
 				overflow: visible; clip: auto; white-space: normal;
 				background: transparent; box-shadow: none; z-index: 35;
 			}
-			.chat-container.mobile-keyboard-chat-active.visually-hidden > :not(#chat-form):not(#username-prompt):not(#emoji-picker):not(#emoji-search) {
+			.chat-container.mobile-keyboard-chat-active.visually-hidden > :not(#chat-form):not(#username-prompt):not(#emoji-picker):not(#emoji-search):not(#command-suggestions) {
 				display: none !important;
 			}
 			.chat-container.mobile-keyboard-chat-active #chat-form:not([hidden]),
@@ -695,7 +695,8 @@ function setupMobileGame() {
 				font-size: calc(var(--font-size-md) * 1.5);
 			}
 			.chat-container.mobile-keyboard-chat-active #emoji-search:not([hidden]),
-			.chat-container.mobile-keyboard-chat-active #emoji-picker:not([hidden]) {
+			.chat-container.mobile-keyboard-chat-active #emoji-picker:not([hidden]),
+			.chat-container.mobile-keyboard-chat-active #command-suggestions:not([hidden]) {
 				position: fixed !important;
 				left: var(--mobile-vv-center-x, 50%) !important;
 				top: calc(var(--mobile-vv-bottom, 100dvh) - (var(--form-height) * 1.5) - 4px) !important;
@@ -818,7 +819,7 @@ function setupMobileGame() {
 		keyboardViewportCleanup?.();
 		const isChatInputElement = (el) => el?.matches?.("#chat-input, #username-input") ?? false;
 		const isWithinChatControls = (el) =>
-			el?.closest?.("#chat-form, #username-prompt, #emoji-picker, #emoji-search") !== null;
+			el?.closest?.("#chat-form, #username-prompt, #emoji-picker, #emoji-search, #command-suggestions") !== null;
 		const shouldFloatForViewport = () => {
 			const vv = window.visualViewport;
 			const keyboardOpen = vv ? (window.innerHeight - vv.height > 100) : false;

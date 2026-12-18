@@ -18,7 +18,7 @@ function isCaretAnchorNode(node) {
  * @param {Node} node
  * @returns {string}
  */
-export function serializeChatInputNode(node) {
+export function serializeChatInputNode(node, { display = false } = {}) {
 	if (!node) {
 		return "";
 	}
@@ -29,6 +29,11 @@ export function serializeChatInputNode(node) {
 
 	if (node.nodeType === Node.ELEMENT_NODE) {
 		const el = /** @type {HTMLElement} */ (node);
+		if (el.classList?.contains("chat-user-mention")) {
+			return display
+				? (el.dataset.displayText ?? el.dataset.username ?? el.dataset.userId ?? "")
+				: (el.dataset.userId ?? "");
+		}
 		if (el.tagName === "IMG" && el.dataset?.emoji) {
 			return `:${el.dataset.emoji}:`;
 		}
@@ -39,9 +44,232 @@ export function serializeChatInputNode(node) {
 
 	let result = "";
 	for (const child of node.childNodes) {
-		result += serializeChatInputNode(child);
+		result += serializeChatInputNode(child, { display });
 	}
 	return result;
+}
+
+function getSerializedOffset(editor, container, offset, { display = false } = {}) {
+	const range = editor.ownerDocument.createRange();
+	range.selectNodeContents(editor);
+	range.setEnd(container, offset);
+	return serializeChatInputNode(range.cloneContents(), { display }).length;
+}
+
+/**
+ * Get the current selection as offsets in the plain-text chat value.
+ *
+ * @param {HTMLInputElement|HTMLElement} input
+ * @returns {{start: number, end: number}|null}
+ */
+export function getChatInputSelection(input, options = {}) {
+	if (typeof input?.selectionStart === "number" && typeof input?.selectionEnd === "number") {
+		return { start: input.selectionStart, end: input.selectionEnd };
+	}
+	if (!input?.isContentEditable) {
+		return null;
+	}
+
+	const current = getSelectionInside(input);
+	const range = current?.range ?? savedRanges.get(input);
+	if (!range || !input.contains(range.commonAncestorContainer)) {
+		return null;
+	}
+	return {
+		start: getSerializedOffset(input, range.startContainer, range.startOffset, options),
+		end: getSerializedOffset(input, range.endContainer, range.endOffset, options),
+	};
+}
+
+function findDomPointAtOffset(root, targetOffset) {
+	let currentOffset = 0;
+	let result = null;
+
+	function visit(node) {
+		if (result) {
+			return;
+		}
+		if (node.nodeType === Node.TEXT_NODE) {
+			const text = node.textContent ?? "";
+			const serialized = text.replace(/\u00a0/g, " ").replace(/\u200B/g, "");
+			if (targetOffset <= currentOffset + serialized.length) {
+				let originalOffset = 0;
+				let visibleOffset = 0;
+				while (originalOffset < text.length && visibleOffset < targetOffset - currentOffset) {
+					if (text[originalOffset] !== "\u200B") {
+						visibleOffset++;
+					}
+					originalOffset++;
+				}
+				result = { node, offset: originalOffset };
+				return;
+			}
+			currentOffset += serialized.length;
+			return;
+		}
+		if (node.nodeType === Node.ELEMENT_NODE && node.tagName === "IMG" && node.dataset?.emoji) {
+			const length = `:${node.dataset.emoji}:`.length;
+			if (targetOffset < currentOffset + length) {
+				result = { node: root, offset: Array.prototype.indexOf.call(root.childNodes, node) };
+				return;
+			}
+			currentOffset += length;
+			return;
+		}
+		if (node.nodeType === Node.ELEMENT_NODE && node.classList?.contains("chat-user-mention")) {
+			const length = (node.dataset.userId ?? "").length;
+			if (targetOffset < currentOffset + length) {
+				result = { node: root, offset: Array.prototype.indexOf.call(root.childNodes, node) };
+				return;
+			}
+			currentOffset += length;
+			return;
+		}
+		for (const child of node.childNodes ?? []) {
+			visit(child);
+			if (result) {
+				return;
+			}
+		}
+	}
+
+	visit(root);
+	return result ?? { node: root, offset: root.childNodes.length };
+}
+
+/**
+ * Replace a range in the chat's plain-text value while preserving rich emoji nodes.
+ *
+ * @param {HTMLInputElement|HTMLElement} input
+ * @param {number} start
+ * @param {number} end
+ * @param {string} replacement
+ */
+export function replaceChatInputTextRange(input, start, end, replacement) {
+	if (typeof input?.setRangeText === "function") {
+		input.setRangeText(replacement, start, end, "end");
+		input.dispatchEvent(new Event("input", { bubbles: true }));
+		const caret = start + replacement.length;
+		input.setSelectionRange(caret, caret);
+		return;
+	}
+	if (!input?.isContentEditable) {
+		return;
+	}
+
+	const range = input.ownerDocument.createRange();
+	const startPoint = findDomPointAtOffset(input, start);
+	const endPoint = findDomPointAtOffset(input, end);
+	range.setStart(startPoint.node, startPoint.offset);
+	range.setEnd(endPoint.node, endPoint.offset);
+	range.deleteContents();
+	const insertedText = replacement.endsWith(" ")
+		? `${replacement.slice(0, -1)}\u00a0`
+		: replacement;
+	const inserted = input.ownerDocument.createTextNode(insertedText);
+	range.insertNode(inserted);
+	setCollapsedSelection(input, inserted, insertedText.length);
+	input.dispatchEvent(new Event("input", { bubbles: true }));
+	setCollapsedSelection(input, inserted, insertedText.length);
+}
+
+/**
+ * Insert a visually rich user mention while serializing it as the user's ID.
+ *
+ * @param {HTMLInputElement|HTMLElement} input
+ * @param {number} start
+ * @param {number} end
+ * @param {{id: string, name: string|null, accountType: string}} user
+ * @param {string} accountTypeLabel
+ * @param {boolean} [appendSpace]
+ */
+export function replaceChatInputWithUserMention(input, start, end, user, accountTypeLabel, appendSpace = true) {
+	if (!input?.isContentEditable) {
+		replaceChatInputTextRange(input, start, end, `${user.id}${appendSpace ? " " : ""}`);
+		return;
+	}
+
+	const editor = input;
+	const range = editor.ownerDocument.createRange();
+	const startPoint = findDomPointAtOffset(editor, start);
+	const endPoint = findDomPointAtOffset(editor, end);
+	range.setStart(startPoint.node, startPoint.offset);
+	range.setEnd(endPoint.node, endPoint.offset);
+	range.deleteContents();
+
+	const name = user.name || String(user.id);
+	const mention = editor.ownerDocument.createElement("span");
+	mention.className = "chat-user-mention";
+	mention.contentEditable = "false";
+	mention.dataset.userId = String(user.id);
+	mention.dataset.username = name;
+	mention.dataset.accountType = user.accountType;
+	mention.dataset.displayText = `${name} (${accountTypeLabel})`;
+	mention.setAttribute("aria-label", mention.dataset.displayText);
+	mention.title = `${mention.dataset.displayText} · ${user.id}`;
+
+	const nameElement = editor.ownerDocument.createElement("span");
+	nameElement.className = "chat-user-mention-name";
+	nameElement.textContent = name;
+	const typeElement = editor.ownerDocument.createElement("span");
+	typeElement.className = "chat-user-mention-type";
+	typeElement.textContent = accountTypeLabel;
+	mention.append(nameElement, typeElement);
+
+	const space = appendSpace ? editor.ownerDocument.createTextNode("\u00a0") : null;
+	const fragment = editor.ownerDocument.createDocumentFragment();
+	fragment.append(mention);
+	if (space) {
+		fragment.append(space);
+	}
+	range.insertNode(fragment);
+	if (space) {
+		setCollapsedSelection(editor, space, space.length);
+	} else {
+		const mentionIndex = Array.prototype.indexOf.call(editor.childNodes, mention);
+		setCollapsedSelection(editor, editor, mentionIndex + 1);
+	}
+	editor.dispatchEvent(new Event("input", { bubbles: true }));
+	if (space) {
+		setCollapsedSelection(editor, space, space.length);
+	} else {
+		const mentionIndex = Array.prototype.indexOf.call(editor.childNodes, mention);
+		setCollapsedSelection(editor, editor, mentionIndex + 1);
+	}
+}
+
+/**
+ * Get text and caret offsets as they should be rendered in integrated chat.
+ */
+export function getChatInputDisplayState(input) {
+	if (input?.dataset?.richChatInput !== "true") {
+		const text = String(input?.value ?? "");
+		const start = input?.selectionStart ?? text.length;
+		const end = input?.selectionEnd ?? text.length;
+		const backward = input?.selectionDirection === "backward";
+		return {
+			text,
+			anchor: backward ? end : start,
+			caret: backward ? start : end,
+		};
+	}
+
+	const text = serializeChatInputNode(input, { display: true });
+	const current = getSelectionInside(input);
+	const selection = current?.selection;
+	if (selection && input.contains(selection.anchorNode) && input.contains(selection.focusNode)) {
+		return {
+			text,
+			anchor: getSerializedOffset(input, selection.anchorNode, selection.anchorOffset, { display: true }),
+			caret: getSerializedOffset(input, selection.focusNode, selection.focusOffset, { display: true }),
+		};
+	}
+
+	const range = savedRanges.get(input);
+	const caret = range && input.contains(range.commonAncestorContainer)
+		? getSerializedOffset(input, range.startContainer, range.startOffset, { display: true })
+		: text.length;
+	return { text, anchor: caret, caret };
 }
 
 function normalizeEmptyEditor(editor) {
@@ -297,6 +525,7 @@ export function upgradeChatInputElement(inputEl, options = {}) {
 	const editor = doc.createElement("div");
 	if (inputEl.id) editor.id = inputEl.id;
 	editor.className = [inputEl.className, "chat-input"].filter(Boolean).join(" ");
+	editor.dataset.richChatInput = "true";
 	editor.setAttribute("role", "textbox");
 	editor.setAttribute("aria-multiline", "false");
 	editor.setAttribute("spellcheck", "true");
