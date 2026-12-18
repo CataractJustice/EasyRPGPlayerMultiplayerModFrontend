@@ -16,6 +16,7 @@ import {
 	removeFriend
 } from "./api-players.js";
 import { fetchBans, unbanPlayer } from "./api-bans.js";
+import { getMutes, addMute, removeMute } from "./api-mutes.js";
 import { BanDialogController } from "./ban-dialog.js";
 import { PLAYER_LIST_REFRESH_MS } from "./config.js";
 import { AuthController } from "./auth/index.js";
@@ -26,8 +27,17 @@ import { FrameSetStore } from "./frame-sets.js";
 import { SpriteOverridesController } from "./sprite-overrides.js";
 import { AccountSpriteSync } from "./account-sync.js";
 import { ScreenshotsController } from "./screenshots.js";
-import { createMultiplayerApi, forwardChatMessage, forwardName, forwardStartTrackingPlayer, forwardStopTrackingPlayer } from "./multiplayer-api.js";
-import { createMultiplayerApi, forwardChatMessage, forwardLanguage, forwardName, forwardStartTrackingPlayer, forwardStopTrackingPlayer } from "./multiplayer-api.js";
+import {
+	createMultiplayerApi,
+	forwardChatMessage,
+	forwardLanguage,
+	forwardMutePlayer,
+	forwardName,
+	forwardSetMutedPlayers,
+	forwardStartTrackingPlayer,
+	forwardStopTrackingPlayer,
+	forwardUnmutePlayer
+} from "./multiplayer-api.js";
 import { setupIntegratedChat } from "./integrated-chat.js";
 import { setupChatFocusKeys } from "./chat-focus.js";
 import { setSystemImageStyles } from "./system-theme.js";
@@ -43,7 +53,6 @@ import { setupAccountMenu, updateAccountMenu } from "./account-menu.js";
 import { setupAuthDialogs } from "./account-dialogs.js";
 import { updateAccountInfoDialog } from "./account-info.js";
 import { setupBeforeUnloadGuard, reloadPage, startPlaytimeTracker } from "./game-lifecycle.js";
-import { initI18n, t, applyTranslations, onLanguageChange } from "./i18n.js";
 import { initI18n, t, applyTranslations, onLanguageChange, getLanguage, setLanguage } from "./i18n.js";
 import { setupLanguageSelector } from "./language-selector.js";
 
@@ -165,6 +174,8 @@ let currentMapId = null;
 let friendsData = { friends: [], outgoing: [], incoming: [] };
 let lastKnownPlayers = [];
 let bannedAccountIds = new Set();
+let mutedPlayers = [];
+let mutedAccountIds = new Set();
 
 // Track which players are currently being tracked
 const trackedPlayers = new Set();
@@ -354,6 +365,10 @@ const trackedPlayers = new Set();
 			));
 		}
 
+		if (canFriend) {
+			actions.append(makeMuteActionButton(player));
+		}
+
 		if (isModerator()) {
 			actions.append(makeBanActionButton(player));
 		}
@@ -416,6 +431,10 @@ const trackedPlayers = new Set();
 			));
 		}
 
+		if (!isSelf) {
+			actions.append(makeMuteActionButton(friend));
+		}
+
 		if (isModerator() && !isSelf) {
 			actions.append(makeBanActionButton(friend));
 		}
@@ -451,7 +470,37 @@ const trackedPlayers = new Set();
 		}
 	}
 
+	function buildMutedRow(entry) {
+		const row = document.createElement("div");
+		row.className = "player-entry";
+		row.dataset.accountId = entry.id ?? "";
+
+		const name = document.createElement("span");
+		name.className = "player-entry-name";
+		name.textContent = playerName(entry);
+		row.append(name, makeBadge(entry.accountType));
+
+		const actions = document.createElement("span");
+		actions.className = "player-actions";
+		actions.append(makeMuteActionButton(entry));
+		row.append(actions);
+		return row;
+	}
+
 	function renderFriends() {
+		if (currentFriendsMode === "muted") {
+			friendsList.replaceChildren();
+			friendsList.append(makeCountHeader(t("mute.title"), mutedPlayers.length));
+			if (!mutedPlayers.length) {
+				friendsList.append(emptyRowElement(t("mute.empty")));
+				return;
+			}
+			for (const entry of mutedPlayers) {
+				friendsList.append(buildMutedRow(entry));
+			}
+			return;
+		}
+
 		const list = currentFriendsMode === "outgoing"
 			? friendsData.outgoing
 			: currentFriendsMode === "incoming"
@@ -509,7 +558,7 @@ const trackedPlayers = new Set();
 	}
 
 	async function refreshFriendsAndRender() {
-		await refreshFriends();
+		await Promise.all([refreshFriends(), refreshMutes()]);
 		renderFriends();
 	}
 
@@ -578,6 +627,89 @@ const trackedPlayers = new Set();
 		} catch (error) {
 			console.warn("Could not load ban list", error);
 		}
+	}
+
+	function syncMutesToPlayer() {
+		forwardSetMutedPlayers(playerFrame, Array.from(mutedAccountIds));
+	}
+
+	async function refreshMutes() {
+		if (!auth.isAuthenticated) {
+			mutedPlayers = [];
+			mutedAccountIds = new Set();
+			syncMutesToPlayer();
+			chat.refreshMuteButtons();
+			return;
+		}
+		try {
+			mutedPlayers = await getMutes();
+			mutedAccountIds = new Set(mutedPlayers.map((entry) => String(entry.id)));
+		} catch (error) {
+			console.warn("Could not load mute list", error);
+			mutedPlayers = [];
+			mutedAccountIds = new Set();
+		}
+		syncMutesToPlayer();
+		chat.refreshMuteButtons();
+	}
+
+	async function toggleMutePlayer(target) {
+		const idStr = target?.accountId != null ? String(target.accountId).trim() : "";
+		if (!idStr || idStr === "0" || idStr.startsWith("conn-")) {
+			return;
+		}
+		const willMute = !mutedAccountIds.has(idStr);
+		const existing = mutedPlayers.find((entry) => String(entry.id) === idStr);
+		const displayName = target.username || existing?.name || idStr;
+		if (auth.isAuthenticated) {
+			try {
+				if (willMute) {
+					await addMute(idStr);
+				} else {
+					await removeMute(idStr);
+				}
+			} catch (error) {
+				console.warn("Mute toggle failed", error);
+				chat.receiveSystemMessage(t("mute.error"));
+				return;
+			}
+		}
+		if (willMute) {
+			mutedAccountIds.add(idStr);
+			if (!existing) {
+				mutedPlayers.unshift({
+					id: idStr,
+					name: target.username || null,
+					accountType: null,
+					mutedAt: Date.now()
+				});
+			}
+			forwardMutePlayer(playerFrame, idStr);
+			chat.receiveSystemMessage(t("mute.mutedSuccess", { name: displayName }));
+		} else {
+			mutedAccountIds.delete(idStr);
+			mutedPlayers = mutedPlayers.filter((entry) => String(entry.id) !== idStr);
+			forwardUnmutePlayer(playerFrame, idStr);
+			chat.receiveSystemMessage(t("mute.unmutedSuccess", { name: displayName }));
+		}
+		chat.refreshMuteButtons();
+		if (!playersList.hidden) renderPlayers();
+		if (!friendsList.hidden) renderFriends();
+	}
+
+	function makeMuteActionButton(entry) {
+		const idStr = entry?.id != null ? String(entry.id) : "";
+		const isMuted = idStr && mutedAccountIds.has(idStr);
+		const button = makeButton(
+			isMuted ? t("mute.unmute") : t("mute.button"),
+			isMuted ? "player-action--unmute" : "player-action--mute",
+			() => toggleMutePlayer({
+				accountId: idStr,
+				username: entry.name || entry.username || null
+			})
+		);
+		button.setAttribute("aria-pressed", String(Boolean(isMuted)));
+		return button;
 	}
 
 	function openBanForTarget(target) {
@@ -658,6 +790,15 @@ const trackedPlayers = new Set();
 			if (!playersList.hidden) renderPlayers();
 			if (!friendsList.hidden) renderFriends();
 		});
+		refreshMutes().then(() => {
+			if (!playersList.hidden) renderPlayers();
+			if (!friendsList.hidden) renderFriends();
+		});
+	});
+
+	chat.setMuting({
+		isMuted: (accountId) => mutedAccountIds.has(String(accountId)),
+		onToggleMute: (target) => toggleMutePlayer(target)
 	});
 
 	const banDialog = new BanDialogController({
@@ -872,6 +1013,7 @@ const trackedPlayers = new Set();
 	if (playerFrame) {
 		initPlayerIframe(playerFrame, gameId);
 		whenPlayerReady(playerFrame, sendNameToPlayer);
+		whenPlayerReady(playerFrame, syncMutesToPlayer);
 		whenPlayerReady(playerFrame, () => forwardLanguage(playerFrame, getLanguage()));
 		onLanguageChange((lang) => forwardLanguage(playerFrame, lang));
 		window.addEventListener("storage", (event) => {

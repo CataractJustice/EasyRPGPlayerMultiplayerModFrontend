@@ -36,6 +36,7 @@
 	"game.friends.mode.friends": "Amigos",
 	"game.friends.mode.outgoing": "Enviadas",
 	"game.friends.mode.incoming": "Recibidas",
+	"game.friends.mode.muted": "Silenciados",
 	"game.username.label": "Nombre de usuario",
 	"game.username.placeholder": "Elige un nombre de usuario...",
 	"game.username.join": "Unirse",
@@ -394,5 +395,15 @@
 	"ban.submit": "Banear",
 	"ban.error.failed": "No se pudo banear al jugador.",
 	"ban.success": "{name} ha sido baneado.",
-	"ban.unbanSuccess": "{name} ha sido desbaneado."
+	"ban.unbanSuccess": "{name} ha sido desbaneado.",
+
+	"mute.title": "Silenciados",
+	"mute.empty": "No hay jugadores silenciados.",
+	"mute.button": "Silenciar",
+	"mute.buttonTitle": "Silenciar a {name}",
+	"mute.unmute": "Quitar silencio",
+	"mute.unmuteTitle": "Quitar silencio a {name}",
+	"mute.mutedSuccess": "{name} silenciado.",
+	"mute.unmutedSuccess": "Silencio quitado a {name}.",
+	"mute.error": "No se pudo actualizar la lista de silenciados."
 }

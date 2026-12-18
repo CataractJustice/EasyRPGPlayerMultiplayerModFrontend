@@ -65,6 +65,8 @@ export class ChatController {
 	#selfAccountId = null;
 	#previousSelfAccountIds = new Set();
 	#onBanAuthor = null;
+	#isAuthorMuted = null;
+	#onToggleMuteAuthor = null;
 	#getUsernameById = null;
 
 	/** Optional observers, used to mirror the chat into the in-game (integrated) chat */
@@ -219,6 +221,40 @@ export class ChatController {
 				|| (this.#selfUsername && author && this.#selfUsername === author);
 			btn.hidden = !!isSelf;
 		}
+		this.refreshMuteButtons();
+	}
+
+	setMuting({ isMuted = null, onToggleMute = null } = {}) {
+		if (typeof isMuted === "function") {
+			this.#isAuthorMuted = isMuted;
+		}
+		if (typeof onToggleMute === "function") {
+			this.#onToggleMuteAuthor = onToggleMute;
+		}
+		this.refreshMuteButtons();
+	}
+
+	refreshMuteButtons() {
+		if (!this.#elements.chatMessages) {
+			return;
+		}
+		for (const btn of this.#elements.chatMessages.querySelectorAll(".message-mute-btn")) {
+			const msg = btn.closest(".chat-message");
+			const author = msg?.dataset.author || "";
+			const accountId = normalizeAuthorId(msg?.dataset.accountId ?? msg?.dataset.authorId);
+			const isSelf = (this.#selfAccountId && accountId && String(this.#selfAccountId) === accountId)
+				|| (this.#selfUsername && author && this.#selfUsername === author);
+			btn.hidden = !!isSelf || !accountId;
+			if (!accountId) {
+				continue;
+			}
+			const muted = !!this.#isAuthorMuted?.(accountId);
+			const name = author || accountId;
+			btn.textContent = muted ? t("mute.unmute") : t("mute.button");
+			btn.title = muted ? t("mute.unmuteTitle", { name }) : t("mute.buttonTitle", { name });
+			btn.classList.toggle("message-mute-btn--muted", muted);
+			btn.setAttribute("aria-pressed", String(muted));
+		}
 	}
 
 	/**
@@ -340,14 +376,35 @@ export class ChatController {
 		metaElement.append(timeElement);
 
 		if (authorName || authorId || data.accountId != null) {
+			const isSelf = (this.#selfAccountId && authorId && String(this.#selfAccountId) === authorId)
+				|| (this.#selfAccountId && data.accountId != null && String(this.#selfAccountId) === String(data.accountId))
+				|| (this.#selfUsername && authorName && this.#selfUsername === authorName);
+			const muteAccountId = normalizeAuthorId(data.accountId ?? authorId);
+			if (muteAccountId) {
+				const muteButton = document.createElement("button");
+				muteButton.type = "button";
+				const isMuted = !!this.#isAuthorMuted?.(muteAccountId);
+				muteButton.className = `message-mute-btn${isMuted ? " message-mute-btn--muted" : ""}`;
+				const displayName = authorName || muteAccountId;
+				muteButton.textContent = isMuted ? t("mute.unmute") : t("mute.button");
+				muteButton.title = isMuted
+					? t("mute.unmuteTitle", { name: displayName })
+					: t("mute.buttonTitle", { name: displayName });
+				muteButton.setAttribute("aria-pressed", String(isMuted));
+				muteButton.hidden = !!isSelf;
+				muteButton.addEventListener("click", () => {
+					this.#onToggleMuteAuthor?.({
+						username: authorName || null,
+						accountId: muteAccountId
+					});
+				});
+				metaElement.append(muteButton);
+			}
 			const banButton = document.createElement("button");
 			banButton.type = "button";
 			banButton.className = "message-ban-btn";
 			banButton.textContent = t("ban.button");
 			banButton.title = t("ban.buttonTitle", { name: authorName || authorId || String(data.accountId) });
-			const isSelf = (this.#selfAccountId && authorId && String(this.#selfAccountId) === authorId)
-				|| (this.#selfAccountId && data.accountId != null && String(this.#selfAccountId) === String(data.accountId))
-				|| (this.#selfUsername && authorName && this.#selfUsername === authorName);
 			banButton.hidden = !!isSelf;
 			banButton.addEventListener("click", () => {
 				this.#onBanAuthor?.({

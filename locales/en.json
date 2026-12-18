@@ -36,6 +36,7 @@
 	"game.friends.mode.friends": "Friends",
 	"game.friends.mode.outgoing": "Outgoing",
 	"game.friends.mode.incoming": "Incoming",
+	"game.friends.mode.muted": "Muted",
 	"game.username.label": "Username",
 	"game.username.placeholder": "Choose a username...",
 	"game.username.join": "Join",
@@ -396,6 +397,16 @@
 	"ban.error.failed": "Failed to ban player.",
 	"ban.success": "Banned {name}.",
 	"ban.unbanSuccess": "Unbanned {name}.",
+
+	"mute.title": "Muted",
+	"mute.empty": "No muted players.",
+	"mute.button": "Mute",
+	"mute.buttonTitle": "Mute {name}",
+	"mute.unmute": "Unmute",
+	"mute.unmuteTitle": "Unmute {name}",
+	"mute.mutedSuccess": "Muted {name}.",
+	"mute.unmutedSuccess": "Unmuted {name}.",
+	"mute.error": "Failed to update mute list.",
 	
 	"chat.introductionInfoMessage": "Type `/help` to show a list of commands.\nType `/toggle-info-messages` to toggle introduction messages.\nYou can add ?integrated-chat to the url to enable in-game chat.\nYou can add ?test-play to the url to enable debug features.\nPress and hold F for 3x speed, G for 10x speed.\nYou can change your character sprite in menu (bottom right gear icon or Menu on mobile).\nYou can share an in-game screenshot by pressing a screenshot button and going into `Saved screenshots` in the menu and clicking \"Add to chat\" button.\n"
 }

@@ -36,6 +36,7 @@
 	"game.friends.mode.friends": "Друзья",
 	"game.friends.mode.outgoing": "Исходящие",
 	"game.friends.mode.incoming": "Входящие",
+	"game.friends.mode.muted": "Заглушённые",
 	"game.username.label": "Имя пользователя",
 	"game.username.placeholder": "Выберите имя пользователя...",
 	"game.username.join": "Присоединиться",
@@ -395,5 +396,15 @@
 	"ban.submit": "Забанить",
 	"ban.error.failed": "Не удалось забанить игрока.",
 	"ban.success": "Игрок {name} забанен.",
-	"ban.unbanSuccess": "Игрок {name} разбанен."
+	"ban.unbanSuccess": "Игрок {name} разбанен.",
+
+	"mute.title": "Заглушённые",
+	"mute.empty": "Нет заглушённых игроков.",
+	"mute.button": "Заглушить",
+	"mute.buttonTitle": "Заглушить {name}",
+	"mute.unmute": "Разглушить",
+	"mute.unmuteTitle": "Разглушить {name}",
+	"mute.mutedSuccess": "Игрок {name} заглушён.",
+	"mute.unmutedSuccess": "Игрок {name} разглушён.",
+	"mute.error": "Не удалось обновить список заглушённых."
 }

@@ -176,3 +176,40 @@ export function forwardLanguage(playerFrame, lang) {
 	}
 	playerFrame.contentWindow?.easyrpgPlayer?.setLanguage?.(lang);
 }
+
+/**
+ * Convenience function to mute a player in the player iframe.
+ *
+ * @param {HTMLIFrameElement} playerFrame
+ * @param {string} userId
+ */
+export function forwardMutePlayer(playerFrame, userId) {
+	if (typeof userId !== "string" || userId.length === 0) {
+		return;
+	}
+	playerFrame.contentWindow?.easyrpgPlayer?.mutePlayer?.(userId);
+}
+
+/**
+ * Convenience function to unmute a player in the player iframe.
+ *
+ * @param {HTMLIFrameElement} playerFrame
+ * @param {string} userId
+ */
+export function forwardUnmutePlayer(playerFrame, userId) {
+	if (typeof userId !== "string" || userId.length === 0) {
+		return;
+	}
+	playerFrame.contentWindow?.easyrpgPlayer?.unmutePlayer?.(userId);
+}
+
+/**
+ * Convenience function to replace the muted players list in the player iframe.
+ *
+ * @param {HTMLIFrameElement} playerFrame
+ * @param {Array<string>} userIds
+ */
+export function forwardSetMutedPlayers(playerFrame, userIds) {
+	const csv = Array.isArray(userIds) ? userIds.filter(Boolean).join(",") : "";
+	playerFrame.contentWindow?.easyrpgPlayer?.setMutedPlayers?.(csv);
+}
