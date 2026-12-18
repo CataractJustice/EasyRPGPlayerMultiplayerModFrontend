@@ -113,7 +113,7 @@ export const SOCIAL_LINKS = [
 	},
 	{
 		name: "GitHub",
-		url: "https://github.com/CataractJustice/EasyRPGPlayerMultiplayerMod",
+		url: "https://github.com/MeQ21/",
 		icon: "github",
 	},
 ];
