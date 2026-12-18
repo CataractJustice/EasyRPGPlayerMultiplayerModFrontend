@@ -64,6 +64,16 @@ export async function getMapLocationByGameIdAndMapId(gameId, mapId) {
 }
 
 /**
+ * Load all map/location entries for a game.
+ *
+ * @param {string} gameId
+ * @returns {Promise<Object>}
+ */
+export async function getMapLocationsByGameId(gameId) {
+	return loadMaps(gameId);
+}
+
+/**
  * Resolve just the display name for a given map id.
  *
  * @param {string} gameId

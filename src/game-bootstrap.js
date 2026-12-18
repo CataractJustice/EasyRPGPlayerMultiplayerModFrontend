@@ -41,6 +41,7 @@ import {
 import { setupIntegratedChat } from "./integrated-chat.js";
 import { setupChatFocusKeys } from "./chat-focus.js";
 import { setSystemImageStyles } from "./system-theme.js";
+import { getMapLocationsByGameId } from "./map-names.js";
 
 import { initPlayerIframe, whenPlayerReady } from "./game-player.js";
 import { 
@@ -1014,6 +1015,25 @@ const trackedPlayers = new Set();
 
 	if (playerFrame) {
 		initPlayerIframe(playerFrame, gameId);
+		const mapLocations = getMapLocationsByGameId(gameId);
+		whenPlayerReady(playerFrame, async () => {
+			const locations = await mapLocations;
+			const player = playerFrame.contentWindow?.easyrpgPlayer;
+			if (typeof player?.setTeleportLocationName !== "function") {
+				return;
+			}
+			for (const [mapId, location] of Object.entries(locations)) {
+				const numericMapId = Number(mapId);
+				if (
+					Number.isSafeInteger(numericMapId) &&
+					numericMapId > 0 &&
+					typeof location?.name === "string" &&
+					location.name.trim()
+				) {
+					player.setTeleportLocationName(numericMapId, location.name);
+				}
+			}
+		});
 		whenPlayerReady(playerFrame, sendNameToPlayer);
 		whenPlayerReady(playerFrame, syncMutesToPlayer);
 		whenPlayerReady(playerFrame, () => forwardLanguage(playerFrame, getLanguage()));
