@@ -342,9 +342,14 @@ export class ChatController {
 		scopeElement.textContent = isGlobal ? t("chat.scope.global") : t("chat.scope.local");
 		scopeElement.title = isGlobal ? t("chat.scope.title.global") : t("chat.scope.title.local");
 
-		const authorElement = document.createElement("span");
+		const authorElement = document.createElement("a");
 		authorElement.className = "message-author";
 		authorElement.textContent = authorName || t("chat.author.unknown");
+		if (authorId) {
+			authorElement.href = `/account/${encodeURIComponent(authorId)}`;
+			authorElement.target = "_blank";
+			authorElement.rel = "noopener noreferrer";
+		}
 
 		metaElement.append(scopeElement, authorElement);
 

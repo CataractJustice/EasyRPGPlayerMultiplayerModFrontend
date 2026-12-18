@@ -388,6 +388,15 @@
 	font-weight: bold;
 }
 
+.chat-message .message-author:is(a) {
+	cursor: pointer;
+	text-decoration: none;
+}
+
+.chat-message .message-author:is(a):hover {
+	text-decoration: underline;
+}
+
 .chat-message .message-text {
 	color: var(--color-text-primary);
 }
