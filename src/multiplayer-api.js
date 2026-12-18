@@ -5,6 +5,7 @@
  */
 import { fetchUsernameById } from "./api-users.js";
 import { setSystemImageStyles } from "./system-theme.js";
+import { getLanguage } from "./i18n.js";
 
 export function createMultiplayerApi(chat, auth, options = {}) {
 	let sendMessageCallback = options.onSendMessage || (() => {});
@@ -109,6 +110,10 @@ export function createMultiplayerApi(chat, auth, options = {}) {
 				return;
 			}
 			await setSystemImageStyles(gameId, systemName);
+		},
+
+		getLanguage() {
+			return getLanguage();
 		}
 	};
 }
@@ -157,4 +162,17 @@ export function forwardStopTrackingPlayer(playerFrame, userId) {
 		return;
 	}
 	playerFrame.contentWindow?.easyrpgPlayer?.stopTrackingPlayer?.(userId);
+}
+
+/**
+ * Convenience function to forward the active website language to the player iframe.
+ *
+ * @param {HTMLIFrameElement} playerFrame - The player iframe element
+ * @param {string} lang - The language code (e.g. "en", "es", "ru")
+ */
+export function forwardLanguage(playerFrame, lang) {
+	if (typeof lang !== "string" || lang.length === 0) {
+		return;
+	}
+	playerFrame.contentWindow?.easyrpgPlayer?.setLanguage?.(lang);
 }

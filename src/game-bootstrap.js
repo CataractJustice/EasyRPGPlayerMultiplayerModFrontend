@@ -27,6 +27,7 @@ import { SpriteOverridesController } from "./sprite-overrides.js";
 import { AccountSpriteSync } from "./account-sync.js";
 import { ScreenshotsController } from "./screenshots.js";
 import { createMultiplayerApi, forwardChatMessage, forwardName, forwardStartTrackingPlayer, forwardStopTrackingPlayer } from "./multiplayer-api.js";
+import { createMultiplayerApi, forwardChatMessage, forwardLanguage, forwardName, forwardStartTrackingPlayer, forwardStopTrackingPlayer } from "./multiplayer-api.js";
 import { setupIntegratedChat } from "./integrated-chat.js";
 import { setupChatFocusKeys } from "./chat-focus.js";
 import { setSystemImageStyles } from "./system-theme.js";
@@ -43,6 +44,7 @@ import { setupAuthDialogs } from "./account-dialogs.js";
 import { updateAccountInfoDialog } from "./account-info.js";
 import { setupBeforeUnloadGuard, reloadPage, startPlaytimeTracker } from "./game-lifecycle.js";
 import { initI18n, t, applyTranslations, onLanguageChange } from "./i18n.js";
+import { initI18n, t, applyTranslations, onLanguageChange, getLanguage, setLanguage } from "./i18n.js";
 import { setupLanguageSelector } from "./language-selector.js";
 
 export function isIntegratedChatMode() {
@@ -870,6 +872,13 @@ const trackedPlayers = new Set();
 	if (playerFrame) {
 		initPlayerIframe(playerFrame, gameId);
 		whenPlayerReady(playerFrame, sendNameToPlayer);
+		whenPlayerReady(playerFrame, () => forwardLanguage(playerFrame, getLanguage()));
+		onLanguageChange((lang) => forwardLanguage(playerFrame, lang));
+		window.addEventListener("storage", (event) => {
+			if (event.key === "site-language" && event.newValue && event.newValue !== getLanguage()) {
+				setLanguage(event.newValue);
+			}
+		});
 		
 		if (integratedChatEnabled) {
 			initIntegratedChat(playerFrame, chat);
