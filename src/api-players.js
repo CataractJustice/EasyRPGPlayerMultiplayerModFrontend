@@ -92,6 +92,7 @@ export async function getFriends() {
 
 	const response = await fetch(url, {
 		method: "GET",
+		credentials: "include",
 		headers: { Accept: "application/json" }
 	});
 
@@ -104,6 +105,26 @@ export async function getFriends() {
 		friends: Array.isArray(data?.friends) ? data.friends : [],
 		outgoing: Array.isArray(data?.outgoing) ? data.outgoing : [],
 		incoming: Array.isArray(data?.incoming) ? data.incoming : []
+	};
+}
+
+export async function getPublicFriends(accountId) {
+	const base = getApiBaseUrl();
+	const path = `/api/users/${encodeURIComponent(String(accountId))}/friends`;
+	const url = !base || base === "/"
+		? path
+		: `${base.replace(/\/$/, "")}${path}`;
+	const response = await fetch(url, {
+		method: "GET",
+		headers: { Accept: "application/json" }
+	});
+	const data = await response.json().catch(() => ({}));
+	if (!response.ok) {
+		throw new Error(data?.error || `Server returned ${response.status}`);
+	}
+	return {
+		user: data.user,
+		friends: Array.isArray(data?.friends) ? data.friends : []
 	};
 }
 
@@ -121,6 +142,7 @@ export async function sendFriendRequest(accountId) {
 
 	const response = await fetch(url, {
 		method: "POST",
+		credentials: "include",
 		headers: { "Content-Type": "application/json", Accept: "application/json" },
 		body: JSON.stringify({ accountId: String(accountId) })
 	});
@@ -146,6 +168,7 @@ export async function respondFriendRequest(accountId, accept) {
 
 	const response = await fetch(url, {
 		method: "POST",
+		credentials: "include",
 		headers: { "Content-Type": "application/json", Accept: "application/json" },
 		body: JSON.stringify({ accountId: String(accountId), accept: !!accept })
 	});
@@ -170,6 +193,7 @@ export async function removeFriend(accountId) {
 
 	const response = await fetch(url, {
 		method: "POST",
+		credentials: "include",
 		headers: { "Content-Type": "application/json", Accept: "application/json" },
 		body: JSON.stringify({ accountId: String(accountId) })
 	});

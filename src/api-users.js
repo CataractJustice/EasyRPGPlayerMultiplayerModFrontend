@@ -21,6 +21,26 @@ function buildUserUrl(accountId) {
 	return `${base.replace(/\/$/, "")}/api/users/${id}`;
 }
 
+function buildUsersApiUrl(path) {
+	const base = getApiBaseUrl();
+	return !base || base === "/"
+		? `/api/users${path}`
+		: `${base.replace(/\/$/, "")}/api/users${path}`;
+}
+
+export async function searchUsersByName(name) {
+	const query = String(name).trim();
+	const response = await fetch(`${buildUsersApiUrl("/search")}?q=${encodeURIComponent(query)}`, {
+		method: "GET",
+		headers: { Accept: "application/json" }
+	});
+	const data = await response.json().catch(() => ({}));
+	if (!response.ok) {
+		throw new Error(data?.error || `Server returned ${response.status}`);
+	}
+	return Array.isArray(data?.users) ? data.users : [];
+}
+
 /**
  * Look up a user's public profile by their 64-bit account id.
  *

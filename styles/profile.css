@@ -72,4 +72,55 @@
 	margin-top: var(--space-2xl);
 	display: flex;
 	gap: var(--space-md);
+	flex-wrap: wrap;
+}
+
+.profile-section {
+	margin-top: var(--space-2xl);
+}
+
+.profile-section h2 {
+	margin: 0 0 var(--space-md);
+	font-size: var(--font-size-lg);
+	color: var(--color-text-primary);
+}
+
+.profile-friend-list {
+	display: flex;
+	align-items: center;
+	gap: var(--space-sm);
+	flex-wrap: wrap;
+}
+
+.profile-friend {
+	color: var(--color-link, var(--color-text-primary));
+}
+
+.profile-friend-count,
+.profile-empty {
+	color: var(--color-text-secondary);
+	font-size: var(--font-size-sm);
+}
+
+.profile-empty {
+	margin: 0;
+}
+
+@media (max-width: 520px) {
+	.profile-card {
+		padding: var(--space-xl);
+	}
+
+	.profile-header {
+		align-items: flex-start;
+	}
+
+	.profile-row {
+		flex-direction: column;
+		gap: var(--space-xs);
+	}
+
+	.profile-value {
+		text-align: left;
+	}
 }

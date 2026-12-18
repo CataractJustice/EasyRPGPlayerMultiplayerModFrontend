@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en" data-ws-path="/ws">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta name="description" content="EasyRPG Multiplayer friends">
+	<title>Friends – EasyRPG Multiplayer</title>
+	<link rel="stylesheet" href="/styles/variables.css">
+	<link rel="stylesheet" href="/styles/base.css">
+	<link rel="stylesheet" href="/styles/account.css">
+	<link rel="stylesheet" href="/styles/profile.css">
+	<link rel="stylesheet" href="/styles/friends.css">
+	<script type="module" src="/src/i18n.js"></script>
+	<script type="module" src="/src/friends-page.js"></script>
+</head>
+<body>
+	<header class="header">
+		<a href="/" class="header-logo" data-i18n="app.name">EasyRPG Multiplayer</a>
+		<div class="header-actions">
+			<button class="btn" id="language-toggle" type="button" aria-label="Select language">
+				<span class="language-icon" aria-hidden="true">🌐</span>
+			</button>
+			<button class="btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light theme">
+				<span class="theme-icon theme-icon--light" aria-hidden="true">☀</span>
+				<span class="theme-icon theme-icon--dark" aria-hidden="true">☾</span>
+			</button>
+		</div>
+	</header>
+	<nav id="side-menu" aria-label="Main navigation" data-i18n-aria-label="nav.games">
+		<a href="/" data-i18n="nav.games">Games</a>
+	</nav>
+	<div id="language-menu" class="language-menu" hidden role="menu" aria-label="Languages"></div>
+
+	<main class="profile-main friends-main">
+		<section class="profile-card friends-card">
+			<header class="friends-page-header">
+				<div>
+					<h1 class="profile-title" id="friends-title" data-i18n="friends.title">Friends</h1>
+					<p id="friends-owner" class="friends-owner"></p>
+				</div>
+				<a id="friends-profile-link" class="btn btn--secondary btn--sm" href="/account" data-i18n="friends.viewProfile">Profile</a>
+			</header>
+
+			<label id="friends-search-label" class="friends-search-label" for="friends-search" data-i18n="friends.search">Search players by name</label>
+			<input id="friends-search" class="friends-search" type="search" maxlength="32" autocomplete="off" data-i18n-placeholder="friends.searchPlaceholder" placeholder="Enter at least 2 characters">
+			<p id="friends-error" class="form-error" role="alert" aria-live="polite"></p>
+
+			<div class="friends-page-tabs" id="friends-page-tabs" role="tablist" aria-label="Friend lists">
+				<button type="button" class="friends-page-tab active" data-mode="friends" role="tab" aria-selected="true" data-i18n="friends.tab.friends">Friends</button>
+				<button type="button" class="friends-page-tab" data-mode="incoming" role="tab" aria-selected="false" data-i18n="friends.tab.incoming">Incoming</button>
+				<button type="button" class="friends-page-tab" data-mode="outgoing" role="tab" aria-selected="false" data-i18n="friends.tab.outgoing">Outgoing</button>
+				<button type="button" class="friends-page-tab" data-mode="muted" role="tab" aria-selected="false" data-i18n="friends.tab.muted">Muted</button>
+			</div>
+			<div id="friends-page-list" class="friends-page-list" aria-live="polite"></div>
+			<div class="profile-actions">
+				<a href="/" class="btn btn--secondary" data-i18n="nav.games">Back to games</a>
+			</div>
+		</section>
+	</main>
+	<footer class="footer">
+		<span data-i18n="app.name">EasyRPG Multiplayer</span>
+		<span data-i18n="app.poweredBy"></span>
+	</footer>
+</body>
+</html>

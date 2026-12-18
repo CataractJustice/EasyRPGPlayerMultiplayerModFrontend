@@ -4,6 +4,7 @@ import { setupLanguageSelector } from "./language-selector.js";
 import { resolvePfpUrl, deletePfp } from "./api-pfp.js";
 import { pickAndEditPfp } from "./pfp-editor.js";
 import { invalidateUsernameById } from "./api-users.js";
+import { getPublicFriends } from "./api-players.js";
 
 /**
  * Format a number of seconds as a compact human readable duration.
@@ -56,10 +57,7 @@ async function fetchJson(url, options) {
 
 function renderRows(rows) {
 	const container = document.getElementById("profile-rows");
-	if (!container) {
-		return;
-	}
-
+	if (!container) return;
 	container.replaceChildren();
 	for (const row of rows) {
 		const rowEl = document.createElement("div");
@@ -75,6 +73,71 @@ function renderRows(rows) {
 
 		rowEl.append(label, value);
 		container.appendChild(rowEl);
+	}
+}
+
+function renderPlaytimeByGame(playtimeByGame) {
+	const container = document.getElementById("profile-games");
+	if (!container) return;
+	container.replaceChildren();
+
+	const games = Object.entries(playtimeByGame || {})
+		.filter(([, seconds]) => Number(seconds) > 0)
+		.sort((a, b) => Number(b[1]) - Number(a[1]));
+	if (!games.length) {
+		const empty = document.createElement("p");
+		empty.className = "profile-empty";
+		empty.textContent = t("account.noGamePlaytime");
+		container.append(empty);
+		return;
+	}
+
+	for (const [game, seconds] of games) {
+		const row = document.createElement("div");
+		row.className = "profile-row";
+		const label = document.createElement("span");
+		label.className = "profile-label";
+		label.textContent = game;
+		const value = document.createElement("span");
+		value.className = "profile-value";
+		value.textContent = formatPlaytime(seconds);
+		row.append(label, value);
+		container.append(row);
+	}
+}
+
+async function loadProfileFriends(accountId) {
+	const container = document.getElementById("profile-friends");
+	const error = document.getElementById("profile-social-error");
+	if (!container) return;
+	container.replaceChildren();
+	if (error) error.textContent = "";
+
+	try {
+		const { friends } = await getPublicFriends(accountId);
+		if (!friends.length) {
+			const empty = document.createElement("p");
+			empty.className = "profile-empty";
+			empty.textContent = t("friends.empty");
+			container.append(empty);
+			return;
+		}
+
+		for (const friend of friends.slice(0, 5)) {
+			const link = document.createElement("a");
+			link.className = "profile-friend";
+			link.href = `/account/${encodeURIComponent(friend.id)}`;
+			link.textContent = friend.name || t("player.unknown");
+			container.append(link);
+		}
+
+		const count = document.createElement("span");
+		count.className = "profile-friend-count";
+		count.textContent = t("friends.count", { count: friends.length });
+		container.append(count);
+	} catch (loadError) {
+		console.error("Failed to load profile friends:", loadError);
+		if (error) error.textContent = t("friends.loadFailed");
 	}
 }
 
@@ -173,13 +236,21 @@ export async function initAccountPage() {
 
 			title.textContent = data.username || t("account.player");
 			renderAvatar(data.pfpUrl, data.username);
+			renderPlaytimeByGame(data.playtimeByGame);
 			renderRows([
 				{ label: t("account.label.username"), value: data.username },
 				{ label: t("account.label.accountType"), value: data.accountType === "registered" ? t("player.type.registered") : t("player.type.guest") },
 				{ label: t("account.label.totalPlaytime"), value: formatPlaytime(data.playtimeTotal) }
 			]);
 
-			if (meRes.ok && meRes.data?.authenticated && String(meRes.data.accountId) === String(data.id)) {
+			const isOwnProfile = meRes.ok && meRes.data?.authenticated && String(meRes.data.accountId) === String(data.id);
+			const friendsLink = document.getElementById("profile-friends-link");
+			if (friendsLink) {
+				friendsLink.href = isOwnProfile ? "/friends" : `/friends/${encodeURIComponent(data.id)}`;
+			}
+			loadProfileFriends(data.id);
+
+			if (isOwnProfile) {
 				setupPfpControls({
 					accountId: data.id,
 					username: data.username,
@@ -205,6 +276,10 @@ export async function initAccountPage() {
 
 		title.textContent = data.username || t("account.yourAccount");
 		renderAvatar(data.pfpUrl, data.username);
+		renderPlaytimeByGame(data.playtimeByGame);
+		const friendsLink = document.getElementById("profile-friends-link");
+		if (friendsLink) friendsLink.href = "/friends";
+		loadProfileFriends(data.accountId);
 
 		const rows = [
 			{ label: t("account.label.username"), value: data.username },

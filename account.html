@@ -52,8 +52,18 @@
 				</div>
 			</div>
 			<div class="profile-rows" id="profile-rows"></div>
+			<section class="profile-section" aria-labelledby="profile-playtime-title">
+				<h2 id="profile-playtime-title" data-i18n="account.playtimeByGame">Play time by game</h2>
+				<div class="profile-rows" id="profile-games"></div>
+			</section>
+			<section class="profile-section" aria-labelledby="profile-friends-title">
+				<h2 id="profile-friends-title" data-i18n="friends.sectionTitle">Friends</h2>
+				<div class="profile-friend-list" id="profile-friends"></div>
+				<p id="profile-social-error" class="form-error" role="status" aria-live="polite"></p>
+			</section>
 			<p id="profile-error" class="form-error" role="alert" aria-live="assertive"></p>
 			<div class="profile-actions">
+				<a id="profile-friends-link" href="/friends" class="btn btn--secondary" data-i18n="friends.viewList">View friends</a>
 				<a href="/" class="btn btn--secondary" data-i18n="nav.games">Back to games</a>
 			</div>
 		</div>
