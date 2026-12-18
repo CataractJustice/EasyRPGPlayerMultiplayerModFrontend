@@ -407,6 +407,23 @@
 	"mute.mutedSuccess": "Muted {name}.",
 	"mute.unmutedSuccess": "Unmuted {name}.",
 	"mute.error": "Failed to update mute list.",
+
+	"pfp.uploadButton": "Change picture",
+	"pfp.removeButton": "Remove",
+	"pfp.editor.title": "Edit profile picture",
+	"pfp.editor.hint": "Drag to reposition, scroll or slide to zoom.",
+	"pfp.editor.zoom": "Zoom",
+	"pfp.editor.reset": "Reset",
+	"pfp.editor.outputSize": "Output size",
+	"pfp.editor.sizeInfo": "Estimated size: {size} / {max} max",
+	"pfp.editor.cancel": "Cancel",
+	"pfp.editor.upload": "Upload",
+	"pfp.editor.uploading": "Uploading...",
+	"pfp.error.invalidImage": "Could not load the selected image.",
+	"pfp.error.rawTooLarge": "Selected file is too large (max {maxMb} MB).",
+	"pfp.error.tooLarge": "Cropped image exceeds the {max} limit. Try a smaller output size.",
+	"pfp.error.uploadFailed": "Failed to upload profile picture.",
+	"pfp.error.removeFailed": "Failed to remove profile picture.",
 	
 	"chat.introductionInfoMessage": "Type `/help` to show a list of commands.\nType `/toggle-info-messages` to toggle introduction messages.\nYou can add ?integrated-chat to the url to enable in-game chat.\nYou can add ?test-play to the url to enable debug features.\nPress and hold F for 3x speed, G for 10x speed.\nYou can change your character sprite in menu (bottom right gear icon or Menu on mobile).\nYou can share an in-game screenshot by pressing a screenshot button and going into `Saved screenshots` in the menu and clicking \"Add to chat\" button.\n"
 }

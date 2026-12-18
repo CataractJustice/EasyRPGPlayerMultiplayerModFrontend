@@ -38,7 +38,19 @@
 
 	<main class="profile-main">
 		<div class="profile-card">
-			<h1 class="profile-title" id="profile-title" data-i18n="account.title">Account</h1>
+			<div class="profile-header">
+				<div class="pfp-avatar pfp-avatar--lg" id="profile-avatar">
+					<img id="profile-avatar-img" class="pfp-avatar-img" alt="" hidden>
+					<span id="profile-avatar-placeholder" class="pfp-avatar-placeholder" aria-hidden="true">👤</span>
+				</div>
+				<div class="profile-header-info">
+					<h1 class="profile-title" id="profile-title" data-i18n="account.title">Account</h1>
+					<div class="profile-pfp-actions" id="profile-pfp-actions" hidden>
+						<button type="button" class="btn btn--secondary btn--sm" id="profile-pfp-upload" data-i18n="pfp.uploadButton">Change picture</button>
+						<button type="button" class="btn btn--secondary btn--sm" id="profile-pfp-remove" data-i18n="pfp.removeButton" hidden>Remove</button>
+					</div>
+				</div>
+			</div>
 			<div class="profile-rows" id="profile-rows"></div>
 			<p id="profile-error" class="form-error" role="alert" aria-live="assertive"></p>
 			<div class="profile-actions">

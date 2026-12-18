@@ -377,3 +377,172 @@ html.light .account-dialog::backdrop {
 		padding: var(--space-2xl);
 	}
 }
+
+/* Circular profile pictures */
+
+.pfp-avatar {
+	border-radius: 50%;
+	overflow: hidden;
+	background: var(--color-bg-input);
+	border: 2px solid var(--color-border-default);
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+}
+
+.pfp-avatar--md {
+	width: 64px;
+	height: 64px;
+	font-size: 28px;
+}
+
+.pfp-avatar--lg {
+	width: 84px;
+	height: 84px;
+	font-size: 36px;
+}
+
+.pfp-avatar-img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	display: block;
+	border-radius: 50%;
+}
+
+.pfp-avatar-img[hidden] {
+	display: none;
+}
+
+.pfp-avatar-placeholder {
+	line-height: 1;
+	user-select: none;
+}
+
+.pfp-avatar-placeholder[hidden] {
+	display: none;
+}
+
+.account-info-pfp {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--space-md);
+	margin-bottom: var(--space-xl);
+}
+
+.account-info-pfp-actions {
+	display: flex;
+	gap: var(--space-sm);
+	flex-wrap: wrap;
+	justify-content: center;
+}
+
+.btn--sm {
+	padding: var(--space-xs) var(--space-md);
+	font-size: var(--font-size-sm);
+}
+
+/* Profile picture crop & size editor */
+
+.pfp-editor-dialog {
+	max-width: 400px;
+}
+
+.pfp-editor-body {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: var(--space-md);
+}
+
+.pfp-editor-stage {
+	position: relative;
+	width: 280px;
+	height: 280px;
+	border-radius: var(--radius-md);
+	overflow: hidden;
+	background: var(--color-bg-input);
+	cursor: grab;
+	touch-action: none;
+	user-select: none;
+}
+
+.pfp-editor-stage:active {
+	cursor: grabbing;
+}
+
+.pfp-editor-canvas {
+	display: block;
+	width: 280px;
+	height: 280px;
+}
+
+.pfp-editor-circle-mask {
+	position: absolute;
+	inset: 0;
+	border-radius: 50%;
+	border: 2px solid var(--color-border-accent);
+	box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.55);
+	pointer-events: none;
+}
+
+.pfp-editor-hint {
+	margin: 0;
+	font-size: var(--font-size-xs);
+	color: var(--color-text-secondary);
+	text-align: center;
+}
+
+.pfp-editor-controls {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-sm);
+}
+
+.pfp-editor-control-row {
+	display: flex;
+	align-items: center;
+	gap: var(--space-md);
+}
+
+.pfp-editor-label {
+	font-size: var(--font-size-sm);
+	color: var(--color-text-secondary);
+	min-width: 84px;
+	flex-shrink: 0;
+}
+
+.pfp-editor-range {
+	flex: 1;
+	min-width: 0;
+}
+
+.pfp-editor-select {
+	flex: 1;
+	padding: var(--space-xs) var(--space-sm);
+	border-radius: var(--radius-sm);
+	border: 1px solid var(--color-border-default);
+	background: var(--color-bg-input);
+	color: var(--color-text-primary);
+	font-family: inherit;
+	font-size: var(--font-size-sm);
+}
+
+.pfp-editor-reset-btn {
+	padding: var(--space-xs) var(--space-sm);
+	font-size: var(--font-size-xs);
+}
+
+.pfp-editor-estimate {
+	margin: 0;
+	font-size: var(--font-size-xs);
+	color: var(--color-text-secondary);
+}
+
+.pfp-editor-estimate--over {
+	color: var(--color-text-danger);
+	font-weight: 600;
+}

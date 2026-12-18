@@ -1,6 +1,9 @@
 import { getApiBaseUrl } from "./config.js";
 import { formatPlaytime } from "./page-account.js";
 import { t } from "./i18n.js";
+import { resolvePfpUrl, deletePfp } from "./api-pfp.js";
+import { pickAndEditPfp } from "./pfp-editor.js";
+import { invalidateUsernameById } from "./api-users.js";
 
 function maskGuestUuid(uuid) {
 	if (!uuid) return "****-****-****-****-****";
@@ -45,10 +48,86 @@ function setupGuestUuidField(valueEl, toggleEl) {
 	});
 }
 
+function renderAccountInfoAvatar(pfpUrl, username) {
+	const img = document.getElementById("account-info-avatar-img");
+	const placeholder = document.getElementById("account-info-avatar-placeholder");
+	const removeBtn = document.getElementById("account-info-pfp-remove");
+	if (!img || !placeholder) return;
+
+	const resolved = resolvePfpUrl(pfpUrl);
+	if (resolved) {
+		img.src = resolved;
+		img.alt = username ? `${username}` : "";
+		img.hidden = false;
+		placeholder.hidden = true;
+		if (removeBtn) removeBtn.hidden = false;
+		img.onerror = () => {
+			img.hidden = true;
+			placeholder.hidden = false;
+		};
+	} else {
+		img.removeAttribute("src");
+		img.hidden = true;
+		placeholder.hidden = false;
+		if (removeBtn) removeBtn.hidden = true;
+	}
+}
+
+function setupAccountInfoPfpControls(auth) {
+	const uploadBtn = document.getElementById("account-info-pfp-upload");
+	const removeBtn = document.getElementById("account-info-pfp-remove");
+	const errorEl = document.getElementById("account-info-pfp-error");
+	if (!uploadBtn || !removeBtn) return;
+
+	uploadBtn.dataset.accountId = auth.accountId || "";
+	uploadBtn.dataset.username = auth.username || "";
+
+	if (uploadBtn.dataset.pfpReady === "true") return;
+	uploadBtn.dataset.pfpReady = "true";
+
+	uploadBtn.addEventListener("click", () => {
+		if (errorEl) errorEl.textContent = "";
+		const currentId = uploadBtn.dataset.accountId;
+		const currentName = uploadBtn.dataset.username;
+		pickAndEditPfp({
+			onSuccess: (newPfpUrl) => {
+				if (currentId) invalidateUsernameById(currentId);
+				renderAccountInfoAvatar(newPfpUrl, currentName);
+			},
+			onError: (msg) => {
+				if (errorEl) errorEl.textContent = msg;
+			},
+		});
+	});
+
+	removeBtn.addEventListener("click", async () => {
+		if (errorEl) errorEl.textContent = "";
+		const currentId = uploadBtn.dataset.accountId;
+		const currentName = uploadBtn.dataset.username;
+		removeBtn.disabled = true;
+		try {
+			const res = await deletePfp();
+			if (!res.ok) {
+				if (errorEl) errorEl.textContent = res.error || t("pfp.error.removeFailed");
+				return;
+			}
+			if (currentId) invalidateUsernameById(currentId);
+			renderAccountInfoAvatar(null, currentName);
+		} catch (err) {
+			if (errorEl) errorEl.textContent = err.message || t("pfp.error.removeFailed");
+		} finally {
+			removeBtn.disabled = false;
+		}
+	});
+}
+
 export function updateAccountInfoDialog(auth) {
 	document.getElementById("account-info-type").textContent = auth.accountType || t("accountInfo.unknown");
 	document.getElementById("account-info-id").textContent = auth.accountId || t("accountInfo.unknown");
 	document.getElementById("account-info-username").textContent = auth.username || t("accountInfo.unknown");
+	const pfpError = document.getElementById("account-info-pfp-error");
+	if (pfpError) pfpError.textContent = "";
+	setupAccountInfoPfpControls(auth);
 
 	const profileLink = document.getElementById("account-info-profile-link");
 	if (profileLink) {
@@ -110,7 +189,9 @@ async function loadAccountPlaytime(auth) {
 		}
 		const data = await response.json();
 		el.textContent = formatPlaytime(data.playtimeTotal);
+		renderAccountInfoAvatar(data.pfpUrl, data.username);
 	} catch (_) {
 		el.textContent = t("accountInfo.unknown");
+		renderAccountInfoAvatar(null, auth.username);
 	}
 }

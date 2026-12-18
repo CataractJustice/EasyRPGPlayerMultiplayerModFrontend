@@ -1,6 +1,9 @@
 import { getApiBaseUrl } from "./config.js";
 import { initI18n, t } from "./i18n.js";
 import { setupLanguageSelector } from "./language-selector.js";
+import { resolvePfpUrl, deletePfp } from "./api-pfp.js";
+import { pickAndEditPfp } from "./pfp-editor.js";
+import { invalidateUsernameById } from "./api-users.js";
 
 /**
  * Format a number of seconds as a compact human readable duration.
@@ -75,6 +78,71 @@ function renderRows(rows) {
 	}
 }
 
+function renderAvatar(pfpUrl, username) {
+	const img = document.getElementById("profile-avatar-img");
+	const placeholder = document.getElementById("profile-avatar-placeholder");
+	if (!img || !placeholder) return;
+
+	const resolved = resolvePfpUrl(pfpUrl);
+	if (resolved) {
+		img.src = resolved;
+		img.alt = username ? `${username}` : "";
+		img.hidden = false;
+		placeholder.hidden = true;
+		img.onerror = () => {
+			img.hidden = true;
+			placeholder.hidden = false;
+		};
+	} else {
+		img.removeAttribute("src");
+		img.hidden = true;
+		placeholder.hidden = false;
+	}
+}
+
+function setupPfpControls({ accountId, username, initialPfpUrl, errorEl }) {
+	const actions = document.getElementById("profile-pfp-actions");
+	const uploadBtn = document.getElementById("profile-pfp-upload");
+	const removeBtn = document.getElementById("profile-pfp-remove");
+	if (!actions || !uploadBtn || !removeBtn) return;
+
+	actions.hidden = false;
+	removeBtn.hidden = !initialPfpUrl;
+
+	uploadBtn.addEventListener("click", () => {
+		errorEl.textContent = "";
+		pickAndEditPfp({
+			onSuccess: (newPfpUrl) => {
+				if (accountId) invalidateUsernameById(accountId);
+				renderAvatar(newPfpUrl, username);
+				removeBtn.hidden = !newPfpUrl;
+			},
+			onError: (msg) => {
+				errorEl.textContent = msg;
+			},
+		});
+	});
+
+	removeBtn.addEventListener("click", async () => {
+		errorEl.textContent = "";
+		removeBtn.disabled = true;
+		try {
+			const res = await deletePfp();
+			if (!res.ok) {
+				errorEl.textContent = res.error || t("pfp.error.removeFailed");
+				return;
+			}
+			if (accountId) invalidateUsernameById(accountId);
+			renderAvatar(null, username);
+			removeBtn.hidden = true;
+		} catch (err) {
+			errorEl.textContent = err.message || t("pfp.error.removeFailed");
+		} finally {
+			removeBtn.disabled = false;
+		}
+	});
+}
+
 /**
  * Render the account page: your own profile at /account, or the public
  * profile of another player at /account/<id>.
@@ -90,23 +158,35 @@ export async function initAccountPage() {
 	try {
 		if (targetId) {
 			// Public profile — never exposes the private guest UUID.
-			const { ok, data } = await fetchJson(
-				`${getApiBaseUrl()}/api/users/${encodeURIComponent(targetId)}`
-			);
+			const [{ ok, data }, meRes] = await Promise.all([
+				fetchJson(`${getApiBaseUrl()}/api/users/${encodeURIComponent(targetId)}`),
+				fetchJson(`${getApiBaseUrl()}/api/auth/me`, { credentials: "include" }).catch(() => ({ ok: false, data: {} })),
+			]);
 
 			if (!ok) {
 				title.textContent = t("account.title");
 				errorEl.textContent = data.error || t("account.notFound");
+				renderAvatar(null, null);
 				renderRows([]);
 				return;
 			}
 
 			title.textContent = data.username || t("account.player");
+			renderAvatar(data.pfpUrl, data.username);
 			renderRows([
 				{ label: t("account.label.username"), value: data.username },
 				{ label: t("account.label.accountType"), value: data.accountType === "registered" ? t("player.type.registered") : t("player.type.guest") },
 				{ label: t("account.label.totalPlaytime"), value: formatPlaytime(data.playtimeTotal) }
 			]);
+
+			if (meRes.ok && meRes.data?.authenticated && String(meRes.data.accountId) === String(data.id)) {
+				setupPfpControls({
+					accountId: data.id,
+					username: data.username,
+					initialPfpUrl: data.pfpUrl,
+					errorEl,
+				});
+			}
 			return;
 		}
 
@@ -118,11 +198,13 @@ export async function initAccountPage() {
 		if (!ok || !data.authenticated) {
 			title.textContent = t("account.title");
 			errorEl.textContent = t("account.notSignedIn");
+			renderAvatar(null, null);
 			renderRows([]);
 			return;
 		}
 
 		title.textContent = data.username || t("account.yourAccount");
+		renderAvatar(data.pfpUrl, data.username);
 
 		const rows = [
 			{ label: t("account.label.username"), value: data.username },
@@ -137,6 +219,12 @@ export async function initAccountPage() {
 		}
 
 		renderRows(rows);
+		setupPfpControls({
+			accountId: data.accountId,
+			username: data.username,
+			initialPfpUrl: data.pfpUrl,
+			errorEl,
+		});
 	} catch (error) {
 		console.error("Failed to load account page:", error);
 		errorEl.textContent = t("account.loadFailed");

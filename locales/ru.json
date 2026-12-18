@@ -406,5 +406,22 @@
 	"mute.unmuteTitle": "Разглушить {name}",
 	"mute.mutedSuccess": "Игрок {name} заглушён.",
 	"mute.unmutedSuccess": "Игрок {name} разглушён.",
-	"mute.error": "Не удалось обновить список заглушённых."
+	"mute.error": "Не удалось обновить список заглушённых.",
+
+	"pfp.uploadButton": "Сменить фото",
+	"pfp.removeButton": "Удалить",
+	"pfp.editor.title": "Редактировать аватар",
+	"pfp.editor.hint": "Перетащите для сдвига, прокрутите или используйте ползунок для масштаба.",
+	"pfp.editor.zoom": "Масштаб",
+	"pfp.editor.reset": "Сбросить",
+	"pfp.editor.outputSize": "Размер",
+	"pfp.editor.sizeInfo": "Размер файла: {size} / макс. {max}",
+	"pfp.editor.cancel": "Отмена",
+	"pfp.editor.upload": "Загрузить",
+	"pfp.editor.uploading": "Загрузка...",
+	"pfp.error.invalidImage": "Не удалось загрузить выбранное изображение.",
+	"pfp.error.rawTooLarge": "Выбранный файл слишком большой (макс. {maxMb} МБ).",
+	"pfp.error.tooLarge": "Изображение превышает лимит {max}. Выберите меньший размер.",
+	"pfp.error.uploadFailed": "Не удалось загрузить аватар.",
+	"pfp.error.removeFailed": "Не удалось удалить аватар."
 }

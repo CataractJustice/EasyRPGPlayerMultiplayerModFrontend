@@ -740,6 +740,17 @@
 			<h2 id="account-info-title" data-i18n="accountInfo.title">Account Information</h2>
 			<button type="button" class="account-dialog__close" aria-label="Close" data-i18n-aria-label="account.close" onclick="closeAccountInfoDialog()">&times;</button>
 		</header>
+		<div class="account-info-pfp">
+			<div class="pfp-avatar pfp-avatar--md" id="account-info-avatar">
+				<img id="account-info-avatar-img" class="pfp-avatar-img" alt="" hidden>
+				<span id="account-info-avatar-placeholder" class="pfp-avatar-placeholder" aria-hidden="true">👤</span>
+			</div>
+			<div class="account-info-pfp-actions">
+				<button type="button" class="btn btn--secondary btn--sm" id="account-info-pfp-upload" data-i18n="pfp.uploadButton">Change picture</button>
+				<button type="button" class="btn btn--secondary btn--sm" id="account-info-pfp-remove" data-i18n="pfp.removeButton" hidden>Remove</button>
+			</div>
+			<p id="account-info-pfp-error" class="form-error" role="alert" aria-live="assertive"></p>
+		</div>
 		<div class="account-info-grid">
 			<div class="account-info-row">
 				<span class="account-info-label" data-i18n="accountInfo.label.type">Account Type:</span>

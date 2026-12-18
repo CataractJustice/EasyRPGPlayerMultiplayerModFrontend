@@ -405,5 +405,22 @@
 	"mute.unmuteTitle": "Quitar silencio a {name}",
 	"mute.mutedSuccess": "{name} silenciado.",
 	"mute.unmutedSuccess": "Silencio quitado a {name}.",
-	"mute.error": "No se pudo actualizar la lista de silenciados."
+	"mute.error": "No se pudo actualizar la lista de silenciados.",
+
+	"pfp.uploadButton": "Cambiar foto",
+	"pfp.removeButton": "Eliminar",
+	"pfp.editor.title": "Editar foto de perfil",
+	"pfp.editor.hint": "Arrastra para mover, usa la rueda o el deslizador para hacer zoom.",
+	"pfp.editor.zoom": "Zoom",
+	"pfp.editor.reset": "Restablecer",
+	"pfp.editor.outputSize": "Tamaño de salida",
+	"pfp.editor.sizeInfo": "Tamaño estimado: {size} / {max} máx.",
+	"pfp.editor.cancel": "Cancelar",
+	"pfp.editor.upload": "Subir",
+	"pfp.editor.uploading": "Subiendo...",
+	"pfp.error.invalidImage": "No se pudo cargar la imagen seleccionada.",
+	"pfp.error.rawTooLarge": "El archivo seleccionado es demasiado grande (máx. {maxMb} MB).",
+	"pfp.error.tooLarge": "La imagen recortada supera el límite de {max}. Prueba un tamaño menor.",
+	"pfp.error.uploadFailed": "No se pudo subir la foto de perfil.",
+	"pfp.error.removeFailed": "No se pudo eliminar la foto de perfil."
 }
