@@ -34,6 +34,11 @@ export function serializeChatInputNode(node, { display = false } = {}) {
 				? (el.dataset.displayText ?? el.dataset.username ?? el.dataset.userId ?? "")
 				: (el.dataset.userId ?? "");
 		}
+		if (el.classList?.contains("chat-path-target")) {
+			return display
+				? (el.dataset.displayText ?? el.dataset.eventId ?? "")
+				: (el.dataset.eventId ?? "");
+		}
 		if (el.tagName === "IMG" && el.dataset?.emoji) {
 			return `:${el.dataset.emoji}:`;
 		}
@@ -118,6 +123,15 @@ function findDomPointAtOffset(root, targetOffset) {
 		}
 		if (node.nodeType === Node.ELEMENT_NODE && node.classList?.contains("chat-user-mention")) {
 			const length = (node.dataset.userId ?? "").length;
+			if (targetOffset < currentOffset + length) {
+				result = { node: root, offset: Array.prototype.indexOf.call(root.childNodes, node) };
+				return;
+			}
+			currentOffset += length;
+			return;
+		}
+		if (node.nodeType === Node.ELEMENT_NODE && node.classList?.contains("chat-path-target")) {
+			const length = (node.dataset.eventId ?? "").length;
 			if (targetOffset < currentOffset + length) {
 				result = { node: root, offset: Array.prototype.indexOf.call(root.childNodes, node) };
 				return;
@@ -235,6 +249,68 @@ export function replaceChatInputWithUserMention(input, start, end, user, account
 	} else {
 		const mentionIndex = Array.prototype.indexOf.call(editor.childNodes, mention);
 		setCollapsedSelection(editor, editor, mentionIndex + 1);
+	}
+}
+
+/**
+ * Insert a rich teleport target while serializing it as the event ID.
+ *
+ * @param {HTMLElement|HTMLInputElement} input
+ * @param {number} start
+ * @param {number} end
+ * @param {{id: string, mapName: string, x: number, y: number}} target
+ * @param {boolean} [appendSpace]
+ */
+export function replaceChatInputWithTeleportTarget(input, start, end, target, appendSpace = true) {
+	if (!input?.isContentEditable) {
+		replaceChatInputTextRange(input, start, end, `${target.id}${appendSpace ? " " : ""}`);
+		return;
+	}
+
+	const editor = input;
+	const range = editor.ownerDocument.createRange();
+	const startPoint = findDomPointAtOffset(editor, start);
+	const endPoint = findDomPointAtOffset(editor, end);
+	range.setStart(startPoint.node, startPoint.offset);
+	range.setEnd(endPoint.node, endPoint.offset);
+	range.deleteContents();
+
+	const displayText = `${target.mapName} (Event ${target.id} · X: ${target.x} · Y: ${target.y})`;
+	const token = editor.ownerDocument.createElement("span");
+	token.className = "chat-path-target";
+	token.contentEditable = "false";
+	token.dataset.eventId = String(target.id);
+	token.dataset.displayText = displayText;
+	token.setAttribute("aria-label", displayText);
+	token.title = displayText;
+
+	const mapName = editor.ownerDocument.createElement("span");
+	mapName.className = "chat-path-target-name";
+	mapName.textContent = target.mapName;
+	const eventInfo = editor.ownerDocument.createElement("span");
+	eventInfo.className = "chat-path-target-info";
+	eventInfo.textContent = `Event ${target.id} · X: ${target.x} · Y: ${target.y}`;
+	token.append(mapName, eventInfo);
+
+	const space = appendSpace ? editor.ownerDocument.createTextNode("\u00a0") : null;
+	const fragment = editor.ownerDocument.createDocumentFragment();
+	fragment.append(token);
+	if (space) {
+		fragment.append(space);
+	}
+	range.insertNode(fragment);
+	if (space) {
+		setCollapsedSelection(editor, space, space.length);
+	} else {
+		const tokenIndex = Array.prototype.indexOf.call(editor.childNodes, token);
+		setCollapsedSelection(editor, editor, tokenIndex + 1);
+	}
+	editor.dispatchEvent(new Event("input", { bubbles: true }));
+	if (space) {
+		setCollapsedSelection(editor, space, space.length);
+	} else {
+		const tokenIndex = Array.prototype.indexOf.call(editor.childNodes, token);
+		setCollapsedSelection(editor, editor, tokenIndex + 1);
 	}
 }
 

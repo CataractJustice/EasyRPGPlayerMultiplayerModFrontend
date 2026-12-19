@@ -130,7 +130,8 @@ export class ChatController {
 		}
 		this.#commandAutocomplete = new CommandAutocompleteController(
 			this.#elements.chatInput,
-			this.#elements.commandSuggestions
+			this.#elements.commandSuggestions,
+			() => document.getElementById("Player")?.contentWindow?.easyrpgPlayer
 		);
 		this.#commandAutocomplete.setDisabled(!!this.#elements.chatInput?.disabled);
 

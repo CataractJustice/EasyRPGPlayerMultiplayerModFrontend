@@ -3,6 +3,7 @@ import { COMMANDS } from "./commands/index.js";
 import {
 	getChatInputSelection,
 	replaceChatInputTextRange,
+	replaceChatInputWithTeleportTarget,
 	replaceChatInputWithUserMention,
 } from "./chat-input.js";
 import { t } from "./i18n.js";
@@ -58,10 +59,12 @@ export class CommandAutocompleteController {
 	#playersLoadedAt = 0;
 	#playersPromise = null;
 	#disabled = false;
+	#getPlayer;
 
-	constructor(input, popup) {
+	constructor(input, popup, getPlayer = () => null) {
 		this.#input = input;
 		this.#popup = popup;
+		this.#getPlayer = getPlayer;
 		if (!input || !popup) {
 			return;
 		}
@@ -207,6 +210,7 @@ export class CommandAutocompleteController {
 						prefix: token.prefix,
 						commands: COMMANDS,
 						getPlayers: () => this.#getPlayers(),
+						getPlayer: this.#getPlayer,
 					})
 					: provider;
 				if (requestId !== this.#requestId) {
@@ -227,7 +231,7 @@ export class CommandAutocompleteController {
 					.filter((suggestion) => matchesPrefix(suggestion, token.prefix));
 			} catch {
 				if (requestId === this.#requestId) {
-					this.#renderMessage("Could not load in-game users.");
+					this.#renderMessage("Could not load suggestions.");
 				}
 				return;
 			}
@@ -301,7 +305,14 @@ export class CommandAutocompleteController {
 			return;
 		}
 		this.#input.focus();
-		if (suggestion.user) {
+		if (suggestion.pathTarget) {
+			replaceChatInputWithTeleportTarget(
+				this.#input,
+				suggestion.start,
+				suggestion.end,
+				suggestion.pathTarget,
+			);
+		} else if (suggestion.user) {
 			replaceChatInputWithUserMention(
 				this.#input,
 				suggestion.start,
