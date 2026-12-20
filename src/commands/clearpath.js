@@ -3,7 +3,7 @@ export const clearPathCommand = {
 	description: "Hide the current teleport path.",
 	usage: "/clearpath",
 	details: [
-		"Hides the path line without changing the teleport direction labels.",
+		"Hides the path line and stops auto-exploration without changing teleport direction labels.",
 	],
 	run(context, args) {
 		if (args.length > 0) {
