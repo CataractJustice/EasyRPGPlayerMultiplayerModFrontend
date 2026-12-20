@@ -36,7 +36,7 @@ export const pathCommand = {
 	usage: "/path <event id>",
 	details: [
 		"Choose a location from the event ID suggestions.",
-		"Only locations with a visible teleport direction label can be selected.",
+		"Choose an active teleport event on the current map.",
 	],
 	autocomplete: {
 		0: ({ getPlayer }) => getPathTargets(getPlayer()),
@@ -59,7 +59,7 @@ export const pathCommand = {
 		} else if (result === "unreachable") {
 			context.showMessage(`No path found to event ${args[0]}.`);
 		} else if (result === "not_found") {
-			context.showMessage(`Event ${args[0]} does not have a visible teleport direction label.`);
+			context.showMessage(`Event ${args[0]} is not an active teleport event on this map.`);
 		} else {
 			context.showMessage("Could not set the teleport path. Please try again.");
 		}
