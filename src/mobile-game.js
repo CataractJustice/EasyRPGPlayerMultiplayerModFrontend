@@ -610,6 +610,24 @@ function setupMobileGame() {
 		const mobileStyles = gameDocument.createElement("style");
 		mobileStyles.textContent = `
 			html, body { width: 100%; height: 100%; overflow: hidden; }
+			html, body, body * {
+				-webkit-user-select: none !important;
+				user-select: none !important;
+			}
+			.chat-message .message-meta,
+			.chat-message .message-meta *,
+			.chat-message .message-text,
+			.chat-message .message-text *,
+			#chat-input,
+			#username-input {
+				-webkit-user-select: text !important;
+				user-select: text !important;
+			}
+			.chat-message .message-meta button,
+			.chat-message .message-text button {
+				-webkit-user-select: none !important;
+				user-select: none !important;
+			}
 			body { display: block; min-height: 0; }
 			.header, #side-menu, .footer { display: none !important; }
 			main#game-main {
@@ -763,6 +781,14 @@ function setupMobileGame() {
 				return;
 			}
 			playerDocumentWithAccountListener = playerDocument;
+			const selectionStyle = playerDocument.createElement("style");
+			selectionStyle.textContent = `
+				html, body, body * {
+					-webkit-user-select: none !important;
+					user-select: none !important;
+				}
+			`;
+			playerDocument.head.append(selectionStyle);
 			playerDocument.addEventListener("pointerdown", (event) => {
 				if (accountMenu?.classList.contains("account-menu--open")) {
 					event.preventDefault();

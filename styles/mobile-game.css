@@ -21,6 +21,12 @@ body {
 	user-select: none;
 }
 
+#mobile-stage,
+#mobile-stage * {
+	-webkit-user-select: none;
+	user-select: none;
+}
+
 button,
 a {
 	font: inherit;
@@ -198,8 +204,6 @@ a {
 	background: var(--color-bg-panel);
 	color: var(--color-text-primary);
 	box-shadow: 0 0.5rem 2rem rgb(0 0 0 / 55%);
-	-webkit-user-select: text;
-	user-select: text;
 }
 
 #mobile-menu[hidden] {
