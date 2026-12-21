@@ -70,6 +70,8 @@
         width: 100% !important;
         height: 100% !important;
         object-fit: contain !important;
+        /* SDL sets inline touch-action:none; preserve pinch-to-zoom on mobile. */
+        touch-action: auto !important;
       }
 
       #viewport {
