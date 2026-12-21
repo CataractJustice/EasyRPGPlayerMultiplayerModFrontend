@@ -407,6 +407,13 @@ a {
 	pointer-events: none;
 }
 
+#touch-controls,
+#touch-controls * {
+	-webkit-touch-callout: none;
+	-webkit-user-select: none;
+	user-select: none;
+}
+
 #touch-dpad {
 	position: absolute;
 	left: calc(env(safe-area-inset-left, 0px) + 0.75rem);

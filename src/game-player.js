@@ -4,6 +4,7 @@ export function initPlayerIframe(playerFrame, gameId) {
 	const playerParams = new URLSearchParams(window.location.search);
 	playerParams.delete("game");
 	playerParams.set("game", gameId);
+	playerParams.set("patch-easyrpg", "");
 	playerFrame.src = `/easyrpg-player.html?${playerParams.toString()}`;
 }
 

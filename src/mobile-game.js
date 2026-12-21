@@ -225,6 +225,10 @@ function setupMobileGame() {
 		}
 	});
 
+	touchControls.addEventListener("contextmenu", (event) => {
+		event.preventDefault();
+	});
+
 	touchControls.addEventListener("pointermove", (event) => {
 		if (!pressedPointers.has(event.pointerId)) {
 			return;
