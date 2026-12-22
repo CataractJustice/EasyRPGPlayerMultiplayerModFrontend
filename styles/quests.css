@@ -88,7 +88,6 @@
 
 .quest-progress,
 .quest-target,
-.quest-reward,
 .quest-paid {
 	font-weight: 600;
 }
@@ -106,12 +105,70 @@
 	color: var(--color-text-primary) !important;
 }
 
-.quest-reward {
-	color: var(--color-text-info) !important;
+.quest-target a,
+.quest-navigation a {
+	color: var(--color-text-info);
+	overflow-wrap: anywhere;
+}
+
+.quest-target a:hover,
+.quest-navigation a:hover {
+	color: var(--color-text-primary);
 }
 
 .quest-paid {
 	color: var(--color-text-info) !important;
+}
+
+.quest-navigate {
+	margin-top: var(--space-md);
+}
+
+.quest-navigation {
+	display: grid;
+	gap: var(--space-xs);
+	margin-top: var(--space-sm);
+	padding: var(--space-sm);
+	border: 1px solid var(--color-border-subtle);
+	border-radius: var(--radius-sm);
+	color: var(--color-text-secondary);
+	font-size: var(--font-size-sm);
+}
+
+.quest-navigation[hidden] {
+	display: none;
+}
+
+.quest-navigation__heading,
+.quest-navigation__row {
+	display: flex;
+	align-items: baseline;
+	justify-content: space-between;
+	gap: var(--space-sm);
+}
+
+.quest-navigation__heading {
+	color: var(--color-text-primary);
+}
+
+.quest-navigation__row {
+	justify-content: flex-start;
+	flex-wrap: wrap;
+}
+
+.quest-navigation__stop {
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: var(--color-text-info);
+	font: inherit;
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.quest-navigation__details {
+	margin: 0;
+	overflow-wrap: anywhere;
 }
 
 .quests-dialog__footer {

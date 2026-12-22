@@ -29,6 +29,8 @@ frontend/games/
   gamename/
     gamefiles/...
     meta.json
+    maps.json
+    daily-quest-exclusions.json
 ```
 
 You can optionally add a `meta.json` inside a game folder to override the picker display:
@@ -37,6 +39,17 @@ You can optionally add a `meta.json` inside a game folder to override the picker
 {
   "title": "My Fancy Game",
   "description": "A short tagline."
+}
+```
+
+`maps.json` supplies map names (and optional wiki URLs) for quest destinations.
+Maps without a non-empty name are not included in daily quests. To omit
+additional maps for one game, add their IDs to that game's optional
+`daily-quest-exclusions.json`:
+
+```json
+{
+  "excludeMapIds": [1, 25, 300]
 }
 ```
 

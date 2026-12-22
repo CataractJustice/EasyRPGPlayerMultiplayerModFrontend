@@ -1,6 +1,6 @@
 import { getApiBaseUrl } from "./config.js";
 import { t, onLanguageChange } from "./i18n.js";
-import { getMapNameByGameIdAndMapId } from "./map-names.js";
+import { getMapLocationByGameIdAndMapId } from "./map-names.js";
 import { getGameName } from "./url.js";
 
 const dialog = document.getElementById("quests-dialog");
@@ -8,10 +8,22 @@ const openButton = document.getElementById("quests-open");
 const closeButton = document.getElementById("quests-close");
 const refreshButton = document.getElementById("quests-refresh");
 const errorElement = document.getElementById("quests-error");
+const navigationElement = document.getElementById("quest-navigation");
+const navigationTitle = document.getElementById("quest-navigation-title");
+const navigationCurrent = document.getElementById("quest-navigation-current");
+const navigationTargetLabel = document.getElementById("quest-navigation-target-label");
+const navigationTarget = document.getElementById("quest-navigation-target");
+const navigationDetails = document.getElementById("quest-navigation-details");
+const explorationNavigateButton = document.getElementById("quests-exploration-navigate");
+const locationNavigateButton = document.getElementById("quests-location-navigate");
+const navigationStopButton = document.getElementById("quest-navigation-stop");
 
 let refreshTimer = null;
 let requestInProgress = false;
 let latestData = null;
+let activeNavigation = null;
+let currentMap = null;
+let navigationRenderVersion = 0;
 
 function locationText(location, name) {
 	if (!location) return t("quests.noLocations");
@@ -19,9 +31,93 @@ function locationText(location, name) {
 	return `${location.gameId} — ${t("quests.mapNumber", { mapId: location.mapId })}${label}`;
 }
 
-async function getLocationName(location) {
+async function getLocationDetails(location) {
 	if (!location) return null;
-	return getMapNameByGameIdAndMapId(location.gameId, location.mapId);
+	return getMapLocationByGameIdAndMapId(location.gameId, location.mapId);
+}
+
+function wikiUrl(location) {
+	if (typeof location?.wiki !== "string") return null;
+	try {
+		const url = new URL(location.wiki);
+		return url.protocol === "http:" || url.protocol === "https:" ? url.href : null;
+	} catch {
+		return null;
+	}
+}
+
+function setLocationLink(element, location, metadata, label = null) {
+	element.textContent = location
+		? label ?? locationText(location, metadata?.name)
+		: t("quests.noLocations");
+	const href = wikiUrl(metadata);
+	if (href && location) {
+		element.href = href;
+		element.target = "_blank";
+		element.rel = "noopener noreferrer";
+		element.title = t("chat.map.wiki.title", {
+			name: metadata.name || t("quests.mapNumber", { mapId: location.mapId })
+		});
+	} else {
+		element.removeAttribute("href");
+		element.removeAttribute("target");
+		element.removeAttribute("rel");
+		element.removeAttribute("title");
+	}
+}
+
+function updateNavigateButtons() {
+	for (const [button, quest] of [
+		[explorationNavigateButton, "exploration"],
+		[locationNavigateButton, "location"],
+	]) {
+		const isActive = activeNavigation === quest;
+		button.textContent = t(isActive ? "quests.stopNavigation" : "quests.navigate");
+		button.setAttribute("aria-pressed", String(isActive));
+	}
+}
+
+async function renderQuestNavigation() {
+	if (!navigationElement || !activeNavigation || !latestData) {
+		if (navigationElement) navigationElement.hidden = true;
+		navigationRenderVersion++;
+		return;
+	}
+
+	const renderVersion = ++navigationRenderVersion;
+	const isExploration = activeNavigation === "exploration";
+	const target = isExploration
+		? latestData.exploration.nextLocation
+		: latestData.dailyLocation.location;
+	const current = currentMap;
+	const [targetMetadata, currentMetadata] = await Promise.all([
+		getLocationDetails(target),
+		getLocationDetails(current),
+	]);
+	if (renderVersion !== navigationRenderVersion) return;
+
+	navigationElement.hidden = false;
+	navigationTitle.textContent = t(
+		isExploration ? "quests.exploration.title" : "quests.location.title"
+	);
+	navigationTargetLabel.textContent = t("quests.navigation.targetLabel");
+	setLocationLink(navigationTarget, target, targetMetadata);
+	setLocationLink(
+		navigationCurrent,
+		current,
+		currentMetadata,
+		current ? locationText(current, currentMetadata?.name) : t("quests.navigation.currentUnknown")
+	);
+
+	if (isExploration) {
+		navigationDetails.hidden = true;
+	} else {
+		navigationDetails.hidden = false;
+		const dailyLocation = latestData.dailyLocation;
+		navigationDetails.textContent = t("quests.location.peak", {
+			count: dailyLocation.maxPlayers
+		});
+	}
 }
 
 async function renderQuestState(data) {
@@ -37,32 +133,56 @@ async function renderQuestState(data) {
 	document.getElementById("quests-login-note").hidden = data.score !== null;
 
 	const exploration = data.exploration;
-	const explorationTarget = document.getElementById("quests-exploration-target");
-	if (exploration.nextLocation) {
-		const name = await getLocationName(exploration.nextLocation);
-		explorationTarget.textContent = t("quests.exploration.next", {
-			location: locationText(exploration.nextLocation, name)
-		});
-	} else {
-		explorationTarget.textContent = t("quests.noLocations");
-	}
+	const [explorationMetadata, locationMetadata] = await Promise.all([
+		getLocationDetails(exploration.nextLocation),
+		getLocationDetails(data.dailyLocation.location),
+	]);
+	setLocationLink(
+		document.getElementById("quests-exploration-target"),
+		exploration.nextLocation,
+		explorationMetadata,
+		exploration.nextLocation
+			? t("quests.exploration.next", {
+				location: locationText(exploration.nextLocation, explorationMetadata?.name)
+			})
+			: null
+	);
 
 	const dailyLocation = data.dailyLocation;
-	const targetName = await getLocationName(dailyLocation.location);
-	document.getElementById("quests-location-target").textContent = t("quests.location.target", {
-		location: locationText(dailyLocation.location, targetName)
-	});
+	setLocationLink(
+		document.getElementById("quests-location-target"),
+		dailyLocation.location,
+		locationMetadata,
+		dailyLocation.location
+			? t("quests.location.target", {
+				location: locationText(dailyLocation.location, locationMetadata?.name)
+			})
+			: null
+	);
 	document.getElementById("quests-location-peak").textContent = t("quests.location.peak", {
 		count: dailyLocation.maxPlayers
 	});
 	document.getElementById("quests-location-paid").hidden = !dailyLocation.paid;
-	document.getElementById("quests-location-reward").textContent =
-		dailyLocation.reward === null
-			? ""
-			: t("quests.location.reward", {
-				score: dailyLocation.reward,
-				scoreName: data.scoreName
-			});
+	explorationNavigateButton.disabled = !exploration.nextLocation;
+	locationNavigateButton.disabled = !dailyLocation.location;
+	updateNavigateButtons();
+	await renderQuestNavigation();
+}
+
+function syncRefreshTimer() {
+	if (dialog.open || activeNavigation) {
+		if (!refreshTimer) refreshTimer = window.setInterval(loadQuests, 30_000);
+		return;
+	}
+	window.clearInterval(refreshTimer);
+	refreshTimer = null;
+}
+
+function toggleNavigation(quest) {
+	activeNavigation = activeNavigation === quest ? null : quest;
+	updateNavigateButtons();
+	void renderQuestNavigation();
+	syncRefreshTimer();
 }
 
 async function loadQuests() {
@@ -101,26 +221,37 @@ function openQuests() {
 		dialog.showModal();
 		loadQuests();
 	}
-	if (!refreshTimer) refreshTimer = window.setInterval(loadQuests, 30_000);
+	syncRefreshTimer();
 }
 
 function closeQuests() {
 	if (dialog.open) dialog.close();
-	window.clearInterval(refreshTimer);
-	refreshTimer = null;
+	syncRefreshTimer();
 }
 
 export function setupDailyQuests() {
-	if (!dialog || !openButton || !closeButton || !refreshButton) return;
+	if (!dialog || !openButton || !closeButton || !refreshButton ||
+		!explorationNavigateButton || !locationNavigateButton || !navigationStopButton) return;
 	openButton.addEventListener("click", openQuests);
 	closeButton.addEventListener("click", closeQuests);
 	refreshButton.addEventListener("click", loadQuests);
+	explorationNavigateButton.addEventListener("click", () => toggleNavigation("exploration"));
+	locationNavigateButton.addEventListener("click", () => toggleNavigation("location"));
+	navigationStopButton.addEventListener("click", () => toggleNavigation(activeNavigation));
 	dialog.addEventListener("click", (event) => {
 		if (event.target === dialog) closeQuests();
 	});
 	dialog.addEventListener("close", () => {
-		window.clearInterval(refreshTimer);
-		refreshTimer = null;
+		syncRefreshTimer();
+	});
+	window.addEventListener("easyrpg:map-change", (event) => {
+		currentMap = event.detail?.mapId === null || event.detail?.mapId === undefined
+			? null
+			: {
+				gameId: event.detail.gameId,
+				mapId: event.detail.mapId,
+			};
+		void renderQuestNavigation();
 	});
 	window.addEventListener("message", (event) => {
 		if (event.source === window.parent && event.origin === window.location.origin &&
@@ -129,6 +260,6 @@ export function setupDailyQuests() {
 		}
 	});
 	onLanguageChange(() => {
-		if (dialog.open && latestData) renderQuestState(latestData);
+		if (latestData) renderQuestState(latestData);
 	});
 }

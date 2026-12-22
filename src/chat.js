@@ -183,6 +183,9 @@ export class ChatController {
 		}
 
 		status.textContent = location?.name ?? (id ?? t("game.map.none"));
+		window.dispatchEvent(new CustomEvent("easyrpg:map-change", {
+			detail: { gameId: getGameName(), mapId: id },
+		}));
 	}
 
 	toggleScope() {
