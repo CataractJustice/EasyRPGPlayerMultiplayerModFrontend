@@ -376,7 +376,7 @@
 	"mobile.apadOpacity": "Action pad opacity",
 	"mobile.touchButtons.show": "Show touch buttons",
 	"mobile.touchButtons.hide": "Hide touch buttons",
-	"mobile.hideAllInterface": "The eye button hides the whole interface (chat stays as an icon)",
+	"mobile.hideAllInterface": "Eye removes bloat (only chat and eye stay)",
 	"mobile.layout.reset": "Reset size and height",
 	"mobile.layout.stickToGame": "Buttons locked below the picture (if possible)",
 	"mobile.layout.edit": "Move buttons",

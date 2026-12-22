@@ -275,18 +275,17 @@ body.toolbar-idle #mobile-toolbar button {
 	opacity: 0.25;
 }
 
-.mobile-touch-checkbox-setting {
+/* On/off settings: text on the left, the switch on the right (switch styles: toggle-button.css) */
+.mobile-touch-toggle {
+	position: relative;
 	display: flex !important;
-	align-items: center;
-	gap: 0.5rem;
-}
-
-.mobile-touch-checkbox-setting input {
-	flex: none;
-	width: 1.1rem;
-	height: 1.1rem;
-	margin: 0;
-	accent-color: var(--color-text-info);
+	justify-content: space-between;
+	gap: 0.75rem;
+	width: 100%;
+	min-height: 44px;
+	padding: 0.5rem 0.75rem;
+	text-align: left;
+	font-size: 0.9rem;
 }
 
 #mobile-menu {
