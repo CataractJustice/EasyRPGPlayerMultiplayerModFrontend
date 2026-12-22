@@ -7,6 +7,7 @@
 	<meta name="theme-color" content="#000000">
 	<title>EasyRPG Multiplayer</title>
 	<link rel="stylesheet" href="/styles/variables.css">
+	<link rel="stylesheet" href="/styles/toggle-button.css">
 	<link rel="stylesheet" href="/styles/mobile-game.css">
 	<script type="module" src="/src/i18n.js"></script>
 	<script type="module" src="/src/mobile-game.js"></script>
@@ -92,17 +93,19 @@
 						<span><span data-i18n="mobile.actionsPosition">Action buttons height</span><output data-touch-layout-output="actions-position">25%</output></span>
 						<input type="range" min="0" max="100" step="1" value="25" data-touch-layout-setting="actions-position">
 					</label>
-					<label class="mobile-touch-checkbox-setting">
-						<input type="checkbox" id="touch-stick-to-game-setting" checked>
+					<label class="toggle-button mobile-touch-toggle">
 						<span data-i18n="mobile.layout.stickToGame">Buttons locked below the picture (if possible)</span>
+						<input type="checkbox" id="touch-stick-to-game-setting" checked>
+						<span class="toggle-switch"></span>
 					</label>
 					<div class="mobile-touch-layout-buttons">
 						<button id="touch-layout-edit" type="button" class="mobile-touch-layout-reset" data-i18n="mobile.layout.edit">Move buttons</button>
 						<button id="touch-layout-reset" type="button" class="mobile-touch-layout-reset" data-i18n="mobile.layout.reset">Reset size and height</button>
 					</div>
-					<label class="mobile-touch-checkbox-setting">
+					<label class="toggle-button mobile-touch-toggle">
+						<span data-i18n="mobile.hideAllInterface">Eye removes bloat (only chat and eye stay)</span>
 						<input type="checkbox" id="touch-hide-all-setting">
-						<span data-i18n="mobile.hideAllInterface">The eye button hides the whole interface (chat stays as an icon)</span>
+						<span class="toggle-switch"></span>
 					</label>
 					<label class="mobile-touch-opacity-setting">
 						<span><span data-i18n="mobile.dpadOpacity">D-pad opacity</span><output data-touch-control-output="dpad-opacity">50%</output></span>

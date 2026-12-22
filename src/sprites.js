@@ -9,6 +9,68 @@ import {
 import { fetchCustomCharsets } from "./api-customcharsets.js";
 import { loadCharsetCatalog, loadCharsetImage, findSheet, foldSheetName } from "./charset-catalog.js";
 
+// Which of the 8 sprites of a sheet are empty, by sheet URL (each sheet is checked once)
+const emptySlotCache = new Map();
+
+/**
+ * Finds the empty sprites of a charset sheet. A sprite is empty when every pixel of
+ * its block is the same colour: fully transparent, or only the transparent key colour
+ * (like a magenta background). One different pixel is enough to keep it, so sheets
+ * that only use a few of their 8 spaces keep every sprite that has anything in it.
+ * @param {string} url
+ * @returns {Promise<Set<number>>} indexes (0-7) of the empty sprites
+ */
+function findEmptySlots(url) {
+    let promise = emptySlotCache.get(url);
+    if (!promise) {
+        promise = (async () => {
+            let source;
+            if (url.toLowerCase().endsWith(".xyz")) {
+                source = await loadXYZ(url);
+            } else {
+                source = new Image();
+                source.src = url;
+                await source.decode();
+            }
+            const width = source.width;
+            const height = source.height;
+            const blockWidth = width / 4;
+            const blockHeight = height / 2;
+            if (!Number.isInteger(blockWidth) || !Number.isInteger(blockHeight) || !width || !height) {
+                return new Set();
+            }
+            const canvas = document.createElement("canvas");
+            canvas.width = width;
+            canvas.height = height;
+            const ctx = canvas.getContext("2d", { willReadFrequently: true });
+            ctx.drawImage(source, 0, 0);
+            const pixels = new Uint32Array(ctx.getImageData(0, 0, width, height).data.buffer);
+            const empty = new Set();
+            for (let index = 0; index < 8; index++) {
+                const x0 = (index % 4) * blockWidth;
+                const y0 = Math.floor(index / 4) * blockHeight;
+                const first = pixels[y0 * width + x0];
+                let uniform = true;
+                for (let y = y0; y < y0 + blockHeight && uniform; y++) {
+                    const row = y * width;
+                    for (let x = x0; x < x0 + blockWidth; x++) {
+                        if (pixels[row + x] !== first) {
+                            uniform = false;
+                            break;
+                        }
+                    }
+                }
+                if (uniform) {
+                    empty.add(index);
+                }
+            }
+            return empty;
+        })().catch(() => new Set()); // Can't check it: keep all 8
+        emptySlotCache.set(url, promise);
+    }
+    return promise;
+}
+
 /**
  * Splits the key a favorite is kept under ("sheet:index") into its parts,
  * or returns null when it is not a sprite the server would take.
@@ -233,6 +295,9 @@ export class SpritePickerController {
     // Cards of the "Frame sets" tab: {set, button, canvas, image, cell}
     #frameSetCards = [];
     #frameSetTimer = null;
+    // Sheet URL -> indexes of its empty sprites, once checked (see findEmptySlots)
+    #emptySlots = new Map();
+    #emptyScanStarted = false;
     #frameSetTick = 0;
 
     /**
@@ -530,6 +595,21 @@ export class SpritePickerController {
     this.#cleanup();
 
     const renderId = this.#renderId;
+
+    // Skip empty sprite spaces: check the sheets on this page first; whatever turns out
+    // empty is dropped and the next sprites move up to fill the page.
+    if (this.#category !== "frames") {
+        for (let pass = 0; pass < 10; pass++) {
+            const visible = this.#getVisibleItems();
+            const pageStart = Math.min(this.#pageIndex, Math.max(0, Math.ceil(visible.length / SPRITES_PER_PAGE) - 1)) * SPRITES_PER_PAGE;
+            if (!await this.#checkEmptySlots(visible.slice(pageStart, pageStart + SPRITES_PER_PAGE))) {
+                break;
+            }
+            if (renderId !== this.#renderId) return;
+        }
+        if (renderId !== this.#renderId) return;
+        this.#scanAllEmptySlots();
+    }
 
     const visibleItems = this.#getVisibleItems();
 
@@ -1153,8 +1233,55 @@ export class SpritePickerController {
         }
     }
 
+    #spriteUrl(sprite) {
+        return `/games/${encodeURIComponent(this.#gameId)}/CharSet/${sprite.filename}`;
+    }
+
+    #isKnownEmpty(sprite) {
+        return this.#emptySlots.get(this.#spriteUrl(sprite))?.has(sprite.index) ?? false;
+    }
+
+    // Checks the sheets of these sprites; true when something new turned out empty
+    async #checkEmptySlots(sprites) {
+        const urls = [...new Set(sprites.map(sprite => this.#spriteUrl(sprite)))]
+            .filter(url => !this.#emptySlots.has(url));
+        if (!urls.length) {
+            return false;
+        }
+        const results = await Promise.all(urls.map(url => findEmptySlots(url)));
+        let changed = false;
+        urls.forEach((url, i) => {
+            this.#emptySlots.set(url, results[i]);
+            changed ||= results[i].size > 0;
+        });
+        return changed;
+    }
+
+    // Checks every sheet in the background (a few at a time) so the page count becomes exact
+    async #scanAllEmptySlots() {
+        if (this.#emptyScanStarted) {
+            return;
+        }
+        this.#emptyScanStarted = true;
+        const pending = [...new Set(this.#items.map(sprite => this.#spriteUrl(sprite)))]
+            .filter(url => !this.#emptySlots.has(url));
+        let changed = false;
+        const worker = async () => {
+            while (pending.length) {
+                const url = pending.shift();
+                const empty = await findEmptySlots(url);
+                this.#emptySlots.set(url, empty);
+                changed ||= empty.size > 0;
+            }
+        };
+        await Promise.all(Array.from({ length: 4 }, worker));
+        if (changed && !this.#elements.modal.hidden && this.#category !== "frames") {
+            this.#updatePagination();
+        }
+    }
+
     #getVisibleItems() {
-        let items = this.#items;
+        let items = this.#items.filter(sprite => !this.#isKnownEmpty(sprite));
 
         if (this.#category === "favorites") {
             items = items.filter(sprite =>

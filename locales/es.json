@@ -375,7 +375,7 @@
 	"mobile.apadOpacity": "Opacidad del pad de acción",
 	"mobile.touchButtons.show": "Mostrar botones táctiles",
 	"mobile.touchButtons.hide": "Ocultar botones táctiles",
-	"mobile.hideAllInterface": "El botón del ojo oculta toda la interfaz (el chat queda como un icono)",
+	"mobile.hideAllInterface": "El ojo quita lo que estorba (solo quedan el chat y el ojo)",
 	"mobile.layout.reset": "Restablecer tamaño y altura",
 	"mobile.layout.stickToGame": "Botones fijos debajo de la imagen (si es posible)",
 	"mobile.layout.edit": "Mover botones",
