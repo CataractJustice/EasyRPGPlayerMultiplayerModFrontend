@@ -68,7 +68,8 @@ export function getPlayerScale() {
 	const raw = loadItem(STORAGE_KEY_PLAYER_SCALE);
 	const scale = raw !== null ? normalizePlayerScale(raw) : null;
 
-	return scale ?? calculateOptimalPlayerScale();
+	// The first time (nothing saved yet) the player always starts at 2x
+	return scale ?? PLAYER_SCALE_DEFAULT;
 }
 
 export function savePlayerScale(scale) {

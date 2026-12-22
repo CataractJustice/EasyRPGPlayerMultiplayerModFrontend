@@ -77,6 +77,479 @@ initI18n().then(() => {
 	});
 });
 
+// Size and height of the d-pad and the action buttons. Vertical and horizontal screens
+// each keep their own values; the sliders show and change the current orientation's.
+// Height: 0% = at the bottom, 50% = centred, 100% = at the top (always fully on screen).
+const TOUCH_LAYOUT_SETTINGS = {
+	"dpad-size": {
+		variable: "--touch-dpad-scale",
+		defaults: { portrait: 100, landscape: 100 },
+		oldKey: "dpad-size",
+		oldValues: { small: 80, medium: 100, large: 125 },
+	},
+	"actions-size": {
+		variable: "--touch-actions-scale",
+		defaults: { portrait: 100, landscape: 100 },
+		oldKey: "actions-size",
+		oldValues: { small: 80, medium: 100, large: 125 },
+	},
+	"dpad-position": {
+		variable: "--touch-dpad-position",
+		// Vertical: a quarter up from the bottom, under the game picture. Horizontal: centred beside it.
+		defaults: { portrait: 25, landscape: 50 },
+		oldKey: "dpad-alignment",
+		oldValues: { center: 50, bottom: 0 },
+	},
+	"actions-position": {
+		variable: "--touch-actions-position",
+		defaults: { portrait: 25, landscape: 50 },
+		oldKey: "actions-alignment",
+		oldValues: { center: 50, bottom: 0 },
+	},
+};
+
+function setupTouchLayoutSettings() {
+	const portraitQuery = window.matchMedia("(orientation: portrait)");
+	const orientationNote = document.getElementById("touch-layout-orientation");
+	const resetButton = document.getElementById("touch-layout-reset");
+	const inputs = [...touchControlSettings.querySelectorAll("[data-touch-layout-setting]")];
+	const currentOrientation = () => (portraitQuery.matches ? "portrait" : "landscape");
+	const storageKey = (name, orientation) => `mobile-touch-control-${name}-${orientation}`;
+
+	function savedValue(input, orientation) {
+		const name = input.dataset.touchLayoutSetting;
+		const setting = TOUCH_LAYOUT_SETTINGS[name];
+		const min = Number(input.min);
+		const max = Number(input.max);
+		const saved = loadItem(storageKey(name, orientation));
+		if (saved !== null && Number.isFinite(Number(saved))) {
+			return Math.min(max, Math.max(min, Number(saved)));
+		}
+		// The old dropdowns had one value for both orientations ("auto" meant the default)
+		const old = setting.oldValues[loadItem(`mobile-touch-control-${setting.oldKey}`)];
+		return old ?? setting.defaults[orientation];
+	}
+
+	function show(input, value) {
+		const name = input.dataset.touchLayoutSetting;
+		input.value = String(value);
+		touchControls.style.setProperty(TOUCH_LAYOUT_SETTINGS[name].variable, String(Number(value) / 100));
+		const output = touchControlSettings.querySelector(`[data-touch-layout-output="${name}"]`);
+		if (output) {
+			output.value = `${value}%`;
+		}
+	}
+
+	function updateOrientationNote() {
+		if (orientationNote) {
+			orientationNote.textContent = t(portraitQuery.matches
+				? "mobile.layout.editingPortrait"
+				: "mobile.layout.editingLandscape");
+		}
+	}
+
+	function applyOrientation() {
+		const orientation = currentOrientation();
+		for (const input of inputs) {
+			show(input, savedValue(input, orientation));
+		}
+		updateOrientationNote();
+	}
+
+	for (const input of inputs) {
+		input.addEventListener("input", () => show(input, input.value));
+		input.addEventListener("change", () => {
+			show(input, input.value);
+			saveItem(storageKey(input.dataset.touchLayoutSetting, currentOrientation()), input.value);
+		});
+	}
+	resetButton?.addEventListener("click", () => {
+		const orientation = currentOrientation();
+		for (const input of inputs) {
+			const name = input.dataset.touchLayoutSetting;
+			const value = TOUCH_LAYOUT_SETTINGS[name].defaults[orientation];
+			show(input, value);
+			saveItem(storageKey(name, orientation), String(value));
+		}
+	});
+	portraitQuery.addEventListener("change", applyOrientation);
+	onLanguageChange(updateOrientationNote);
+	applyOrientation();
+}
+
+// Eye button: hides the d-pad and action buttons, so the game is played by tapping the screen
+// (tap to walk, double tap to interact). Remembered for the next visit.
+function setupTouchVisibilityToggle() {
+	const toggle = document.getElementById("mobile-touch-visibility-toggle");
+	if (!toggle) {
+		return;
+	}
+	const storageKey = "mobile-touch-controls-hidden";
+	let hidden = loadItem(storageKey) === "true";
+
+	function apply() {
+		document.body.classList.toggle("touch-controls-hidden", hidden);
+		toggle.setAttribute("aria-pressed", String(hidden));
+		const label = t(hidden ? "mobile.touchButtons.show" : "mobile.touchButtons.hide");
+		toggle.setAttribute("aria-label", label);
+		toggle.title = label;
+	}
+
+	toggle.addEventListener("click", () => {
+		hidden = !hidden;
+		saveItem(storageKey, String(hidden));
+		apply();
+	});
+	onLanguageChange(apply);
+	apply();
+
+	// Setting: when on, the eye also hides Menu, screenshot and fullscreen (chat becomes an icon).
+	const hideAllSetting = document.getElementById("touch-hide-all-setting");
+	if (hideAllSetting) {
+		const hideAllKey = "mobile-eye-hides-all-interface";
+		hideAllSetting.checked = loadItem(hideAllKey) === "true";
+		const applyHideAll = () => document.body.classList.toggle("hide-all-interface", hideAllSetting.checked);
+		hideAllSetting.addEventListener("change", () => {
+			saveItem(hideAllKey, String(hideAllSetting.checked));
+			applyHideAll();
+		});
+		applyHideAll();
+	}
+}
+
+// Where the touch buttons go:
+// - "Buttons touch the game picture": vertical screens put the d-pad and the action buttons
+//   right under the game picture; horizontal screens put them right beside it (left and right).
+//   It follows the picture however many extra buttons there are.
+// - "Move buttons": drag the d-pad or any single button anywhere. Positions are kept per
+//   orientation, as a fraction of the screen, and win over the automatic placement.
+function setupTouchPlacement() {
+	const dpad = document.getElementById("touch-dpad");
+	const stickSetting = document.getElementById("touch-stick-to-game-setting");
+	const editButton = document.getElementById("touch-layout-edit");
+	const editBar = document.getElementById("touch-edit-bar");
+	const editReset = document.getElementById("touch-edit-reset");
+	const editDone = document.getElementById("touch-edit-done");
+	const heightInputs = touchControlSettings.querySelectorAll(
+		'[data-touch-layout-setting="dpad-position"], [data-touch-layout-setting="actions-position"]',
+	);
+	const portraitQuery = window.matchMedia("(orientation: portrait)");
+	const orientation = () => (portraitQuery.matches ? "portrait" : "landscape");
+	const positionsKey = () => `mobile-touch-custom-positions-${orientation()}`;
+	const stickKey = "mobile-touch-stick-to-game";
+	const GAP = 6;
+	// The action buttons in their original order, to put them back in the group
+	const actionButtons = [...touchActions.querySelectorAll("button")];
+	// The top bar buttons (Menu, Chat, photo, fullscreen, eye) can be moved too
+	const toolbar = document.getElementById("mobile-toolbar");
+	const toolbarButtons = [...toolbar.querySelectorAll(":scope > button")];
+	const editHint = document.getElementById("touch-edit-hint");
+	const idOf = (element) => element === dpad
+		? "dpad"
+		: element.id || `extra-${element.dataset.extraControl || element.dataset.key}`;
+	const movable = (target) => target.closest("#touch-dpad")
+		?? target.closest("#touch-controls button")
+		?? target.closest("#mobile-toolbar > button");
+	const editing = () => document.body.classList.contains("touch-editing");
+
+	let positions = {};
+	// On unless turned off
+	let stick = loadItem(stickKey) !== "false";
+
+	function loadPositions() {
+		try {
+			positions = JSON.parse(loadItem(positionsKey()) || "{}") ?? {};
+		} catch {
+			positions = {};
+		}
+	}
+
+	function gamePictureRect() {
+		// The canvas is two iframes deep (mobile page > game page > player)
+		const frameRect = gameFrame?.getBoundingClientRect();
+		if (!frameRect) {
+			return null;
+		}
+		const playerFrame = gameFrame.contentDocument?.getElementById("Player");
+		const canvas = playerFrame?.contentDocument?.getElementById("canvas");
+		if (!playerFrame || !canvas) {
+			return null;
+		}
+		const playerRect = playerFrame.getBoundingClientRect();
+		const canvasRect = canvas.getBoundingClientRect();
+		if (!canvasRect.width || !canvasRect.height) {
+			return null;
+		}
+		// The canvas fills the screen; the engine draws the 320x240 picture inside it,
+		// scaled to fit and centred (its default "Nearest" scaling), black around it.
+		const scale = Math.min(canvasRect.width / 320, canvasRect.height / 240);
+		const width = 320 * scale;
+		const height = 240 * scale;
+		const left = frameRect.left + playerRect.left + canvasRect.left + (canvasRect.width - width) / 2;
+		const top = frameRect.top + playerRect.top + canvasRect.top + (canvasRect.height - height) / 2;
+		return { left, top, right: left + width, bottom: top + height };
+	}
+
+	function placeFree(element, position) {
+		element.classList.add("touch-free");
+		if (element.parentElement === toolbar) {
+			// Positioned inside the top bar's box: convert from the screen fraction
+			const area = touchControls.getBoundingClientRect();
+			const bar = toolbar.getBoundingClientRect();
+			element.style.left = `${area.left + position.x * area.width - bar.left}px`;
+			element.style.top = `${area.top + position.y * area.height - bar.top}px`;
+			return;
+		}
+		element.style.left = `${position.x * 100}%`;
+		element.style.top = `${position.y * 100}%`;
+	}
+
+	function clearInline(element) {
+		element.style.left = "";
+		element.style.top = "";
+		element.style.right = "";
+		element.style.transform = "";
+	}
+
+	// Puts every button back where the settings say (called often: must stay cheap)
+	function layout() {
+		const area = touchControls.getBoundingClientRect();
+		// Free (dragged) ones
+		for (const button of actionButtons) {
+			const position = positions[idOf(button)];
+			if (position) {
+				if (button.parentElement !== touchControls) {
+					touchControls.append(button);
+				}
+				placeFree(button, position);
+			} else if (button.classList.contains("touch-free")) {
+				button.classList.remove("touch-free");
+				clearInline(button);
+			}
+		}
+		// Keep the group's buttons in their original order
+		const grouped = actionButtons.filter((button) => !positions[idOf(button)]);
+		if (grouped.some((button, index) => touchActions.children[index] !== button)) {
+			touchActions.append(...grouped);
+		}
+		for (const button of toolbarButtons) {
+			const position = positions[idOf(button)];
+			if (position) {
+				placeFree(button, position);
+			} else if (button.classList.contains("touch-free")) {
+				button.classList.remove("touch-free");
+				clearInline(button);
+			}
+		}
+		if (positions.dpad) {
+			clearInline(dpad);
+			placeFree(dpad, positions.dpad);
+		} else {
+			dpad.classList.remove("touch-free");
+			clearInline(dpad);
+		}
+		clearInline(touchActions);
+
+		const game = stick ? gamePictureRect() : null;
+		const portrait = portraitQuery.matches;
+		for (const input of heightInputs) {
+			input.disabled = Boolean(stick && portrait);
+		}
+		if (!game || !area.width) {
+			return;
+		}
+		const place = (element, isDpad) => {
+			const rect = element.getBoundingClientRect();
+			if (portrait) {
+				// Right under the picture, but never off the bottom of the screen
+				const top = Math.min(game.bottom - area.top + GAP, area.height - rect.height - GAP);
+				element.style.top = `${Math.max(0, top)}px`;
+				element.style.transform = "none";
+			} else if (isDpad) {
+				const left = Math.max(GAP, game.left - area.left - GAP - rect.width);
+				element.style.left = `${left}px`;
+			} else {
+				const left = Math.min(game.right - area.left + GAP, area.width - rect.width - GAP);
+				element.style.left = `${Math.max(0, left)}px`;
+				element.style.right = "auto";
+			}
+		};
+		if (!positions.dpad) {
+			place(dpad, true);
+		}
+		if (touchActions.children.length) {
+			place(touchActions, false);
+		}
+	}
+
+	// Editing
+	let drag = null;
+	function updateEditHint() {
+		if (editHint) {
+			editHint.textContent = t(portraitQuery.matches
+				? "mobile.layout.editHintPortrait"
+				: "mobile.layout.editHintLandscape");
+		}
+	}
+
+	function setEditing(on) {
+		document.body.classList.toggle("touch-editing", on);
+		editBar.hidden = !on;
+		if (on) {
+			menu.hidden = true;
+			menuToggle.setAttribute("aria-expanded", "false");
+			updateEditHint();
+		}
+	}
+
+	function startDrag(event) {
+		if (!editing()) {
+			return;
+		}
+		const element = movable(event.target);
+		if (!element) {
+			return;
+		}
+		event.preventDefault();
+		event.stopPropagation();
+		const area = touchControls.getBoundingClientRect();
+		const rect = element.getBoundingClientRect();
+		// Lift it out of the group at the same spot, then follow the finger
+		const position = {
+			x: (rect.left + rect.width / 2 - area.left) / area.width,
+			y: (rect.top + rect.height / 2 - area.top) / area.height,
+		};
+		positions[idOf(element)] = position;
+		layout();
+		drag = {
+			element,
+			pointerId: event.pointerId,
+			dx: rect.left + rect.width / 2 - event.clientX,
+			dy: rect.top + rect.height / 2 - event.clientY,
+		};
+		element.classList.add("touch-dragging");
+		try {
+			element.setPointerCapture(event.pointerId);
+		} catch {
+			// optional
+		}
+	}
+
+	function moveDrag(event) {
+		if (!drag || event.pointerId !== drag.pointerId) {
+			return;
+		}
+		const area = touchControls.getBoundingClientRect();
+		const rect = drag.element.getBoundingClientRect();
+		const halfW = rect.width / 2 / area.width;
+		const halfH = rect.height / 2 / area.height;
+		const clamp = (value, half) => Math.min(1 - half, Math.max(half, value));
+		const position = {
+			x: clamp((event.clientX + drag.dx - area.left) / area.width, halfW),
+			y: clamp((event.clientY + drag.dy - area.top) / area.height, halfH),
+		};
+		positions[idOf(drag.element)] = position;
+		placeFree(drag.element, position);
+	}
+
+	function endDrag(event) {
+		if (!drag || event.pointerId !== drag.pointerId) {
+			return;
+		}
+		drag.element.classList.remove("touch-dragging");
+		drag = null;
+		saveItem(positionsKey(), JSON.stringify(positions));
+		layout();
+	}
+
+	for (const container of [touchControls, toolbar]) {
+		container.addEventListener("pointerdown", startDrag, true);
+		container.addEventListener("pointermove", moveDrag, true);
+		container.addEventListener("pointerup", endDrag, true);
+		container.addEventListener("pointercancel", endDrag, true);
+	}
+	// While editing, tapping a top bar button only moves it (no menu, no photo...)
+	toolbar.addEventListener("click", (event) => {
+		if (editing()) {
+			event.preventDefault();
+			event.stopImmediatePropagation();
+		}
+	}, true);
+	onLanguageChange(updateEditHint);
+
+	editButton?.addEventListener("click", () => setEditing(true));
+	editDone?.addEventListener("click", () => setEditing(false));
+	editReset?.addEventListener("click", () => {
+		positions = {};
+		saveItem(positionsKey(), "{}");
+		layout();
+	});
+
+	stickSetting.checked = stick;
+	stickSetting.addEventListener("change", () => {
+		stick = stickSetting.checked;
+		saveItem(stickKey, String(stick));
+		layout();
+	});
+
+	portraitQuery.addEventListener("change", () => {
+		loadPositions();
+		layout();
+		updateEditHint();
+	});
+	// The picture moves when the screen turns, the page resizes, the game loads or the
+	// player scale changes; the button groups resize when extra buttons are turned on.
+	const observer = new ResizeObserver(() => layout());
+	observer.observe(touchControls);
+	observer.observe(touchActions);
+	window.addEventListener("resize", layout);
+	let lastGame = "";
+	setInterval(() => {
+		if (!stick || document.hidden) {
+			return;
+		}
+		const game = gamePictureRect();
+		const key = game ? `${game.left},${game.top},${game.right},${game.bottom}` : "";
+		if (key !== lastGame) {
+			lastGame = key;
+			layout();
+		}
+	}, 500);
+
+	loadPositions();
+	layout();
+}
+
+// Toolbar buttons go low opacity after a few seconds without touching the toolbar,
+// and come back as soon as it is touched, hovered or focused.
+function setupToolbarIdleFade() {
+	const toolbar = document.getElementById("mobile-toolbar");
+	if (!toolbar) {
+		return;
+	}
+	const IDLE_MS = 3000;
+	let timer = 0;
+
+	function wake() {
+		document.body.classList.remove("toolbar-idle");
+		clearTimeout(timer);
+		timer = setTimeout(() => {
+			// Stay visible while a toolbar button has keyboard focus or a menu/chat is open.
+			const open = toolbar.querySelector('[aria-expanded="true"]');
+			if (toolbar.matches(":hover") || toolbar.contains(document.activeElement) && document.activeElement.matches(":focus-visible") || open) {
+				wake();
+				return;
+			}
+			document.body.classList.add("toolbar-idle");
+		}, IDLE_MS);
+	}
+
+	for (const type of ["pointerdown", "pointerenter", "focusin"]) {
+		toolbar.addEventListener(type, wake, { passive: true });
+	}
+	wake();
+}
+
 function setupMobileGame() {
 	const readyButtons = [
 		chatToggle,
@@ -212,7 +685,7 @@ function setupMobileGame() {
 
 	touchControls.addEventListener("pointerdown", (event) => {
 		const control = event.target.closest("[data-key]");
-		if (!control) {
+		if (!control || document.body.classList.contains("touch-editing")) {
 			return;
 		}
 
@@ -258,7 +731,7 @@ function setupMobileGame() {
 
 	function getExtraControlButton(setting) {
 		const code = setting.dataset.extraControlSetting;
-		const button = touchActions.querySelector(`[data-extra-control="${code}"]`);
+		const button = touchControls.querySelector(`[data-extra-control="${code}"]`);
 		if (!button) {
 			throw new Error(`The touch button for ${code} is missing.`);
 		}
@@ -340,6 +813,10 @@ function setupMobileGame() {
 			saveItem(`mobile-touch-control-${name}`, setting.value);
 		});
 	}
+	setupTouchLayoutSettings();
+	setupTouchVisibilityToggle();
+	setupToolbarIdleFade();
+	setupTouchPlacement();
 	extraControlSettings.addEventListener("change", (event) => {
 		const setting = event.target.closest("[data-extra-control-setting]");
 		if (setting) {

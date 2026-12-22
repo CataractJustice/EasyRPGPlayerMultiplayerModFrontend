@@ -992,27 +992,34 @@ const trackedPlayers = new Set();
 	const fullscreenButton = document.getElementById("game-fullscreen-button");
 	setupFullscreenButton(fullscreenButton, () => window.EasyRPGMultiplayer?.fullscreen);
 
-	const playerScaleToggle = document.getElementById("player-scale-toggle");
+	const playerScaleDecrease = document.getElementById("player-scale-decrease");
+	const playerScaleIncrease = document.getElementById("player-scale-increase");
+	const playerScaleValue = document.getElementById("player-scale-value");
 	let playerScale = getPlayerScale();
 
-	if (playerScaleToggle) {
-		function updatePlayerScaleToggle() {
-			playerScaleToggle.textContent = t("game.playerScale.ariaLabel", { scale: playerScale });
-			playerScaleToggle.setAttribute("aria-label", t("game.playerScale.ariaLabel", { scale: playerScale }));
-			playerScaleToggle.setAttribute("title", t("game.playerScale.ariaLabel", { scale: playerScale }));
+	if (playerScaleDecrease && playerScaleIncrease && playerScaleValue) {
+		function updatePlayerScaleControl() {
+			playerScaleValue.textContent = `${playerScale}x`;
+			playerScaleValue.title = t("game.playerScale.ariaLabel", { scale: playerScale });
+			playerScaleDecrease.disabled = playerScale <= PLAYER_SCALE_MIN;
+			playerScaleIncrease.disabled = playerScale >= PLAYER_SCALE_MAX;
 		}
 
-		updatePlayerScaleToggle();
-
-		playerScaleToggle.addEventListener("click", () => {
-			const nextScale = playerScale === PLAYER_SCALE_MAX ? PLAYER_SCALE_MIN : playerScale + 1;
+		function changePlayerScale(step) {
+			const nextScale = Math.min(PLAYER_SCALE_MAX, Math.max(PLAYER_SCALE_MIN, playerScale + step));
+			if (nextScale === playerScale) {
+				return;
+			}
 			playerScale = nextScale;
 			savePlayerScale(nextScale);
 			applyPlayerScale(nextScale);
-			updatePlayerScaleToggle();
-		});
+			updatePlayerScaleControl();
+		}
 
-		onLanguageChange(updatePlayerScaleToggle);
+		updatePlayerScaleControl();
+		playerScaleDecrease.addEventListener("click", () => changePlayerScale(-1));
+		playerScaleIncrease.addEventListener("click", () => changePlayerScale(1));
+		onLanguageChange(updatePlayerScaleControl);
 	}
 
 	const setConnection = window.EasyRPGMultiplayer.setConnection.bind(window.EasyRPGMultiplayer);
