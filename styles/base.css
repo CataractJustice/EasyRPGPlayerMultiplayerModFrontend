@@ -417,6 +417,44 @@ html.light #theme-toggle .theme-icon--dark {
 	background: var(--color-bg-button-hover);
 }
 
+/* Player scale: "Player scale  [−] 2x [+]" on one row, as wide as the other menu buttons */
+.footer-menu .player-scale-control {
+	display: flex;
+	align-items: center;
+	gap: var(--space-sm);
+	padding: var(--space-xs) 0;
+	color: var(--color-text-primary);
+	font-size: var(--font-size-md);
+}
+
+.footer-menu .player-scale-control__label {
+	flex: 1;
+	white-space: nowrap;
+}
+
+.footer-menu .player-scale-control__step {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 32px;
+	height: 32px;
+	padding: 0;
+	font-size: 20px;
+	line-height: 1;
+}
+
+.footer-menu .player-scale-control__step:disabled {
+	opacity: 0.4;
+	cursor: default;
+	background: var(--color-bg-button);
+}
+
+.footer-menu .player-scale-control__value {
+	min-width: 3ch;
+	text-align: center;
+	font-variant-numeric: tabular-nums;
+}
+
 	.footer-menu button:active,
 	.footer a:active {
 		background: var(--color-bg-button-active);

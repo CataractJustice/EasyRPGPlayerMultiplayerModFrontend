@@ -266,7 +266,12 @@
 		<span class="footer-socials" id="footer-socials" role="group" aria-label="Social links"></span>
 		<button id="footer-menu-toggle" type="button" aria-expanded="false" aria-label="Menu" class="footer-menu-toggle">⚙</button>
 		<div id="footer-menu" class="footer-menu" hidden role="menu">
-			<button id="player-scale-toggle" type="button" role="menuitem" aria-label="Player scale: 2x" data-i18n-aria-label="game.playerScale.ariaLabel">Player scale 2x</button>
+			<div class="player-scale-control" role="group" aria-label="Player scale" data-i18n-aria-label="game.playerScale.label">
+				<span class="player-scale-control__label" data-i18n="game.playerScale.label">Player scale</span>
+				<button id="player-scale-decrease" class="player-scale-control__step" type="button" aria-label="Smaller" data-i18n-aria-label="game.playerScale.decrease">&minus;</button>
+				<span id="player-scale-value" class="player-scale-control__value" aria-live="polite">2x</span>
+				<button id="player-scale-increase" class="player-scale-control__step" type="button" aria-label="Bigger" data-i18n-aria-label="game.playerScale.increase">+</button>
+			</div>
 			<button onclick="openSaveFileManager(gameId)" data-i18n="game.savefiles.manage" role="menuitem">Manage savefiles</button>
 			<button onclick="openSavedScreenshots(gameId)" data-i18n="game.screenshots.manage" role="menuitem">Saved screenshots</button>
 			<button onclick="openSpritePicker()" data-i18n="game.sprite.change" role="menuitem">Change sprite</button>
@@ -732,7 +737,9 @@
 					toggle.setAttribute("aria-expanded", "false");
 				}
 			});
-			menu.addEventListener("click", () => {
+			menu.addEventListener("click", (e) => {
+				// The player scale − / + can be pressed several times in a row: keep the menu open
+				if (e.target.closest(".player-scale-control")) return;
 				menu.hidden = true;
 				toggle.setAttribute("aria-expanded", "false");
 			});

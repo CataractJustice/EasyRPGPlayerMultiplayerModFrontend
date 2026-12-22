@@ -20,8 +20,12 @@
 			<button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-i18n="mobile.menu">
 				Menu
 			</button>
-			<button id="mobile-chat-toggle" type="button" aria-expanded="false" data-i18n="mobile.chat">
-				Chat
+			<button id="mobile-chat-toggle" type="button" aria-expanded="false">
+				<span class="chat-toggle-label" data-i18n="mobile.chat">Chat</span>
+				<svg class="chat-toggle-icon" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M4 5h16v11H9l-5 4z" />
+					<path d="M8 9.5h8M8 12.5h5" />
+				</svg>
 			</button>
 			<button id="mobile-screenshot-button" type="button" aria-label="Download game screenshot" title="Download game screenshot" disabled data-i18n-aria-label="game.screenshot.download" data-i18n-title="game.screenshot.download">
 				<svg viewBox="0 0 24 24" aria-hidden="true">
@@ -35,6 +39,16 @@
 				</svg>
 				<svg class="icon-fullscreen-exit" viewBox="0 0 15 15" aria-hidden="true">
 					<path d="M9.5 9.5H13m-3.5 0V13m0-3.5l4 4M13 5.5H9.5m0 0V2m0 3.5l4-4M2 5.5h3.5m0 0V2m0 3.5l-4-4M5.5 13V9.5m0 0H2m3.5 0l4-4" />
+				</svg>
+			</button>
+			<button id="mobile-touch-visibility-toggle" type="button" aria-pressed="false" aria-label="Hide touch buttons" title="Hide touch buttons">
+				<svg class="icon-touch-shown" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z" />
+					<circle cx="12" cy="12" r="3" />
+				</svg>
+				<svg class="icon-touch-hidden" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M9.9 5.2A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17.6 17.6 0 0 1-2.4 3.3M6.6 6.6C3.7 8.4 2 12 2 12s3.6 7 10 7a9.7 9.7 0 0 0 5.4-1.6M9.9 9.9a3 3 0 0 0 4.2 4.2" />
+					<path d="M3 3l18 18" />
 				</svg>
 			</button>
 		</nav>
@@ -60,40 +74,42 @@
 			<fieldset id="mobile-touch-control-settings">
 				<legend data-i18n="mobile.touchControls">Touch controls</legend>
 				<div class="mobile-touch-control-options">
-					<label><span data-i18n="mobile.directionsSize">Directions size</span>
-						<select data-touch-control-setting="dpad-size">
-							<option value="small" data-i18n="mobile.size.small">Small</option>
-							<option value="medium" selected data-i18n="mobile.size.default">Default</option>
-							<option value="large" data-i18n="mobile.size.large">Large</option>
-						</select>
-					</label>
-					<label><span data-i18n="mobile.actionButtonsSize">Action buttons size</span>
-						<select data-touch-control-setting="actions-size">
-							<option value="small" data-i18n="mobile.size.small">Small</option>
-							<option value="medium" selected data-i18n="mobile.size.default">Default</option>
-							<option value="large" data-i18n="mobile.size.large">Large</option>
-						</select>
-					</label>
-					<label><span data-i18n="mobile.directionsPosition">Directions vertical position</span>
-						<select data-touch-control-setting="dpad-alignment">
-							<option value="auto" selected data-i18n="mobile.position.auto">Automatic</option>
-							<option value="center" data-i18n="mobile.position.center">Center</option>
-							<option value="bottom" data-i18n="mobile.position.bottom">Bottom</option>
-						</select>
-					</label>
-					<label><span data-i18n="mobile.actionsPosition">Action buttons vertical position</span>
-						<select data-touch-control-setting="actions-alignment">
-							<option value="center" selected data-i18n="mobile.position.center">Center</option>
-							<option value="bottom" data-i18n="mobile.position.bottom">Bottom</option>
-						</select>
+					<p id="touch-layout-orientation" class="mobile-touch-layout-note"></p>
+					<label class="mobile-touch-opacity-setting">
+						<span><span data-i18n="mobile.directionsSize">Directions size</span><output data-touch-layout-output="dpad-size">100%</output></span>
+						<input type="range" min="50" max="150" step="5" value="100" data-touch-layout-setting="dpad-size">
 					</label>
 					<label class="mobile-touch-opacity-setting">
-						<span><span data-i18n="mobile.dpadOpacity">D-pad opacity</span><output data-touch-control-output="dpad-opacity">100%</output></span>
-						<input type="range" min="5" max="100" step="5" value="100" data-touch-control-setting="dpad-opacity">
+						<span><span data-i18n="mobile.actionButtonsSize">Action buttons size</span><output data-touch-layout-output="actions-size">100%</output></span>
+						<input type="range" min="50" max="150" step="5" value="100" data-touch-layout-setting="actions-size">
 					</label>
 					<label class="mobile-touch-opacity-setting">
-						<span><span data-i18n="mobile.apadOpacity">Action pad opacity</span><output data-touch-control-output="apad-opacity">100%</output></span>
-						<input type="range" min="5" max="100" step="5" value="100" data-touch-control-setting="apad-opacity">
+						<span><span data-i18n="mobile.directionsPosition">Directions height</span><output data-touch-layout-output="dpad-position">25%</output></span>
+						<input type="range" min="0" max="100" step="1" value="25" data-touch-layout-setting="dpad-position">
+					</label>
+					<label class="mobile-touch-opacity-setting">
+						<span><span data-i18n="mobile.actionsPosition">Action buttons height</span><output data-touch-layout-output="actions-position">25%</output></span>
+						<input type="range" min="0" max="100" step="1" value="25" data-touch-layout-setting="actions-position">
+					</label>
+					<label class="mobile-touch-checkbox-setting">
+						<input type="checkbox" id="touch-stick-to-game-setting" checked>
+						<span data-i18n="mobile.layout.stickToGame">Buttons locked below the picture (if possible)</span>
+					</label>
+					<div class="mobile-touch-layout-buttons">
+						<button id="touch-layout-edit" type="button" class="mobile-touch-layout-reset" data-i18n="mobile.layout.edit">Move buttons</button>
+						<button id="touch-layout-reset" type="button" class="mobile-touch-layout-reset" data-i18n="mobile.layout.reset">Reset size and height</button>
+					</div>
+					<label class="mobile-touch-checkbox-setting">
+						<input type="checkbox" id="touch-hide-all-setting">
+						<span data-i18n="mobile.hideAllInterface">The eye button hides the whole interface (chat stays as an icon)</span>
+					</label>
+					<label class="mobile-touch-opacity-setting">
+						<span><span data-i18n="mobile.dpadOpacity">D-pad opacity</span><output data-touch-control-output="dpad-opacity">50%</output></span>
+						<input type="range" min="5" max="100" step="5" value="50" data-touch-control-setting="dpad-opacity">
+					</label>
+					<label class="mobile-touch-opacity-setting">
+						<span><span data-i18n="mobile.apadOpacity">Action pad opacity</span><output data-touch-control-output="apad-opacity">50%</output></span>
+						<input type="range" min="5" max="100" step="5" value="50" data-touch-control-setting="apad-opacity">
 					</label>
 				</div>
 			</fieldset>
@@ -126,6 +142,13 @@
 			</section>
 		</section>
 
+		<div id="touch-edit-bar" hidden>
+			<span id="touch-edit-hint">Drag the buttons where you want them</span>
+			<div>
+				<button id="touch-edit-reset" type="button" data-i18n="mobile.layout.editReset">Reset positions</button>
+				<button id="touch-edit-done" type="button" data-i18n="mobile.layout.editDone">Done</button>
+			</div>
+		</div>
 		<div id="touch-controls" role="group" aria-label="Touch controls">
 			<svg id="touch-dpad" viewBox="0 0 72 72" aria-hidden="true">
 				<path id="touch-up" data-key="ArrowUp" d="M48,5.8C48,2.5,45.4,0,42,0H29.9C26.6,0,24,2.4,24,5.8V24h24V5.8z" />
