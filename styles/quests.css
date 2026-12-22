@@ -1,0 +1,130 @@
+.quests-dialog {
+	width: min(42rem, calc(100vw - 2rem));
+	max-height: min(86vh, 52rem);
+	padding: 0;
+	border: 1px solid var(--color-border-subtle);
+	border-radius: var(--radius-lg);
+	background: var(--color-bg-panel);
+	color: var(--color-text-primary);
+	box-shadow: var(--shadow-dialog);
+}
+
+.quests-dialog::backdrop {
+	background: rgb(0 0 0 / 65%);
+	backdrop-filter: blur(2px);
+}
+
+.quests-dialog__content {
+	padding: var(--space-xl);
+}
+
+.quests-dialog__header,
+.quests-dialog__footer,
+.quests-score {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-md);
+}
+
+.quests-dialog__header {
+	margin-bottom: var(--space-lg);
+}
+
+.quests-dialog__header h2,
+.quest-card h3 {
+	margin: 0;
+	color: var(--color-text-primary);
+}
+
+.quests-date,
+.quest-card p {
+	margin: var(--space-sm) 0 0;
+	color: var(--color-text-secondary);
+}
+
+.quests-close {
+	width: 2.5rem;
+	height: 2.5rem;
+	border: 0;
+	border-radius: var(--radius-md);
+	background: transparent;
+	color: var(--color-text-primary);
+	font-size: 1.6rem;
+	cursor: pointer;
+}
+
+.quests-close:hover,
+.quests-close:focus-visible {
+	background: var(--color-bg-panel-hover);
+}
+
+.quests-score {
+	justify-content: flex-start;
+	margin-bottom: var(--space-md);
+	font-weight: 700;
+}
+
+.quests-score img {
+	object-fit: contain;
+}
+
+.quests-login-note {
+	margin: 0 0 var(--space-md);
+	color: var(--color-text-info);
+}
+
+.quests-list {
+	display: grid;
+	gap: var(--space-md);
+}
+
+.quest-card {
+	padding: var(--space-lg);
+	border: 1px solid var(--color-border-subtle);
+	border-radius: var(--radius-md);
+	background: var(--color-bg-body);
+}
+
+.quest-progress,
+.quest-target,
+.quest-reward,
+.quest-paid {
+	font-weight: 600;
+}
+
+.quest-card progress {
+	display: block;
+	width: 100%;
+	height: 0.6rem;
+	margin-top: var(--space-sm);
+	accent-color: var(--color-text-info);
+}
+
+.quest-target {
+	overflow-wrap: anywhere;
+	color: var(--color-text-primary) !important;
+}
+
+.quest-reward {
+	color: var(--color-text-info) !important;
+}
+
+.quest-paid {
+	color: var(--color-text-info) !important;
+}
+
+.quests-dialog__footer {
+	justify-content: flex-end;
+	margin-top: var(--space-lg);
+}
+
+@media (max-width: 520px) {
+	.quests-dialog__content {
+		padding: var(--space-lg);
+	}
+
+	.quest-card {
+		padding: var(--space-md);
+	}
+}

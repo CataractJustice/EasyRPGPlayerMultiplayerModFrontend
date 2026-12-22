@@ -11,6 +11,7 @@
 	<link rel="stylesheet" href="/styles/variables.css">
 	<link rel="stylesheet" href="/styles/base.css">
 	<link rel="stylesheet" href="/styles/chat.css">
+	<link rel="stylesheet" href="/styles/quests.css">
 	<link rel="stylesheet" href="/styles/save-dialog.css">
 	<link rel="stylesheet" href="/styles/sprite-picker.css">
 	<link rel="stylesheet" href="/styles/frame-editor.css">
@@ -44,6 +45,9 @@
 	<header class="header">
 		<a href="/" class="header-logo" data-i18n="app.name">EasyRPG Multiplayer</a>
 		<div class="header-actions">
+			<button class="btn" id="quests-open" type="button" aria-label="Daily quests" title="Daily quests" data-i18n-aria-label="quests.open" data-i18n-title="quests.open">
+				<span aria-hidden="true">🧭</span>
+			</button>
 			<button class="btn" id="language-toggle" type="button" aria-label="Select language">
 				<span class="language-icon" aria-hidden="true">🌐</span>
 			</button>
@@ -278,6 +282,42 @@
 			<a id="mobile-version-link" href="/mobile-game.html" data-i18n="game.mobileVersion" role="menuitem">Mobile version</a>
 		</div>
 	</footer>
+
+	<dialog id="quests-dialog" class="quests-dialog" aria-labelledby="quests-title">
+		<div class="quests-dialog__content">
+			<header class="quests-dialog__header">
+				<div>
+					<h2 id="quests-title" data-i18n="quests.title">Daily quests</h2>
+					<p id="quests-date" class="quests-date"></p>
+				</div>
+				<button id="quests-close" class="quests-close" type="button" aria-label="Close quests" data-i18n-aria-label="quests.close">&times;</button>
+			</header>
+			<div class="quests-score">
+				<img src="/score.png" alt="" width="24" height="24">
+				<span id="quests-score"></span>
+			</div>
+			<p id="quests-login-note" class="quests-login-note" data-i18n="quests.notSignedIn">Sign in to earn and keep score points.</p>
+			<div class="quests-list">
+				<section class="quest-card" aria-labelledby="quests-exploration-title">
+					<h3 id="quests-exploration-title" data-i18n="quests.exploration.title">Daily Exploration</h3>
+					<p data-i18n="quests.exploration.description">Visit the shared destinations in order. Each new destination gives 1 point, up to 3 per day.</p>
+					<p id="quests-exploration-target" class="quest-target"></p>
+				</section>
+				<section class="quest-card" aria-labelledby="quests-location-title">
+					<h3 id="quests-location-title" data-i18n="quests.location.title">Daily Location</h3>
+					<p data-i18n="quests.location.description">Visit today's shared location. Your reward is the largest group you were in there at once, including you. Points are added at the end of the day.</p>
+					<p id="quests-location-target" class="quest-target"></p>
+					<p id="quests-location-peak" class="quest-progress"></p>
+					<p id="quests-location-reward" class="quest-reward"></p>
+					<p id="quests-location-paid" class="quest-paid" hidden data-i18n="quests.location.paid">Today's reward has been added.</p>
+				</section>
+			</div>
+			<p id="quests-error" class="form-error" role="status" aria-live="polite"></p>
+			<footer class="quests-dialog__footer">
+				<button id="quests-refresh" type="button" class="btn btn--secondary" data-i18n="quests.refresh">Refresh</button>
+			</footer>
+		</div>
+	</dialog>
 
 <dialog
 	id="saveFileDialog"

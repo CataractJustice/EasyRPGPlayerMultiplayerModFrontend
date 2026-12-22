@@ -71,8 +71,48 @@ function renderRows(rows) {
 		value.className = "profile-value";
 		value.textContent = row.value ?? "—";
 
+		if (row.score) {
+			const image = document.createElement("img");
+			image.className = "profile-score-icon";
+			image.src = "/score.png";
+			image.alt = "";
+			image.width = 20;
+			image.height = 20;
+			value.prepend(image, document.createTextNode(" "));
+		}
+
 		rowEl.append(label, value);
 		container.appendChild(rowEl);
+	}
+}
+
+function renderExplorationByGame(mapStats) {
+	const container = document.getElementById("profile-exploration");
+	if (!container) return;
+	container.replaceChildren();
+	if (!Array.isArray(mapStats) || !mapStats.length) {
+		const empty = document.createElement("p");
+		empty.className = "profile-empty";
+		empty.textContent = t("account.noExploration");
+		container.append(empty);
+		return;
+	}
+
+	for (const game of mapStats) {
+		const row = document.createElement("div");
+		row.className = "profile-row";
+		const label = document.createElement("span");
+		label.className = "profile-label";
+		label.textContent = game.gameId;
+		const value = document.createElement("span");
+		value.className = "profile-value";
+		value.textContent = t("account.explorationSummary", {
+			visited: game.visitedLocations,
+			total: game.totalLocations,
+			percent: game.explorationPercent
+		});
+		row.append(label, value);
+		container.append(row);
 	}
 }
 
@@ -237,10 +277,12 @@ export async function initAccountPage() {
 			title.textContent = data.username || t("account.player");
 			renderAvatar(data.pfpUrl, data.username);
 			renderPlaytimeByGame(data.playtimeByGame);
+			renderExplorationByGame(data.mapStatsByGame);
 			renderRows([
 				{ label: t("account.label.username"), value: data.username },
 				{ label: t("account.label.accountType"), value: data.accountType === "registered" ? t("player.type.registered") : t("player.type.guest") },
-				{ label: t("account.label.totalPlaytime"), value: formatPlaytime(data.playtimeTotal) }
+				{ label: t("account.label.totalPlaytime"), value: formatPlaytime(data.playtimeTotal) },
+				{ label: data.scoreName || t("account.score"), value: Number(data.score) || 0, score: true }
 			]);
 
 			const isOwnProfile = meRes.ok && meRes.data?.authenticated && String(meRes.data.accountId) === String(data.id);
@@ -271,12 +313,18 @@ export async function initAccountPage() {
 			errorEl.textContent = t("account.notSignedIn");
 			renderAvatar(null, null);
 			renderRows([]);
+			renderExplorationByGame([]);
 			return;
 		}
 
 		title.textContent = data.username || t("account.yourAccount");
 		renderAvatar(data.pfpUrl, data.username);
 		renderPlaytimeByGame(data.playtimeByGame);
+		const profileResponse = await fetchJson(`${getApiBaseUrl()}/api/users/${encodeURIComponent(data.accountId)}`);
+		if (!profileResponse.ok) {
+			throw new Error(profileResponse.data.error || "Failed to load profile statistics");
+		}
+		renderExplorationByGame(profileResponse.data.mapStatsByGame);
 		const friendsLink = document.getElementById("profile-friends-link");
 		if (friendsLink) friendsLink.href = "/friends";
 		loadProfileFriends(data.accountId);
@@ -285,7 +333,8 @@ export async function initAccountPage() {
 			{ label: t("account.label.username"), value: data.username },
 			{ label: t("account.label.accountType"), value: data.accountType === "registered" ? t("player.type.registered") : t("player.type.guest") },
 			{ label: t("account.label.accountId"), value: data.accountId },
-			{ label: t("account.label.totalPlaytime"), value: formatPlaytime(data.playtimeTotal) }
+			{ label: t("account.label.totalPlaytime"), value: formatPlaytime(data.playtimeTotal) },
+			{ label: profileResponse.data.scoreName || t("account.score"), value: Number(profileResponse.data.score) || 0, score: true }
 		];
 
 		// The guest UUID is private and only ever shown to its owner.

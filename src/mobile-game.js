@@ -866,6 +866,10 @@ function setupMobileGame() {
 
 	menuToggle.addEventListener("click", () => setMenuOpen(menu.hidden));
 	menuClose.addEventListener("click", () => setMenuOpen(false));
+	document.getElementById("mobile-quests-button")?.addEventListener("click", () => {
+		gameFrame.contentWindow?.postMessage({ type: "open-daily-quests" }, window.location.origin);
+		setMenuOpen(false);
+	});
 	document.addEventListener("pointerdown", (event) => {
 		if (
 			!menu.hidden &&
