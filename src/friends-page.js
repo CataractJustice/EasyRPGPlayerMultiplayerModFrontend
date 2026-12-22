@@ -98,11 +98,20 @@ function addEntry(entry, actions = []) {
 
 function friendActions(entry) {
 	if (!state.isOwner) return [];
-	return [makeAction(t("player.unfriend"), "", async () => {
+	const actions = [];
+	if (entry.online && entry.gameId) {
+		actions.push(makeAction(t("player.teleport"), "", () => {
+			const query = new URLSearchParams({ tp: String(entry.id) });
+			window.location.assign(`/${encodeURIComponent(entry.gameId)}/?${query}`);
+			return Promise.resolve();
+		}));
+	}
+	actions.push(makeAction(t("player.unfriend"), "", async () => {
 		await removeFriend(entry.id);
 		state.friends = state.friends.filter((friend) => String(friend.id) !== String(entry.id));
 		render();
-	})];
+	}));
+	return actions;
 }
 
 function searchStatus(entry) {

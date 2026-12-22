@@ -1,5 +1,6 @@
 import { getGameName } from "./url.js";
 import { ChatController } from "./chat.js";
+import { handleChatCommand } from "./commands/index.js";
 import {
 	PLAYER_SCALE_MIN,
 	PLAYER_SCALE_MAX,
@@ -253,6 +254,15 @@ const trackedPlayers = new Set();
 		return button;
 	}
 
+	function makeTeleportButton(playerId) {
+		return makeButton(t("player.teleport"), "player-action--teleport", () => {
+			handleChatCommand(`/tp ${String(playerId)}`, {
+				showMessage: (line) => chat.receiveSystemMessage(line),
+				getPlayer: () => playerFrame.contentWindow?.easyrpgPlayer,
+			});
+		});
+	}
+
 	function makeTrackingButton(playerId, onToggle) {
 		const isTracked = trackedPlayers.has(playerId);
 		const button = document.createElement("button");
@@ -363,6 +373,7 @@ const trackedPlayers = new Set();
 				runFriendAction(() => respondFriendRequest(player.id, false))
 			));
 		} else {
+			actions.append(makeTeleportButton(player.id));
 			actions.append(makeButton(t("player.unfriend"), "player-action--cancel", () =>
 				runFriendAction(() => removeFriend(player.id))
 			));
@@ -395,6 +406,10 @@ const trackedPlayers = new Set();
 		const isSelf = currentAccountId() != null && String(friend.id) === String(currentAccountId());
 		const actions = document.createElement("span");
 		actions.className = "player-actions";
+
+		if (!isSelf && currentFriendsMode === "friends" && friend.online && friend.gameId === gameId) {
+			actions.append(makeTeleportButton(friend.id));
+		}
 
 		// Tracking button (for all other players)
 		if (!isSelf) {
@@ -949,6 +964,21 @@ const trackedPlayers = new Set();
 		setMapIdStatus(id);
 		if (currentPlayersMode === "map" && !playersList.hidden) {
 			renderPlayers();
+		}
+		const teleportTarget = new URLSearchParams(window.location.search).get("tp");
+		if (teleportTarget && /^\d+$/.test(teleportTarget)) {
+			const params = new URLSearchParams(window.location.search);
+			params.delete("tp");
+			const query = params.toString();
+			window.history.replaceState(
+				null,
+				"",
+				`${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`
+			);
+			handleChatCommand(`/tp ${teleportTarget}`, {
+				showMessage: (line) => chat.receiveSystemMessage(line),
+				getPlayer: () => playerFrame.contentWindow?.easyrpgPlayer,
+			});
 		}
 	};
 	window.EasyRPGMultiplayer.downloadScreenshot = () => downloadGameScreenshot(playerFrame, gameId);

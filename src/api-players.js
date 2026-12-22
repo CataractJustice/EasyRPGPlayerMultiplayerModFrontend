@@ -108,6 +108,23 @@ export async function getFriends() {
 	};
 }
 
+export async function getFriendLocation(accountId, game) {
+	const base = getApiBaseUrl();
+	const path = `/api/friends/${encodeURIComponent(String(accountId))}/location?game=${encodeURIComponent(String(game ?? ""))}`;
+	const url = !base || base === "/"
+		? path
+		: `${base.replace(/\/$/, "")}${path}`;
+	const response = await fetch(url, {
+		credentials: "include",
+		headers: { Accept: "application/json" }
+	});
+	const data = await response.json().catch(() => ({}));
+	if (!response.ok) {
+		throw new Error(data?.error || `Server returned ${response.status}`);
+	}
+	return data;
+}
+
 export async function getPublicFriends(accountId) {
 	const base = getApiBaseUrl();
 	const path = `/api/users/${encodeURIComponent(String(accountId))}/friends`;
