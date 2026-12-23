@@ -110,7 +110,10 @@ async function renderQuestNavigation() {
 	);
 
 	if (isExploration) {
-		navigationDetails.hidden = true;
+		navigationDetails.hidden = false;
+		navigationDetails.textContent = t("quests.exploration.visited", {
+			count: latestData.exploration.visitedCount
+		});
 	} else {
 		navigationDetails.hidden = false;
 		const dailyLocation = latestData.dailyLocation;
@@ -133,6 +136,10 @@ async function renderQuestState(data) {
 	document.getElementById("quests-login-note").hidden = data.score !== null;
 
 	const exploration = data.exploration;
+	document.getElementById("quests-exploration-visited").textContent = t(
+		"quests.exploration.visited",
+		{ count: exploration.visitedCount }
+	);
 	const [explorationMetadata, locationMetadata] = await Promise.all([
 		getLocationDetails(exploration.nextLocation),
 		getLocationDetails(data.dailyLocation.location),

@@ -339,6 +339,7 @@
 	"quests.exploration.title": "Exploración diaria",
 	"quests.exploration.description": "Visita en orden los destinos aleatorios compartidos. Los primeros 3 destinos otorgan 1 punto cada uno; la ruta continúa después del límite diario de recompensas.",
 	"quests.exploration.next": "Siguiente destino: {location}",
+	"quests.exploration.visited": "Destinos visitados hoy: {count}",
 	"quests.location.title": "Ubicación diaria",
 	"quests.location.description": "Visita la ubicación compartida de hoy. Tu recompensa será el mayor grupo que hayas tenido allí al mismo tiempo, incluyéndote. Los puntos se entregan al final del día.",
 	"quests.location.target": "Ubicación de hoy: {location}",

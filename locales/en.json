@@ -363,6 +363,7 @@
 	"quests.exploration.title": "Daily Exploration",
 	"quests.exploration.description": "Visit the shared random destinations in order. The first 3 destinations each give 1 point; the route keeps going after the daily reward cap.",
 	"quests.exploration.next": "Next destination: {location}",
+	"quests.exploration.visited": "Destinations visited today: {count}",
 	"quests.location.title": "Daily Location",
 	"quests.location.description": "Visit today's shared location. Your reward is the largest group you were in there at once, including you. Points are added at the end of the day.",
 	"quests.location.target": "Today's location: {location}",

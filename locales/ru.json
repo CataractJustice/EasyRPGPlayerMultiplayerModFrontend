@@ -339,6 +339,7 @@
 	"quests.exploration.title": "Ежедневное исследование",
 	"quests.exploration.description": "Посещайте общие случайные места по порядку. Первые 3 места дают по 1 очку; маршрут продолжается и после дневного лимита наград.",
 	"quests.exploration.next": "Следующее место: {location}",
+	"quests.exploration.visited": "Мест посещено сегодня: {count}",
 	"quests.location.title": "Ежедневная локация",
 	"quests.location.description": "Посетите общую локацию дня. Награда равна самой большой группе игроков, находившихся там с вами одновременно, включая вас. Очки начисляются в конце дня.",
 	"quests.location.target": "Локация дня: {location}",
