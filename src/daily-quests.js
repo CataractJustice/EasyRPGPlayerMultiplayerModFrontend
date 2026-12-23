@@ -192,6 +192,15 @@ function toggleNavigation(quest) {
 	syncRefreshTimer();
 }
 
+// Follow map changes in the player even when the quests dialog is closed, so the
+// chat header navigation switches to the next destination as soon as the current
+// one is reached. Only refresh when a navigation is active, since an active one
+// usually already leads to the destination just reached.
+async function refreshQuestsIfNavigating() {
+	if (!activeNavigation || requestInProgress) return;
+	await loadQuests();
+}
+
 async function loadQuests() {
 	if (requestInProgress) return;
 	requestInProgress = true;
@@ -258,6 +267,12 @@ export function setupDailyQuests() {
 				gameId: event.detail.gameId,
 				mapId: event.detail.mapId,
 			};
+		if (activeNavigation) {
+			// The map changed in the player: the header navigation must show the
+			// new current location and the newly reached destination right away.
+			void refreshQuestsIfNavigating();
+			return;
+		}
 		void renderQuestNavigation();
 	});
 	window.addEventListener("message", (event) => {
