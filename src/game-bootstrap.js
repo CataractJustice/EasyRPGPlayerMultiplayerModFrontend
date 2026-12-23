@@ -1107,6 +1107,7 @@ const trackedPlayers = new Set();
 	frameEditor.attach(gameId, gameIndexReady);
 	spriteOverrides.attach(gameId, gameIndexReady);
 	whenPlayerReady(playerFrame, () => spriteOverrides.applyToGame());
+	spritePicker.restoreChosenSprite(gameId);
 
 	gameIndexReady.then((index) => {
 		const systemName = index?.cache?.system && Object.keys(index.cache.system)[0];

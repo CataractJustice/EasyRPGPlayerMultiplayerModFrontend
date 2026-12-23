@@ -1,6 +1,7 @@
 import { loadXYZ } from "./xyz-loader.js";
 import { SPRITES_PER_PAGE } from "./config.js";
 import { t } from "./i18n.js";
+import { loadItem, saveItem, removeItem } from "./storage.js";
 import {
 	getSpriteFavorites,
 	saveSpriteFavorite,
@@ -8,6 +9,8 @@ import {
 } from "./api-sprite-favorites.js";
 import { fetchCustomCharsets } from "./api-customcharsets.js";
 import { loadCharsetCatalog, loadCharsetImage, findSheet, foldSheetName } from "./charset-catalog.js";
+
+const SPRITE_CATEGORY_KEY = "sprite-picker-category";
 
 // Which of the 8 sprites of a sheet are empty, by sheet URL (each sheet is checked once)
 const emptySlotCache = new Map();
@@ -285,6 +288,8 @@ export class SpritePickerController {
     #animationEnabled = true;
     #animationToggle = null;
     #category = "all";
+    // The tab picked last time is opened again, also after a page refresh
+    #categoryRestored = false;
     #favorites = new Set();
     #getAccountId = null;
     #openFrameEditor = null;
@@ -459,6 +464,14 @@ export class SpritePickerController {
             this.#catalogPromise = null;
         }
         this.#indexPromise = gameIndexPromise;
+
+        if (!this.#categoryRestored) {
+            this.#categoryRestored = true;
+            const saved = loadItem(SPRITE_CATEGORY_KEY);
+            if (["all", "favorites", "custom", "frames"].includes(saved) && saved !== this.#category) {
+                this.#setCategory(saved);
+            }
+        }
 
         await this.#loadFavoritesFromServer();
 
@@ -724,6 +737,7 @@ export class SpritePickerController {
 
             player?.contentWindow?.easyrpgPlayer
                 ?.setOwnSprite?.(sheet, index);
+            saveItem(this.#getChosenKey(), JSON.stringify({ sheet, index }));
         });
 
         // Double click: the whole sheet of this sprite, to make a custom one from it
@@ -836,9 +850,45 @@ export class SpritePickerController {
 
         this.#selected = null;
         this.#updateSelection();
+        removeItem(this.#getChosenKey());
 
         const player = this.#getPlayerFrame();
         player?.contentWindow?.easyrpgPlayer?.unsetOwnSprite?.();
+    }
+
+    // ---------- the chosen sprite, kept after a page refresh ----------
+
+    #getChosenKey(gameId = this.#gameId) {
+        return `sprite-chosen:${gameId}`;
+    }
+
+    /**
+     * Puts the sprite chosen last time back on once the game has started (after a page refresh).
+     * @param {string} gameId
+     */
+    restoreChosenSprite(gameId) {
+        let chosen = null;
+        try {
+            chosen = JSON.parse(loadItem(this.#getChosenKey(gameId)) || "null");
+        } catch (_) {
+            chosen = null;
+        }
+        if (!chosen || typeof chosen.sheet !== "string" || !Number.isInteger(chosen.index)) return;
+        // The game sets its own sprite when a game is started or loaded; wait for that first
+        const started = Date.now();
+        const timer = window.setInterval(() => {
+            const player = this.#getPlayerFrame()?.contentWindow?.easyrpgPlayer;
+            if (Date.now() - started > 10 * 60 * 1000) {
+                window.clearInterval(timer);
+                return;
+            }
+            // Only a sheet name means a game is running (on the title screen it is still empty)
+            if (!player?.getOwnGameSprite?.()?.split("\t")[0] || !player.setOwnSprite) return;
+            window.clearInterval(timer);
+            player.setOwnSprite(chosen.sheet, chosen.index);
+            this.#selected = { sheet: chosen.sheet, index: chosen.index };
+            this.#updateSelection();
+        }, 1000);
     }
 
     // ---------- frame sets (the "Frame sets" tab) ----------
@@ -1305,6 +1355,7 @@ export class SpritePickerController {
 
     #setCategory(category) {
         this.#category = category;
+        saveItem(SPRITE_CATEGORY_KEY, category);
         this.#pageIndex = 0;
 
         this.#elements.categoryAll.classList.toggle(

@@ -2,6 +2,7 @@ import { getApiBaseUrl } from "./config.js";
 import { t, onLanguageChange } from "./i18n.js";
 import { getMapLocationByGameIdAndMapId } from "./map-names.js";
 import { getGameName } from "./url.js";
+import { loadItem, saveItem, removeItem } from "./storage.js";
 
 const dialog = document.getElementById("quests-dialog");
 const openButton = document.getElementById("quests-open");
@@ -185,8 +186,18 @@ function syncRefreshTimer() {
 	refreshTimer = null;
 }
 
+// The navigation picked last time stays on after a page refresh (one per game)
+function getNavigationKey() {
+	return `quest-navigation:${window.gameId || getGameName() || ""}`;
+}
+
 function toggleNavigation(quest) {
 	activeNavigation = activeNavigation === quest ? null : quest;
+	if (activeNavigation) {
+		saveItem(getNavigationKey(), activeNavigation);
+	} else {
+		removeItem(getNavigationKey());
+	}
 	updateNavigateButtons();
 	void renderQuestNavigation();
 	syncRefreshTimer();
@@ -284,4 +295,11 @@ export function setupDailyQuests() {
 	onLanguageChange(() => {
 		if (latestData) renderQuestState(latestData);
 	});
+	const savedNavigation = loadItem(getNavigationKey());
+	if (savedNavigation === "exploration" || savedNavigation === "location") {
+		activeNavigation = savedNavigation;
+		updateNavigateButtons();
+		syncRefreshTimer();
+		void loadQuests();
+	}
 }
