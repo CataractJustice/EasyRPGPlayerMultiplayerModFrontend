@@ -9,6 +9,7 @@ import {
 } from "./api-sprite-favorites.js";
 import { fetchCustomCharsets } from "./api-customcharsets.js";
 import { loadCharsetCatalog, loadCharsetImage, findSheet, foldSheetName } from "./charset-catalog.js";
+import { createShareButton } from "./sprite-share.js";
 
 const SPRITE_CATEGORY_KEY = "sprite-picker-category";
 
@@ -291,6 +292,9 @@ export class SpritePickerController {
     // The tab picked last time is opened again, also after a page refresh
     #categoryRestored = false;
     #favorites = new Set();
+    #favoriteAdds = Promise.resolve();
+    // The game the favorites in #favorites were loaded for
+    #favoritesGameId = null;
     #getAccountId = null;
     #openFrameEditor = null;
     #frameSets = null;
@@ -304,6 +308,8 @@ export class SpritePickerController {
     #emptySlots = new Map();
     #emptyScanStarted = false;
     #frameSetTick = 0;
+    // The Sprite Overrides tab: {open(), close(), panel} (see setOverridesTab)
+    #overridesTab = null;
 
     /**
      * @param {Object} elements - DOM element references.
@@ -338,9 +344,6 @@ export class SpritePickerController {
         this.#elements.next.addEventListener("click", () => this.#nextPage());
         this.#elements.close.addEventListener("click", () => this.close());
         this.#elements.remove.addEventListener("click", () => this.#removeSelection());
-        this.#elements.frames?.addEventListener("click", () => {
-            this.#openFrameEditor?.(this.#selected?.sheet ?? null, this.#selected?.index);
-        });
 
         const pageInput = this.#elements.page?.querySelector("#sprite-page-input");
         if (pageInput) {
@@ -373,10 +376,15 @@ export class SpritePickerController {
         this.#elements.categoryFrames =
             document.getElementById("sprite-category-frames");
 
-        this.#elements.framesToolbar = document.getElementById("sprite-frames-toolbar");
+        this.#elements.categoryOverrides =
+            document.getElementById("sprite-category-overrides");
 
         this.#elements.categoryFrames?.addEventListener("click", () => {
             this.#setCategory("frames");
+        });
+
+        this.#elements.categoryOverrides?.addEventListener("click", () => {
+            this.#setCategory("overrides");
         });
 
         this.#elements.categoryAll.addEventListener("click", () => {
@@ -450,10 +458,22 @@ export class SpritePickerController {
         }
     }
 
-    async open(gameId, gameIndexPromise) {
+    /**
+     * `search`: a sheet name to look for (a sprite clicked in the chat), shown in the All tab.
+     */
+    async open(gameId, gameIndexPromise, { search = null } = {}) {
         const gameChanged = this.#gameId !== gameId;
         this.#gameId = gameId;
-        if (gameChanged) {
+        if (typeof search === "string") {
+            this.#categoryRestored = true;
+            if (this.#category !== "all") this.#setCategory("all");
+            this.#searchQuery = search;
+            this.#pageIndex = 0;
+            if (this.#elements.sheetSearch) {
+                this.#elements.sheetSearch.value = search;
+            }
+            this.#updateSearchClear();
+        } else if (gameChanged) {
             this.#searchQuery = "";
             if (this.#elements.sheetSearch) {
                 this.#elements.sheetSearch.value = "";
@@ -468,7 +488,7 @@ export class SpritePickerController {
         if (!this.#categoryRestored) {
             this.#categoryRestored = true;
             const saved = loadItem(SPRITE_CATEGORY_KEY);
-            if (["all", "favorites", "custom", "frames"].includes(saved) && saved !== this.#category) {
+            if (["all", "favorites", "custom", "frames", "overrides"].includes(saved) && saved !== this.#category) {
                 this.#setCategory(saved);
             }
         }
@@ -476,6 +496,9 @@ export class SpritePickerController {
         await this.#loadFavoritesFromServer();
 
         this.#elements.modal.hidden = false;
+        if (this.#category === "overrides") {
+            this.#overridesTab?.open();
+        }
 
         try {
             this.#gameIndex = await gameIndexPromise;
@@ -537,6 +560,17 @@ export class SpritePickerController {
     close() {
         this.#elements.modal.hidden = true;
         this.#cleanup();
+        if (this.#category === "overrides") {
+            this.#overridesTab?.close();
+        }
+    }
+
+    /**
+     * The Sprite Overrides tab. Its panel takes the place of the grid while the tab is open.
+     * @param {{open: Function, close: Function, panel: HTMLElement}} tab
+     */
+    setOverridesTab(tab) {
+        this.#overridesTab = tab;
     }
 
     #cleanup() {
@@ -648,6 +682,10 @@ export class SpritePickerController {
         return;
     }
 
+    if (this.#category === "overrides") {
+        return;
+    }
+
     this.#updatePagination();
 
     if (!items.length) {
@@ -749,6 +787,10 @@ export class SpritePickerController {
 
         item.appendChild(selectButton);
         item.appendChild(star);
+        // Favorites can be sent to the chat, for the others to add to theirs
+        if (this.#category === "favorites") {
+            item.appendChild(createShareButton("sprite", () => ({ sheet, index }), "sprite-share"));
+        }
 
         // Append every box immediately.
         this.#elements.grid.appendChild(item);
@@ -914,6 +956,7 @@ export class SpritePickerController {
             empty.className = "frameset-empty";
             empty.textContent = t("frames.sets.empty");
             grid.appendChild(empty);
+            grid.appendChild(this.#createFrameSetAddCard());
             return;
         }
 
@@ -921,6 +964,8 @@ export class SpritePickerController {
         for (const card of cards) {
             grid.appendChild(card.item);
         }
+        // Always last, however many sets there are
+        grid.appendChild(this.#createFrameSetAddCard());
         this.#frameSetCards = cards;
         this.#markFrameSets();
 
@@ -955,6 +1000,33 @@ export class SpritePickerController {
 
         if (renderId !== this.#renderId) return;
         this.#restartFrameSetAnimation();
+    }
+
+    // The "+" square at the end of the Frame Sets tab: opens the custom frames editor
+    #createFrameSetAddCard() {
+        const item = document.createElement("div");
+        item.className = "sprite-item frameset-add";
+
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "sprite-select";
+        button.title = t("frames.open.title");
+
+        const plus = document.createElement("span");
+        plus.className = "frameset-add-plus";
+        plus.setAttribute("aria-hidden", "true");
+        plus.textContent = "+";
+
+        const label = document.createElement("span");
+        label.className = "sprite-label";
+        label.textContent = t("frames.sets.new");
+
+        button.append(plus, label);
+        button.addEventListener("click", () => {
+            this.#openFrameEditor?.(this.#selected?.sheet ?? null, this.#selected?.index);
+        });
+        item.appendChild(button);
+        return item;
     }
 
     #createFrameSetCard(set) {
@@ -1016,7 +1088,13 @@ export class SpritePickerController {
             event.stopPropagation();
             this.#frameSets?.store.remove(set.id);
         });
-        actions.append(edit, remove);
+        const share = createShareButton("frame-set", () => ({
+            name: set.name,
+            sheet: set.sheet,
+            frames: set.frames.map(f => ({ col: f.col, row: f.row })),
+            ...(set.directional ? { directional: true } : {})
+        }), "frameset-action");
+        actions.append(share, edit, remove);
 
         item.append(button, actions);
         return { set, item, button, canvas, image: null, cell: null };
@@ -1033,7 +1111,10 @@ export class SpritePickerController {
 
     #drawFrameSetCard(card, tick) {
         if (!card.image || !card.cell) return;
-        const frame = card.set.frames[tick % card.set.frames.length];
+        // A multi-directional set walks facing down (its row 3: steps 2-3-2-1)
+        const frame = card.set.directional && card.set.frames.length === 12
+            ? card.set.frames[6 + [1, 2, 1, 0][tick % 4]]
+            : card.set.frames[tick % card.set.frames.length];
         const ctx = card.canvas.getContext("2d");
         ctx.imageSmoothingEnabled = false;
         ctx.clearRect(0, 0, card.canvas.width, card.canvas.height);
@@ -1067,11 +1148,83 @@ export class SpritePickerController {
         }, 133);
     }
 
+    /**
+     * Whether a sprite is one of the favorites (they are loaded first if the picker was not opened yet).
+     */
+    hasFavorite(gameId, sheet, index) {
+        const run = this.#favoriteAdds.then(async () => {
+            if (this.#favoritesGameId !== gameId) {
+                this.#gameId = gameId;
+                await this.#loadFavoritesFromServer();
+            }
+            return this.#favorites.has(`${sheet}:${index}`);
+        });
+        this.#favoriteAdds = run.catch(() => {});
+        return run;
+    }
+
+    /** The favorite sprites, {sheet, index} (loaded first if the picker was not opened yet). */
+    listFavorites(gameId) {
+        const run = this.#favoriteAdds.then(async () => {
+            if (this.#favoritesGameId !== gameId) {
+                this.#gameId = gameId;
+                await this.#loadFavoritesFromServer();
+            }
+            const favorites = [];
+            for (const key of this.#favorites) {
+                const split = key.lastIndexOf(":");
+                const index = Number(key.slice(split + 1));
+                if (split > 0 && Number.isInteger(index)) favorites.push({ sheet: key.slice(0, split), index });
+            }
+            return favorites;
+        });
+        this.#favoriteAdds = run.catch(() => {});
+        return run;
+    }
+
+    /**
+     * Adds a sprite to the favorites (one sent in the chat by another player).
+     * Resolves with "added", or "exists" when it already was one.
+     */
+    addFavorite(gameId, sheet, index) {
+        // One after the other: two quick adds must not each load the list and lose the other's
+        const run = this.#favoriteAdds.then(() => this.#addFavorite(gameId, sheet, index));
+        this.#favoriteAdds = run.catch(() => {});
+        return run;
+    }
+
+    async #addFavorite(gameId, sheet, index) {
+        if (!Number.isInteger(index) || index < 0 || index > 7 || typeof sheet !== "string" || !sheet) {
+            throw new Error("Not a sprite");
+        }
+        // The favorites of the account, also when the picker was not opened yet
+        this.#gameId = gameId;
+        await this.#loadFavoritesFromServer();
+        const key = `${sheet}:${index}`;
+        if (this.#favorites.has(key)) return "exists";
+        this.#favorites.add(key);
+        this.#persistLocal();
+        if (this.#getAccountId?.()) {
+            try {
+                await saveSpriteFavorite(gameId, sheet, index);
+            } catch (error) {
+                this.#favorites.delete(key);
+                this.#persistLocal();
+                throw error;
+            }
+        }
+        if (!this.#elements.modal.hidden && this.#category === "favorites") {
+            await this.#renderPage();
+        }
+        return "added";
+    }
+
     #getFavoritesKey() {
         return `sprite-favorites:${this.#gameId}`;
     }
 
     async #loadFavoritesFromServer() {
+        this.#favoritesGameId = this.#gameId;
         const accountId = this.#getAccountId?.();
 
         if (accountId) {
@@ -1354,6 +1507,7 @@ export class SpritePickerController {
     }
 
     #setCategory(category) {
+        const leavingOverrides = this.#category === "overrides" && category !== "overrides";
         this.#category = category;
         saveItem(SPRITE_CATEGORY_KEY, category);
         this.#pageIndex = 0;
@@ -1374,17 +1528,27 @@ export class SpritePickerController {
             "active", category === "frames"
         );
 
-        this.#setPaginationVisible(category !== "frames");
+        this.#elements.categoryOverrides?.classList.toggle(
+            "active", category === "overrides"
+        );
 
-        // Custom frames and Sprite overrides are opened from the Frame Sets tab
-        if (this.#elements.framesToolbar) {
-            this.#elements.framesToolbar.hidden = category !== "frames";
-        }
+        this.#setPaginationVisible(category !== "frames" && category !== "overrides");
 
         if (this.#elements.searchWrap) {
-            this.#elements.searchWrap.hidden = category === "frames";
+            this.#elements.searchWrap.hidden = category === "frames" || category === "overrides";
+        }
+
+        // Sprite Overrides: its panel instead of the grid (and without the picker's footer)
+        const overrides = category === "overrides";
+        this.#elements.grid.hidden = overrides;
+        this.#elements.grid.closest(".sprite-dialog")?.classList.toggle("is-overrides-tab", overrides);
+        if (leavingOverrides) {
+            this.#overridesTab?.close();
         }
 
         this.#renderPage();
+        if (overrides && !this.#elements.modal.hidden) {
+            this.#overridesTab?.open();
+        }
     }
 }

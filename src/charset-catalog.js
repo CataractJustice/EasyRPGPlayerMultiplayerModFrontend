@@ -153,6 +153,20 @@ export function drawSpriteThumb(canvas, image, spriteIndex, box) {
 }
 
 /**
+ * Draws one frame (a cell of the sheet's 12 x 8 grid, {col, row}) scaled to fit the box,
+ * as custom frames show it. Returns false if the sheet does not follow the grid.
+ */
+export function drawFrameThumb(canvas, image, frame, box) {
+	const grid = sheetGrid(image);
+	if (!grid || !frame || frame.col < 0 || frame.col > 11 || frame.row < 0 || frame.row > 7) return false;
+	const { frameWidth, frameHeight } = grid;
+	const scale = Math.max(1, Math.floor(Math.min(box.width / frameWidth, box.height / frameHeight)));
+	const ctx = prepare(canvas, frameWidth * scale, frameHeight * scale);
+	ctx.drawImage(image, frame.col * frameWidth, frame.row * frameHeight, frameWidth, frameHeight, 0, 0, canvas.width, canvas.height);
+	return true;
+}
+
+/**
  * Draws one whole sprite (all 12 frames) at its own size, as it is in the sheet.
  * Returns false if the sheet does not follow the grid.
  */

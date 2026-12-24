@@ -344,3 +344,92 @@
 	line-clamp: 2;
 	overflow: hidden;
 }
+
+/* Multi-directional frame set: a row per direction (up, right, down, left), 3 walk steps each */
+
+.frames-directional-toggle {
+	justify-content: space-between;
+}
+
+.frames-list[hidden],
+.frames-dir-grid[hidden] {
+	display: none;
+}
+
+.frames-dir-grid {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-md);
+	overflow-y: auto;
+	max-height: min(46vh, 480px);
+}
+
+.frames-dir-row {
+	display: grid;
+	grid-template-columns: 5.5rem repeat(3, minmax(0, 1fr));
+	align-items: center;
+	gap: var(--space-md);
+}
+
+.frames-dir-name {
+	font-weight: 600;
+	white-space: nowrap;
+}
+
+.sprite-modal .frames-dir-slot {
+	position: relative;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 64px;
+	padding: 4px;
+	border: 2px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	background: var(--color-bg-input);
+}
+
+.sprite-modal .frames-dir-slot.empty {
+	border-style: dashed;
+}
+
+.sprite-modal .frames-dir-slot.selected {
+	border-color: var(--color-border-accent, #4da3ff);
+	box-shadow: 0 0 0 2px var(--color-focus-ring, transparent);
+}
+
+.frames-dir-slot .frames-thumb {
+	max-width: 100%;
+	image-rendering: pixelated;
+}
+
+.frames-dir-plus {
+	color: var(--color-text-muted);
+	font-size: 1.4em;
+}
+
+.frames-dir-step {
+	position: absolute;
+	left: 4px;
+	top: 2px;
+	color: var(--color-text-muted);
+	font-size: 0.75em;
+}
+
+.frames-dir-remove {
+	position: absolute;
+	right: 2px;
+	top: 0;
+	padding: 0 4px;
+	color: var(--color-text-muted);
+	cursor: pointer;
+}
+
+.frames-dir-remove:hover {
+	color: var(--color-text-primary);
+}
+
+.frames-dir-hint {
+	margin: 0;
+	color: var(--color-text-muted);
+	font-size: 0.9em;
+}

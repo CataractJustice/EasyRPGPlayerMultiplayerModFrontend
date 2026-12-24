@@ -11,6 +11,10 @@ const MAX_SETS = 64;
 const MAX_FRAMES = 16;
 const MAX_NAME = 40;
 const MAX_SHEET_NAME = 63;
+// A multi-directional set: 4 rows (up, right, down, left, as in a charset sprite) of 3 walk steps
+export const DIRECTIONAL_FRAMES = 12;
+// The frame a directional set shows as its picture: facing down, standing
+export const DIRECTIONAL_PREVIEW = 7;
 
 function validFrames(frames) {
 	return Array.isArray(frames) && frames.length > 0 && frames.length <= MAX_FRAMES &&
@@ -22,6 +26,21 @@ export function sameFrames(a, b) {
 	return a.length === b.length && a.every((f, i) => f.col === b[i].col && f.row === b[i].row);
 }
 
+/** Same frames, both directional or both not. */
+export function sameSet(a, b) {
+	return !!a.directional === !!b.directional && sameFrames(a.frames, b.frames);
+}
+
+/** The frame that stands for a set in a list: the first, or facing down for a directional one. */
+export function previewFrame(frames, directional) {
+	return directional && frames.length === DIRECTIONAL_FRAMES ? frames[DIRECTIONAL_PREVIEW] : frames[0];
+}
+
+/** "col,row;col,row" as the engine reads it; "dir:" in front for a directional set. */
+export function framesSpec(frames, directional = false) {
+	return `${directional ? "dir:" : ""}${frames.map(f => `${f.col},${f.row}`).join(";")}`;
+}
+
 /** The usable sets of a saved list (from this browser or from the account), in the form they are kept in. */
 function cleanSets(saved) {
 	if (!Array.isArray(saved)) return [];
@@ -30,7 +49,8 @@ function cleanSets(saved) {
 	for (const s of saved) {
 		if (sets.length >= MAX_SETS) break;
 		if (!s || !isCleanText(s.id, MAX_ID_LENGTH) || ids.has(s.id) ||
-			!isCleanText(s.sheet, MAX_SHEET_NAME) || !validFrames(s.frames)) {
+			!isCleanText(s.sheet, MAX_SHEET_NAME) || !validFrames(s.frames) ||
+			(s.directional === true && s.frames.length !== DIRECTIONAL_FRAMES)) {
 			continue;
 		}
 		ids.add(s.id);
@@ -38,7 +58,8 @@ function cleanSets(saved) {
 			id: s.id,
 			name: withoutControlCharacters(s.name ?? "").slice(0, MAX_NAME),
 			sheet: s.sheet,
-			frames: s.frames.map(f => ({ col: f.col, row: f.row }))
+			frames: s.frames.map(f => ({ col: f.col, row: f.row })),
+			...(s.directional === true ? { directional: true } : {})
 		});
 	}
 	return sets;
@@ -53,7 +74,7 @@ export function mergeFrameSets(preferred, other) {
 	const ids = new Set(sets.map(s => s.id));
 	for (const set of cleanSets(other)) {
 		if (sets.length >= MAX_SETS) break;
-		if (ids.has(set.id) || sets.some(s => s.sheet === set.sheet && sameFrames(s.frames, set.frames))) continue;
+		if (ids.has(set.id) || sets.some(s => s.sheet === set.sheet && sameSet(s, set))) continue;
 		sets.push(set);
 	}
 	return sets;
@@ -78,19 +99,20 @@ export class FrameSetStore {
 		return this.#sets.slice();
 	}
 
-	/** Same sheet and frames as a saved set, if any. */
-	find(sheet, frames) {
-		return this.#sets.find(s => s.sheet === sheet && sameFrames(s.frames, frames)) ?? null;
+	/** Same sheet and frames (and directional or not) as a saved set, if any. */
+	find(sheet, frames, directional = false) {
+		return this.#sets.find(s => s.sheet === sheet && sameSet(s, { frames, directional })) ?? null;
 	}
 
 	/**
 	 * Saves a set. The same sheet and frames again only changes the name.
 	 * Returns the saved set, or null when it is not usable or the list is full.
 	 */
-	add({ name, sheet, frames }) {
+	add({ name, sheet, frames, directional = false }) {
 		if (!isCleanText(sheet, MAX_SHEET_NAME) || !validFrames(frames)) return null;
+		if (directional && frames.length !== DIRECTIONAL_FRAMES) return null;
 		const cleanName = withoutControlCharacters(name ?? "").trim().slice(0, MAX_NAME);
-		const existing = this.find(sheet, frames);
+		const existing = this.find(sheet, frames, directional);
 		if (existing) {
 			if (cleanName) existing.name = cleanName;
 			this.#changed();
@@ -101,7 +123,8 @@ export class FrameSetStore {
 			id: `${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`,
 			name: cleanName,
 			sheet,
-			frames: frames.map(f => ({ col: f.col, row: f.row }))
+			frames: frames.map(f => ({ col: f.col, row: f.row })),
+			...(directional ? { directional: true } : {})
 		};
 		this.#sets.push(set);
 		this.#changed();

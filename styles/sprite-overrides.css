@@ -334,3 +334,151 @@
 		flex-wrap: wrap;
 	}
 }
+
+
+/* Packs: a group of overrides with one switch for all of them (each keeps its own) */
+
+.overrides-pack {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-lg);
+	padding: var(--space-lg);
+	border: 1px solid var(--color-border-accent, #4da3ff);
+	border-radius: var(--radius-md);
+}
+
+.overrides-pack-head {
+	display: flex;
+	align-items: center;
+	gap: var(--space-xl);
+	padding: 0 var(--space-lg);
+}
+
+.overrides-pack-name {
+	flex: 1 1 auto;
+	min-width: 0;
+	overflow: hidden;
+	font-weight: 600;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.overrides-pack-name-input {
+	flex: 1 1 auto;
+	min-width: 0;
+	padding: var(--space-sm, 4px) var(--space-lg);
+	border: 1px solid var(--color-border-accent, #4da3ff);
+	border-radius: var(--radius-sm, 4px);
+	background: var(--color-bg-input);
+	color: var(--color-text-primary);
+	font: inherit;
+	font-weight: 600;
+}
+
+.overrides-pack-count {
+	flex: none;
+	color: var(--color-text-muted);
+	font-size: 0.85em;
+}
+
+.overrides-pack.disabled .overrides-pack-name,
+.overrides-pack.disabled .overrides-pack-count {
+	opacity: 0.55;
+}
+
+.overrides-pack-empty {
+	padding: var(--space-lg);
+	color: var(--color-text-muted);
+	font-size: 0.9em;
+	text-align: center;
+}
+
+.overrides-add-buttons {
+	display: flex;
+	flex-wrap: wrap;
+	gap: var(--space-lg);
+}
+
+.overrides-pack-select {
+	display: flex;
+	align-items: center;
+	gap: var(--space-lg);
+	margin-top: var(--space-lg);
+}
+
+.overrides-pack-select[hidden] {
+	display: none;
+}
+
+.overrides-pack-select select {
+	min-width: 12rem;
+	padding: var(--space-sm, 4px) var(--space-lg);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-sm, 4px);
+	background: var(--color-bg-input);
+	color: var(--color-text-primary);
+	font: inherit;
+}
+
+/* Step 2 "Custom frames": the saved frame sets, to show one in place of a sprite */
+
+.overrides-editor .overrides-picker-row[hidden],
+.overrides-editor .overrides-mode[hidden],
+#overrides-to-viewer[hidden],
+.overrides-framesets[hidden] {
+	display: none;
+}
+
+.overrides-framesets {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(84px, 1fr));
+	gap: var(--space-md);
+	max-height: 320px;
+	margin-top: var(--space-md);
+	overflow-y: auto;
+}
+
+.sprite-modal .overrides-frameset {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 2px;
+	min-width: 0;
+	padding: var(--space-md) var(--space-sm);
+	border: 2px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+}
+
+.sprite-modal .overrides-frameset.selected {
+	border-color: var(--color-border-accent, #4da3ff);
+	background: var(--color-bg-panel-hover);
+}
+
+.overrides-frameset canvas {
+	width: 48px;
+	height: 64px;
+	image-rendering: pixelated;
+	object-fit: contain;
+}
+
+.overrides-frameset-name {
+	max-width: 100%;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.overrides-frameset-count {
+	color: var(--color-text-muted);
+	font-size: 0.85em;
+}
+
+.overrides-framesets-empty {
+	grid-column: 1 / -1;
+	margin: 0;
+	padding: var(--space-xl);
+	text-align: center;
+	color: var(--color-text-muted);
+	border: 1px dashed var(--color-border-default);
+	border-radius: var(--radius-md);
+}

@@ -18,8 +18,11 @@
 		<p id="mobile-error" role="alert" hidden></p>
 
 		<nav id="mobile-toolbar" aria-label="Game controls">
-			<button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-i18n="mobile.menu">
-				Menu
+			<button id="mobile-menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu" data-i18n-aria-label="mobile.menu">
+				<span class="menu-toggle-label" data-i18n="mobile.menu">Menu</span>
+				<svg class="menu-toggle-icon" viewBox="0 0 24 24" aria-hidden="true">
+					<path d="M5 7h14M5 12h14M5 17h14" />
+				</svg>
 			</button>
 			<button id="mobile-chat-toggle" type="button" aria-expanded="false">
 				<span class="chat-toggle-label" data-i18n="mobile.chat">Chat</span>
@@ -98,8 +101,13 @@
 						<input type="checkbox" id="touch-stick-to-game-setting" checked>
 						<span class="toggle-switch"></span>
 					</label>
+					<label class="toggle-button mobile-touch-toggle">
+						<span data-i18n="mobile.layout.verticalPortrait">Vertical buttons in portrait</span>
+						<input type="checkbox" id="touch-toolbar-column-setting">
+						<span class="toggle-switch"></span>
+					</label>
 					<div class="mobile-touch-layout-buttons">
-						<button id="touch-layout-edit" type="button" class="mobile-touch-layout-reset" data-i18n="mobile.layout.edit">Move buttons</button>
+						<button id="touch-layout-edit" type="button" class="mobile-touch-layout-reset" data-i18n="mobile.layout.edit">Buttons layout</button>
 						<button id="touch-layout-reset" type="button" class="mobile-touch-layout-reset" data-i18n="mobile.layout.reset">Reset size and height</button>
 					</div>
 					<label class="toggle-button mobile-touch-toggle">
@@ -148,6 +156,11 @@
 
 		<div id="touch-edit-bar" hidden>
 			<span id="touch-edit-hint">Drag the buttons where you want them</span>
+			<label class="toggle-button mobile-touch-toggle touch-edit-snap">
+				<span data-i18n="mobile.layout.snapGrid">Snap to grid</span>
+				<input type="checkbox" id="touch-edit-snap-setting">
+				<span class="toggle-switch"></span>
+			</label>
 			<div>
 				<button id="touch-edit-reset" type="button" data-i18n="mobile.layout.editReset">Reset positions</button>
 				<button id="touch-edit-done" type="button" data-i18n="mobile.layout.editDone">Done</button>

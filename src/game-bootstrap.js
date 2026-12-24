@@ -26,6 +26,9 @@ import { SpritePickerController } from "./sprites.js";
 import { SpriteFrameEditor } from "./sprite-frame-editor.js";
 import { FrameSetStore } from "./frame-sets.js";
 import { SpriteOverridesController } from "./sprite-overrides.js";
+import { setShareTargets } from "./sprite-share.js";
+import { setSpriteEmojiSource } from "./sprite-emojis.js";
+import { loadCharsetCatalog } from "./charset-catalog.js";
 import { AccountSpriteSync } from "./account-sync.js";
 import { ScreenshotsController } from "./screenshots.js";
 import {
@@ -860,7 +863,6 @@ const trackedPlayers = new Set();
 		next: document.getElementById("sprite-next"),
 		close: document.getElementById("sprite-close"),
 		remove: document.getElementById("sprite-remove"),
-		frames: document.getElementById("sprite-frames-open"),
 		sheetSearch: document.getElementById("sprite-sheet-search"),
 		sheetSearchClear: document.getElementById("sprite-sheet-search-clear")
 	}, () => playerFrame, () => auth.accountId,
@@ -894,16 +896,21 @@ const trackedPlayers = new Set();
 		enabled: document.getElementById("frames-enabled"),
 		status: document.getElementById("frames-status"),
 		save: document.getElementById("frames-save"),
-		setName: document.getElementById("frames-set-name")
+		setName: document.getElementById("frames-set-name"),
+		directional: document.getElementById("frames-directional"),
+		dirGrid: document.getElementById("frames-dir-grid")
 	}, () => playerFrame, frameSetStore);
 
 	const spriteOverrides = new SpriteOverridesController({
-		modal: document.getElementById("overrides-modal"),
-		close: document.getElementById("overrides-close"),
+		// A tab of the sprite picker (its panel is the "modal" it shows and hides)
+		modal: document.getElementById("overrides-panel"),
+		embedded: true,
 		view: document.getElementById("overrides-view"),
 		list: document.getElementById("overrides-list"),
 		empty: document.getElementById("overrides-empty"),
 		add: document.getElementById("overrides-add"),
+		addPack: document.getElementById("overrides-add-pack"),
+		packSelect: document.getElementById("overrides-pack"),
 		status: document.getElementById("overrides-status"),
 		editor: document.getElementById("overrides-editor"),
 		editorTitle: document.getElementById("overrides-editor-title"),
@@ -917,6 +924,8 @@ const trackedPlayers = new Set();
 		toPrev: document.getElementById("overrides-to-prev"),
 		toNext: document.getElementById("overrides-to-next"),
 		toSame: document.getElementById("overrides-to-same"),
+		toFrames: document.getElementById("overrides-to-frames"),
+		toFrameSets: document.getElementById("overrides-to-framesets"),
 		toViewer: document.getElementById("overrides-to-viewer"),
 		zoom1: document.getElementById("overrides-zoom-1"),
 		zoom2: document.getElementById("overrides-zoom-2"),
@@ -930,8 +939,12 @@ const trackedPlayers = new Set();
 		badge: document.getElementById("sprite-overrides-count")
 	}, () => playerFrame);
 	spriteOverrides.syncWith(spriteSync);
-	document.getElementById("sprite-overrides-open")
-		?.addEventListener("click", () => spriteOverrides.open());
+	// An override can show one of the saved frame sets
+	spriteOverrides.setFrameSets(frameSetStore);
+	spritePicker.setOverridesTab({
+		open: () => spriteOverrides.open(),
+		close: () => spriteOverrides.close()
+	});
 
 	const screenshots = new ScreenshotsController({
 		modal: document.getElementById("screenshots-modal"),
@@ -949,6 +962,19 @@ const trackedPlayers = new Set();
 	window.openSaveFileManager = (id) => saveDialog.open(id ?? gameId);
 	window.closeSaveFileManager = () => saveDialog.close();
 	window.openSpritePicker = () => spritePicker.open(gameId, gameIndexReady);
+
+	// The sheets of the game, for the sprites shown in the chat (emojis and shared items)
+	let shareCatalog = null;
+	// Sprites as chat emojis, :#{sheet}{index}: (see sprite-emojis.js)
+	setSpriteEmojiSource({
+		gameId: () => gameId,
+		catalog: () => (shareCatalog ??= loadCharsetCatalog(gameIndexReady)),
+		favorites: () => spritePicker.listFavorites(gameId),
+		openPicker: sheet => {
+			chat.closeEmojiPopups?.();
+			void spritePicker.open(gameId, gameIndexReady, { search: sheet });
+		}
+	});
 	window.openSavedScreenshots = (id) => screenshots.open(id ?? gameId);
 	window.closeSavedScreenshots = () => screenshots.close();
 
@@ -1108,6 +1134,37 @@ const trackedPlayers = new Set();
 	spriteOverrides.attach(gameId, gameIndexReady);
 	whenPlayerReady(playerFrame, () => spriteOverrides.applyToGame());
 	spritePicker.restoreChosenSprite(gameId);
+
+	// Sprite tools sent to the chat: the menus send them, a message shows them with an Add button
+	// (see sprite-share.js)
+	setShareTargets({
+		gameId: () => gameId,
+		// Not connected, or no chat name yet: the game sends no message
+		canSend: () => {
+			if (typeof playerFrame.contentWindow?.easyrpgPlayer?.sendChatMessage !== "function" ||
+				!document.getElementById("connection-status")?.classList.contains("connected")) return "offline";
+			return typeof auth.username === "string" && auth.username !== "" ? true : "noName";
+		},
+		send: message => forwardChatMessage(playerFrame, message, auth.username, chat.isGlobal),
+		notify: message => chat.receiveSystemMessage(message),
+		catalog: () => (shareCatalog ??= loadCharsetCatalog(gameIndexReady)),
+		add: {
+			sprite: item => spritePicker.addFavorite(gameId, item.sheet, item.index),
+			"frame-set": item => {
+				if (frameSetStore.find(item.sheet, item.frames, !!item.directional)) return "exists";
+				return frameSetStore.add(item) ? "added" : "full";
+			},
+			override: item => spriteOverrides.addShared("override", item),
+			pack: item => spriteOverrides.addShared("pack", item)
+		},
+		// Already the player's own: the message says so instead of offering Add
+		has: {
+			sprite: item => spritePicker.hasFavorite(gameId, item.sheet, item.index),
+			"frame-set": item => !!frameSetStore.find(item.sheet, item.frames, !!item.directional),
+			override: item => spriteOverrides.hasShared("override", item),
+			pack: item => spriteOverrides.hasShared("pack", item)
+		}
+	});
 
 	gameIndexReady.then((index) => {
 		const systemName = index?.cache?.system && Object.keys(index.cache.system)[0];
