@@ -1,4 +1,5 @@
 import { loadXYZ } from "./xyz-loader.js";
+import { loadPNG } from "./png-loader.js";
 import { fetchCustomCharsets } from "./api-customcharsets.js";
 
 /**
@@ -92,14 +93,17 @@ export function loadCharsetImage(gameId, filename, { cache = true } = {}) {
 	let promise = images.get(key);
 	if (!promise) {
 		const url = charsetUrl(gameId, filename);
-		promise = filename.toLowerCase().endsWith(".xyz")
+		const lower = filename.toLowerCase();
+		promise = lower.endsWith(".xyz")
 			? loadXYZ(url)
-			: new Promise((resolve, reject) => {
-				const image = new Image();
-				image.onload = () => resolve(image);
-				image.onerror = reject;
-				image.src = url;
-			});
+			: lower.endsWith(".png")
+				? loadPNG(url)
+				: new Promise((resolve, reject) => {
+					const image = new Image();
+					image.onload = () => resolve(image);
+					image.onerror = reject;
+					image.src = url;
+				});
 		if (cache) {
 			// A failed load can be tried again later
 			promise.catch(() => images.delete(key));

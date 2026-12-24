@@ -1,4 +1,5 @@
 import { loadXYZ } from "./xyz-loader.js";
+import { loadPNG } from "./png-loader.js";
 import { SPRITES_PER_PAGE } from "./config.js";
 import { t } from "./i18n.js";
 import { loadItem, saveItem, removeItem } from "./storage.js";
@@ -29,8 +30,10 @@ function findEmptySlots(url) {
     if (!promise) {
         promise = (async () => {
             let source;
-            if (url.toLowerCase().endsWith(".xyz")) {
+            if (/\.xyz(?:$|[?#])/i.test(url)) {
                 source = await loadXYZ(url);
+            } else if (/\.png(?:$|[?#])/i.test(url)) {
+                source = await loadPNG(url);
             } else {
                 source = new Image();
                 source.src = url;
@@ -114,8 +117,10 @@ export async function createAnimatedSprite(
 
     let sheet;
 
-    if (spriteFile.toLowerCase().endsWith(".xyz")) {
+    if (/\.xyz(?:$|[?#])/i.test(spriteFile)) {
         sheet = await loadXYZ(spriteFile);
+    } else if (/\.png(?:$|[?#])/i.test(spriteFile)) {
+        sheet = await loadPNG(spriteFile);
     } else {
         sheet = new Image();
         sheet.src = spriteFile;
