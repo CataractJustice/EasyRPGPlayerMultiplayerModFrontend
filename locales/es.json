@@ -1,16 +1,11 @@
 {
 	"app.name": "EasyRPG Multijugador",
 	"app.poweredBy": "",
-
 	"nav.games": "Juegos",
-
 	"meta.description": "EasyRPG Multijugador",
-
 	"theme.switchToLight": "Cambiar a tema claro",
 	"theme.switchToDark": "Cambiar a tema oscuro",
-
 	"language.select": "Seleccionar idioma",
-
 	"account.accountInfo": "Información de la cuenta",
 	"account.registerAccount": "Registrar cuenta",
 	"account.login": "Iniciar sesión",
@@ -18,7 +13,6 @@
 	"account.logout": "Cerrar sesión",
 	"account.viewFullProfile": "Ver perfil completo",
 	"account.close": "Cerrar",
-
 	"game.screenshot.download": "Descargar captura de pantalla",
 	"game.fullscreen.enter": "Pantalla completa",
 	"game.fullscreen.exit": "Salir de pantalla completa",
@@ -55,7 +49,6 @@
 	"game.playerScale.label": "Tamaño del juego",
 	"game.playerScale.decrease": "Más pequeño",
 	"game.playerScale.increase": "Más grande",
-
 	"chat.status.connected": "Conectado",
 	"chat.status.disconnected": "Desconectado",
 	"chat.scope.global": "[G]",
@@ -75,7 +68,6 @@
 	"chat.emoji.search.ariaLabel": "Búsqueda de emojis",
 	"chat.emoji.recent": "Usados recientemente",
 	"chat.emoji.empty": "No hay emojis disponibles",
-
 	"screenshots.title": "Capturas guardadas",
 	"screenshots.prev": "Anterior",
 	"screenshots.next": "Siguiente",
@@ -90,7 +82,6 @@
 	"screenshots.delete.confirm.message": "Esta captura se eliminará permanentemente.",
 	"screenshots.delete.confirm.confirm": "Eliminar",
 	"screenshots.delete.confirm.cancel": "Cancelar",
-
 	"players.title.map": "Jugadores en este mapa",
 	"players.title.game": "Jugadores en este juego",
 	"players.empty": "Sin jugadores",
@@ -101,7 +92,6 @@
 	"friends.empty": "Sin amigos",
 	"friends.empty.outgoing": "Sin solicitudes enviadas",
 	"friends.empty.incoming": "Sin solicitudes recibidas",
-
 	"player.unknown": "Desconocido",
 	"player.type.registered": "Registrado",
 	"player.type.guest": "Invitado",
@@ -117,7 +107,6 @@
 	"player.online": "En línea",
 	"player.teleport": "Teletransportarse",
 	"player.offline": "Desconectado",
-
 	"save.title": "Gestor de partidas guardadas",
 	"save.close": "Cerrar",
 	"save.upload.title": "Subir partida guardada",
@@ -146,11 +135,10 @@
 	"save.status.downloadFailed": "Error al descargar la partida guardada.",
 	"save.status.downloadError": "Ocurrió un error al descargar la partida guardada.",
 	"save.status.screenshotDownloaded": "Captura descargada.",
-
 	"sprite.title": "Elige tu personaje",
 	"sprite.close": "Cerrar",
 	"sprite.category.all": "Todos los sprites",
-	"sprite.category.favorites": "\u2605 Favoritos",
+	"sprite.category.favorites": "★ Favoritos",
 	"sprite.category.custom": "Conjuntos de caracteres personalizados",
 	"sprite.category.frames": "✦ Conjuntos de cuadros",
 	"sprite.remove": "Eliminar selección",
@@ -167,7 +155,6 @@
 	"sprite.empty.favorites": "No tienes sprites favoritos aún.",
 	"sprite.empty.custom": "No hay conjuntos de caracteres personalizados disponibles.",
 	"sprite.search.clear": "Limpiar búsqueda",
-
 	"frames.open": "Cuadros personalizados",
 	"frames.open.title": "Crea un personaje con cuadros de una hoja. Haz doble clic en un sprite para empezar desde su hoja.",
 	"frames.title": "Cuadros personalizados",
@@ -254,7 +241,6 @@
 	"overrides.summary.sameNumber": "el mismo número de {sheet}",
 	"overrides.cancel": "Cancelar",
 	"overrides.save": "Guardar reemplazo",
-
 	"auth.passwordsDontMatch": "Las contraseñas no coinciden.",
 	"auth.usernameRules": "El nombre de usuario solo puede contener letras, números, guiones (-) y guiones bajos (_).",
 	"auth.passwordMinLength": "La contraseña debe tener al menos 8 caracteres.",
@@ -265,7 +251,6 @@
 	"auth.usernameRequired": "Introduce un nombre de usuario.",
 	"auth.usernameSetFailed": "Error al establecer el nombre de usuario.",
 	"auth.noGuestAccount": "No hay cuenta de invitado",
-
 	"register.title": "Registrar cuenta",
 	"register.description": "Crea una cuenta registrada para conservar tu progreso permanentemente. Opcionalmente pega un UUID de invitado abajo para convertir esa cuenta de invitado en lugar de crear una nueva.",
 	"register.label.username": "Nombre de usuario",
@@ -280,7 +265,6 @@
 	"register.hint.guestUuid": "Déjalo vacío para crear una cuenta nueva, o pega un UUID de invitado para convertir esa cuenta.",
 	"register.cancel": "Cancelar",
 	"register.submit": "Registrar",
-
 	"login.title": "Iniciar sesión",
 	"login.label.username": "Nombre de usuario",
 	"login.placeholder.username": "Nombre de usuario",
@@ -291,14 +275,12 @@
 	"login.noAccount": "¿No tienes una cuenta?",
 	"login.loadGuest": "Cargar cuenta de invitado",
 	"login.register": "regístrate",
-
 	"loadGuest.title": "Cargar cuenta de invitado",
 	"loadGuest.description": "Pega un UUID de invitado para cambiar a esa cuenta de invitado. Tu nombre de invitado está guardado en el servidor, así que se restaurará.",
 	"loadGuest.label.uuid": "UUID de invitado",
 	"loadGuest.placeholder.uuid": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
 	"loadGuest.cancel": "Cancelar",
 	"loadGuest.submit": "Cargar",
-
 	"accountInfo.title": "Información de la cuenta",
 	"accountInfo.label.type": "Tipo de cuenta:",
 	"accountInfo.label.id": "ID de cuenta:",
@@ -309,8 +291,7 @@
 	"accountInfo.show": "Mostrar",
 	"accountInfo.hide": "Ocultar",
 	"accountInfo.copied": "¡Copiado!",
-	"accountInfo.unknown": "\u2014",
-
+	"accountInfo.unknown": "—",
 	"account.title": "Cuenta",
 	"account.player": "Jugador",
 	"account.yourAccount": "Tu cuenta",
@@ -353,7 +334,6 @@
 	"account.playtime.hours": "{hours}h {minutes}m",
 	"account.playtime.minutes": "{minutes}m",
 	"account.playtime.seconds": "{seconds}s",
-
 	"mobile.menu": "Menú",
 	"mobile.chat": "Chat",
 	"mobile.gameMenu": "Menú del juego",
@@ -406,23 +386,19 @@
 	"mobile.focusIntegratedChat": "Enfocar chat integrado (Tab)",
 	"mobile.openWebChat": "Abrir chat web",
 	"mobile.closeWebChat": "Cerrar chat web",
-
 	"picker.title": "Elige un juego",
 	"picker.totalPlayers": "Jugadores totales:",
-	"picker.players": "Jugadores: \u2014",
+	"picker.players": "Jugadores: —",
 	"picker.noPlayersOnline": "Sin jugadores en línea",
 	"picker.onePlayerOnline": "1 jugador en línea",
 	"picker.playersOnline": "{count} jugadores en línea",
 	"picker.noGames": "No hay juegos configurados. Añade juegos a /games/ y crea /games/games.json.",
 	"picker.loadFailed": "No se pudieron cargar los conteos de jugadores: {message}",
-
 	"player.count.showingMap": "Mostrando jugadores del mapa actual (haz clic para mostrar el total del juego)",
 	"player.count.showingGame": "Mostrando jugadores del juego (haz clic para mostrar el mapa actual)",
-
 	"error.gameControlsMoved": "Los controles de acción del juego no pudieron moverse al encabezado del chat.",
 	"error.gameCanvasNotReady": "El lienzo del juego no está listo para una captura de pantalla.",
 	"error.screenshotNotCreated": "No se pudo crear la captura de pantalla.",
-
 	"ban.button": "Banear",
 	"ban.buttonTitle": "Banear a {name}",
 	"ban.unban": "Desbanear",
@@ -442,7 +418,6 @@
 	"ban.error.failed": "No se pudo banear al jugador.",
 	"ban.success": "{name} ha sido baneado.",
 	"ban.unbanSuccess": "{name} ha sido desbaneado.",
-
 	"mute.title": "Silenciados",
 	"mute.empty": "No hay jugadores silenciados.",
 	"mute.button": "Silenciar",
@@ -452,7 +427,6 @@
 	"mute.mutedSuccess": "{name} silenciado.",
 	"mute.unmutedSuccess": "Silencio quitado a {name}.",
 	"mute.error": "No se pudo actualizar la lista de silenciados.",
-
 	"pfp.uploadButton": "Cambiar foto",
 	"pfp.removeButton": "Eliminar",
 	"pfp.editor.title": "Editar foto de perfil",
@@ -468,5 +442,7 @@
 	"pfp.error.rawTooLarge": "El archivo seleccionado es demasiado grande (máx. {maxMb} MB).",
 	"pfp.error.tooLarge": "La imagen recortada supera el límite de {max}. Prueba un tamaño menor.",
 	"pfp.error.uploadFailed": "No se pudo subir la foto de perfil.",
-	"pfp.error.removeFailed": "No se pudo eliminar la foto de perfil."
+	"pfp.error.removeFailed": "No se pudo eliminar la foto de perfil.",
+	"quests.showMap": "Mostrar mapa",
+	"quests.hideMap": "Ocultar mapa"
 }

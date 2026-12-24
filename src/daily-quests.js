@@ -67,6 +67,58 @@ function setLocationLink(element, location, metadata, label = null) {
 	}
 }
 
+function mapImageUrl(gameId, mapId) {
+	if (!gameId || mapId === null || mapId === undefined || mapId === "") return null;
+	const n = Number(mapId);
+	if (!Number.isFinite(n)) return null;
+	return `/games/${encodeURIComponent(gameId)}/MapRenders/Map${String(n).padStart(4, "0")}.png`;
+}
+
+async function renderMapImage(container, gameId, location) {
+	container.replaceChildren();
+	if (!container || !location) return;
+	const url = mapImageUrl(gameId, location.mapId);
+	if (!url) return;
+	let exists = false;
+	try {
+		const response = await fetch(url, { method: "HEAD" });
+		exists = response.ok;
+	} catch {
+		exists = false;
+	}
+	if (!exists) return;
+
+	const button = document.createElement("button");
+	button.type = "button";
+	button.className = "btn btn--secondary";
+	button.textContent = t("quests.showMap");
+	button.setAttribute("aria-expanded", "false");
+
+	const content = document.createElement("div");
+	content.className = "message-spoiler-content";
+	content.hidden = true;
+
+	container.append(button, content);
+
+	button.addEventListener("click", () => {
+		if (content.hidden) {
+			const img = document.createElement("img");
+			img.src = url;
+			img.alt = "";
+			img.style.maxWidth = "100%";
+			img.style.height = "auto";
+			img.style.display = "block";
+			content.replaceChildren(img);
+			content.hidden = false;
+			button.setAttribute("aria-expanded", "true");
+			button.textContent = t("quests.hideMap");
+		} else {
+			content.hidden = true;
+			button.setAttribute("aria-expanded", "false");
+			button.textContent = t("quests.showMap");
+		}
+	});
+}
 function updateNavigateButtons() {
 	for (const [button, quest] of [
 		[explorationNavigateButton, "exploration"],
@@ -155,6 +207,11 @@ async function renderQuestState(data) {
 			})
 			: null
 	);
+	void renderMapImage(
+		document.getElementById("quests-exploration-map-image"),
+		window.gameId || getGameName(),
+		exploration.nextLocation
+	);
 
 	const dailyLocation = data.dailyLocation;
 	setLocationLink(
@@ -166,6 +223,11 @@ async function renderQuestState(data) {
 				location: locationText(dailyLocation.location, locationMetadata?.name)
 			})
 			: null
+	);
+	void renderMapImage(
+		document.getElementById("quests-location-map-image"),
+		window.gameId || getGameName(),
+		dailyLocation.location
 	);
 	document.getElementById("quests-location-peak").textContent = t("quests.location.peak", {
 		count: dailyLocation.maxPlayers

@@ -1,16 +1,11 @@
 {
 	"app.name": "EasyRPG Multiplayer",
 	"app.poweredBy": "",
-
 	"nav.games": "Игры",
-
 	"meta.description": "EasyRPG Multiplayer",
-
 	"theme.switchToLight": "Переключить на светлую тему",
 	"theme.switchToDark": "Переключить на тёмную тему",
-
 	"language.select": "Выбрать язык",
-
 	"account.accountInfo": "Информация об аккаунте",
 	"account.registerAccount": "Регистрация",
 	"account.login": "Войти",
@@ -18,7 +13,6 @@
 	"account.logout": "Выйти",
 	"account.viewFullProfile": "Открыть полный профиль",
 	"account.close": "Закрыть",
-
 	"game.screenshot.download": "Скачать скриншот игры",
 	"game.fullscreen.enter": "Полноэкранный режим",
 	"game.fullscreen.exit": "Выйти из полноэкранного режима",
@@ -55,7 +49,6 @@
 	"game.playerScale.label": "Размер плеера",
 	"game.playerScale.decrease": "Меньше",
 	"game.playerScale.increase": "Больше",
-
 	"chat.status.connected": "Подключено",
 	"chat.status.disconnected": "Отключено",
 	"chat.scope.global": "[Г]",
@@ -75,7 +68,6 @@
 	"chat.emoji.search.ariaLabel": "Поиск эмодзи",
 	"chat.emoji.recent": "Недавно использованные",
 	"chat.emoji.empty": "Нет доступных эмодзи",
-
 	"screenshots.title": "Сохранённые скриншоты",
 	"screenshots.prev": "Назад",
 	"screenshots.next": "Вперёд",
@@ -90,7 +82,6 @@
 	"screenshots.delete.confirm.message": "Этот скриншот будет удалён навсегда.",
 	"screenshots.delete.confirm.confirm": "Удалить",
 	"screenshots.delete.confirm.cancel": "Отмена",
-
 	"players.title.map": "Игроки на этой карте",
 	"players.title.game": "Игроки в этой игре",
 	"players.empty": "Нет игроков",
@@ -101,7 +92,6 @@
 	"friends.empty": "Нет друзей",
 	"friends.empty.outgoing": "Нет исходящих заявок",
 	"friends.empty.incoming": "Нет входящих заявок",
-
 	"player.unknown": "Неизвестный",
 	"player.type.registered": "Зарегистрированный",
 	"player.type.guest": "Гость",
@@ -117,7 +107,6 @@
 	"player.online": "В сети",
 	"player.teleport": "Телепортироваться",
 	"player.offline": "Не в сети",
-
 	"save.title": "Менеджер сохранений",
 	"save.close": "Закрыть",
 	"save.upload.title": "Загрузить сохранение на сервер",
@@ -146,11 +135,10 @@
 	"save.status.downloadFailed": "Не удалось скачать файл сохранения.",
 	"save.status.downloadError": "Произошла ошибка при скачивании файла сохранения.",
 	"save.status.screenshotDownloaded": "Скриншот скачан.",
-
 	"sprite.title": "Выберите персонажа",
 	"sprite.close": "Закрыть",
 	"sprite.category.all": "Все спрайты",
-	"sprite.category.favorites": "\u2605 Избранное",
+	"sprite.category.favorites": "★ Избранное",
 	"sprite.category.custom": "Наборы персонажей",
 	"sprite.category.frames": "✦ Наборы кадров",
 	"sprite.remove": "Снять выбор",
@@ -167,7 +155,6 @@
 	"sprite.empty.favorites": "Пока нет избранных спрайтов.",
 	"sprite.empty.custom": "Наборы персонажей недоступны.",
 	"sprite.search.clear": "Очистить поиск",
-
 	"frames.open": "Свои кадры",
 	"frames.open.title": "Соберите персонажа из кадров листа. Дважды щёлкните по спрайту, чтобы начать с его листа.",
 	"frames.title": "Свои кадры",
@@ -254,7 +241,6 @@
 	"overrides.summary.sameNumber": "тот же номер листа {sheet}",
 	"overrides.cancel": "Отмена",
 	"overrides.save": "Сохранить замену",
-
 	"auth.passwordsDontMatch": "Пароли не совпадают.",
 	"auth.usernameRules": "Имя пользователя может содержать только буквы, цифры, дефисы (-) и подчёркивания (_).",
 	"auth.passwordMinLength": "Пароль должен содержать не менее 8 символов.",
@@ -265,7 +251,6 @@
 	"auth.usernameRequired": "Пожалуйста, введите имя пользователя.",
 	"auth.usernameSetFailed": "Не удалось задать имя пользователя.",
 	"auth.noGuestAccount": "Нет гостевого аккаунта",
-
 	"register.title": "Регистрация аккаунта",
 	"register.description": "Создайте зарегистрированный аккаунт, чтобы сохранить прогресс навсегда. При желании вставьте гостевой UUID ниже, чтобы преобразовать гостевой аккаунт вместо создания нового.",
 	"register.label.username": "Имя пользователя",
@@ -280,7 +265,6 @@
 	"register.hint.guestUuid": "Оставьте пустым, чтобы создать новый аккаунт, или вставьте гостевой UUID для переноса гостевого профиля.",
 	"register.cancel": "Отмена",
 	"register.submit": "Зарегистрироваться",
-
 	"login.title": "Вход",
 	"login.label.username": "Имя пользователя",
 	"login.placeholder.username": "Имя пользователя",
@@ -291,14 +275,12 @@
 	"login.noAccount": "Нет аккаунта?",
 	"login.loadGuest": "Загрузить гостевой аккаунт",
 	"login.register": "зарегистрироваться",
-
 	"loadGuest.title": "Загрузить гостевой аккаунт",
 	"loadGuest.description": "Вставьте гостевой UUID, чтобы переключиться на этот гостевой аккаунт. Ваше гостевое имя сохранено на сервере и будет восстановлено.",
 	"loadGuest.label.uuid": "Гостевой UUID",
 	"loadGuest.placeholder.uuid": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx",
 	"loadGuest.cancel": "Отмена",
 	"loadGuest.submit": "Загрузить",
-
 	"accountInfo.title": "Информация об аккаунте",
 	"accountInfo.label.type": "Тип аккаунта:",
 	"accountInfo.label.id": "ID аккаунта:",
@@ -309,8 +291,7 @@
 	"accountInfo.show": "Показать",
 	"accountInfo.hide": "Скрыть",
 	"accountInfo.copied": "Скопировано!",
-	"accountInfo.unknown": "\u2014",
-
+	"accountInfo.unknown": "—",
 	"account.title": "Аккаунт",
 	"account.player": "Игрок",
 	"account.yourAccount": "Ваш аккаунт",
@@ -353,7 +334,6 @@
 	"account.playtime.hours": "{hours} ч {minutes} мин",
 	"account.playtime.minutes": "{minutes} мин",
 	"account.playtime.seconds": "{seconds} с",
-
 	"mobile.menu": "Меню",
 	"mobile.chat": "Чат",
 	"mobile.gameMenu": "Игровое меню",
@@ -406,23 +386,19 @@
 	"mobile.focusIntegratedChat": "Перейти во встроенный чат (Tab)",
 	"mobile.openWebChat": "Открыть веб-чат",
 	"mobile.closeWebChat": "Закрыть веб-чат",
-
 	"picker.title": "Выберите игру",
 	"picker.totalPlayers": "Всего игроков:",
-	"picker.players": "Игроки: \u2014",
+	"picker.players": "Игроки: —",
 	"picker.noPlayersOnline": "Нет игроков в сети",
 	"picker.onePlayerOnline": "1 игрок в сети",
 	"picker.playersOnline": "Игроков в сети: {count}",
 	"picker.noGames": "Игры не настроены. Добавьте игры в /games/ и создайте /games/games.json.",
 	"picker.loadFailed": "Не удалось загрузить количество игроков: {message}",
-
 	"player.count.showingMap": "Показаны игроки на текущей карте (нажмите, чтобы показать всех в игре)",
 	"player.count.showingGame": "Показаны все игроки в игре (нажмите, чтобы показать игроков на текущей карте)",
-
 	"error.gameControlsMoved": "Не удалось переместить кнопки управления игрой в заголовок чата.",
 	"error.gameCanvasNotReady": "Игровой экран не готов для создания скриншота.",
 	"error.screenshotNotCreated": "Не удалось создать скриншот игры.",
-
 	"ban.button": "Бан",
 	"ban.buttonTitle": "Забанить {name}",
 	"ban.unban": "Разбанить",
@@ -442,7 +418,6 @@
 	"ban.error.failed": "Не удалось забанить игрока.",
 	"ban.success": "Игрок {name} забанен.",
 	"ban.unbanSuccess": "Игрок {name} разбанен.",
-
 	"mute.title": "Заглушённые",
 	"mute.empty": "Нет заглушённых игроков.",
 	"mute.button": "Заглушить",
@@ -452,7 +427,6 @@
 	"mute.mutedSuccess": "Игрок {name} заглушён.",
 	"mute.unmutedSuccess": "Игрок {name} разглушён.",
 	"mute.error": "Не удалось обновить список заглушённых.",
-
 	"pfp.uploadButton": "Сменить фото",
 	"pfp.removeButton": "Удалить",
 	"pfp.editor.title": "Редактировать аватар",
@@ -468,5 +442,7 @@
 	"pfp.error.rawTooLarge": "Выбранный файл слишком большой (макс. {maxMb} МБ).",
 	"pfp.error.tooLarge": "Изображение превышает лимит {max}. Выберите меньший размер.",
 	"pfp.error.uploadFailed": "Не удалось загрузить аватар.",
-	"pfp.error.removeFailed": "Не удалось удалить аватар."
+	"pfp.error.removeFailed": "Не удалось удалить аватар.",
+	"quests.showMap": "Показать карту",
+	"quests.hideMap": "Скрыть карту"
 }
