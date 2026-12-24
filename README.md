@@ -2,7 +2,7 @@
 
 This folder contains the web frontend for EasyRPG Multiplayer.
 
-It is intended to be served by the [hisui-gaming-server](https://github.com/hujle/hisui-gaming-server) backend, which handles HTTP routing, static assets, WebSocket multiplayer, and player counts.
+It is intended to be served by the [EasyRPGPlayerMultiplayerModServer](https://github.com/MeQ21/EasyRPGPlayerMultiplayerModServer) backend, which handles HTTP routing, static assets, WebSocket multiplayer, and player counts.
 
 ## Important URL scheme
 
