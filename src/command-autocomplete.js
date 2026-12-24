@@ -205,9 +205,11 @@ export class CommandAutocompleteController {
 			}
 
 			try {
+				const args = beforeCurrentToken ? beforeCurrentToken.split(/\s+/) : [];
 				const candidates = typeof provider === "function"
 					? await provider({
 						prefix: token.prefix,
+						args,
 						commands: COMMANDS,
 						getPlayers: () => this.#getPlayers(),
 						getPlayer: this.#getPlayer,

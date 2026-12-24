@@ -76,6 +76,37 @@ export async function getPlayerList(scope = "game", mapId = null, game = null) {
 }
 
 /**
+ * Fetch the current user's temporary party state and pending invitations.
+ *
+ * @param {string|null} [game]
+ * @returns {Promise<{selfId: string|null, isInParty: boolean, isLeader: boolean, members: Array, invites: Array}>}
+ */
+export async function getPartyState(game = null) {
+	const base = getApiBaseUrl();
+	const resolvedGame = game ?? (typeof window !== "undefined" ? window.gameId : null) ?? null;
+	const params = new URLSearchParams();
+	if (resolvedGame) {
+		params.set("game", resolvedGame);
+	}
+	const query = params.toString();
+	const url = !base || base === "/"
+		? `/api/party/state${query ? `?${query}` : ""}`
+		: `${base.replace(/\/$/, "")}/api/party/state${query ? `?${query}` : ""}`;
+
+	const response = await fetch(url, {
+		method: "GET",
+		credentials: "include",
+		headers: { Accept: "application/json" }
+	});
+
+	if (!response.ok) {
+		throw new Error(`Server returned ${response.status}`);
+	}
+
+	return response.json();
+}
+
+/**
  * Fetch the current user's friends and friend requests.
  *
  * Returns three lists: accepted friends, outgoing requests and incoming

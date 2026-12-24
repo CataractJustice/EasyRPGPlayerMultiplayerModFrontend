@@ -1,10 +1,12 @@
+import { getPartyState } from "../api-players.js";
+
 const PLAYER_SUBCOMMANDS = ["invite", "remove", "promote", "accept"];
 const SOLO_SUBCOMMANDS = ["disband", "leave", "list"];
 const ALL_SUBCOMMANDS = [...PLAYER_SUBCOMMANDS, ...SOLO_SUBCOMMANDS];
+const USER_ID_REGEX = /^(?:[0-9]+|conn-[0-9]+)$/;
 
-async function getPlayerSuggestions(getPlayers) {
-	const players = await getPlayers();
-	return players.map((player) => ({
+function toUserSuggestion(player) {
+	return {
 		kind: "user",
 		value: String(player.id),
 		label: player.name || String(player.id),
@@ -14,7 +16,72 @@ async function getPlayerSuggestions(getPlayers) {
 			name: player.name,
 			accountType: player.accountType,
 		},
-	}));
+	};
+}
+
+function getLocalPartyState() {
+	try {
+		const raw = window?.easyrpgPlayer?.getPartyState?.();
+		if (typeof raw === "string" && raw) {
+			return JSON.parse(raw);
+		}
+	} catch {
+		// ignore
+	}
+	return null;
+}
+
+function getSelfId(serverState, localState) {
+	const fromServer = serverState?.selfId ? String(serverState.selfId) : null;
+	if (fromServer) return fromServer;
+	const fromLocal = localState?.selfId && localState.selfId !== "0" ? String(localState.selfId) : null;
+	if (fromLocal) return fromLocal;
+	const fromAuth = typeof window !== "undefined" ? window?.EasyRPGMultiplayer?.getAccountId?.() : null;
+	return fromAuth ? String(fromAuth) : null;
+}
+
+async function resolvePartyContext(fetchPartyState, getPlayers) {
+	let serverState = null;
+	try {
+		serverState = await fetchPartyState();
+	} catch {
+		serverState = null;
+	}
+	const localState = getLocalPartyState();
+	const selfId = getSelfId(serverState, localState);
+
+	const players = await getPlayers();
+	const playersById = new Map(players.map((p) => [String(p.id), p]));
+
+	const enrichIds = (ids) =>
+		ids.map((id) => {
+			const sid = String(id);
+			return playersById.get(sid) ?? { id: sid, name: sid, accountType: "anonymous" };
+		});
+
+	const members =
+		serverState?.members?.length > 0
+			? serverState.members
+			: localState?.members?.length > 0
+				? enrichIds(localState.members)
+				: [];
+
+	const invites =
+		serverState?.invites?.length > 0
+			? serverState.invites
+			: localState?.invites?.length > 0
+				? enrichIds(localState.invites)
+				: [];
+
+	const isInParty = Boolean(serverState?.isInParty || members.length > 1 || localState?.isInParty);
+	const isLeader =
+		serverState?.isInParty
+			? Boolean(serverState.isLeader)
+			: localState?.leaderId
+				? String(localState.leaderId) === selfId
+				: false;
+
+	return { selfId, isInParty, isLeader, members, invites, players };
 }
 
 export const partyCommand = {
@@ -38,12 +105,38 @@ export const partyCommand = {
 				label: sub,
 				detail: PLAYER_SUBCOMMANDS.includes(sub) ? "<player>" : "",
 			})),
-		1: async ({ args, getPlayers }) => {
+		1: async ({ args, getPlayers, fetchPartyState = getPartyState }) => {
 			const sub = String(args?.[0] || "").toLowerCase();
 			if (!PLAYER_SUBCOMMANDS.includes(sub)) {
 				return [];
 			}
-			return getPlayerSuggestions(getPlayers);
+
+			const { selfId, isInParty, isLeader, members, invites, players } =
+				await resolvePartyContext(fetchPartyState, getPlayers);
+
+			if (sub === "accept") {
+				return invites.map(toUserSuggestion);
+			}
+
+			if (sub === "remove" || sub === "promote") {
+				if (!isInParty || !isLeader) {
+					return [];
+				}
+				return members
+					.filter((member) => !selfId || String(member.id) !== selfId)
+					.map(toUserSuggestion);
+			}
+
+			// invite: players in game who are not self and not already in the party
+			const memberIds = new Set(members.map((m) => String(m.id)));
+			return players
+				.filter((player) => {
+					const pid = String(player.id);
+					if (selfId && pid === selfId) return false;
+					if (memberIds.has(pid)) return false;
+					return true;
+				})
+				.map(toUserSuggestion);
 		},
 	},
 	run(context, args) {
@@ -67,15 +160,20 @@ export const partyCommand = {
 		}
 
 		if (PLAYER_SUBCOMMANDS.includes(sub)) {
-			if (args.length !== 2 || !args[1].trim()) {
+			const targetId = String(args[1] || "").trim();
+			if (args.length !== 2 || !targetId) {
 				context.showMessage(`Usage: /party ${sub} <player>`);
+				return;
+			}
+			if (!USER_ID_REGEX.test(targetId)) {
+				context.showMessage("Please select a player from autocomplete or enter a valid user ID.");
 				return;
 			}
 			if (typeof context.sendMessage !== "function") {
 				context.showMessage("Party commands are unavailable right now.");
 				return;
 			}
-			context.sendMessage(`[party]${sub} ${args[1].trim()}`, false);
+			context.sendMessage(`[party]${sub} ${targetId}`, false);
 			return;
 		}
 
