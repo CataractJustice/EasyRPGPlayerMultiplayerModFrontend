@@ -19,9 +19,10 @@ function toUserSuggestion(player) {
 	};
 }
 
-function getLocalPartyState() {
+function getLocalPartyState(getPlayer) {
 	try {
-		const raw = window?.easyrpgPlayer?.getPartyState?.();
+		const player = typeof getPlayer === "function" ? getPlayer() : null;
+		const raw = player?.getPartyState?.() ?? window?.easyrpgPlayer?.getPartyState?.();
 		if (typeof raw === "string" && raw) {
 			return JSON.parse(raw);
 		}
@@ -40,18 +41,32 @@ function getSelfId(serverState, localState) {
 	return fromAuth ? String(fromAuth) : null;
 }
 
-async function resolvePartyContext(fetchPartyState, getPlayers) {
+function matchesSelfId(playerId, selfId) {
+	if (!selfId) return false;
+	const pid = String(playerId);
+	const sid = String(selfId);
+	return pid === sid || pid === `conn-${sid}` || `conn-${pid}` === sid;
+}
+
+async function resolvePartyContext(fetchPartyState, getPlayers, getPlayer) {
 	let serverState = null;
 	try {
 		serverState = await fetchPartyState();
 	} catch {
 		serverState = null;
 	}
-	const localState = getLocalPartyState();
+	const localState = getLocalPartyState(getPlayer);
 	const selfId = getSelfId(serverState, localState);
 
 	const players = await getPlayers();
-	const playersById = new Map(players.map((p) => [String(p.id), p]));
+	const playersById = new Map();
+	for (const p of players) {
+		const pid = String(p.id);
+		playersById.set(pid, p);
+		if (pid.startsWith("conn-")) {
+			playersById.set(pid.slice(5), p);
+		}
+	}
 
 	const enrichIds = (ids) =>
 		ids.map((id) => {
@@ -78,7 +93,7 @@ async function resolvePartyContext(fetchPartyState, getPlayers) {
 		serverState?.isInParty
 			? Boolean(serverState.isLeader)
 			: localState?.leaderId
-				? String(localState.leaderId) === selfId
+				? matchesSelfId(localState.leaderId, selfId)
 				: false;
 
 	return { selfId, isInParty, isLeader, members, invites, players };
@@ -105,14 +120,14 @@ export const partyCommand = {
 				label: sub,
 				detail: PLAYER_SUBCOMMANDS.includes(sub) ? "<player>" : "",
 			})),
-		1: async ({ args, getPlayers, fetchPartyState = getPartyState }) => {
+		1: async ({ args, getPlayers, getPlayer, fetchPartyState = getPartyState }) => {
 			const sub = String(args?.[0] || "").toLowerCase();
 			if (!PLAYER_SUBCOMMANDS.includes(sub)) {
 				return [];
 			}
 
 			const { selfId, isInParty, isLeader, members, invites, players } =
-				await resolvePartyContext(fetchPartyState, getPlayers);
+				await resolvePartyContext(fetchPartyState, getPlayers, getPlayer);
 
 			if (sub === "accept") {
 				return invites.map(toUserSuggestion);
@@ -123,7 +138,7 @@ export const partyCommand = {
 					return [];
 				}
 				return members
-					.filter((member) => !selfId || String(member.id) !== selfId)
+					.filter((member) => !matchesSelfId(member.id, selfId))
 					.map(toUserSuggestion);
 			}
 
@@ -132,7 +147,7 @@ export const partyCommand = {
 			return players
 				.filter((player) => {
 					const pid = String(player.id);
-					if (selfId && pid === selfId) return false;
+					if (matchesSelfId(pid, selfId)) return false;
 					if (memberIds.has(pid)) return false;
 					return true;
 				})

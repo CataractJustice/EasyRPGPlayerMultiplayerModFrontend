@@ -125,4 +125,27 @@ test("party command filters autocomplete by subcommand", async () => {
 		fetchPartyState: async () => mockState,
 	});
 	assert.deepEqual(soloSuggestions, []);
+
+	// Fallback to getPlayer().getPartyState() when server state is unavailable (e.g. anonymous user)
+	const fallbackAccept = await partyCommand.autocomplete[1]({
+		args: ["accept"],
+		getPlayers: async () => allPlayers,
+		fetchPartyState: async () => {
+			throw new Error("unauthenticated");
+		},
+		getPlayer: () => ({
+			getPartyState: () =>
+				JSON.stringify({
+					selfId: "101",
+					isInParty: false,
+					leaderId: "0",
+					members: [],
+					invites: ["103"],
+				}),
+		}),
+	});
+	assert.deepEqual(
+		fallbackAccept.map((s) => ({ value: s.value, label: s.label })),
+		[{ value: "103", label: "Charlie" }]
+	);
 });
