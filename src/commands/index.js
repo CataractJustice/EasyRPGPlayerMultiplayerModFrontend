@@ -6,12 +6,13 @@ import { lookCommand } from "./look.js";
 import { spinCommand } from "./spin.js";
 import { whisperCommand } from "./whisper.js";
 import { teleportCommand } from "./teleport.js";
+import { partyCommand } from "./party.js";
 import { pathCommand } from "./path.js";
 import { clearPathCommand } from "./clearpath.js";
 import { autoExploreCommand } from "./autoexplore.js";
 import { parseCommand, CommandParseError } from "./parse.js";
 
-export const COMMANDS = [helpCommand, infoCommand, infoMessagesCommand, clearCommand, clearPathCommand, autoExploreCommand, lookCommand, pathCommand, spinCommand, whisperCommand, teleportCommand];
+export const COMMANDS = [helpCommand, infoCommand, infoMessagesCommand, clearCommand, clearPathCommand, autoExploreCommand, lookCommand, pathCommand, spinCommand, whisperCommand, teleportCommand, partyCommand];
 
 export function handleChatCommand(input, { showMessage, clearMessages, getPlayer, sendMessage } = {}) {
 	const show = typeof showMessage === "function" ? showMessage : () => {};

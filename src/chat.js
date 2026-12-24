@@ -285,6 +285,14 @@ export class ChatController {
 	}
 
 	/**
+	 * Scroll the message log to the bottom (newest messages).
+	 * Used when entering or leaving fullscreen so the chat stays anchored.
+	 */
+	scrollToBottom() {
+		this.#scroller?.scrollToBottom();
+	}
+
+	/**
 	 * Resolve an author id to a display name via the (cached) account
 	 * lookup, falling back to `fallback` (the nametag carried by the
 	 * message) when there is no id, the lookup fails, or the account has

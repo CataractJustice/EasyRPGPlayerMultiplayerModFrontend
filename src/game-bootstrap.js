@@ -1018,6 +1018,13 @@ const trackedPlayers = new Set();
 	const fullscreenButton = document.getElementById("game-fullscreen-button");
 	setupFullscreenButton(fullscreenButton, () => window.EasyRPGMultiplayer?.fullscreen);
 
+	// Keep the chat anchored to the newest messages when entering or leaving
+	// fullscreen, in both regular and integrated chat modes (both fullscreen
+	// the same game-main area).
+	document.addEventListener("fullscreenchange", () => {
+		chat.scrollToBottom();
+	});
+
 	const playerScaleDecrease = document.getElementById("player-scale-decrease");
 	const playerScaleIncrease = document.getElementById("player-scale-increase");
 	const playerScaleValue = document.getElementById("player-scale-value");
