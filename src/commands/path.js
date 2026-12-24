@@ -30,13 +30,16 @@ function getPathTargets(player) {
 		});
 }
 
+const isTile = (value) => /^\d+$/.test(value) && Number.isSafeInteger(Number(value));
+
 export const pathCommand = {
 	name: "path",
-	description: "Show a path to a teleport location.",
-	usage: "/path <event id> [auto]",
+	description: "Show a path to a teleport location or a tile.",
+	usage: "/path <event id> [auto] | /path <x> <y> [auto]",
 	details: [
 		"Choose a location from the event ID suggestions.",
 		"Choose an active teleport event on the current map.",
+		"Or give tile coordinates (X and Y, as in Map and tile info) to get a path to any tile.",
 		"Add auto to walk the path automatically; any input stops auto-walking.",
 	],
 	autocomplete: {
@@ -48,33 +51,44 @@ export const pathCommand = {
 		}],
 	},
 	run(context, args) {
-		if (args.length < 1 || args.length > 2
-			|| !/^[1-9]\d*$/.test(args[0]) || !Number.isSafeInteger(Number(args[0]))
-			|| (args.length === 2 && args[1] !== "auto")) {
+		const autoWalk = args[args.length - 1] === "auto";
+		const values = autoWalk ? args.slice(0, -1) : args;
+		const byEvent = values.length === 1 && /^[1-9]\d*$/.test(values[0]) && Number.isSafeInteger(Number(values[0]));
+		const byTile = values.length === 2 && isTile(values[0]) && isTile(values[1]);
+		if (!byEvent && !byTile) {
 			context.showMessage(`Usage: ${pathCommand.usage}`);
 			return;
 		}
-		const autoWalk = args[1] === "auto";
 
 		const player = context.getPlayer?.();
-		if (typeof player?.setTeleportPathTarget !== "function") {
+		const setTarget = byTile ? player?.setTeleportPathTile : player?.setTeleportPathTarget;
+		if (typeof setTarget !== "function") {
 			context.showMessage("Teleport pathfinding is unavailable right now.");
 			return;
 		}
 
-		const result = player.setTeleportPathTarget(Number(args[0]), autoWalk);
+		const target = byTile ? `X: ${values[0]}, Y: ${values[1]}` : `event ${values[0]}`;
+		const result = byTile
+			? player.setTeleportPathTile(Number(values[0]), Number(values[1]), autoWalk)
+			: player.setTeleportPathTarget(Number(values[0]), autoWalk);
 		if (result === "ok") {
 			context.showMessage(autoWalk
-				? `Auto-walking to event ${args[0]}.`
-				: `Showing path to event ${args[0]}.`);
+				? `Auto-walking to ${target}.`
+				: `Showing path to ${target}.`);
 		} else if (result === "waiting") {
-			context.showMessage(autoWalk
-				? `Target event ${args[0]} selected; auto-walking will begin once reachable.`
-				: `Target event ${args[0]} selected; the path will appear once reachable.`);
+			context.showMessage(byTile
+				? `Unreachable path to ${target} for now; ${autoWalk ? "auto-walking will begin" : "the path will appear"} once reachable.`
+				: autoWalk
+					? `Target ${target} selected; auto-walking will begin once reachable.`
+					: `Target ${target} selected; the path will appear once reachable.`);
+		} else if (result === "blocked") {
+			context.showMessage(`Unreachable path: ${target} can't be walked on.`);
 		} else if (result === "unreachable") {
-			context.showMessage(`No path found to event ${args[0]}.`);
+			context.showMessage(`No path found to ${target}.`);
 		} else if (result === "not_found") {
-			context.showMessage(`Event ${args[0]} is not an active teleport event on this map.`);
+			context.showMessage(byTile
+				? `${target} is outside this map.`
+				: `Event ${values[0]} is not an active teleport event on this map.`);
 		} else {
 			context.showMessage("Could not set the teleport path. Please try again.");
 		}
