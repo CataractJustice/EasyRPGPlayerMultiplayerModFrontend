@@ -47,7 +47,7 @@ function listGameFolders() {
 	}
 
 	return fs.readdirSync(GAMES_DIR, { withFileTypes: true })
-		.filter(entry => entry.isDirectory())
+		.filter(entry => entry.isDirectory() || entry.isSymbolicLink())
 		.map(entry => entry.name)
 		.sort();
 }
