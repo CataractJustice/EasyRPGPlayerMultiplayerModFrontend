@@ -736,6 +736,21 @@
 	margin: 0 1px;
 }
 
+/* A sprite as an emoji (:#sheet index:, see sprite-emojis.js): crisp pixels, opens the sprite picker */
+.chat-sprite-emoji,
+.chat-input-emoji[data-emoji^="#"] {
+	image-rendering: pixelated;
+}
+
+.message-text .chat-sprite-emoji {
+	cursor: pointer;
+}
+
+.message-text .chat-sprite-emoji:focus-visible {
+	outline: 2px solid var(--color-text-info);
+	outline-offset: 1px;
+}
+
 .message-text--emojis-only .chat-emoji {
 	width: 3.15em;
 	height: 3.15em;
@@ -1267,4 +1282,71 @@
 .btn--danger:disabled {
 	opacity: 0.6;
 	cursor: not-allowed;
+}
+
+/* A sprite tool sent to the chat (sprite-share.js): its picture, what it is and an Add button */
+
+.chat-message .message-share {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: var(--space-sm) var(--space-md);
+	margin-top: 2px;
+	padding: var(--space-sm) var(--space-md);
+	border: 1px solid var(--color-border-button);
+	border-radius: var(--radius-sm);
+	background: var(--color-bg-input, transparent);
+}
+
+.chat-message .message-share-preview {
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	flex: none;
+}
+
+.chat-message .message-share-preview:empty {
+	display: none;
+}
+
+.chat-message .message-share-thumb {
+	width: 24px;
+	height: 32px;
+	image-rendering: pixelated;
+	object-fit: contain;
+}
+
+.chat-message .message-share-arrow {
+	color: var(--color-text-muted);
+}
+
+.chat-message .message-share-text {
+	flex: 1 1 8rem;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.chat-message .message-share-add {
+	flex: none;
+	margin: 0;
+	padding: 2px var(--space-md);
+	border: 1px solid var(--color-border-button);
+	border-radius: var(--radius-sm);
+	background: var(--color-bg-button);
+	color: var(--color-text-primary);
+	cursor: pointer;
+}
+
+.chat-message .message-share-add:hover:not(:disabled) {
+	background: var(--color-bg-button-hover);
+}
+
+.chat-message .message-share-add:disabled {
+	cursor: default;
+	opacity: 0.75;
+}
+
+.chat-message .message-share-add.is-added {
+	opacity: 1;
+	color: var(--color-success, #6fcf7f);
 }

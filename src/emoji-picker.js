@@ -1,5 +1,6 @@
 import { getEmojiQueryAtCaret, insertEmojiIntoInput } from "./chat-input.js";
 import { t, onLanguageChange } from "./i18n.js";
+import { SPRITE_EMOJI_MARK, searchSpriteEmojis } from "./sprite-emojis.js";
 
 const SEARCH_MAX_RESULTS = 24;
 
@@ -17,6 +18,8 @@ export class EmojiPickerController {
 	#disabled = false;
 	#recentSection = null;
 	#unsubscribeLang = null;
+	// Each search gets a number: an older search that ends late shows nothing
+	#searchRun = 0;
 
 	/**
 	 * @param {Object} elements
@@ -332,13 +335,25 @@ export class EmojiPickerController {
 		}
 
 		const match = getEmojiQueryAtCaret(this.#elements.chatInput);
+		const run = ++this.#searchRun;
 		if (!match) {
 			this.closeSearch();
 			return;
 		}
 
+		// `:#` searches the sprites (see sprite-emojis.js)
+		if (match.query.startsWith(SPRITE_EMOJI_MARK)) {
+			const results = await searchSpriteEmojis(match.query.slice(SPRITE_EMOJI_MARK.length), SEARCH_MAX_RESULTS);
+			if (run !== this.#searchRun) return;
+			const latestMatch = getEmojiQueryAtCaret(this.#elements.chatInput);
+			if (!latestMatch || latestMatch.query !== match.query) return;
+			this.#renderSearchMatches(latestMatch, results);
+			return;
+		}
+
 		if (!this.#registry.isLoaded) {
 			await this.#registry.ready;
+			if (run !== this.#searchRun) return;
 			// Re-verify caret state after async load.
 			const latestMatch = getEmojiQueryAtCaret(this.#elements.chatInput);
 			if (!latestMatch) {
@@ -352,8 +367,8 @@ export class EmojiPickerController {
 		this.#renderSearchMatches(match);
 	}
 
-	#renderSearchMatches(match) {
-		const results = this.#registry.searchEmojis(match.query, SEARCH_MAX_RESULTS);
+	#renderSearchMatches(match, sprites = null) {
+		const results = sprites ?? this.#registry.searchEmojis(match.query, SEARCH_MAX_RESULTS);
 		if (results.length === 0) {
 			this.closeSearch();
 			return;
@@ -378,14 +393,14 @@ export class EmojiPickerController {
 			item.setAttribute("aria-selected", String(index === 0));
 
 			const img = document.createElement("img");
-			img.className = "chat-emoji emoji-search-icon";
+			img.className = sprites ? "chat-emoji chat-sprite-emoji emoji-search-icon" : "chat-emoji emoji-search-icon";
 			img.src = emoji.url;
 			img.alt = "";
 			img.decoding = "async";
 
 			const label = document.createElement("span");
 			label.className = "emoji-search-name";
-			label.textContent = `:${emoji.name}:`;
+			label.textContent = sprites ? `${emoji.sheet} #${emoji.index}` : `:${emoji.name}:`;
 
 			item.append(img, label);
 			container.appendChild(item);

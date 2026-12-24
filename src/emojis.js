@@ -1,8 +1,13 @@
 import { buildEmojiImageUrl, fetchEmojiIndex } from "./api-emojis.js";
 import { RECENT_EMOJIS_LIMIT, STORAGE_KEY_RECENT_EMOJIS } from "./config.js";
 import { loadItem, saveItem } from "./storage.js";
+import {
+	SPRITE_EMOJI_MARK, SPRITE_EMOJI_PENDING, parseSpriteEmojiName, spriteEmojiUrlNow, loadSpriteEmoji, openSpritePickerAt,
+	fitSpriteEmojisIn
+} from "./sprite-emojis.js";
 
-const EMOJI_TOKEN_REGEX = /:([^\s:]+):/g;
+// `:name:`, or `:#{sheet}{index}:` for a sprite (see sprite-emojis.js; a sheet name may have spaces)
+const EMOJI_TOKEN_REGEX = /:(#[^:\r\n]{1,70}|[^\s:]+):/g;
 
 /**
  * Parse the raw /api/emoji/index payload into lookup maps and sorted category lists.
@@ -135,7 +140,13 @@ export function appendMessageWithEmojis(container, text, registry) {
 	container.replaceChildren();
 	container.classList.remove("message-text--emojis-only", "message-text--single-emoji");
 
-	const tokens = tokenizeEmojiText(text, (name) => registry?.getUrl(name) ?? null);
+	const tokens = tokenizeEmojiText(text, (name) => {
+		if (name.startsWith(SPRITE_EMOJI_MARK)) {
+			const sprite = parseSpriteEmojiName(name);
+			return sprite ? (spriteEmojiUrlNow(sprite.sheet, sprite.index) ?? SPRITE_EMOJI_PENDING) : null;
+		}
+		return registry?.getUrl(name) ?? null;
+	});
 	if (tokens.length === 0) {
 		container.textContent = text;
 		return;
@@ -154,6 +165,8 @@ export function appendMessageWithEmojis(container, text, registry) {
 			img.title = `:${token.name}:`;
 			img.loading = "lazy";
 			img.decoding = "async";
+			const sprite = parseSpriteEmojiName(token.name);
+			if (sprite) showSpriteEmoji(img, sprite, container);
 			fragment.appendChild(img);
 		} else {
 			if (token.value.trim().length > 0) {
@@ -170,6 +183,42 @@ export function appendMessageWithEmojis(container, text, registry) {
 	}
 
 	container.appendChild(fragment);
+}
+
+/**
+ * A sprite in a message: its picture once the sheet is loaded (the plain text when there is no
+ * such sprite), and a click opens the sprite picker searching its sheet.
+ */
+function showSpriteEmoji(img, sprite, container) {
+	img.classList.add("chat-sprite-emoji");
+	img.loading = "eager";
+	img.title = `${sprite.sheet} #${sprite.index}`;
+	img.setAttribute("role", "button");
+	img.tabIndex = 0;
+	const open = (event) => {
+		event.preventDefault();
+		event.stopPropagation();
+		openSpritePickerAt(sprite.sheet);
+	};
+	img.addEventListener("click", open);
+	img.addEventListener("keydown", (event) => {
+		if (event.key === "Enter" || event.key === " ") open(event);
+	});
+	if (img.getAttribute("src") !== SPRITE_EMOJI_PENDING) return;
+	void loadSpriteEmoji(sprite.sheet, sprite.index).then((url) => {
+		if (url) {
+			img.src = url;
+			return;
+		}
+		// Not a sprite of this game: the text as it was written
+		img.replaceWith(document.createTextNode(img.alt));
+		container.normalize();
+		if (container.querySelector(".chat-emoji") === null || /\S/.test(container.textContent)) {
+			container.classList.remove("message-text--emojis-only", "message-text--single-emoji");
+			// The other sprites' box got smaller
+			fitSpriteEmojisIn(container);
+		}
+	});
 }
 
 /**

@@ -10,6 +10,7 @@ import { CommandAutocompleteController } from "./command-autocomplete.js";
 import { upgradeChatInputElement } from "./chat-input.js";
 import { fetchUsernameById } from "./api-users.js";
 import { handleChatCommand, showIntroductionMessagesIfEnabled as showEnabledIntroductionMessages } from "./commands/index.js";
+import { SHARE_MESSAGE_REGEX, renderShareMessage, shareMessageText } from "./sprite-share.js";
 
 // Pixels the message log scrolls per Up/Down key press in the chat input
 const ARROW_SCROLL_STEP = 40;
@@ -446,7 +447,13 @@ export class ChatController {
 
 		// Check if message is a capture reference
 		const captureMatch = data.message.match(CAPTURE_REF_REGEX);
-		if (captureMatch) {
+		// A sprite tool sent to the chat (see sprite-share.js): a card with an Add button
+		const shareMatch = captureMatch ? null : data.message.match(SHARE_MESSAGE_REGEX);
+		if (shareMatch) {
+			renderShareMessage(textElement, shareMatch[1], shareMatch[2], () => {
+				appendMessageWithEmojis(textElement, data.message, this.#emojiRegistry);
+			});
+		} else if (captureMatch) {
 			const captureId = captureMatch[1];
 			const gameId = getGameName();
 			if (gameId) {
@@ -465,7 +472,12 @@ export class ChatController {
 		// Follow new messages, unless scrolled up to read older ones
 		const follow = this.#scroller.isAtBottom();
 		this.#elements.chatMessages.appendChild(messageElement);
-		this.onMessageDisplayed?.({ author: authorElement.textContent, message: data.message, isGlobal, isPersonal });
+		this.onMessageDisplayed?.({
+			author: authorElement.textContent,
+			message: shareMatch ? shareMessageText(data.message) : data.message,
+			isGlobal,
+			isPersonal
+		});
 
 		this.#refreshVisibility();
 		if (follow) {

@@ -221,7 +221,7 @@ function setupTouchVisibilityToggle() {
 // - "Buttons touch the game picture": vertical screens put the d-pad and the action buttons
 //   right under the game picture; horizontal screens put them right beside it (left and right).
 //   It follows the picture however many extra buttons there are.
-// - "Move buttons": drag the d-pad or any single button anywhere. Positions are kept per
+// - "Buttons layout": drag the d-pad or any single button anywhere. Positions are kept per
 //   orientation, as a fraction of the screen, and win over the automatic placement.
 function setupTouchPlacement() {
 	const dpad = document.getElementById("touch-dpad");
@@ -230,6 +230,8 @@ function setupTouchPlacement() {
 	const editBar = document.getElementById("touch-edit-bar");
 	const editReset = document.getElementById("touch-edit-reset");
 	const editDone = document.getElementById("touch-edit-done");
+	const snapSetting = document.getElementById("touch-edit-snap-setting");
+	const columnSetting = document.getElementById("touch-toolbar-column-setting");
 	const heightInputs = touchControlSettings.querySelectorAll(
 		'[data-touch-layout-setting="dpad-position"], [data-touch-layout-setting="actions-position"]',
 	);
@@ -237,6 +239,8 @@ function setupTouchPlacement() {
 	const orientation = () => (portraitQuery.matches ? "portrait" : "landscape");
 	const positionsKey = () => `mobile-touch-custom-positions-${orientation()}`;
 	const stickKey = "mobile-touch-stick-to-game";
+	const snapKey = "mobile-touch-snap-to-grid";
+	const columnKey = "mobile-toolbar-column-portrait";
 	const GAP = 6;
 	// The action buttons in their original order, to put them back in the group
 	const actionButtons = [...touchActions.querySelectorAll("button")];
@@ -252,9 +256,138 @@ function setupTouchPlacement() {
 		?? target.closest("#mobile-toolbar > button");
 	const editing = () => document.body.classList.contains("touch-editing");
 
+	// Positions are fractions of the whole screen. Measured on the stage, not on the touch
+	// controls: those are hidden while the chat is open or the eye hides them, and a hidden
+	// box measures 0x0, which put every moved top bar button in the top left corner.
+	const screenArea = () => stage.getBoundingClientRect();
+
 	let positions = {};
 	// On unless turned off
 	let stick = loadItem(stickKey) !== "false";
+	// Snap to grid while moving buttons (off unless turned on). Turning it off leaves the
+	// buttons where they are; they just move freely again.
+	let snap = loadItem(snapKey) === "true";
+	// Portrait top bar: a row on top unless "Vertical buttons in portrait" is on. While the
+	// chat is open it is always the column beside the chat, ignoring moved buttons (for now:
+	// they go back when the chat closes).
+	let columnWanted = loadItem(columnKey) === "true";
+	let columnForced = false;
+
+	// Returns whether anything changed
+	function applyToolbarColumn() {
+		const portrait = portraitQuery.matches;
+		const forced = portrait && document.body.classList.contains("chat-open");
+		const column = forced || (portrait && columnWanted);
+		const changed = forced !== columnForced
+			|| column !== document.body.classList.contains("toolbar-column");
+		columnForced = forced;
+		if (changed) {
+			document.body.classList.toggle("toolbar-column", column);
+		}
+		return changed;
+	}
+
+	// The grid follows the default layout: it starts at the centre of the top bar's first
+	// button and its lines are half a button step apart (a 44px button and the 8px gap), so
+	// every default spot of the top bar is on it.
+	const TOOLBAR_BUTTON = 44;
+	const TOOLBAR_PADDING = 8;
+	const TOOLBAR_GAP = 8;
+	function gridCell() {
+		return (TOOLBAR_BUTTON + TOOLBAR_GAP) / 2;
+	}
+
+	// The grid's starting point, in px from the screen's left and top
+	function gridOrigin(area) {
+		const bar = toolbar.getBoundingClientRect();
+		return {
+			x: bar.left - area.left + TOOLBAR_PADDING + TOOLBAR_BUTTON / 2,
+			y: bar.top - area.top + TOOLBAR_PADDING + TOOLBAR_BUTTON / 2,
+		};
+	}
+
+	function updateGrid() {
+		const area = screenArea();
+		const cell = gridCell();
+		const origin = gridOrigin(area);
+		// The lines are drawn in the middle of each tile of the background
+		stage.style.setProperty("--touch-grid-cell", `${cell}px`);
+		stage.style.setProperty("--touch-grid-x", `${origin.x - cell / 2}px`);
+		stage.style.setProperty("--touch-grid-y", `${origin.y - cell / 2}px`);
+		document.body.classList.toggle("touch-snap", snap);
+	}
+
+	// Lining up comes first: a button snaps to the centre of any other button, or to its mirror
+	// on the other side (left/right) of the screen, so moved buttons match the ones still in their default
+	// spot and stay symmetric. Only when nothing is close enough does the grid decide.
+	function snapCandidates(element, area) {
+		const xs = [];
+		const ys = [];
+		for (const other of [dpad, ...actionButtons, ...toolbarButtons]) {
+			if (other === element) {
+				continue;
+			}
+			const r = other.getBoundingClientRect();
+			if (!r.width || !r.height) {
+				continue;
+			}
+			const cx = r.left + r.width / 2 - area.left;
+			const cy = r.top + r.height / 2 - area.top;
+			// Mirrored left/right only: a left-hand button matches its right-hand partner
+			xs.push(cx, area.width - cx);
+			ys.push(cy);
+		}
+		// The middle of the screen lines up too
+		xs.push(area.width / 2);
+		ys.push(area.height / 2);
+		return { xs, ys };
+	}
+
+	// Returns [position in px, whether it lined up with another button]
+	function snapToAligned(value, candidates, size, half, cell, origin) {
+		const reach = cell * 0.75;
+		let best = null;
+		for (const candidate of candidates) {
+			const distance = Math.abs(candidate - value);
+			if (distance <= reach && candidate - half >= 0 && candidate + half <= size
+					&& (best === null || distance < Math.abs(best - value))) {
+				best = candidate;
+			}
+		}
+		return best === null ? [snapAxis(value, size, half, cell, origin), false] : [best, true];
+	}
+
+	const guideX = document.createElement("div");
+	const guideY = document.createElement("div");
+	guideX.className = "touch-snap-guide touch-snap-guide-x";
+	guideY.className = "touch-snap-guide touch-snap-guide-y";
+	guideX.hidden = true;
+	guideY.hidden = true;
+	stage.append(guideX, guideY);
+
+	function showGuides(x, y) {
+		guideX.hidden = x === null;
+		guideY.hidden = y === null;
+		if (x !== null) {
+			guideX.style.left = `${x}px`;
+		}
+		if (y !== null) {
+			guideY.style.top = `${y}px`;
+		}
+	}
+
+	// A button's centre (in px from the screen's left/top) moved to the nearest grid point,
+	// stepping inwards if that would push the button off the screen
+	function snapAxis(value, size, half, cell, origin) {
+		let snapped = origin + Math.round((value - origin) / cell) * cell;
+		while (snapped - half < 0 && snapped + cell <= size) {
+			snapped += cell;
+		}
+		while (snapped + half > size && snapped - cell >= 0) {
+			snapped -= cell;
+		}
+		return snapped;
+	}
 
 	function loadPositions() {
 		try {
@@ -294,7 +427,7 @@ function setupTouchPlacement() {
 		element.classList.add("touch-free");
 		if (element.parentElement === toolbar) {
 			// Positioned inside the top bar's box: convert from the screen fraction
-			const area = touchControls.getBoundingClientRect();
+			const area = screenArea();
 			const bar = toolbar.getBoundingClientRect();
 			element.style.left = `${area.left + position.x * area.width - bar.left}px`;
 			element.style.top = `${area.top + position.y * area.height - bar.top}px`;
@@ -313,7 +446,8 @@ function setupTouchPlacement() {
 
 	// Puts every button back where the settings say (called often: must stay cheap)
 	function layout() {
-		const area = touchControls.getBoundingClientRect();
+		applyToolbarColumn();
+		const area = screenArea();
 		// Free (dragged) ones
 		for (const button of actionButtons) {
 			const position = positions[idOf(button)];
@@ -333,7 +467,7 @@ function setupTouchPlacement() {
 			touchActions.append(...grouped);
 		}
 		for (const button of toolbarButtons) {
-			const position = positions[idOf(button)];
+			const position = columnForced ? null : positions[idOf(button)];
 			if (position) {
 				placeFree(button, position);
 			} else if (button.classList.contains("touch-free")) {
@@ -399,6 +533,8 @@ function setupTouchPlacement() {
 			menu.hidden = true;
 			menuToggle.setAttribute("aria-expanded", "false");
 			updateEditHint();
+			// The top bar may be a row or a column: the grid starts at its first button
+			updateGrid();
 		}
 	}
 
@@ -412,8 +548,23 @@ function setupTouchPlacement() {
 		}
 		event.preventDefault();
 		event.stopPropagation();
-		const area = touchControls.getBoundingClientRect();
+		const area = screenArea();
 		const rect = element.getBoundingClientRect();
+		// Where it would be if it had never been moved (its "home"): dropped there while
+		// snapping, it goes back to its default place. Measured with its position taken away.
+		const id = idOf(element);
+		const saved = positions[id];
+		delete positions[id];
+		layout();
+		const homeRect = element.getBoundingClientRect();
+		const home = {
+			x: homeRect.left + homeRect.width / 2 - area.left,
+			y: homeRect.top + homeRect.height / 2 - area.top,
+		};
+		if (saved) {
+			positions[id] = saved;
+			layout();
+		}
 		// Lift it out of the group at the same spot, then follow the finger
 		const position = {
 			x: (rect.left + rect.width / 2 - area.left) / area.width,
@@ -426,6 +577,8 @@ function setupTouchPlacement() {
 			pointerId: event.pointerId,
 			dx: rect.left + rect.width / 2 - event.clientX,
 			dy: rect.top + rect.height / 2 - event.clientY,
+			home,
+			atHome: false,
 		};
 		element.classList.add("touch-dragging");
 		try {
@@ -439,15 +592,35 @@ function setupTouchPlacement() {
 		if (!drag || event.pointerId !== drag.pointerId) {
 			return;
 		}
-		const area = touchControls.getBoundingClientRect();
+		const area = screenArea();
 		const rect = drag.element.getBoundingClientRect();
 		const halfW = rect.width / 2 / area.width;
 		const halfH = rect.height / 2 / area.height;
 		const clamp = (value, half) => Math.min(1 - half, Math.max(half, value));
-		const position = {
+		let position = {
 			x: clamp((event.clientX + drag.dx - area.left) / area.width, halfW),
 			y: clamp((event.clientY + drag.dy - area.top) / area.height, halfH),
 		};
+		drag.atHome = false;
+		if (snap) {
+			const cell = gridCell();
+			const origin = gridOrigin(area);
+			const px = position.x * area.width;
+			const py = position.y * area.height;
+			const reach = cell * 0.75;
+			if (Math.abs(px - drag.home.x) <= reach && Math.abs(py - drag.home.y) <= reach) {
+				// Back home: dropped here it returns to its default place
+				drag.atHome = true;
+				position = { x: drag.home.x / area.width, y: drag.home.y / area.height };
+				showGuides(drag.home.x, drag.home.y);
+			} else {
+				const { xs, ys } = snapCandidates(drag.element, area);
+				const [x, lineX] = snapToAligned(px, xs, area.width, rect.width / 2, cell, origin.x);
+				const [y, lineY] = snapToAligned(py, ys, area.height, rect.height / 2, cell, origin.y);
+				position = { x: x / area.width, y: y / area.height };
+				showGuides(lineX ? x : null, lineY ? y : null);
+			}
+		}
 		positions[idOf(drag.element)] = position;
 		placeFree(drag.element, position);
 	}
@@ -457,7 +630,11 @@ function setupTouchPlacement() {
 			return;
 		}
 		drag.element.classList.remove("touch-dragging");
+		if (drag.atHome) {
+			delete positions[idOf(drag.element)];
+		}
 		drag = null;
+		showGuides(null, null);
 		saveItem(positionsKey(), JSON.stringify(positions));
 		layout();
 	}
@@ -484,6 +661,28 @@ function setupTouchPlacement() {
 		saveItem(positionsKey(), "{}");
 		layout();
 	});
+
+	columnSetting.checked = columnWanted;
+	columnSetting.addEventListener("change", () => {
+		columnWanted = columnSetting.checked;
+		saveItem(columnKey, String(columnWanted));
+		layout();
+	});
+	// The chat opening or closing switches the column on and off
+	new MutationObserver(() => {
+		if (applyToolbarColumn()) {
+			layout();
+		}
+	}).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+
+	snapSetting.checked = snap;
+	snapSetting.addEventListener("change", () => {
+		snap = snapSetting.checked;
+		saveItem(snapKey, String(snap));
+		updateGrid();
+	});
+	updateGrid();
+	window.addEventListener("resize", updateGrid);
 
 	stickSetting.checked = stick;
 	stickSetting.addEventListener("change", () => {
@@ -874,7 +1073,7 @@ function setupMobileGame() {
 		if (
 			!menu.hidden &&
 			!menu.contains(event.target) &&
-			event.target !== menuToggle
+			!menuToggle.contains(event.target)
 		) {
 			setMenuOpen(false, false);
 		}
@@ -898,7 +1097,7 @@ function setupMobileGame() {
 			?.classList.contains("account-menu--open") ?? false;
 		const dialogOpen = gameDocument.querySelector("dialog[open]") !== null;
 		const modalOpen = [
-			...gameDocument.querySelectorAll("#sprite-modal, #frames-modal, #overrides-modal, #screenshots-modal"),
+			...gameDocument.querySelectorAll("#sprite-modal, #frames-modal, #screenshots-modal"),
 		].some((modal) => !modal.hidden);
 		document.body.classList.toggle(
 			"game-overlay-open",
@@ -1127,6 +1326,14 @@ function setupMobileGame() {
 				box-shadow: -0.5rem 0 1.5rem rgb(0 0 0 / 40%);
 			}
 			.chat-container[data-mobile-closed="true"] { display: none !important; }
+			/* Portrait: the top bar is a column on the left (44px buttons, 0.5rem padding);
+			   the chat fills the rest, leaving a gap after the column on any phone width. */
+			@media (orientation: portrait) {
+				.chat-container {
+					left: calc(44px + 1rem + 0.5rem) !important;
+					width: auto !important; max-width: none;
+				}
+			}
 			.account-menu {
 				position: fixed; top: calc(env(safe-area-inset-top, 0px) + 3.75rem);
 				left: calc(env(safe-area-inset-left, 0px) + 0.5rem); right: auto;
@@ -1288,7 +1495,7 @@ function setupMobileGame() {
 			});
 		}
 		for (const modal of gameDocument.querySelectorAll(
-			"#sprite-modal, #frames-modal, #overrides-modal, #screenshots-modal",
+			"#sprite-modal, #frames-modal, #screenshots-modal",
 		)) {
 			gameOverlayObserver.observe(modal, {
 				attributes: true,

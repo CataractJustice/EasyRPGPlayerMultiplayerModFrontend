@@ -1,7 +1,7 @@
 import { t } from "./i18n.js";
 import { loadCharsetCatalog, loadCharsetImage, findSheet, foldSheetName } from "./charset-catalog.js";
 import { SheetPicker } from "./sheet-picker.js";
-import { sameFrames } from "./frame-sets.js";
+import { sameSet, framesSpec, DIRECTIONAL_FRAMES } from "./frame-sets.js";
 
 /**
  * Custom frames for the player's own character.
@@ -42,6 +42,14 @@ const PREVIEW_FRAME_MS = 133;
 const PREVIEW_BOX = 160;
 const THUMB_BOX = 56;
 const APPLY_DELAY_MS = 120;
+// Multi-directional sets: a row per direction, in the order of a charset sprite's rows
+const DIRECTIONS = ["up", "right", "down", "left"];
+const DIRECTION_ARROWS = ["↑", "→", "↓", "←"];
+const STEPS = 3;
+// The preview walks (steps 2-3-2-1, like the game) and turns: down, left, up, right
+const PREVIEW_WALK = [1, 2, 1, 0];
+const PREVIEW_TURNS = [2, 3, 0, 1];
+const PREVIEW_WALKS_PER_TURN = 3;
 
 /** "col,row;col,row" as the engine reads it. */
 export function framesToSpec(frames) {
@@ -113,6 +121,12 @@ export class SpriteFrameEditor {
 	#frames = [];
 	#selected = -1;
 	#enabled = false;
+	// Multi-directional set: 12 places (direction * 3 + step), each a frame or null. It is kept
+	// apart from the normal list, so turning the switch off and on loses neither.
+	#directional = false;
+	#dirFrames = new Array(DIRECTIONAL_FRAMES).fill(null);
+	// The place a frame clicked on the sheet goes to
+	#dirSlot = 0;
 
 	#drag = null;
 	#hover = null;
@@ -161,14 +175,25 @@ export class SpriteFrameEditor {
 		e.stage.addEventListener("pointerleave", () => this.#setHover(null));
 
 		e.clear.addEventListener("click", () => {
-			this.#frames = [];
-			this.#selected = -1;
+			if (this.#directional) {
+				this.#dirFrames.fill(null);
+				this.#dirSlot = 0;
+			} else {
+				this.#frames = [];
+				this.#selected = -1;
+			}
 			this.#framesChanged();
 		});
 
 		e.enabled.addEventListener("change", () => {
 			this.#enabled = e.enabled.checked;
 			this.#sync();
+		});
+
+		e.directional?.addEventListener("change", () => {
+			this.#directional = e.directional.checked;
+			this.#setStatus("");
+			this.#framesChanged();
 		});
 
 		e.save?.addEventListener("click", () => this.#saveSet());
@@ -217,7 +242,14 @@ export class SpriteFrameEditor {
 			await this.#loadSheet(found.sheet);
 			if (this.#sheet !== found.sheet) return false;
 		}
-		this.#frames = set.frames.map(frame => ({ col: frame.col, row: frame.row }));
+		const frames = set.frames.map(frame => ({ col: frame.col, row: frame.row }));
+		this.#directional = !!set.directional && frames.length === DIRECTIONAL_FRAMES;
+		if (this.#directional) {
+			this.#dirFrames = frames;
+			this.#dirSlot = 0;
+		} else {
+			this.#frames = frames;
+		}
 		this.#selected = -1;
 		if (enable !== undefined) this.#enabled = enable;
 		this.#elements.setName && (this.#elements.setName.value = set.name || "");
@@ -234,22 +266,41 @@ export class SpriteFrameEditor {
 		this.#sync();
 	}
 
+	/** The frames being edited, if they can be used: {frames, directional}, or null. */
+	#usable() {
+		if (this.#directional) {
+			if (this.#dirFrames.some(frame => !frame)) return null;
+			return { frames: this.#dirFrames.map(frame => ({ ...frame })), directional: true };
+		}
+		if (this.#frames.length === 0) return null;
+		return { frames: this.#frames.map(frame => ({ ...frame })), directional: false };
+	}
+
+	#dirCount() {
+		return this.#dirFrames.filter(Boolean).length;
+	}
+
 	/** The sheet and frames the game is showing right now, or null. */
 	activeSet() {
-		if (!this.#enabled || this.#frames.length === 0) return null;
-		return { sheet: this.#sheet, frames: this.#frames.map(frame => ({ ...frame })) };
+		const usable = this.#enabled ? this.#usable() : null;
+		return usable ? { sheet: this.#sheet, ...usable } : null;
 	}
 
 	isActive(set) {
 		const active = this.activeSet();
-		return !!active && foldSheetName(active.sheet) === foldSheetName(set.sheet) && sameFrames(active.frames, set.frames);
+		return !!active && foldSheetName(active.sheet) === foldSheetName(set.sheet) && sameSet(active, set);
 	}
 
 	#saveSet() {
-		if (!this.#frameSets || !this.#sheet || this.#frames.length === 0) return;
+		if (!this.#frameSets || !this.#sheet) return;
+		const usable = this.#usable();
+		if (!usable) {
+			if (this.#directional) this.#setStatus(t("frames.directional.incomplete", { count: this.#dirCount() }), true);
+			return;
+		}
 		const name = this.#elements.setName?.value.trim() ||
-			t("frames.sets.defaultName", { sheet: this.#sheet, count: this.#frames.length });
-		const saved = this.#frameSets.add({ name, sheet: this.#sheet, frames: this.#frames });
+			t("frames.sets.defaultName", { sheet: this.#sheet, count: usable.frames.length });
+		const saved = this.#frameSets.add({ name, sheet: this.#sheet, ...usable });
 		this.#setStatus(saved ? t("frames.sets.saved") : t("frames.sets.full"), !saved);
 	}
 
@@ -442,17 +493,24 @@ export class SpriteFrameEditor {
 		this.#renderOrigin();
 
 		const places = new Map();
-		this.#frames.forEach((frame, index) => {
+		const list = this.#directional ? this.#dirFrames : this.#frames;
+		list.forEach((frame, index) => {
+			if (!frame) return;
 			const key = `${frame.col},${frame.row}`;
 			if (!places.has(key)) places.set(key, { frame, indexes: [] });
 			places.get(key).indexes.push(index);
 		});
+		// A directional place is shown as its direction and step: "↓2"
+		const placeName = index => (this.#directional
+			? `${DIRECTION_ARROWS[Math.floor(index / STEPS)]}${(index % STEPS) + 1}`
+			: String(index + 1));
+		const selected = this.#directional ? this.#dirSlot : this.#selected;
 		for (const { frame, indexes } of places.values()) {
 			const box = document.createElement("div");
 			box.className = "frames-rect";
-			box.classList.toggle("selected", indexes.includes(this.#selected));
+			box.classList.toggle("selected", indexes.includes(selected));
 			const label = document.createElement("span");
-			label.textContent = indexes.map(i => i + 1).join(",");
+			label.textContent = indexes.map(placeName).join(",");
 			box.appendChild(label);
 			this.#placeBox(box, frame);
 			stage.appendChild(box);
@@ -461,7 +519,15 @@ export class SpriteFrameEditor {
 
 	#renderList() {
 		const list = this.#elements.list;
+		const grid = this.#elements.dirGrid;
+		if (this.#elements.directional) this.#elements.directional.checked = this.#directional;
+		list.hidden = this.#directional;
+		if (grid) grid.hidden = !this.#directional;
 		list.replaceChildren();
+		if (this.#directional) {
+			this.#renderDirGrid();
+			return;
+		}
 
 		if (this.#frames.length === 0) {
 			const empty = document.createElement("li");
@@ -503,6 +569,74 @@ export class SpriteFrameEditor {
 		});
 	}
 
+	// The multi-directional set: a row per direction (up, right, down, left), 3 steps in each.
+	// A place is picked by clicking it; a frame clicked on the sheet goes there.
+	#renderDirGrid() {
+		const grid = this.#elements.dirGrid;
+		if (!grid) return;
+		grid.replaceChildren();
+		DIRECTIONS.forEach((direction, row) => {
+			const line = document.createElement("div");
+			line.className = "frames-dir-row";
+			const name = document.createElement("span");
+			name.className = "frames-dir-name";
+			name.textContent = `${DIRECTION_ARROWS[row]} ${t(`frames.directional.${direction}`)}`;
+			line.appendChild(name);
+			for (let step = 0; step < STEPS; step++) {
+				const index = row * STEPS + step;
+				const frame = this.#dirFrames[index];
+				const slot = document.createElement("button");
+				slot.type = "button";
+				slot.className = "frames-dir-slot";
+				slot.classList.toggle("selected", index === this.#dirSlot);
+				slot.classList.toggle("empty", !frame);
+				const label = t("frames.directional.slot", { direction: t(`frames.directional.${direction}`), step: step + 1 });
+				slot.title = label;
+				slot.setAttribute("aria-label", label);
+				slot.setAttribute("aria-pressed", String(index === this.#dirSlot));
+				if (frame) {
+					const thumb = document.createElement("canvas");
+					thumb.className = "frames-thumb";
+					this.#drawThumb(thumb, frame);
+					slot.appendChild(thumb);
+				} else {
+					const plus = document.createElement("span");
+					plus.className = "frames-dir-plus";
+					plus.textContent = "+";
+					slot.appendChild(plus);
+				}
+				const number = document.createElement("span");
+				number.className = "frames-dir-step";
+				number.textContent = String(step + 1);
+				slot.appendChild(number);
+				slot.addEventListener("click", () => {
+					this.#dirSlot = index;
+					this.#renderRects();
+					this.#renderDirGrid();
+				});
+				if (frame) {
+					const remove = document.createElement("span");
+					remove.className = "frames-dir-remove";
+					remove.textContent = "×";
+					remove.title = t("frames.remove");
+					remove.addEventListener("click", event => {
+						event.stopPropagation();
+						this.#dirFrames[index] = null;
+						this.#dirSlot = index;
+						this.#framesChanged();
+					});
+					slot.appendChild(remove);
+				}
+				line.appendChild(slot);
+			}
+			grid.appendChild(line);
+		});
+		const hint = document.createElement("p");
+		hint.className = "frames-dir-hint";
+		hint.textContent = t("frames.directional.hint", { count: this.#dirCount() });
+		grid.appendChild(hint);
+	}
+
 	#rowButton(text, label, disabled, onClick) {
 		const button = document.createElement("button");
 		button.type = "button";
@@ -536,11 +670,12 @@ export class SpriteFrameEditor {
 	}
 
 	#updateControls() {
-		const hasFrames = this.#frames.length > 0;
+		const hasFrames = this.#directional ? this.#dirCount() > 0 : this.#frames.length > 0;
 		this.#elements.clear.disabled = !hasFrames;
 		this.#elements.enabled.disabled = !hasFrames && !this.#enabled;
 		this.#elements.enabled.checked = this.#enabled;
-		if (this.#elements.save) this.#elements.save.disabled = !hasFrames || !this.#frameSets;
+		if (this.#elements.directional) this.#elements.directional.checked = this.#directional;
+		if (this.#elements.save) this.#elements.save.disabled = !this.#usable() || !this.#frameSets;
 	}
 
 	#setStatus(message, isError = false) {
@@ -575,6 +710,10 @@ export class SpriteFrameEditor {
 
 	// Adds frames at the end of the list, up to the limit
 	#add(frames) {
+		if (this.#directional) {
+			this.#addDirectional(frames);
+			return;
+		}
 		const room = MAX_FRAMES - this.#frames.length;
 		if (room <= 0) {
 			this.#setStatus(t("frames.status.full", { max: MAX_FRAMES }), true);
@@ -586,6 +725,22 @@ export class SpriteFrameEditor {
 		if (frames.length > room) {
 			this.#setStatus(t("frames.status.full", { max: MAX_FRAMES }), true);
 		}
+	}
+
+	// Multi-directional: the frames go to the places from the chosen one on, in reading order.
+	// A whole sprite (3 x 4 frames, dragged over) fills every place, each row its direction.
+	#addDirectional(frames) {
+		let start = frames.length >= DIRECTIONAL_FRAMES ? 0 : this.#dirSlot;
+		const count = Math.min(frames.length, DIRECTIONAL_FRAMES - start);
+		for (let i = 0; i < count; i++) {
+			this.#dirFrames[start + i] = { col: frames[i].col, row: frames[i].row };
+		}
+		// Next: the first empty place after them, or the one after the last filled
+		const after = start + count;
+		const empty = this.#dirFrames.findIndex((frame, index) => !frame && index >= after);
+		const anyEmpty = this.#dirFrames.findIndex(frame => !frame);
+		this.#dirSlot = empty >= 0 ? empty : anyEmpty >= 0 ? anyEmpty : Math.min(after, DIRECTIONAL_FRAMES - 1);
+		this.#framesChanged();
 	}
 
 	// The list of frames changed: show it and tell the game
@@ -695,13 +850,14 @@ export class SpriteFrameEditor {
 		}
 	}
 
-	// Plays the frames in order, like the game does while walking
+	// Plays the frames in order, like the game does while walking. A multi-directional set
+	// walks a few steps facing each way in turn.
 	#drawPreview(now) {
 		const canvas = this.#elements.preview;
 		const ctx = canvas.getContext("2d");
-		const frames = this.#frames;
+		const frames = this.#directional ? this.#dirFrames : this.#frames;
 		const cell = this.#cell;
-		if (!this.#image || !cell || frames.length === 0) {
+		if (!this.#image || !cell || !frames.some(Boolean)) {
 			ctx.clearRect(0, 0, canvas.width, canvas.height);
 			return;
 		}
@@ -712,8 +868,15 @@ export class SpriteFrameEditor {
 		}
 		// The animation timestamp can be a hair older than the restart time
 		const elapsed = Math.max(0, now - this.#previewStart);
-		const frame = frames[Math.floor(elapsed / PREVIEW_FRAME_MS) % frames.length];
-		if (!frame) return;
+		const tick = Math.floor(elapsed / PREVIEW_FRAME_MS);
+		const frame = this.#directional
+			? frames[PREVIEW_TURNS[Math.floor(tick / (PREVIEW_WALK.length * PREVIEW_WALKS_PER_TURN)) % PREVIEW_TURNS.length] * STEPS +
+				PREVIEW_WALK[tick % PREVIEW_WALK.length]]
+			: frames[tick % frames.length];
+		if (!frame) {
+			ctx.clearRect(0, 0, canvas.width, canvas.height);
+			return;
+		}
 		ctx.imageSmoothingEnabled = false;
 		ctx.clearRect(0, 0, canvas.width, canvas.height);
 		ctx.drawImage(
@@ -746,13 +909,16 @@ export class SpriteFrameEditor {
 			this.#setStatus(t("frames.status.unsupported"), true);
 			return;
 		}
-		if (this.#frames.length === 0) {
+		const usable = this.#usable();
+		if (!usable) {
 			api.clearOwnCustomFrames?.();
-			this.#setStatus(t("frames.status.none"));
+			this.#setStatus(this.#directional
+				? t("frames.directional.incomplete", { count: this.#dirCount() })
+				: t("frames.status.none"));
 			return;
 		}
-		if (api.setOwnCustomFrames(this.#sheet, framesToSpec(this.#frames))) {
-			this.#setStatus(t("frames.status.on", { count: this.#frames.length }));
+		if (api.setOwnCustomFrames(this.#sheet, framesSpec(usable.frames, usable.directional))) {
+			this.#setStatus(usable.directional ? t("frames.directional.on") : t("frames.status.on", { count: usable.frames.length }));
 		} else {
 			this.#setStatus(t("frames.status.invalid"), true);
 		}

@@ -453,3 +453,99 @@ html.light .sprite-item .sprite-favorite.favorited:hover {
 .sprite-search-clear[hidden] {
 	display: none;
 }
+
+/* The Sprite Overrides tab shows its own panel (with its own buttons) instead of the grid */
+.sprite-grid[hidden],
+.overrides-panel[hidden] {
+	display: none;
+}
+
+.sprite-dialog.is-overrides-tab > .sprite-footer {
+	display: none;
+}
+
+/* Frame Sets tab: the last card makes a new set. It looks like the other cards,
+   with a + where the sprite would be (and no "Loading...": there is nothing to load). */
+.frameset-add .sprite-select {
+	height: 100%;
+}
+
+.frameset-add .sprite-select::before {
+	content: none;
+}
+
+.frameset-add .frameset-add-plus {
+	color: var(--color-text-secondary);
+	font-size: 2.6rem;
+	font-weight: 300;
+	line-height: 1;
+}
+
+.frameset-add .sprite-select:hover .frameset-add-plus,
+.frameset-add .sprite-select:focus-visible .frameset-add-plus {
+	color: var(--color-text-primary);
+}
+
+/* "Send to chat" (sprite-share.js): a paper plane on favorites, frame sets, overrides and packs */
+
+.share-send-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.share-send-icon {
+    width: 1em;
+    height: 1em;
+    flex: none;
+    pointer-events: none;
+}
+
+.share-send-button.is-sent {
+    color: var(--color-success, #6fcf7f);
+}
+
+.share-send-button.is-failed {
+    color: var(--color-danger, #e06c6c);
+}
+
+/* On a favorite sprite card: the corner across from the star */
+.sprite-share {
+    position: absolute;
+    top: 4px;
+    left: 6px;
+    z-index: 2;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: var(--color-backdrop);
+    color: var(--color-text-muted);
+    font-size: 16px;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.15s ease, color 0.15s ease, transform 0.15s ease;
+}
+
+.sprite-item:hover .sprite-share,
+.sprite-share:focus-visible,
+.sprite-share.is-sent,
+.sprite-share.is-failed {
+    opacity: 1;
+    visibility: visible;
+}
+
+.sprite-share:hover {
+    color: var(--color-text-primary);
+    transform: scale(1.15);
+}
+
+/* Touch screens have no hover: always shown */
+@media (hover: none) {
+    .sprite-share {
+        opacity: 1;
+        visibility: visible;
+    }
+}

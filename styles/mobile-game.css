@@ -230,9 +230,21 @@ body.touch-controls-hidden #touch-controls {
 	display: none;
 }
 
-/* Chat button: text normally, a speech bubble icon while the whole interface is hidden */
-#mobile-chat-toggle .chat-toggle-icon {
+/* Chat button: a speech bubble icon (the "Chat" text is only read out by screen readers) */
+#mobile-chat-toggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	padding: 0.5rem !important;
+}
+
+#mobile-chat-toggle .chat-toggle-label {
 	display: none;
+}
+
+#mobile-chat-toggle .chat-toggle-icon {
+	display: block;
 	width: 20px;
 	height: 20px;
 	fill: none;
@@ -263,6 +275,48 @@ body.touch-controls-hidden.hide-all-interface #mobile-chat-toggle .chat-toggle-l
 }
 
 body.touch-controls-hidden.hide-all-interface #mobile-chat-toggle .chat-toggle-icon {
+	display: block;
+}
+
+/* The Menu button (with its text) is as wide as one button plus one step (44 + 26px), so the
+   buttons after it sit on the layout grid in every language (see updateGrid in mobile-game.js) */
+#mobile-menu-toggle {
+	width: 70px;
+	padding-inline: 0.25rem !important;
+	white-space: nowrap;
+}
+
+/* Menu button: text normally, three lines in portrait */
+#mobile-menu-toggle .menu-toggle-icon {
+	display: none;
+	width: 20px;
+	height: 20px;
+	fill: none;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-width: 1.8;
+}
+
+/* Column mode (portrait only: while the chat is open, or always with "Vertical buttons in
+   portrait" on): the top bar becomes a column on the left, icons only, so it is always the
+   same narrow width. The chat (in the game page) starts after it with a gap: see mobile-game.js. */
+body.toolbar-column #mobile-toolbar {
+	flex-direction: column;
+}
+
+body.toolbar-column #mobile-menu-toggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 44px;
+	padding: 0.5rem !important;
+}
+
+body.toolbar-column #mobile-menu-toggle .menu-toggle-label {
+	display: none;
+}
+
+body.toolbar-column #mobile-menu-toggle .menu-toggle-icon {
 	display: block;
 }
 
@@ -306,6 +360,36 @@ body.toolbar-idle #mobile-toolbar button {
 
 #mobile-menu[hidden] {
 	display: none;
+}
+
+/* A thin scrollbar that stays inside the rounded corners */
+#mobile-menu {
+	scrollbar-width: thin;
+	scrollbar-color: rgb(255 255 255 / 25%) transparent;
+}
+
+#mobile-menu::-webkit-scrollbar {
+	width: 6px;
+}
+
+#mobile-menu::-webkit-scrollbar-track {
+	margin: 0.75rem 0;
+	background: transparent;
+}
+
+#mobile-menu::-webkit-scrollbar-thumb {
+	border-radius: 3px;
+	background: rgb(255 255 255 / 25%);
+}
+
+/* Column mode: next to the column of buttons on the left (like the chat), not over it */
+body.toolbar-column #mobile-menu {
+	top: calc(env(safe-area-inset-top, 0px) + 0.5rem);
+	left: calc(env(safe-area-inset-left, 0px) + 44px + 1rem + 0.5rem);
+	width: auto;
+	right: calc(env(safe-area-inset-right, 0px) + 0.5rem);
+	max-width: 22rem;
+	max-height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px) - 1rem);
 }
 
 .mobile-menu-header {
@@ -621,7 +705,7 @@ body.toolbar-idle #mobile-toolbar button {
 /* Move buttons mode */
 body.touch-editing #touch-controls {
 	display: block !important;
-	z-index: 60;
+	z-index: 63;
 }
 
 body.touch-editing #touch-dpad,
@@ -636,9 +720,10 @@ body.touch-editing .touch-dragging {
 	outline-style: solid !important;
 }
 
-/* While editing the top bar shows every button at full opacity, even in "hide everything" mode */
+/* While editing the top bar shows every button at full opacity, even in "hide everything" mode.
+   The buttons are over the edit bar, so one moved behind it can still be picked up. */
 body.touch-editing #mobile-toolbar {
-	z-index: 61;
+	z-index: 63;
 }
 
 body.touch-editing #mobile-toolbar > button {
@@ -673,6 +758,55 @@ body.touch-editing #mobile-toolbar > button {
 
 #touch-edit-bar[hidden] {
 	display: none;
+}
+
+/* While snapping, a line shows when the dragged button lines up with another one */
+.touch-snap-guide {
+	position: absolute;
+	z-index: 62;
+	pointer-events: none;
+	background: rgb(90 200 255 / 80%);
+}
+
+.touch-snap-guide[hidden] {
+	display: none;
+}
+
+.touch-snap-guide-x {
+	top: 0;
+	bottom: 0;
+	width: 1px;
+	transform: translateX(-0.5px);
+}
+
+.touch-snap-guide-y {
+	left: 0;
+	right: 0;
+	height: 1px;
+	transform: translateY(-0.5px);
+}
+
+#touch-edit-bar .touch-edit-snap {
+	flex-basis: 100%;
+	justify-content: center;
+	gap: 0.75rem;
+}
+
+/* Snap to grid: the grid shows while moving buttons. Centred on the screen; each line is
+   where a button's centre can land. */
+body.touch-editing.touch-snap #mobile-stage::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 59;
+	pointer-events: none;
+	--touch-grid-line: rgb(255 214 90 / 22%);
+	background-image:
+		linear-gradient(to right, transparent calc(50% - 0.5px), var(--touch-grid-line) calc(50% - 0.5px), var(--touch-grid-line) calc(50% + 0.5px), transparent calc(50% + 0.5px)),
+		linear-gradient(to bottom, transparent calc(50% - 0.5px), var(--touch-grid-line) calc(50% - 0.5px), var(--touch-grid-line) calc(50% + 0.5px), transparent calc(50% + 0.5px));
+	background-size: var(--touch-grid-cell, 26px) var(--touch-grid-cell, 26px);
+	/* Starts at the top bar's first button: see updateGrid in mobile-game.js */
+	background-position: var(--touch-grid-x, 17px) var(--touch-grid-y, 17px);
 }
 
 #touch-edit-bar div {
