@@ -1,5 +1,3 @@
-import { loadXYZ } from "./xyz-loader.js";
-import { loadPNG } from "./png-loader.js";
 import { SPRITES_PER_PAGE } from "./config.js";
 import { t } from "./i18n.js";
 import { loadItem, saveItem, removeItem } from "./storage.js";
@@ -9,7 +7,13 @@ import {
 	removeSpriteFavorite
 } from "./api-sprite-favorites.js";
 import { fetchCustomCharsets } from "./api-customcharsets.js";
-import { loadCharsetCatalog, loadCharsetImage, findSheet, foldSheetName } from "./charset-catalog.js";
+import {
+	loadCharsetCatalog,
+	loadCharsetImage,
+	loadCharsetImageUrl,
+	findSheet,
+	foldSheetName
+} from "./charset-catalog.js";
 import { createShareButton } from "./sprite-share.js";
 
 const SPRITE_CATEGORY_KEY = "sprite-picker-category";
@@ -29,16 +33,7 @@ function findEmptySlots(url) {
     let promise = emptySlotCache.get(url);
     if (!promise) {
         promise = (async () => {
-            let source;
-            if (/\.xyz(?:$|[?#])/i.test(url)) {
-                source = await loadXYZ(url);
-            } else if (/\.png(?:$|[?#])/i.test(url)) {
-                source = await loadPNG(url);
-            } else {
-                source = new Image();
-                source.src = url;
-                await source.decode();
-            }
+            const source = await loadCharsetImageUrl(url);
             const width = source.width;
             const height = source.height;
             const blockWidth = width / 4;
@@ -115,21 +110,7 @@ export async function createAnimatedSprite(
         autoSpin = true
     } = options;
 
-    let sheet;
-
-    if (/\.xyz(?:$|[?#])/i.test(spriteFile)) {
-        sheet = await loadXYZ(spriteFile);
-    } else if (/\.png(?:$|[?#])/i.test(spriteFile)) {
-        sheet = await loadPNG(spriteFile);
-    } else {
-        sheet = new Image();
-        sheet.src = spriteFile;
-
-        await new Promise((resolve, reject) => {
-            sheet.onload = resolve;
-            sheet.onerror = reject;
-        });
-    }
+    const sheet = await loadCharsetImageUrl(spriteFile);
 
     const sheetWidth = sheet.width;
     const sheetHeight = sheet.height;

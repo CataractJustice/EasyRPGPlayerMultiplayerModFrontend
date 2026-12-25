@@ -81,6 +81,68 @@ export function charsetUrl(gameId, filename) {
 	return `/games/${encodeURIComponent(gameId)}/CharSet/${encodeURIComponent(filename)}`;
 }
 
+export const MIN_CHARSET_WIDTH = 288;
+export const MIN_CHARSET_HEIGHT = 256;
+
+/**
+ * Whether a charset sheet name, filename, or URL starts with "$".
+ * Dollar-prefixed sheets use special sizing and must not be padded.
+ */
+export function isDollarCharset(nameOrUrl) {
+	const path = String(nameOrUrl ?? "").split(/[?#]/)[0];
+	const segment = path.split("/").pop() ?? "";
+	let decoded = segment;
+	try {
+		decoded = decodeURIComponent(segment);
+	} catch {
+		// Keep raw segment if percent-encoding is malformed.
+	}
+	return decoded.startsWith("$");
+}
+
+/**
+ * Pads a charset image with transparent space up to 288x256 when either
+ * dimension is smaller, unless the sheet starts with "$".
+ */
+export function padCharsetSheet(source, nameOrUrl = "") {
+	if (!source || isDollarCharset(nameOrUrl)) {
+		return source;
+	}
+	const width = source.width;
+	const height = source.height;
+	if (!width || !height || (width >= MIN_CHARSET_WIDTH && height >= MIN_CHARSET_HEIGHT)) {
+		return source;
+	}
+	const canvas = document.createElement("canvas");
+	canvas.width = Math.max(width, MIN_CHARSET_WIDTH);
+	canvas.height = Math.max(height, MIN_CHARSET_HEIGHT);
+	const ctx = canvas.getContext("2d");
+	ctx.clearRect(0, 0, canvas.width, canvas.height);
+	ctx.drawImage(source, 0, 0);
+	return canvas;
+}
+
+/**
+ * Loads a charset image from a URL and pads non-"$" sheets smaller than 288x256.
+ */
+export async function loadCharsetImageUrl(url) {
+	const lower = String(url).split(/[?#]/)[0].toLowerCase();
+	let source;
+	if (lower.endsWith(".xyz")) {
+		source = await loadXYZ(url);
+	} else if (lower.endsWith(".png")) {
+		source = await loadPNG(url);
+	} else {
+		source = await new Promise((resolve, reject) => {
+			const image = new Image();
+			image.onload = () => resolve(image);
+			image.onerror = reject;
+			image.src = url;
+		});
+	}
+	return padCharsetSheet(source, url);
+}
+
 const images = new Map();
 
 /**
@@ -92,18 +154,7 @@ export function loadCharsetImage(gameId, filename, { cache = true } = {}) {
 	const key = `${gameId}/${filename}`;
 	let promise = images.get(key);
 	if (!promise) {
-		const url = charsetUrl(gameId, filename);
-		const lower = filename.toLowerCase();
-		promise = lower.endsWith(".xyz")
-			? loadXYZ(url)
-			: lower.endsWith(".png")
-				? loadPNG(url)
-				: new Promise((resolve, reject) => {
-					const image = new Image();
-					image.onload = () => resolve(image);
-					image.onerror = reject;
-					image.src = url;
-				});
+		promise = loadCharsetImageUrl(charsetUrl(gameId, filename));
 		if (cache) {
 			// A failed load can be tried again later
 			promise.catch(() => images.delete(key));
