@@ -14,8 +14,8 @@ test("player iframe URL enables EasyRPG extensions and preserves search paramete
 		assert.equal(playerUrl.pathname, "/easyrpg-player.html");
 		assert.equal(playerUrl.searchParams.get("lang"), "fr");
 		assert.equal(playerUrl.searchParams.get("game"), "new-game");
-		assert.equal(playerUrl.searchParams.has("--patch-easyrpg"), true);
-		assert.equal(playerUrl.searchParams.get("--patch-easyrpg"), "");
+		assert.equal(playerUrl.searchParams.has("patch-easyrpg"), true);
+		assert.equal(playerUrl.searchParams.get("patch-easyrpg"), "");
 	} finally {
 		if (originalWindow) {
 			Object.defineProperty(globalThis, "window", originalWindow);
