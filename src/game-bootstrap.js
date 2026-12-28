@@ -410,7 +410,11 @@ const trackedPlayers = new Set();
 		const actions = document.createElement("span");
 		actions.className = "player-actions";
 
-		if (!isSelf && currentFriendsMode === "friends" && friend.online && friend.gameId === gameId) {
+		// A friend can be playing several games at once (gameIds); older servers send only gameId
+		const friendInThisGame = Array.isArray(friend.gameIds)
+			? friend.gameIds.includes(gameId)
+			: friend.gameId === gameId;
+		if (!isSelf && currentFriendsMode === "friends" && friend.online && friendInThisGame) {
 			actions.append(makeTeleportButton(friend.id));
 		}
 
