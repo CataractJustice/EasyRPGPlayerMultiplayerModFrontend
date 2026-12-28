@@ -17,6 +17,7 @@
 	<link rel="stylesheet" href="/styles/frame-editor.css">
 	<link rel="stylesheet" href="/styles/sheet-picker.css">
 	<link rel="stylesheet" href="/styles/sprite-overrides.css">
+	<link rel="stylesheet" href="/styles/sprite-guide.css">
 	<link rel="stylesheet" href="/styles/screenshots.css">
 	<link rel="stylesheet" href="/styles/system.css">
 	<link rel="stylesheet" href="/styles/toggle-button.css">
@@ -459,6 +460,11 @@
 
         <div class="sprite-header">
             <h2 id="sprite-title" data-i18n="sprite.title">Choose Your Character</h2>
+            <!-- Guide for the tab that is open (sprite-guide.js) -->
+            <button id="sprite-guide-button" type="button" class="sprite-guide-button"
+                    aria-expanded="false" aria-controls="sprite-guide"
+                    data-i18n-title="guide.button" data-i18n-aria-label="guide.button"
+                    title="How this tab works" aria-label="How this tab works">?</button>
             <button id="sprite-close" type="button"
                     aria-label="Close"
                     data-i18n-aria-label="account.close">&times;</button>
@@ -628,6 +634,9 @@
             </div>
         </section>
         </div>
+
+        <!-- The guide of the open tab, shown instead of its content (sprite-guide.js) -->
+        <section id="sprite-guide" class="sprite-guide" aria-live="polite" hidden></section>
 
         <div class="sprite-footer">
             <div class="sprite-footer-left">

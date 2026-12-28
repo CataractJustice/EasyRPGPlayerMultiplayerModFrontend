@@ -296,6 +296,8 @@ export class SpritePickerController {
     #frameSetTick = 0;
     // The Sprite Overrides tab: {open(), close(), panel} (see setOverridesTab)
     #overridesTab = null;
+    // The "?" guide of the open tab: {close()} (see setGuide)
+    #guide = null;
 
     /**
      * @param {Object} elements - DOM element references.
@@ -545,6 +547,7 @@ export class SpritePickerController {
 
     close() {
         this.#elements.modal.hidden = true;
+        this.#guide?.close();
         this.#cleanup();
         if (this.#category === "overrides") {
             this.#overridesTab?.close();
@@ -555,6 +558,20 @@ export class SpritePickerController {
      * The Sprite Overrides tab. Its panel takes the place of the grid while the tab is open.
      * @param {{open: Function, close: Function, panel: HTMLElement}} tab
      */
+    /** The tab that is open: "all", "favorites", "custom", "frames" or "overrides". */
+    get category() {
+        return this.#category;
+    }
+
+    /**
+     * The "?" guide: it explains one tab, so it closes when another tab is picked
+     * or the window closes.
+     * @param {{close: Function}} guide
+     */
+    setGuide(guide) {
+        this.#guide = guide;
+    }
+
     setOverridesTab(tab) {
         this.#overridesTab = tab;
     }
@@ -1493,6 +1510,7 @@ export class SpritePickerController {
     }
 
     #setCategory(category) {
+        this.#guide?.close();
         const leavingOverrides = this.#category === "overrides" && category !== "overrides";
         this.#category = category;
         saveItem(SPRITE_CATEGORY_KEY, category);

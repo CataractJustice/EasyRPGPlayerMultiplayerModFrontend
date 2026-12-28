@@ -23,6 +23,7 @@ import { PLAYER_LIST_REFRESH_MS } from "./config.js";
 import { AuthController } from "./auth/index.js";
 import { SaveDialogController } from "./save-dialog.js";
 import { SpritePickerController } from "./sprites.js";
+import { SpriteGuide } from "./sprite-guide.js";
 import { SpriteFrameEditor } from "./sprite-frame-editor.js";
 import { FrameSetStore } from "./frame-sets.js";
 import { SpriteOverridesController } from "./sprite-overrides.js";
@@ -882,6 +883,13 @@ const trackedPlayers = new Set();
 		disable: () => frameEditor.disable(),
 		isActive: set => frameEditor.isActive(set)
 	});
+
+	// The "?" guide of the sprite window, for the tab that is open
+	spritePicker.setGuide(new SpriteGuide({
+		button: document.getElementById("sprite-guide-button"),
+		panel: document.getElementById("sprite-guide"),
+		dialog: document.querySelector("#sprite-modal .sprite-dialog")
+	}, () => spritePicker.category));
 
 	const frameEditor = new SpriteFrameEditor({
 		modal: document.getElementById("frames-modal"),
