@@ -37,6 +37,31 @@ export async function fetchPlayerCounts(game = null) {
 }
 
 /**
+ * Fetch historical total player counts for the given time period.
+ *
+ * @param {'2h'|'24h'|'1w'} [period="24h"]
+ * @returns {Promise<{period: string, bucketMs: number, average: number, points: Array<{t: number, count: number, avg: number}>}>}
+ */
+export async function fetchPlayerCountHistory(period = "24h") {
+	const base = getApiBaseUrl();
+	const query = `?period=${encodeURIComponent(period)}`;
+	const url = !base || base === "/"
+		? `/api/players/history${query}`
+		: `${base.replace(/\/$/, "")}/api/players/history${query}`;
+
+	const response = await fetch(url, {
+		method: "GET",
+		headers: { Accept: "application/json" }
+	});
+
+	if (!response.ok) {
+		throw new Error(`Server returned ${response.status}`);
+	}
+
+	return response.json();
+}
+
+/**
  * Fetch the list of players for a given scope.
  *
  * @param {'game'|'map'} scope - "game" for every player in the game, "map" for

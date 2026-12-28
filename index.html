@@ -42,8 +42,54 @@
 
 		<div class="picker-summary" id="picker-summary">
 			<div class="picker-summary-item">
-				<span class="picker-summary-label" data-i18n="picker.totalPlayers">Total players:</span>
-				<span class="picker-summary-value" id="total-players">—</span>
+				<div class="picker-summary-header">
+					<div class="picker-summary-count">
+						<span class="picker-summary-label" data-i18n="picker.totalPlayers">Total players:</span>
+						<span class="picker-summary-value" id="total-players">—</span>
+					</div>
+					<button
+						type="button"
+						class="picker-graph-toggle"
+						id="player-graph-toggle"
+						aria-expanded="false"
+						aria-controls="player-graph-panel"
+						aria-label="Show player count graph"
+						title="Show player count graph"
+						data-i18n-aria-label="picker.graph.toggleOpen"
+						data-i18n-title="picker.graph.toggleOpen"
+					>
+						<svg class="picker-graph-toggle-icon" viewBox="0 0 16 16" aria-hidden="true">
+							<path d="M2.5 2.5V13.5H13.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+							<path d="M4.5 10.5L7.5 7.5L9.5 9L13 4.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+						</svg>
+					</button>
+				</div>
+				<div class="picker-graph-panel" id="player-graph-panel" inert>
+					<div class="picker-graph-panel-inner">
+						<div class="picker-graph-toolbar">
+							<div class="picker-graph-periods" id="player-graph-periods" role="group" aria-label="Time period" data-i18n-aria-label="picker.graph.periodLabel">
+								<button type="button" class="picker-graph-period" data-period="2h" aria-pressed="false" data-i18n="picker.graph.period2h">2 hours</button>
+								<button type="button" class="picker-graph-period active" data-period="24h" aria-pressed="true" data-i18n="picker.graph.period24h">24 hours</button>
+								<button type="button" class="picker-graph-period" data-period="1w" aria-pressed="false" data-i18n="picker.graph.period1w">1 week</button>
+							</div>
+						</div>
+						<div class="picker-graph-container" id="player-graph-container">
+							<svg class="picker-graph-svg" id="player-graph-svg" viewBox="0 0 880 140" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Player count graph" data-i18n-aria-label="picker.graph.ariaLabel"></svg>
+							<div class="picker-graph-empty" id="player-graph-empty" hidden data-i18n="picker.graph.empty">No history yet</div>
+						</div>
+						<div class="picker-graph-legend" id="player-graph-legend">
+							<span class="picker-graph-legend-item">
+								<span class="picker-graph-legend-swatch picker-graph-legend-swatch--count" aria-hidden="true"></span>
+								<span data-i18n="picker.graph.legendPlayers">Players</span>
+							</span>
+							<span class="picker-graph-legend-item">
+								<span class="picker-graph-legend-swatch picker-graph-legend-swatch--avg" aria-hidden="true"></span>
+								<span data-i18n="picker.graph.legendAverage">Average</span>
+								<span class="picker-graph-legend-avg-value" id="player-graph-avg"></span>
+							</span>
+						</div>
+					</div>
+				</div>
 			</div>
 		</div>
 
