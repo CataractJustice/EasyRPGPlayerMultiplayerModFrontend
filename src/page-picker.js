@@ -3,7 +3,11 @@ import { fetchPlayerCountHistory, fetchPlayerCounts } from "./api-players.js";
 import { PLAYER_COUNT_REFRESH_MS } from "./config.js";
 import { initI18n, t } from "./i18n.js";
 import { setupLanguageSelector } from "./language-selector.js";
-import { renderPlayerCountGraph } from "./player-count-graph.js";
+import {
+	findNearestGraphPoint,
+	formatTooltipTimestamp,
+	renderPlayerCountGraph
+} from "./player-count-graph.js";
 
 /**
  * Entry point for the game selection page.
@@ -19,7 +23,10 @@ export async function initPickerPage() {
 	const totalPlayersElement = document.getElementById("total-players");
 	const errorElement = document.getElementById("picker-error");
 	const graphSvg = document.getElementById("player-graph-svg");
+	const graphContainer = document.getElementById("player-graph-container");
+	const graphTooltip = document.getElementById("player-graph-tooltip");
 	const graphEmpty = document.getElementById("player-graph-empty");
+	const graphLegendAvg = document.getElementById("player-graph-legend-avg");
 	const graphAvg = document.getElementById("player-graph-avg");
 	const graphToggle = document.getElementById("player-graph-toggle");
 	const graphPanel = document.getElementById("player-graph-panel");
@@ -31,6 +38,7 @@ export async function initPickerPage() {
 
 	let selectedPeriod = "24h";
 	let isGraphOpen = false;
+	let currentGraphModel = null;
 
 	function showError(message) {
 		errorElement.textContent = message;
@@ -105,14 +113,85 @@ export async function initPickerPage() {
 		}
 	}
 
+	function hideTooltip() {
+		if (graphTooltip) {
+			graphTooltip.hidden = true;
+		}
+		const hoverGroup = graphSvg?.querySelector(".picker-graph-hover");
+		if (hoverGroup) {
+			hoverGroup.setAttribute("visibility", "hidden");
+		}
+	}
+
+	function showTooltipForPoint(point) {
+		if (!graphTooltip || !graphContainer || !graphSvg || !currentGraphModel?.hasData || !point) {
+			hideTooltip();
+			return;
+		}
+
+		const hoverGroup = graphSvg.querySelector(".picker-graph-hover");
+		if (hoverGroup) {
+			hoverGroup.setAttribute("visibility", "visible");
+			const line = hoverGroup.querySelector(".picker-graph-hover-line");
+			if (line) {
+				line.setAttribute("x1", String(point.x));
+				line.setAttribute("x2", String(point.x));
+			}
+			const countDot = hoverGroup.querySelector(".picker-graph-hover-dot--count");
+			if (countDot) {
+				countDot.setAttribute("cx", String(point.x));
+				countDot.setAttribute("cy", String(point.yCount));
+			}
+			const avgDot = hoverGroup.querySelector(".picker-graph-hover-dot--avg");
+			if (avgDot && point.yAvg !== null) {
+				avgDot.setAttribute("cx", String(point.x));
+				avgDot.setAttribute("cy", String(point.yAvg));
+			}
+		}
+
+		const timeEl = document.createElement("div");
+		timeEl.className = "picker-graph-tooltip-time";
+		timeEl.textContent = formatTooltipTimestamp(point.t, selectedPeriod);
+
+		const playersEl = document.createElement("div");
+		playersEl.className = "picker-graph-tooltip-row";
+		playersEl.textContent = `${t("picker.graph.legendPlayers")}: ${point.count}`;
+
+		const children = [timeEl, playersEl];
+		if (typeof point.avg === "number") {
+			const avgEl = document.createElement("div");
+			avgEl.className = "picker-graph-tooltip-row picker-graph-tooltip-row--avg";
+			avgEl.textContent = `${t("picker.graph.legendAverage")}: ${point.avg}`;
+			children.push(avgEl);
+		}
+
+		graphTooltip.replaceChildren(...children);
+		graphTooltip.hidden = false;
+
+		const containerRect = graphContainer.getBoundingClientRect();
+		const tooltipWidth = graphTooltip.offsetWidth;
+		const pxX = (point.x / currentGraphModel.width) * containerRect.width;
+		const clampedLeft = Math.max(
+			0,
+			Math.min(containerRect.width - tooltipWidth, pxX - tooltipWidth / 2)
+		);
+		graphTooltip.style.left = `${clampedLeft}px`;
+	}
+
 	function renderHistory(history) {
 		if (!graphSvg) return;
-		const hasData = renderPlayerCountGraph(graphSvg, history, selectedPeriod);
+		hideTooltip();
+		currentGraphModel = renderPlayerCountGraph(graphSvg, history, selectedPeriod);
 		if (graphEmpty) {
-			graphEmpty.hidden = hasData;
+			graphEmpty.hidden = currentGraphModel.hasData;
+		}
+		if (graphLegendAvg) {
+			graphLegendAvg.hidden = !currentGraphModel.hasAverage;
 		}
 		if (graphAvg) {
-			graphAvg.textContent = hasData && typeof history?.average === "number"
+			graphAvg.textContent = currentGraphModel.hasData &&
+				currentGraphModel.hasAverage &&
+				typeof history?.average === "number"
 				? `(${history.average.toFixed(1)})`
 				: "";
 		}
@@ -129,6 +208,9 @@ export async function initPickerPage() {
 
 	function setGraphOpen(open) {
 		isGraphOpen = open;
+		if (!open) {
+			hideTooltip();
+		}
 		if (graphPanel) {
 			graphPanel.classList.toggle("is-open", open);
 			graphPanel.inert = !open;
@@ -149,6 +231,18 @@ export async function initPickerPage() {
 				refreshHistory();
 			}
 		});
+	}
+
+	if (graphSvg) {
+		graphSvg.addEventListener("pointermove", (event) => {
+			if (!currentGraphModel?.hasData) return;
+			const rect = graphSvg.getBoundingClientRect();
+			if (rect.width <= 0) return;
+			const svgX = ((event.clientX - rect.left) / rect.width) * currentGraphModel.width;
+			const nearest = findNearestGraphPoint(currentGraphModel, svgX);
+			showTooltipForPoint(nearest);
+		});
+		graphSvg.addEventListener("pointerleave", hideTooltip);
 	}
 
 	if (periodContainer) {

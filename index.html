@@ -75,6 +75,7 @@
 						</div>
 						<div class="picker-graph-container" id="player-graph-container">
 							<svg class="picker-graph-svg" id="player-graph-svg" viewBox="0 0 880 140" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Player count graph" data-i18n-aria-label="picker.graph.ariaLabel"></svg>
+							<div class="picker-graph-tooltip" id="player-graph-tooltip" hidden></div>
 							<div class="picker-graph-empty" id="player-graph-empty" hidden data-i18n="picker.graph.empty">No history yet</div>
 						</div>
 						<div class="picker-graph-legend" id="player-graph-legend">
@@ -82,7 +83,7 @@
 								<span class="picker-graph-legend-swatch picker-graph-legend-swatch--count" aria-hidden="true"></span>
 								<span data-i18n="picker.graph.legendPlayers">Players</span>
 							</span>
-							<span class="picker-graph-legend-item">
+							<span class="picker-graph-legend-item" id="player-graph-legend-avg">
 								<span class="picker-graph-legend-swatch picker-graph-legend-swatch--avg" aria-hidden="true"></span>
 								<span data-i18n="picker.graph.legendAverage">Average</span>
 								<span class="picker-graph-legend-avg-value" id="player-graph-avg"></span>

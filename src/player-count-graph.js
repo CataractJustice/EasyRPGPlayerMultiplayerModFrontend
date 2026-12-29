@@ -23,6 +23,38 @@ export function formatAxisTimestamp(timestampMs, period) {
 	return `${hours}:${minutes}`;
 }
 
+/**
+ * Format a timestamp for the hover tooltip.
+ *
+ * @param {number} timestampMs
+ * @param {'2h'|'24h'|'1w'} period
+ * @returns {string}
+ */
+export function formatTooltipTimestamp(timestampMs, period) {
+	const date = new Date(timestampMs);
+	if (period === "1w") {
+		return date.toLocaleString(undefined, {
+			weekday: "short",
+			month: "numeric",
+			day: "numeric",
+			hour: "2-digit",
+			minute: "2-digit"
+		});
+	}
+	if (period === "24h") {
+		return date.toLocaleString(undefined, {
+			month: "numeric",
+			day: "numeric",
+			hour: "2-digit",
+			minute: "2-digit"
+		});
+	}
+	return date.toLocaleTimeString(undefined, {
+		hour: "2-digit",
+		minute: "2-digit"
+	});
+}
+
 function computeNiceMax(rawMax) {
 	if (!Number.isFinite(rawMax) || rawMax <= 1) return 2;
 	if (rawMax <= 5) return Math.ceil(rawMax);
@@ -41,7 +73,7 @@ function computeNiceMax(rawMax) {
 /**
  * Build pure SVG path and axis geometry from player count history points.
  *
- * @param {Array<{t: number, count: number, avg: number}>} points
+ * @param {Array<{t: number, count: number, avg?: number|null}>} points
  * @param {'2h'|'24h'|'1w'} period
  * @param {{width?: number, height?: number, padding?: {top: number, right: number, bottom: number, left: number}}} [options]
  */
@@ -53,11 +85,13 @@ export function buildGraphModel(points, period = "24h", options = {}) {
 	if (!Array.isArray(points) || points.length === 0) {
 		return {
 			hasData: false,
+			hasAverage: false,
 			width,
 			height,
 			countPath: "",
 			avgPath: "",
 			areaPath: "",
+			coords: [],
 			yTicks: [],
 			xTicks: [],
 			maxVal: 0
@@ -68,9 +102,14 @@ export function buildGraphModel(points, period = "24h", options = {}) {
 	const plotHeight = Math.max(1, height - padding.top - padding.bottom);
 	const baseY = padding.top + plotHeight;
 
+	const hasAverage = points.some((p) => typeof p.avg === "number" && Number.isFinite(p.avg));
+
 	let rawMax = 0;
 	for (const point of points) {
-		rawMax = Math.max(rawMax, Number(point.count) || 0, Number(point.avg) || 0);
+		rawMax = Math.max(rawMax, Number(point.count) || 0);
+		if (hasAverage && typeof point.avg === "number" && Number.isFinite(point.avg)) {
+			rawMax = Math.max(rawMax, point.avg);
+		}
 	}
 	const maxVal = computeNiceMax(rawMax);
 
@@ -93,29 +132,42 @@ export function buildGraphModel(points, period = "24h", options = {}) {
 		return baseY - (clamped / maxVal) * plotHeight;
 	};
 
-	const coords = points.map((point, index) => ({
-		x: Number(toX(point.t, index).toFixed(2)),
-		yCount: Number(toY(point.count).toFixed(2)),
-		yAvg: Number(toY(point.avg).toFixed(2))
-	}));
+	const coords = points.map((point, index) => {
+		const avgVal = hasAverage && typeof point.avg === "number" && Number.isFinite(point.avg)
+			? point.avg
+			: null;
+		return {
+			t: point.t,
+			count: Number(point.count) || 0,
+			avg: avgVal,
+			x: Number(toX(point.t, index).toFixed(2)),
+			yCount: Number(toY(point.count).toFixed(2)),
+			yAvg: avgVal !== null ? Number(toY(avgVal).toFixed(2)) : null
+		};
+	});
 
 	let countPath;
-	let avgPath;
+	let avgPath = "";
 	let areaPath;
 
 	if (coords.length === 1) {
 		const xLeft = padding.left;
 		const xRight = padding.left + plotWidth;
 		countPath = `M ${xLeft} ${coords[0].yCount} L ${xRight} ${coords[0].yCount}`;
-		avgPath = `M ${xLeft} ${coords[0].yAvg} L ${xRight} ${coords[0].yAvg}`;
+		if (hasAverage && coords[0].yAvg !== null) {
+			avgPath = `M ${xLeft} ${coords[0].yAvg} L ${xRight} ${coords[0].yAvg}`;
+		}
 		areaPath = `${countPath} L ${xRight} ${baseY} L ${xLeft} ${baseY} Z`;
 	} else {
 		countPath = coords
 			.map((c, i) => `${i === 0 ? "M" : "L"} ${c.x} ${c.yCount}`)
 			.join(" ");
-		avgPath = coords
-			.map((c, i) => `${i === 0 ? "M" : "L"} ${c.x} ${c.yAvg}`)
-			.join(" ");
+		if (hasAverage) {
+			avgPath = coords
+				.filter((c) => c.yAvg !== null)
+				.map((c, i) => `${i === 0 ? "M" : "L"} ${c.x} ${c.yAvg}`)
+				.join(" ");
+		}
 		areaPath = `${countPath} L ${coords[coords.length - 1].x} ${baseY} L ${coords[0].x} ${baseY} Z`;
 	}
 
@@ -134,6 +186,7 @@ export function buildGraphModel(points, period = "24h", options = {}) {
 
 	return {
 		hasData: true,
+		hasAverage,
 		width,
 		height,
 		padding,
@@ -143,10 +196,34 @@ export function buildGraphModel(points, period = "24h", options = {}) {
 		countPath,
 		avgPath,
 		areaPath,
+		coords,
 		yTicks,
 		xTicks,
 		maxVal
 	};
+}
+
+/**
+ * Find the nearest data point in the graph model for a given SVG X coordinate.
+ *
+ * @param {ReturnType<typeof buildGraphModel>} model
+ * @param {number} svgX
+ */
+export function findNearestGraphPoint(model, svgX) {
+	if (!model?.hasData || !Array.isArray(model.coords) || model.coords.length === 0) {
+		return null;
+	}
+	let nearest = model.coords[0];
+	let bestDist = Math.abs(nearest.x - svgX);
+	for (let i = 1; i < model.coords.length; i += 1) {
+		const candidate = model.coords[i];
+		const dist = Math.abs(candidate.x - svgX);
+		if (dist < bestDist) {
+			bestDist = dist;
+			nearest = candidate;
+		}
+	}
+	return nearest;
 }
 
 function createSvgElement(tag, attrs = {}) {
@@ -158,21 +235,21 @@ function createSvgElement(tag, attrs = {}) {
 }
 
 /**
- * Render the player count graph into an SVG element.
+ * Render the player count graph into an SVG element and return the computed model.
  *
  * @param {SVGSVGElement} svg
  * @param {{period?: string, points?: Array}} history
  * @param {'2h'|'24h'|'1w'} period
  */
 export function renderPlayerCountGraph(svg, history, period) {
-	if (!svg) return false;
-
 	const points = Array.isArray(history?.points) ? history.points : [];
 	const model = buildGraphModel(points, period);
+	if (!svg) return model;
+
 	svg.replaceChildren();
 
 	if (!model.hasData) {
-		return false;
+		return model;
 	}
 
 	svg.setAttribute("viewBox", `0 0 ${model.width} ${model.height}`);
@@ -190,11 +267,6 @@ export function renderPlayerCountGraph(svg, history, period) {
 	const area = createSvgElement("path", {
 		class: "picker-graph-area",
 		d: model.areaPath
-	});
-
-	const avgLine = createSvgElement("path", {
-		class: "picker-graph-line-avg",
-		d: model.avgPath
 	});
 
 	const countLine = createSvgElement("path", {
@@ -225,6 +297,39 @@ export function renderPlayerCountGraph(svg, history, period) {
 		axesGroup.appendChild(label);
 	}
 
-	svg.append(gridGroup, area, avgLine, countLine, axesGroup);
-	return true;
+	const hoverGroup = createSvgElement("g", { class: "picker-graph-hover" });
+	hoverGroup.setAttribute("visibility", "hidden");
+	hoverGroup.appendChild(createSvgElement("line", {
+		class: "picker-graph-hover-line",
+		x1: 0,
+		y1: model.padding.top,
+		x2: 0,
+		y2: model.baseY
+	}));
+	if (model.hasAverage) {
+		hoverGroup.appendChild(createSvgElement("circle", {
+			class: "picker-graph-hover-dot picker-graph-hover-dot--avg",
+			cx: 0,
+			cy: 0,
+			r: 3
+		}));
+	}
+	hoverGroup.appendChild(createSvgElement("circle", {
+		class: "picker-graph-hover-dot picker-graph-hover-dot--count",
+		cx: 0,
+		cy: 0,
+		r: 3.5
+	}));
+
+	if (model.hasAverage && model.avgPath) {
+		const avgLine = createSvgElement("path", {
+			class: "picker-graph-line-avg",
+			d: model.avgPath
+		});
+		svg.append(gridGroup, area, avgLine, countLine, axesGroup, hoverGroup);
+	} else {
+		svg.append(gridGroup, area, countLine, axesGroup, hoverGroup);
+	}
+
+	return model;
 }
