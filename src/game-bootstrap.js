@@ -846,13 +846,10 @@ const trackedPlayers = new Set();
 
 	const saveDialog = new SaveDialogController({
 		dialog: document.getElementById("saveFileDialog"),
-		uploadForm: document.getElementById("uploadSaveForm"),
-		downloadForm: document.getElementById("downloadSaveForm"),
-		uploadFile: document.getElementById("uploadSaveFile"),
-		uploadSlot: document.getElementById("uploadSaveSlot"),
-		downloadSlot: document.getElementById("downloadSaveSlot"),
-		status: document.getElementById("saveFileStatus")
-	});
+		list: document.getElementById("saveFileList"),
+		status: document.getElementById("saveFileStatus"),
+		fileInput: document.getElementById("saveFileInput")
+	}, () => document.getElementById("Player")?.contentWindow?.easyrpgPlayer?.FS ?? null);
 
 	// The saved frame sets and sprite overrides are kept in the player's account too: they are sent
 	// and fetched once the account is known (see auth.init below)

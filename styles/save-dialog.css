@@ -1,6 +1,6 @@
 .save-dialog {
-	width: min(90%, 420px);
-	max-width: 420px;
+	width: min(92%, 640px);
+	max-width: 640px;
 	max-height: 90vh;
 
 	margin: auto;
@@ -13,6 +13,7 @@
 	border-radius: var(--radius-xl);
 
 	box-shadow: var(--shadow-dialog);
+	overflow: hidden;
 }
 
 .save-dialog::backdrop {
@@ -27,8 +28,9 @@ html.light .save-dialog::backdrop {
 	display: flex;
 	flex-direction: column;
 
-	max-height: 90vh;
-	overflow-y: auto;
+	max-height: calc(90vh - 2px);
+	/* Only the list of files scrolls: the title, hint and status stay */
+	overflow: hidden;
 
 	margin: 0;
 	padding: 0;
@@ -82,136 +84,130 @@ html.light .save-dialog::backdrop {
 	background: var(--color-bg-input);
 }
 
-.save-form {
-	display: flex;
-	flex-direction: column;
-	gap: var(--space-xl);
-
-	width: 100%;
-
+.save-dialog__hint {
 	margin: 0;
-	padding: var(--space-2xl);
-
-	background: var(--color-bg-panel);
-}
-
-.save-form h3 {
-	margin: 0 0 var(--space-sm);
-	font-size: var(--font-size-xl);
-	font-weight: 600;
-	color: var(--color-text-info);
-}
-
-.save-form label {
-	margin: 0;
-
+	padding: var(--space-lg) var(--space-xl) 0;
 	color: var(--color-text-secondary);
 	font-size: var(--font-size-md);
-	font-weight: 600;
 }
 
-.save-form select,
-.save-form input[type="file"] {
-	width: 100%;
-	min-width: 0;
-	height: 36px;
-
+/* The files: one window per slot, like the game's file screen */
+.save-files {
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+	flex: 1;
+	min-height: 0;
 	margin: 0;
-	padding: 0 var(--space-lg);
+	padding: var(--space-xl);
+	overflow-y: auto;
+}
 
-	background: var(--color-bg-input);
+.save-file {
+	position: relative;
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 12px;
+	flex-shrink: 0;
+	min-height: 64px;
+	padding: 10px 12px;
 	border: 1px solid var(--color-border-default);
 	border-radius: var(--radius-md);
-	outline: none;
-
-	color: var(--color-text-primary);
-	font-family: var(--font-family-base);
-	font-size: var(--font-size-lg);
-}
-
-.save-form input[type="file"] {
-	height: auto;
-	min-height: 36px;
-	padding: var(--space-md) var(--space-lg);
-}
-
-.save-form select:focus,
-.save-form input[type="file"]:focus {
-	border-color: var(--color-border-accent);
-}
-
-.save-form select:disabled,
-.save-form input[type="file"]:disabled {
-	background: var(--color-bg-input-disabled);
-	color: var(--color-text-dim);
-	cursor: not-allowed;
-}
-
-.save-form select option {
 	background: var(--color-bg-input);
 	color: var(--color-text-primary);
+	font-size: 14px;
+	line-height: 1.3;
 }
 
-.save-form input[type="file"]::file-selector-button {
-	margin: -2px var(--space-lg) -2px calc(-1 * var(--space-lg));
-	padding: 5px var(--space-lg);
-
-	background: var(--color-bg-button);
-	border: none;
-	border-radius: var(--radius-sm) 0 0 var(--radius-sm);
-
-	color: var(--color-text-primary);
-	font-size: var(--font-size-md);
-	cursor: pointer;
+/* An empty file: dim, like the game's disabled text */
+.save-file.is-empty .save-file__name {
+	opacity: 0.5;
 }
 
-.save-form input[type="file"]::file-selector-button:hover {
-	background: var(--color-bg-button-hover);
+.save-file.is-drop-target {
+	outline: 2px dashed var(--color-border-accent);
+	outline-offset: 2px;
 }
 
-.save-button {
-	width: 100%;
-	height: 36px;
-	flex-shrink: 0;
+.save-file__info {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+}
 
-	margin: var(--space-sm) 0 0;
-	padding: 0 var(--space-xl);
+.save-file__name,
+.save-file__hero {
+	font-weight: 700;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
 
-	background: var(--color-bg-button);
-	border: none;
+.save-file__stats {
+	display: flex;
+	gap: 14px;
+}
+
+.save-file__date,
+.save-file__note {
+	color: var(--color-text-muted);
+	font-size: 12px;
+}
+
+.save-file__actions {
+	display: flex;
+	gap: 6px;
+	justify-content: flex-end;
+}
+
+.save-dialog .save-file__button {
+	display: inline-flex;
+	align-items: center;
+	gap: 5px;
+	min-height: 30px;
+	padding: 0 10px;
+	border: 1px solid var(--color-border-default);
 	border-radius: var(--radius-md);
-
+	background: var(--color-bg-button);
 	color: var(--color-text-primary);
-	font-size: var(--font-size-lg);
-	font-weight: 600;
-
+	font-family: inherit;
+	font-size: 12px;
+	white-space: nowrap;
 	cursor: pointer;
 }
 
-.save-button:hover {
+.save-dialog .save-file__button:hover {
 	background: var(--color-bg-button-hover);
 }
 
-.save-button:active {
-	background: var(--color-bg-button-active);
+.save-dialog .save-file__button.is-danger {
+	border-color: #ff8a65;
 }
 
-.save-button:disabled {
-	background: var(--color-bg-button-disabled);
-	color: var(--color-text-dim);
-	cursor: not-allowed;
+.save-file__button svg {
+	width: 14px;
+	height: 14px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
 }
 
-.save-dialog hr {
-	width: 100%;
-	height: 1px;
-	flex-shrink: 0;
+.save-file__confirm {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 6px;
+}
 
-	margin: 0;
-	padding: 0;
-
-	background: var(--color-border-default);
-	border: none;
+.save-file__question {
+	font-size: 13px;
+	font-weight: 600;
 }
 
 .save-dialog__status {
@@ -234,14 +230,13 @@ html.light .save-dialog::backdrop {
 	display: none;
 }
 
-.save-dialog button:focus-visible,
-.save-dialog input:focus-visible,
-.save-dialog select:focus-visible {
+.save-dialog button:focus-visible {
 	outline: 1px solid var(--color-border-accent);
 	outline-offset: 1px;
 }
 
-@media (max-width: 480px) {
+/* Phones: the buttons under the name */
+@media (max-width: 560px) {
 	.save-dialog {
 		width: calc(100% - var(--space-3xl));
 		max-width: none;
@@ -250,14 +245,20 @@ html.light .save-dialog::backdrop {
 	}
 
 	.save-dialog__content {
-		max-height: 90vh;
+		max-height: calc(90vh - 2px);
 	}
 
 	.save-dialog__header {
 		border-radius: var(--radius-md) var(--radius-md) 0 0;
 	}
 
-	.save-form {
-		padding: var(--space-xl);
+	.save-file {
+		grid-template-columns: minmax(0, 1fr) auto;
+	}
+
+	.save-file__actions {
+		grid-column: 1 / -1;
+		justify-content: flex-start;
+		flex-wrap: wrap;
 	}
 }
