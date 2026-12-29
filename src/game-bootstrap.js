@@ -61,6 +61,7 @@ import { updateAccountInfoDialog } from "./account-info.js";
 import { setupBeforeUnloadGuard, reloadPage, startPlaytimeTracker } from "./game-lifecycle.js";
 import { initI18n, t, applyTranslations, onLanguageChange, getLanguage, setLanguage } from "./i18n.js";
 import { setupLanguageSelector } from "./language-selector.js";
+import { setupVolumeControl } from "./volume-control.js";
 
 export function isIntegratedChatMode() {
 	const params = new URLSearchParams(window.location.search);
@@ -1063,6 +1064,21 @@ const trackedPlayers = new Set();
 		playerScaleIncrease.addEventListener("click", () => changePlayerScale(1));
 		onLanguageChange(updatePlayerScaleControl);
 	}
+
+	setupVolumeControl(
+		{
+			master: document.getElementById("volume-master"),
+			bgm: document.getElementById("volume-bgm"),
+			sfx: document.getElementById("volume-sfx")
+		},
+		{
+			master: document.getElementById("volume-master-value"),
+			bgm: document.getElementById("volume-bgm-value"),
+			sfx: document.getElementById("volume-sfx-value")
+		},
+		() => playerFrame.contentWindow?.easyrpgPlayer ?? null,
+		window.EasyRPGMultiplayer
+	);
 
 	const setConnection = window.EasyRPGMultiplayer.setConnection.bind(window.EasyRPGMultiplayer);
 	window.EasyRPGMultiplayer.setConnection = (connected) => {

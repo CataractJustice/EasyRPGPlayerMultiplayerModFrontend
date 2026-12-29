@@ -301,6 +301,21 @@
 				<span id="player-scale-value" class="player-scale-control__value" aria-live="polite">2x</span>
 				<button id="player-scale-increase" class="player-scale-control__step" type="button" aria-label="Bigger" data-i18n-aria-label="game.playerScale.increase">+</button>
 			</div>
+			<label class="volume-control">
+				<span class="volume-control__label" data-i18n="game.volume.master">Master volume</span>
+				<input id="volume-master" class="volume-control__slider" type="range" min="0" max="100" step="1" value="100">
+				<span id="volume-master-value" class="volume-control__value">100</span>
+			</label>
+			<label class="volume-control">
+				<span class="volume-control__label" data-i18n="game.volume.bgm">BGM volume</span>
+				<input id="volume-bgm" class="volume-control__slider" type="range" min="0" max="100" step="1" value="100">
+				<span id="volume-bgm-value" class="volume-control__value">100</span>
+			</label>
+			<label class="volume-control">
+				<span class="volume-control__label" data-i18n="game.volume.sfx">SFX volume</span>
+				<input id="volume-sfx" class="volume-control__slider" type="range" min="0" max="100" step="1" value="100">
+				<span id="volume-sfx-value" class="volume-control__value">100</span>
+			</label>
 			<a id="mobile-version-link" href="/mobile-game.html" data-i18n="game.mobileVersion" role="menuitem">Mobile version</a>
 		</div>
 	</footer>
@@ -735,7 +750,7 @@
 			});
 			menu.addEventListener("click", (e) => {
 				// The player scale − / + can be pressed several times in a row: keep the menu open
-				if (e.target.closest(".player-scale-control")) return;
+				if (e.target.closest(".player-scale-control, .volume-control")) return;
 				menu.hidden = true;
 				toggle.setAttribute("aria-expanded", "false");
 			});
