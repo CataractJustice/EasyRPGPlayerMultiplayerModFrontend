@@ -169,6 +169,7 @@ export async function initGamePage() {
 		chatAttachment: document.getElementById("chat-attachment"),
 		chatAttachmentImage: document.getElementById("chat-attachment-image"),
 		chatAttachmentRemove: document.getElementById("chat-attachment-remove"),
+		jumpToPresent: document.getElementById("chat-jump-present"),
 	}, (message, isGlobal) => {
 		forwardChatMessage(playerFrame, message, auth.username, isGlobal);
 	}, {
@@ -1183,7 +1184,9 @@ function makePlayerNameElement(entry) {
 			},
 		});
 		whenPlayerReady(playerFrame, chatFocus.onPlayerReady);
-		chat.showIntroductionMessagesIfEnabled();
+		void chat.loadInitialHistory(gameId).finally(() => {
+			chat.showIntroductionMessagesIfEnabled();
+		});
 	}
 
 	auth.init().then(() => {

@@ -12,9 +12,13 @@ import { fetchUsernameById } from "./api-users.js";
 import { handleChatCommand, showIntroductionMessagesIfEnabled as showEnabledIntroductionMessages } from "./commands/index.js";
 import { SHARE_MESSAGE_REGEX, renderShareMessage, shareMessageText } from "./sprite-share.js";
 import { parseCaptureMessage, formatOutgoingMessage } from "./capture-message.js";
+import { fetchGlobalChatHistory } from "./api-chat.js";
+import { ChatHistoryStore } from "./chat-history.js";
 
 // Pixels the message log scrolls per Up/Down key press in the chat input
 const ARROW_SCROLL_STEP = 40;
+const SCROLL_LOAD_THRESHOLD = 120;
+const JUMP_BUTTON_THRESHOLD = 80;
 
 export { parseCaptureMessage, formatOutgoingMessage };
 
@@ -72,6 +76,11 @@ export class ChatController {
 	#onToggleMuteAuthor = null;
 	#getUsernameById = null;
 	#attachedCapture = null;
+	#history = new ChatHistoryStore();
+	#historyGameId = null;
+	#historyInitPromise = null;
+	#isLoadingOlder = false;
+	#isLoadingNewer = false;
 
 	/** Optional observers, used to mirror the chat into the in-game (integrated) chat */
 	onMessageDisplayed = null;
@@ -150,6 +159,10 @@ export class ChatController {
 		this.#elements.chatAttachmentRemove?.addEventListener("click", () => {
 			this.clearAttachedScreenshot();
 			this.focusInput();
+		});
+		this.#elements.chatMessages?.addEventListener("scroll", () => this.#onMessagesScroll(), { passive: true });
+		this.#elements.jumpToPresent?.addEventListener("click", () => {
+			void this.jumpToPresent();
 		});
 
 		this.#updateScopeButton();
@@ -384,9 +397,227 @@ export class ChatController {
 		return fallback;
 	}
 
+	/**
+	 * Load the initial page of persistent global chat history for a game.
+	 *
+	 * @param {string} gameId
+	 * @returns {Promise<void>}
+	 */
+	loadInitialHistory(gameId) {
+		this.#historyGameId = gameId;
+		this.#historyInitPromise = (async () => {
+			try {
+				const { messages, hasMore } = await fetchGlobalChatHistory(gameId, { limit: 50 });
+				const added = this.#history.prependHistory(messages, hasMore);
+				if (added.length === 0) {
+					return;
+				}
+				const windowEntries = this.#history.resetWindowToPresent();
+				const built = await Promise.all(windowEntries.map((entry) => this.#buildEntryElement(entry)));
+				const fragment = document.createDocumentFragment();
+				for (const item of built) {
+					if (item?.element) {
+						fragment.appendChild(item.element);
+					}
+					if (item?.displayInfo) {
+						this.onMessageDisplayed?.(item.displayInfo);
+					}
+				}
+				this.#elements.chatMessages.replaceChildren(fragment);
+				this.#refreshVisibility();
+				this.#scroller.scrollToBottom();
+				this.#updateJumpButton();
+			} catch (error) {
+				console.warn("Could not load global chat history:", error);
+			}
+		})();
+		return this.#historyInitPromise;
+	}
+
+	async jumpToPresent() {
+		const entries = this.#history.resetWindowToPresent();
+		const built = await Promise.all(entries.map((entry) => this.#buildEntryElement(entry)));
+		const fragment = document.createDocumentFragment();
+		for (const item of built) {
+			if (item?.element) {
+				fragment.appendChild(item.element);
+			}
+		}
+		this.#elements.chatMessages.replaceChildren(fragment);
+		this.#refreshVisibility();
+		this.#scroller.scrollToBottom();
+		this.#updateJumpButton();
+	}
+
+	#updateJumpButton() {
+		const btn = this.#elements.jumpToPresent;
+		const container = this.#elements.chatMessages;
+		if (!btn || !container) {
+			return;
+		}
+		const distanceFromBottom = container.scrollHeight - container.scrollTop - container.clientHeight;
+		const shouldShow = !this.#history.isAtPresentWindow || distanceFromBottom > JUMP_BUTTON_THRESHOLD;
+		btn.hidden = !shouldShow;
+	}
+
+	#onMessagesScroll() {
+		const container = this.#elements.chatMessages;
+		if (!container) {
+			return;
+		}
+		this.#updateJumpButton();
+
+		const distanceFromBottom = container.scrollHeight - container.scrollTop - container.clientHeight;
+		if (container.scrollTop <= SCROLL_LOAD_THRESHOLD) {
+			void this.#loadOlderMessages();
+		} else if (distanceFromBottom <= SCROLL_LOAD_THRESHOLD && this.#history.hasNewerCached) {
+			void this.#loadNewerMessages();
+		}
+	}
+
+	async #loadOlderMessages() {
+		if (this.#isLoadingOlder) {
+			return;
+		}
+		const container = this.#elements.chatMessages;
+		if (!container) {
+			return;
+		}
+
+		this.#isLoadingOlder = true;
+		try {
+			let batch = this.#history.takeOlderBatch();
+			if (!batch && this.#history.hasMoreFromServer && this.#historyGameId) {
+				const { messages, hasMore } = await fetchGlobalChatHistory(this.#historyGameId, {
+					before: this.#history.oldestServerId,
+					limit: 50,
+				});
+				this.#history.prependHistory(messages, hasMore);
+				batch = this.#history.takeOlderBatch();
+			}
+			if (!batch || batch.items.length === 0) {
+				return;
+			}
+
+			const built = await Promise.all(batch.items.map((entry) => this.#buildEntryElement(entry)));
+			const fragment = document.createDocumentFragment();
+			for (const item of built) {
+				if (item?.element) {
+					fragment.appendChild(item.element);
+				}
+			}
+
+			const prevScrollHeight = container.scrollHeight;
+			const prevScrollTop = container.scrollTop;
+			container.prepend(fragment);
+			this.#refreshVisibility();
+			// Adjust scrollTop immediately after prepend so the viewport stays anchored.
+			container.scrollTop = prevScrollTop + (container.scrollHeight - prevScrollHeight);
+
+			for (let i = 0; i < batch.trimBottomCount; i++) {
+				container.lastElementChild?.remove();
+			}
+			this.#updateJumpButton();
+		} catch (error) {
+			console.warn("Could not load older chat messages:", error);
+		} finally {
+			this.#isLoadingOlder = false;
+		}
+	}
+
+	async #loadNewerMessages() {
+		if (this.#isLoadingNewer) {
+			return;
+		}
+		const container = this.#elements.chatMessages;
+		if (!container) {
+			return;
+		}
+
+		this.#isLoadingNewer = true;
+		try {
+			const batch = this.#history.takeNewerBatch();
+			if (!batch || batch.items.length === 0) {
+				return;
+			}
+
+			const built = await Promise.all(batch.items.map((entry) => this.#buildEntryElement(entry)));
+			const fragment = document.createDocumentFragment();
+			for (const item of built) {
+				if (item?.element) {
+					fragment.appendChild(item.element);
+				}
+			}
+
+			container.append(fragment);
+			this.#refreshVisibility();
+
+			if (batch.trimTopCount > 0) {
+				const prevScrollHeight = container.scrollHeight;
+				for (let i = 0; i < batch.trimTopCount; i++) {
+					container.firstElementChild?.remove();
+				}
+				const removedHeight = prevScrollHeight - container.scrollHeight;
+				container.scrollTop = Math.max(0, container.scrollTop - removedHeight);
+			}
+			this.#updateJumpButton();
+		} finally {
+			this.#isLoadingNewer = false;
+		}
+	}
+
+	async #buildEntryElement(entry) {
+		if (!entry) {
+			return null;
+		}
+		if (entry.kind === "system") {
+			return {
+				element: this.#buildSystemElement(entry),
+				displayInfo: { author: "[info]", message: entry.message, isGlobal: false },
+			};
+		}
+		return this.#buildChatElement(entry.data);
+	}
+
 	async receiveMessage(data) {
 		if (!data || typeof data.message !== "string") {
 			return;
+		}
+		if (this.#historyInitPromise) {
+			await this.#historyInitPromise;
+		}
+
+		const normalizedData = {
+			...data,
+			createdAt: data.createdAt ?? Date.now(),
+		};
+		const built = await this.#buildChatElement(normalizedData);
+		if (!built) {
+			return;
+		}
+
+		const wasAtPresent = this.#history.isAtPresentWindow;
+		const follow = wasAtPresent && this.#scroller.isAtBottom();
+		this.#history.appendEntry({ kind: "chat", data: normalizedData });
+		this.onMessageDisplayed?.(built.displayInfo);
+
+		if (wasAtPresent) {
+			const { trimTopCount } = this.#history.advanceLiveWindow();
+			this.#elements.chatMessages.appendChild(built.element);
+			for (let i = 0; i < trimTopCount; i++) {
+				this.#elements.chatMessages.firstElementChild?.remove();
+			}
+			this.#refreshVisibility();
+			if (follow) {
+				this.#scroller.scrollToBottom();
+			}
+		}
+		this.#updateJumpButton();
+	}
+
+	async #buildChatElement(data) {
+		if (!data || typeof data.message !== "string") {
+			return null;
 		}
 
 		const isGlobal = !!data.isGlobal;
@@ -457,7 +688,7 @@ export class ChatController {
 			metaElement.append(mapElement);
 		}
 
-		const received = new Date();
+		const received = new Date(data.createdAt ?? Date.now());
 		const timeElement = document.createElement("time");
 		timeElement.className = "message-time";
 		timeElement.dateTime = received.toISOString();
@@ -550,20 +781,15 @@ export class ChatController {
 		}
 
 		messageElement.append(metaElement, textElement);
-		// Follow new messages, unless scrolled up to read older ones
-		const follow = this.#scroller.isAtBottom();
-		this.#elements.chatMessages.appendChild(messageElement);
-		this.onMessageDisplayed?.({
-			author: authorElement.textContent,
-			message: shareMatch ? shareMessageText(data.message) : data.message,
-			isGlobal,
-			isPersonal
-		});
-
-		this.#refreshVisibility();
-		if (follow) {
-			this.#scroller.scrollToBottom();
-		}
+		return {
+			element: messageElement,
+			displayInfo: {
+				author: authorElement.textContent,
+				message: shareMatch ? shareMessageText(data.message) : data.message,
+				isGlobal,
+				isPersonal
+			},
+		};
 	}
 
 	/**
@@ -689,8 +915,34 @@ export class ChatController {
 	}
 
 	clearMessages() {
+		this.#history.clear();
 		this.#elements.chatMessages.replaceChildren();
+		this.#updateJumpButton();
 		this.onMessagesCleared?.();
+	}
+
+	#buildSystemElement(entry) {
+		const messageElement = document.createElement("div");
+		messageElement.className = "chat-message chat-message--system";
+		messageElement.dataset.system = "true";
+
+		const metaElement = document.createElement("div");
+		metaElement.className = "message-meta";
+
+		const received = new Date(entry.createdAt ?? Date.now());
+		const timeElement = document.createElement("time");
+		timeElement.className = "message-time";
+		timeElement.dateTime = received.toISOString();
+		timeElement.textContent = received.toLocaleTimeString([], {
+			hour: "2-digit",
+			minute: "2-digit"
+		});
+		timeElement.title = received.toLocaleString();
+		metaElement.textContent = entry.message;
+		metaElement.append(timeElement);
+
+		messageElement.append(metaElement);
+		return messageElement;
 	}
 
 	/**
@@ -707,35 +959,30 @@ export class ChatController {
 			return;
 		}
 
-		const messageElement = document.createElement("div");
-		messageElement.className = "chat-message chat-message--system";
-		messageElement.dataset.system = "true";
+		const entry = {
+			kind: "system",
+			message,
+			createdAt: Date.now(),
+		};
+		const messageElement = this.#buildSystemElement(entry);
 
-		const metaElement = document.createElement("div");
-		metaElement.className = "message-meta";
-
-		const received = new Date();
-		const timeElement = document.createElement("time");
-		timeElement.className = "message-time";
-		timeElement.dateTime = received.toISOString();
-		timeElement.textContent = received.toLocaleTimeString([], {
-			hour: "2-digit",
-			minute: "2-digit"
-		});
-		timeElement.title = received.toLocaleString();
-		metaElement.textContent = message;
-		metaElement.append(timeElement);
-
-		messageElement.append(metaElement);
-		// Follow new messages, unless scrolled up to read older ones
-		const follow = this.#scroller.isAtBottom();
-		this.#elements.chatMessages.appendChild(messageElement);
+		const wasAtPresent = this.#history.isAtPresentWindow;
+		const follow = wasAtPresent && this.#scroller.isAtBottom();
+		this.#history.appendEntry(entry);
 		this.onMessageDisplayed?.({ author: "[info]", message, isGlobal: false });
 
-		this.#refreshVisibility();
-		if (follow) {
-			this.#scroller.scrollToBottom();
+		if (wasAtPresent) {
+			const { trimTopCount } = this.#history.advanceLiveWindow();
+			this.#elements.chatMessages.appendChild(messageElement);
+			for (let i = 0; i < trimTopCount; i++) {
+				this.#elements.chatMessages.firstElementChild?.remove();
+			}
+			this.#refreshVisibility();
+			if (follow) {
+				this.#scroller.scrollToBottom();
+			}
 		}
+		this.#updateJumpButton();
 	}
 
 	showIntroductionMessagesIfEnabled() {
