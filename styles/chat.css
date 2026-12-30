@@ -1182,6 +1182,12 @@
 	align-self: center;
 }
 
+a.player-entry-name {
+	cursor: pointer;
+	color: var(--color-text-primary);
+	text-decoration: underline;
+}
+
 .player-action {
 	padding: 1px var(--space-xs);
 	font-size: var(--font-size-xs);

@@ -279,12 +279,30 @@ const trackedPlayers = new Set();
 		return button;
 	}
 
-	function makeBadge(accountType) {
-		const badge = document.createElement("span");
-		badge.className = `player-badge ${accountType === "registered" ? "player-badge--auth" : "player-badge--guest"}`;
-		badge.textContent = accountTypeLabel(accountType);
-		return badge;
+function makeBadge(accountType) {
+	const badge = document.createElement("span");
+	badge.className = `player-badge ${accountType === "registered" ? "player-badge--auth" : "player-badge--guest"}`;
+	badge.textContent = accountTypeLabel(accountType);
+	return badge;
+}
+
+function makePlayerNameElement(entry) {
+	const id = String(entry.id ?? "");
+	if (id.startsWith("conn-")) {
+		// Anonymous connections have no persistent account to link to.
+		const name = document.createElement("span");
+		name.className = "player-entry-name";
+		name.textContent = playerName(entry);
+		return name;
 	}
+	const link = document.createElement("a");
+	link.className = "player-entry-name";
+	link.href = `/account/${encodeURIComponent(id)}`;
+	link.target = "_blank";
+	link.rel = "noopener noreferrer";
+	link.textContent = playerName(entry);
+	return link;
+}
 
 	function makeOnlineDot(online) {
 		const dot = document.createElement("span");
@@ -320,10 +338,7 @@ const trackedPlayers = new Set();
 
 		row.append(makeOnlineDot(true));
 
-		const name = document.createElement("span");
-		name.className = "player-entry-name";
-		name.textContent = playerName(player);
-		row.append(name, makeBadge(player.accountType));
+		row.append(makePlayerNameElement(player), makeBadge(player.accountType));
 
 		const isSelf = selfId != null && String(player.id) === String(selfId);
 		if (isSelf) {
@@ -403,10 +418,7 @@ const trackedPlayers = new Set();
 
 		row.append(makeOnlineDot(!!friend.online));
 
-		const name = document.createElement("span");
-		name.className = "player-entry-name";
-		name.textContent = playerName(friend);
-		row.append(name, makeBadge(friend.accountType));
+		row.append(makePlayerNameElement(friend), makeBadge(friend.accountType));
 
 		const isSelf = currentAccountId() != null && String(friend.id) === String(currentAccountId());
 		const actions = document.createElement("span");
@@ -502,10 +514,7 @@ const trackedPlayers = new Set();
 		row.className = "player-entry";
 		row.dataset.accountId = entry.id ?? "";
 
-		const name = document.createElement("span");
-		name.className = "player-entry-name";
-		name.textContent = playerName(entry);
-		row.append(name, makeBadge(entry.accountType));
+		row.append(makePlayerNameElement(entry), makeBadge(entry.accountType));
 
 		const actions = document.createElement("span");
 		actions.className = "player-actions";
