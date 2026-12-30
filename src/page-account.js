@@ -86,6 +86,130 @@ function renderRows(rows) {
 	}
 }
 
+const EDIT_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 17.25V21h3.75L17.81 9.94l-3.75-3.75L3 17.25zM20.71 7.04c.39-.39.39-1.02 0-1.41l-2.34-2.34c-.39-.39-1.02-.39-1.41 0l-1.83 1.83 3.75 3.75 1.83-1.83c.39-.39.39-1.02 0-1.41l-2.34-2.34z"/></svg>';
+
+function setupUsernameEdit({ username, errorEl }) {
+	const title = document.getElementById("profile-title");
+	const dialog = document.getElementById("username-confirm-dialog");
+	const dialogMessage = document.getElementById("username-confirm-message");
+	const dialogNotice = document.getElementById("username-confirm-notice");
+	const dialogOk = document.getElementById("username-confirm-ok");
+	const dialogCancel = document.getElementById("username-confirm-cancel");
+	if (!title || !dialog) return;
+
+	let current = username || "";
+
+	const errorP = document.createElement("p");
+	errorP.className = "form-error";
+	errorP.role = "alert";
+	errorP.style.margin = "var(--space-xs) 0 0";
+	errorP.style.fontSize = "var(--font-size-sm)";
+	errorP.style.color = "var(--color-error, #d9534f)";
+
+	const input = document.createElement("input");
+	input.type = "text";
+	input.className = "form-input";
+	input.value = current;
+	input.hidden = true;
+
+	const changeBtn = document.createElement("button");
+		changeBtn.type = "button";
+		changeBtn.className = "btn btn--primary btn--sm";
+		changeBtn.textContent = t("account.btn.change");
+		changeBtn.hidden = true;
+
+		const cancelBtn = document.createElement("button");
+		cancelBtn.type = "button";
+		cancelBtn.className = "btn btn--secondary btn--sm";
+		cancelBtn.textContent = t("login.cancel");
+		cancelBtn.hidden = true;
+
+	const actions = document.createElement("span");
+	actions.className = "profile-username-edit";
+	actions.append(input, changeBtn, cancelBtn);
+
+	const pencil = document.createElement("button");
+	pencil.type = "button";
+	pencil.className = "pencil";
+	pencil.title = t("account.changeLogin");
+	pencil.innerHTML = EDIT_SVG;
+
+	function openEdit() {
+		title.hidden = true;
+		pencil.hidden = true;
+		input.value = current;
+		input.hidden = false;
+		input.focus();
+		input.select();
+		changeBtn.hidden = false;
+		cancelBtn.hidden = false;
+		actions.hidden = false;
+		errorP.textContent = "";
+	}
+
+	function closeEdit() {
+		title.hidden = false;
+		pencil.hidden = false;
+		input.hidden = true;
+		changeBtn.hidden = true;
+		cancelBtn.hidden = true;
+		actions.hidden = true;
+		errorP.textContent = "";
+	}
+
+	pencil.addEventListener("click", openEdit);
+
+	cancelBtn.addEventListener("click", closeEdit);
+
+	changeBtn.addEventListener("click", async () => {
+		const newName = input.value.trim();
+		errorP.textContent = "";
+		if (!newName) {
+			errorP.textContent = t("account.usernameRequired");
+			return;
+		}
+		if (newName === current) {
+			closeEdit();
+			return;
+		}
+		dialogMessage.textContent = t("account.usernameConfirm", { username: newName });
+		dialogNotice.textContent = t("account.usernameNotice");
+		const commit = async () => {
+			dialog.close();
+			try {
+				const res = await fetch(`${getApiBaseUrl()}/api/account/username`, {
+					method: "POST",
+					credentials: "include",
+					headers: { "Content-Type": "application/json" },
+					body: JSON.stringify({ username: newName }),
+				});
+				const d = await res.json().catch(() => ({}));
+				if (!res.ok) {
+					errorP.textContent = d.error || t("account.usernameChangeFailed");
+					closeEdit();
+					return;
+				}
+				current = newName;
+				title.textContent = newName;
+				closeEdit();
+				window.location.reload();
+			} catch (e) {
+				errorP.textContent = e.message || t("account.usernameChangeFailed");
+				closeEdit();
+			}
+		};
+		dialogOk.onclick = commit;
+		dialogCancel.onclick = () => dialog.close();
+		dialog.showModal();
+	});
+
+	const wrapper = document.createElement("span");
+	wrapper.className = "profile-header-username-row";
+	const parent = title.parentElement;
+	parent.replaceChild(wrapper, title);
+	wrapper.append(title, pencil, errorP, actions);
+}
+
 function renderExplorationByGame(mapStats) {
 	const container = document.getElementById("profile-exploration");
 	if (!container) return;
@@ -278,6 +402,7 @@ export async function initAccountPage() {
 			renderAvatar(data.pfpUrl, data.username);
 			renderPlaytimeByGame(data.playtimeByGame);
 			renderExplorationByGame(data.mapStatsByGame);
+			const isOwnProfile = meRes.ok && meRes.data?.authenticated && String(meRes.data.accountId) === String(data.id);
 			renderRows([
 				{ label: t("account.label.username"), value: data.username },
 				{ label: t("account.label.accountType"), value: data.accountType === "registered" ? t("player.type.registered") : t("player.type.guest") },
@@ -285,14 +410,14 @@ export async function initAccountPage() {
 				{ label: data.scoreName || t("account.score"), value: Number(data.score) || 0, score: true }
 			]);
 
-			const isOwnProfile = meRes.ok && meRes.data?.authenticated && String(meRes.data.accountId) === String(data.id);
 			const friendsLink = document.getElementById("profile-friends-link");
 			if (friendsLink) {
 				friendsLink.href = isOwnProfile ? "/friends" : `/friends/${encodeURIComponent(data.id)}`;
 			}
 			loadProfileFriends(data.id);
 
-			if (isOwnProfile) {
+			if (isOwnProfile && data.accountType !== "guest") {
+				setupUsernameEdit({ username: data.username, errorEl });
 				setupPfpControls({
 					accountId: data.id,
 					username: data.username,
@@ -330,7 +455,7 @@ export async function initAccountPage() {
 		loadProfileFriends(data.accountId);
 
 		const rows = [
-			{ label: t("account.label.username"), value: data.username },
+			{ label: t("account.label.username"), value: data.username, editable: true },
 			{ label: t("account.label.accountType"), value: data.accountType === "registered" ? t("player.type.registered") : t("player.type.guest") },
 			{ label: t("account.label.accountId"), value: data.accountId },
 			{ label: t("account.label.totalPlaytime"), value: formatPlaytime(data.playtimeTotal) },
@@ -343,6 +468,9 @@ export async function initAccountPage() {
 		}
 
 		renderRows(rows);
+		if (data.accountType !== "guest") {
+			setupUsernameEdit({ username: data.username, errorEl });
+		}
 		setupPfpControls({
 			accountId: data.accountId,
 			username: data.username,

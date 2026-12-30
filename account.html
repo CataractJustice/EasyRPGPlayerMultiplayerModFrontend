@@ -66,6 +66,16 @@
 				<p id="profile-social-error" class="form-error" role="status" aria-live="polite"></p>
 			</section>
 			<p id="profile-error" class="form-error" role="alert" aria-live="assertive"></p>
+			<dialog id="username-confirm-dialog" class="account-dialog">
+				<div class="account-dialog__content">
+					<p id="username-confirm-message" style="color:var(--color-text-primary);margin-bottom:var(--space-xs);"></p>
+					<p id="username-confirm-notice" style="color:var(--color-text-secondary);font-size:var(--font-size-sm);margin-top:var(--space-xs);margin-bottom:var(--space-md);"></p>
+					<div class="account-dialog__actions">
+						<button type="button" class="btn btn--secondary" id="username-confirm-cancel" data-i18n="login.cancel">Cancel</button>
+						<button type="button" class="btn btn--primary" id="username-confirm-ok" data-i18n="account.btn.change">Change</button>
+					</div>
+				</div>
+			</dialog>
 			<div class="profile-actions">
 				<a id="profile-friends-link" href="/friends" class="btn btn--secondary" data-i18n="friends.viewList">View friends</a>
 				<a href="/" class="btn btn--secondary" data-i18n="nav.games">Back to games</a>

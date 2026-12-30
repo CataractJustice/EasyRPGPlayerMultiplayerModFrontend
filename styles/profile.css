@@ -76,6 +76,36 @@
 	object-fit: contain;
 }
 
+.profile-header-username-row {
+	display: inline-flex;
+	align-items: center;
+	gap: var(--space-xs);
+	margin-left: var(--space-sm);
+}
+
+.profile-header-username-row h1 {
+	margin: 0;
+	font-size: var(--font-size-2xl);
+	color: var(--color-text-primary);
+	word-break: break-word;
+}
+
+.profile-header-username-row .pencil {
+	width: 19px;
+	height: 19px;
+	fill: var(--color-text-secondary);
+	cursor: pointer;
+	border: none;
+	background: none;
+	padding: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+.profile-header-username-row .pencil:hover {
+	fill: var(--color-link, var(--color-text-primary));
+}
+
 .profile-actions {
 	margin-top: var(--space-2xl);
 	display: flex;
