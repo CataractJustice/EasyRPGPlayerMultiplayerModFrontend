@@ -1,5 +1,5 @@
-export const DEFAULT_MAX_RENDERED_MESSAGES = 60;
-export const DEFAULT_HISTORY_BATCH_SIZE = 25;
+export const DEFAULT_MAX_RENDERED_MESSAGES = 300;
+export const DEFAULT_HISTORY_BATCH_SIZE = 50;
 
 /**
  * In-memory cache and sliding DOM window manager for chat messages.
