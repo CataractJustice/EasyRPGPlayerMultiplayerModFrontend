@@ -15,6 +15,12 @@ export const STORAGE_KEY_AUTH_TOKEN = "easyrpg_auth_token";
 export const STORAGE_KEY_RECENT_EMOJIS = "easyrpg_recent_emojis";
 
 /**
+ * Whether profile pictures are shown next to chat messages.
+ * Off by default; persisted so the choice survives a reload.
+ */
+export const STORAGE_KEY_CHAT_PFP = "easyrpg_chat_show_pfp";
+
+/**
  * Player display scale (1x-5x). 1x = 320x240, default 2x = 640x480.
  * The choice is persisted in localStorage.
  */

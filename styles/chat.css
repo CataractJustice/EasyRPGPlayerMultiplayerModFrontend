@@ -345,8 +345,9 @@
 
 .chat-message {
 	display: flex;
-	flex-direction: column;
-	gap: var(--space-xs);
+	flex-direction: row;
+	align-items: flex-start;
+	gap: var(--space-md);
 
 	padding: var(--space-sm) var(--space-md);
 
@@ -359,6 +360,13 @@
 
 	font-size: var(--font-size-lg);
 	line-height: 1.35;
+}
+
+.message-body {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-xs);
+	min-width: 0;
 }
 
 .chat-message--global {
@@ -390,6 +398,16 @@
 .chat-message .message-author {
 	color: var(--color-text-info);
 	font-weight: bold;
+}
+
+.chat-message .message-pfp {
+	width: 42px;
+	height: 42px;
+	flex-shrink: 0;
+	border-radius: 50%;
+	border: 1px solid var(--color-border-default);
+	object-fit: cover;
+	background: var(--color-bg-input);
 }
 
 .chat-message .message-author:is(a) {

@@ -61,6 +61,7 @@
 	"chat.scope.title.local": "Local chat (click to switch to global, or start a message with ! to send it to global)",
 	"chat.scope.title.personal": "Personal message sent directly to you",
 	"chat.author.unknown": "Unknown",
+	"chat.pfp.show": "Show profile pictures",
 	"chat.map.wiki.title": "View {name} on the wiki",
 	"chat.capture.show": "Show screenshot",
 	"chat.capture.loading": "Loading...",

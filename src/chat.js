@@ -14,6 +14,9 @@ import { SHARE_MESSAGE_REGEX, renderShareMessage, shareMessageText } from "./spr
 import { parseCaptureMessage, formatOutgoingMessage } from "./capture-message.js";
 import { fetchGlobalChatHistory } from "./api-chat.js";
 import { ChatHistoryStore } from "./chat-history.js";
+import { loadItem, saveItem } from "./storage.js";
+import { STORAGE_KEY_CHAT_PFP } from "./config.js";
+import { resolvePfpUrl } from "./api-pfp.js";
 
 // Pixels the message log scrolls per Up/Down key press in the chat input
 const ARROW_SCROLL_STEP = 40;
@@ -81,6 +84,10 @@ export class ChatController {
 	#historyInitPromise = null;
 	#isLoadingOlder = false;
 	#isLoadingNewer = false;
+	#showPfp = loadItem(STORAGE_KEY_CHAT_PFP) === "1";
+	#pfpCache = new Map();
+	#pfpPending = new Map();
+	#messageChain = Promise.resolve();
 
 	/** Optional observers, used to mirror the chat into the in-game (integrated) chat */
 	onMessageDisplayed = null;
@@ -283,6 +290,104 @@ export class ChatController {
 		return this.#isGlobal;
 	}
 
+	get showPfp() {
+		return this.#showPfp;
+	}
+
+	/**
+	 * Toggle whether profile pictures are shown next to chat messages.
+	 * Persisted in localStorage; off by default.
+	 *
+	 * @param {boolean} show
+	 */
+	setShowPfp(show) {
+		this.#showPfp = Boolean(show);
+		saveItem(STORAGE_KEY_CHAT_PFP, this.#showPfp ? "1" : "0");
+		this.#refreshPfp();
+	}
+
+	/**
+	 * Resolve a profile picture URL for an account, caching the result so each
+	 * user is looked up at most once per session.
+	 *
+	 * @param {string|null} accountId
+	 * @returns {Promise<string|null>}
+	 */
+	async #getPfpUrl(accountId) {
+		if (!accountId) {
+			return null;
+		}
+		if (this.#pfpCache.has(accountId)) {
+			return this.#pfpCache.get(accountId) ?? null;
+		}
+		if (this.#pfpPending.has(accountId)) {
+			return this.#pfpPending.get(accountId);
+		}
+		const promise = (async () => {
+			try {
+				const user = await fetchUsernameById(accountId);
+				const url = resolvePfpUrl(user?.pfpUrl ?? null);
+				this.#pfpCache.set(accountId, url ?? null);
+				return url ?? null;
+			} catch {
+				this.#pfpCache.set(accountId, null);
+				return null;
+			}
+		})();
+		this.#pfpPending.set(accountId, promise);
+		try {
+			return await promise;
+		} finally {
+			this.#pfpPending.delete(accountId);
+		}
+	}
+
+	/**
+	 * Add or remove profile picture images on every rendered message, depending
+	 * on whether profile pictures are turned on or off.
+	 */
+	#refreshPfp() {
+		if (!this.#elements.chatMessages) {
+			return;
+		}
+		if (!this.#showPfp) {
+			for (const img of this.#elements.chatMessages.querySelectorAll(".message-pfp")) {
+				img.remove();
+			}
+			return;
+		}
+		// Add pfps to the first message of each run of consecutive messages from
+		// the same author; pfps for repeats are intentionally skipped.
+		let previousAuthorId = null;
+		for (const msg of this.#elements.chatMessages.querySelectorAll(".chat-message")) {
+			const authorId = msg.dataset.authorId || msg.dataset.accountId || null;
+			if (!authorId || msg.querySelector(".message-pfp")) {
+				previousAuthorId = authorId;
+				continue;
+			}
+			if (authorId === previousAuthorId) {
+				continue;
+			}
+			previousAuthorId = authorId;
+			void this.#getPfpUrl(authorId).then((pfpUrl) => {
+				if (!pfpUrl || msg.querySelector(".message-pfp")) {
+					return;
+				}
+				const img = document.createElement("img");
+				img.className = "message-pfp";
+				img.src = pfpUrl;
+				img.alt = "";
+				img.width = 42;
+				img.height = 42;
+				img.loading = "lazy";
+				img.onerror = () => {
+					img.hidden = true;
+				};
+				msg.prepend(img);
+			});
+		}
+	}
+
 	setModeration({ enabled, selfUsername = null, selfAccountId = null, onBan = null } = {}) {
 		this.#canModerate = !!enabled;
 		this.#selfUsername = selfUsername ?? null;
@@ -413,7 +518,7 @@ export class ChatController {
 					return;
 				}
 				const windowEntries = this.#history.resetWindowToPresent();
-				const built = await Promise.all(windowEntries.map((entry) => this.#buildEntryElement(entry)));
+				const built = await this.#buildBatch(windowEntries);
 				const fragment = document.createDocumentFragment();
 				for (const item of built) {
 					if (item?.element) {
@@ -436,7 +541,7 @@ export class ChatController {
 
 	async jumpToPresent() {
 		const entries = this.#history.resetWindowToPresent();
-		const built = await Promise.all(entries.map((entry) => this.#buildEntryElement(entry)));
+		const built = await this.#buildBatch(entries);
 		const fragment = document.createDocumentFragment();
 		for (const item of built) {
 			if (item?.element) {
@@ -499,7 +604,7 @@ export class ChatController {
 				return;
 			}
 
-			const built = await Promise.all(batch.items.map((entry) => this.#buildEntryElement(entry)));
+			const built = await this.#buildBatch(batch.items);
 			const fragment = document.createDocumentFragment();
 			for (const item of built) {
 				if (item?.element) {
@@ -541,7 +646,7 @@ export class ChatController {
 				return;
 			}
 
-			const built = await Promise.all(batch.items.map((entry) => this.#buildEntryElement(entry)));
+			const built = await this.#buildBatch(batch.items);
 			const fragment = document.createDocumentFragment();
 			for (const item of built) {
 				if (item?.element) {
@@ -566,7 +671,7 @@ export class ChatController {
 		}
 	}
 
-	async #buildEntryElement(entry) {
+	async #buildEntryElement(entry, previousAuthorId = null) {
 		if (!entry) {
 			return null;
 		}
@@ -576,13 +681,39 @@ export class ChatController {
 				displayInfo: { author: "[info]", message: entry.message, isGlobal: false },
 			};
 		}
-		return this.#buildChatElement(entry.data);
+		return this.#buildChatElement(entry.data, previousAuthorId);
+	}
+
+	/**
+	 * Build a batch of entries in order, threading the previous author id so
+	 * profile pictures only appear on the first message of a run of consecutive
+	 * messages from the same author.
+	 *
+	 * @param {object[]} entries
+	 * @returns {Promise<Array>}
+	 */
+	async #buildBatch(entries) {
+		const previousIds = [];
+		let previous = null;
+		for (const entry of entries) {
+			previousIds.push(previous);
+			previous = entry?.kind === "system"
+				? null
+				: normalizeAuthorId(entry.data?.authorId ?? entry.data?.accountId);
+		}
+		return Promise.all(entries.map((entry, i) => this.#buildEntryElement(entry, previousIds[i])));
 	}
 
 	async receiveMessage(data) {
 		if (!data || typeof data.message !== "string") {
 			return;
 		}
+		// Serialize processing so consecutive messages are always rendered in
+		// order; the previous author is known from the last rendered message.
+		this.#messageChain = this.#messageChain.then(() => this.#renderIncomingMessage(data));
+	}
+
+	async #renderIncomingMessage(data) {
 		if (this.#historyInitPromise) {
 			await this.#historyInitPromise;
 		}
@@ -591,7 +722,9 @@ export class ChatController {
 			...data,
 			createdAt: data.createdAt ?? Date.now(),
 		};
-		const built = await this.#buildChatElement(normalizedData);
+		const lastMessage = this.#elements.chatMessages?.lastElementChild;
+		const previousAuthorId = lastMessage?.dataset?.authorId || lastMessage?.dataset?.accountId || null;
+		const built = await this.#buildChatElement(normalizedData, previousAuthorId);
 		if (!built) {
 			return;
 		}
@@ -615,7 +748,7 @@ export class ChatController {
 		this.#updateJumpButton();
 	}
 
-	async #buildChatElement(data) {
+	async #buildChatElement(data, previousAuthorId = null) {
 		if (!data || typeof data.message !== "string") {
 			return null;
 		}
@@ -780,7 +913,29 @@ export class ChatController {
 			appendMessageWithEmojis(textElement, data.message, this.#emojiRegistry);
 		}
 
-		messageElement.append(metaElement, textElement);
+		// Only show a pfp on the first message of a run of consecutive messages
+		// from the same author; a message from a different author resets the run.
+		if (this.#showPfp && authorId && authorId !== previousAuthorId) {
+			const pfpUrl = await this.#getPfpUrl(authorId);
+			if (pfpUrl) {
+				const img = document.createElement("img");
+				img.className = "message-pfp";
+				img.src = pfpUrl;
+				img.alt = "";
+				img.width = 42;
+				img.height = 42;
+				img.loading = "lazy";
+				img.onerror = () => {
+					img.hidden = true;
+				};
+				messageElement.prepend(img);
+			}
+		}
+
+		const body = document.createElement("div");
+		body.className = "message-body";
+		body.append(metaElement, textElement);
+		messageElement.append(body);
 		return {
 			element: messageElement,
 			displayInfo: {

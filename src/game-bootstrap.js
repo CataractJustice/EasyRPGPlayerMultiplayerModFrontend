@@ -1112,6 +1112,14 @@ function makePlayerNameElement(entry) {
 		window.EasyRPGMultiplayer
 	);
 
+	const chatPfpToggle = document.getElementById("chat-pfp-toggle");
+	if (chatPfpToggle) {
+		chatPfpToggle.checked = chat.showPfp;
+		chatPfpToggle.addEventListener("change", () => {
+			chat.setShowPfp(chatPfpToggle.checked);
+		});
+	}
+
 	const setConnection = window.EasyRPGMultiplayer.setConnection.bind(window.EasyRPGMultiplayer);
 	window.EasyRPGMultiplayer.setConnection = (connected) => {
 		setConnection(connected);

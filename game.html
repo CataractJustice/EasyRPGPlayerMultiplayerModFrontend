@@ -340,6 +340,11 @@
 				<span id="volume-sfx-value" class="volume-control__value">100</span>
 			</label>
 			<a id="mobile-version-link" href="/mobile-game.html" data-i18n="game.mobileVersion" role="menuitem">Mobile version</a>
+			<label class="toggle-button chat-pfp-toggle" data-i18n-aria-label="chat.pfp.show" title="Show profile pictures">
+				<span class="chat-pfp-toggle__label" data-i18n="chat.pfp.show">Show profile pictures</span>
+				<input type="checkbox" id="chat-pfp-toggle" aria-label="Show profile pictures" data-i18n-aria-label="chat.pfp.show">
+				<span class="toggle-switch"></span>
+			</label>
 		</div>
 	</footer>
 
@@ -797,7 +802,7 @@
 			});
 			menu.addEventListener("click", (e) => {
 				// The player scale − / + can be pressed several times in a row: keep the menu open
-				if (e.target.closest(".player-scale-control, .volume-control")) return;
+				if (e.target.closest(".player-scale-control, .volume-control, .chat-pfp-toggle")) return;
 				menu.hidden = true;
 				toggle.setAttribute("aria-expanded", "false");
 			});
