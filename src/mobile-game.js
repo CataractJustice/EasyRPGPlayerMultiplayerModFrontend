@@ -1097,7 +1097,7 @@ function setupMobileGame() {
 			?.classList.contains("account-menu--open") ?? false;
 		const dialogOpen = gameDocument.querySelector("dialog[open]") !== null;
 		const modalOpen = [
-			...gameDocument.querySelectorAll("#sprite-modal, #frames-modal, #screenshots-modal"),
+			...gameDocument.querySelectorAll("#sprite-modal, #frames-modal, #screenshots-modal, #screenshot-preview-modal"),
 		].some((modal) => !modal.hidden);
 		document.body.classList.toggle(
 			"game-overlay-open",
@@ -1161,22 +1161,21 @@ function setupMobileGame() {
 		screenshotStatus.hidden = true;
 		screenshotStatus.textContent = "";
 		try {
-			const takeScreenshot = gamePageWindow?.EasyRPGMultiplayer?.downloadScreenshot;
-			if (typeof takeScreenshot !== "function") {
+			const openPreview = gamePageWindow?.EasyRPGMultiplayer?.openScreenshotPreview
+				?? gamePageWindow?.EasyRPGMultiplayer?.downloadScreenshot;
+			if (typeof openPreview !== "function") {
 				throw new Error(t("mobile.screenshotNotReady"));
 			}
-			await takeScreenshot();
-			screenshotStatus.textContent = t("save.status.screenshotDownloaded");
+			await openPreview();
+		} catch (error) {
+			console.error("Could not capture game screenshot:", error);
+			screenshotStatus.textContent = error instanceof Error ? error.message : String(error);
 			screenshotStatus.hidden = false;
 			screenshotStatusTimeout = window.setTimeout(() => {
 				screenshotStatus.textContent = "";
 				screenshotStatus.hidden = true;
 			}, 2500);
-		} catch (error) {
-			console.error("Could not download game screenshot:", error);
-			screenshotStatus.textContent = error instanceof Error ? error.message : String(error);
 		} finally {
-			screenshotStatus.hidden = false;
 			screenshotButton.disabled = false;
 		}
 	});
@@ -1495,7 +1494,7 @@ function setupMobileGame() {
 			});
 		}
 		for (const modal of gameDocument.querySelectorAll(
-			"#sprite-modal, #frames-modal, #screenshots-modal",
+			"#sprite-modal, #frames-modal, #screenshots-modal, #screenshot-preview-modal",
 		)) {
 			gameOverlayObserver.observe(modal, {
 				attributes: true,

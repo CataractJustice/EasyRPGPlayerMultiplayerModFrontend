@@ -32,6 +32,7 @@ import { setSpriteEmojiSource } from "./sprite-emojis.js";
 import { loadCharsetCatalog } from "./charset-catalog.js";
 import { AccountSpriteSync } from "./account-sync.js";
 import { ScreenshotsController } from "./screenshots.js";
+import { ScreenshotPreviewController } from "./screenshot-preview.js";
 import {
 	createMultiplayerApi,
 	forwardChatMessage,
@@ -50,6 +51,7 @@ import { getMapLocationsByGameId } from "./map-names.js";
 
 import { initPlayerIframe, whenPlayerReady } from "./game-player.js";
 import { 
+	captureGameScreenshot,
 	downloadGameScreenshot, 
 	createFullscreenApi, 
 	setupScreenshotButton, 
@@ -164,6 +166,9 @@ export async function initGamePage() {
 		emojiPicker: document.getElementById("emoji-picker"),
 		emojiSearch: document.getElementById("emoji-search"),
 		commandSuggestions: document.getElementById("command-suggestions"),
+		chatAttachment: document.getElementById("chat-attachment"),
+		chatAttachmentImage: document.getElementById("chat-attachment-image"),
+		chatAttachmentRemove: document.getElementById("chat-attachment-remove"),
 	}, (message, isGlobal) => {
 		forwardChatMessage(playerFrame, message, auth.username, isGlobal);
 	}, {
@@ -976,7 +981,20 @@ function makePlayerNameElement(entry) {
 		confirmImage: document.getElementById("screenshots-confirm-image"),
 		confirmOk: document.getElementById("screenshots-confirm-ok"),
 		confirmCancel: document.getElementById("screenshots-confirm-cancel")
-	}, () => playerFrame);
+	}, () => playerFrame, (captureId, imageSrc) => {
+		chat.attachScreenshot(captureId, imageSrc);
+	});
+
+	const screenshotPreview = new ScreenshotPreviewController({
+		modal: document.getElementById("screenshot-preview-modal"),
+		image: document.getElementById("screenshot-preview-image"),
+		error: document.getElementById("screenshot-preview-error"),
+		save: document.getElementById("screenshot-preview-save"),
+		send: document.getElementById("screenshot-preview-send"),
+		close: document.getElementById("screenshot-preview-close"),
+	}, (captureId, attachmentUrl) => {
+		chat.attachScreenshot(captureId, attachmentUrl, { revokeOnClear: true });
+	});
 
 	window.openSaveFileManager = (id) => saveDialog.open(id ?? gameId);
 	window.closeSaveFileManager = () => saveDialog.close();
@@ -1027,12 +1045,16 @@ function makePlayerNameElement(entry) {
 		}
 	};
 	window.EasyRPGMultiplayer.downloadScreenshot = () => downloadGameScreenshot(playerFrame, gameId);
+	window.EasyRPGMultiplayer.openScreenshotPreview = async () => {
+		const capture = await captureGameScreenshot(playerFrame, gameId);
+		screenshotPreview.open(capture);
+	};
 
 	const fullscreenApi = createFullscreenApi(gameMain);
 	window.EasyRPGMultiplayer.fullscreen = fullscreenApi;
 
 	const screenshotButton = document.getElementById("game-screenshot-button");
-	setupScreenshotButton(screenshotButton, window.EasyRPGMultiplayer.downloadScreenshot);
+	setupScreenshotButton(screenshotButton, window.EasyRPGMultiplayer.openScreenshotPreview);
 
 	const fullscreenButton = document.getElementById("game-fullscreen-button");
 	setupFullscreenButton(fullscreenButton, () => window.EasyRPGMultiplayer?.fullscreen);

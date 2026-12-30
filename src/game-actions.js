@@ -1,31 +1,11 @@
 import { saveCapture } from "./api-captures.js";
+import { t } from "./i18n.js";
 
-export async function downloadGameScreenshot(playerFrame, gameId) {
-	const canvas = playerFrame?.contentDocument?.getElementById("canvas");
-	if (!canvas || typeof canvas.toBlob !== "function" || !canvas.width || !canvas.height) {
-		throw new Error(t("error.gameCanvasNotReady"));
-	}
-
-	const blob = await new Promise((resolve, reject) => {
-		try {
-			canvas.toBlob((result) => {
-				if (result) {
-					resolve(result);
-				} else {
-					reject(new Error(t("error.screenshotNotCreated")));
-				}
-			}, "image/png");
-		} catch (error) {
-			reject(error);
-		}
-	});
-
-	const safeGameId = gameId.replace(/[^a-z0-9._-]+/gi, "-").replace(/^-+|-+$/g, "") || "game";
-	const timestamp = new Date().toISOString().replaceAll(":", "-");
+export function downloadBlob(blob, filename) {
 	const imageUrl = URL.createObjectURL(blob);
 	const link = document.createElement("a");
 	link.href = imageUrl;
-	link.download = `${safeGameId}-${timestamp}.png`;
+	link.download = filename;
 	document.body.append(link);
 	try {
 		link.click();
@@ -33,8 +13,54 @@ export async function downloadGameScreenshot(playerFrame, gameId) {
 		link.remove();
 		window.setTimeout(() => URL.revokeObjectURL(imageUrl), 1000);
 	}
+}
 
-	await captureAndUploadFrame(playerFrame, gameId);
+export async function captureGameScreenshot(playerFrame, gameId) {
+	const canvas = playerFrame?.contentDocument?.getElementById("canvas");
+	if (!canvas || typeof canvas.toBlob !== "function" || !canvas.width || !canvas.height) {
+		throw new Error(t("error.gameCanvasNotReady"));
+	}
+
+	const [blob, rawBuffer] = await Promise.all([
+		new Promise((resolve, reject) => {
+			try {
+				canvas.toBlob((result) => {
+					if (result) {
+						resolve(result);
+					} else {
+						reject(new Error(t("error.screenshotNotCreated")));
+					}
+				}, "image/png");
+			} catch (error) {
+				reject(error);
+			}
+		}),
+		createFrameCapture(playerFrame)
+			.then((res) => res.rawBuffer)
+			.catch((error) => {
+				console.warn("Frame capture unavailable:", error);
+				return null;
+			}),
+	]);
+
+	const safeGameId = String(gameId || "game").replace(/[^a-z0-9._-]+/gi, "-").replace(/^-+|-+$/g, "") || "game";
+	const timestamp = new Date().toISOString().replaceAll(":", "-");
+	return {
+		blob,
+		filename: `${safeGameId}-${timestamp}.png`,
+		rawBuffer,
+		gameId,
+	};
+}
+
+export async function downloadGameScreenshot(playerFrame, gameId) {
+	const capture = await captureGameScreenshot(playerFrame, gameId);
+	downloadBlob(capture.blob, capture.filename);
+	if (capture.rawBuffer) {
+		await uploadCapturedFrame(capture.rawBuffer, gameId).catch((error) => {
+			console.warn("Frame capture failed:", error);
+		});
+	}
 }
 
 export function createFullscreenApi(gameMain) {
@@ -160,25 +186,18 @@ export async function uploadFrameBuffer(rawBuffer, gameId) {
 	}
 }
 
-async function captureAndUploadFrame(playerFrame, gameId) {
-	try {
-		const { rawBuffer } = await createFrameCapture(playerFrame);
-
-		// Upload the capture to the server if a game is set
-		if (gameId && rawBuffer) {
-			const uploadResult = await uploadFrameBuffer(rawBuffer, gameId);
-			if (uploadResult.success) {
-				const captureId = uploadResult.filename?.replace(/\.bin$/, "");
-				if (captureId) {
-					await saveCapture(captureId, gameId);
-				}
-			} else {
-				console.warn(`Frame buffer upload failed: ${uploadResult.error}`);
-			}
-		} else {
-			console.warn("No gameId or rawBuffer, skipping upload");
-		}
-	} catch (error) {
-		console.warn("Frame capture failed:", error);
+export async function uploadCapturedFrame(rawBuffer, gameId) {
+	if (!gameId || !rawBuffer) {
+		throw new Error("Missing game or frame data");
 	}
+	const uploadResult = await uploadFrameBuffer(rawBuffer, gameId);
+	if (!uploadResult.success) {
+		throw new Error(uploadResult.error || "Upload failed");
+	}
+	const captureId = uploadResult.filename?.replace(/\.bin$/, "");
+	if (!captureId) {
+		throw new Error("Invalid capture ID returned by server");
+	}
+	await saveCapture(captureId, gameId).catch(() => {});
+	return captureId;
 }

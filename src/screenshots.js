@@ -17,6 +17,7 @@ export class ScreenshotsController {
 	#renderId = 0;
 	#elements = {};
 	#getPlayerFrame = null;
+	#onAddToChat = null;
 	#pendingDeleteId = null;
 
 	/**
@@ -28,10 +29,12 @@ export class ScreenshotsController {
 	 * @param {HTMLButtonElement} elements.next
 	 * @param {HTMLButtonElement} elements.close
 	 * @param {Function} getPlayerFrame - Returns the player iframe element.
+	 * @param {Function} [onAddToChat] - Called with (captureId, imageSrc) when adding to chat.
 	 */
-	constructor(elements, getPlayerFrame) {
+	constructor(elements, getPlayerFrame, onAddToChat = null) {
 		this.#elements = elements;
 		this.#getPlayerFrame = getPlayerFrame;
+		this.#onAddToChat = onAddToChat;
 
 		this.#elements.prev.addEventListener("click", () => this.#prevPage());
 		this.#elements.next.addEventListener("click", () => this.#nextPage());
@@ -191,7 +194,8 @@ export class ScreenshotsController {
 				chatButton.addEventListener("click", (event) => {
 					event.preventDefault();
 					event.stopPropagation();
-					this.#addToChat(capture.captureId);
+					const image = cell.querySelector(".screenshot-cell-image")?.src ?? "";
+					this.#addToChat(capture.captureId, image);
 				});
 
 				actions.append(removeButton, chatButton);
@@ -300,11 +304,15 @@ export class ScreenshotsController {
 		}
 	}
 
-	#addToChat(captureId) {
-		const chatInput = document.getElementById("chat-input");
-		if (chatInput) {
-			chatInput.value = `[${captureId}]`;
-			chatInput.focus();
+	#addToChat(captureId, imageSrc = "") {
+		if (typeof this.#onAddToChat === "function") {
+			this.#onAddToChat(captureId, imageSrc);
+		} else {
+			const chatInput = document.getElementById("chat-input");
+			if (chatInput) {
+				chatInput.value = `[${captureId}]`;
+				chatInput.focus();
+			}
 		}
 		this.close();
 	}

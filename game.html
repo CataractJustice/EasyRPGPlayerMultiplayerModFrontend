@@ -241,47 +241,61 @@
 
 			<form id="chat-form" class="chat-form" hidden>
 
-				<button
-					type="button"
-					id="chat-scope-toggle"
-					class="chat-scope-toggle"
-					aria-pressed="true"
-					title="Toggle between local and global chat"
-					data-i18n-title="game.chat.scope.toggle.title">
-					[G]
-				</button>
+				<div class="chat-form-row">
+					<button
+						type="button"
+						id="chat-scope-toggle"
+						class="chat-scope-toggle"
+						aria-pressed="true"
+						title="Toggle between local and global chat"
+						data-i18n-title="game.chat.scope.toggle.title">
+						[G]
+					</button>
 
-				<label for="chat-input" class="visually-hidden" data-i18n="game.chat.input.label">
-					Enter a message
-				</label>
+					<label for="chat-input" class="visually-hidden" data-i18n="game.chat.input.label">
+						Enter a message
+					</label>
 
-				<input
-					id="chat-input"
-					type="text"
-					placeholder="Enter message..."
-					autocomplete="off"
-					maxlength="500"
-					required
-					data-i18n-placeholder="game.chat.input.placeholder">
+					<input
+						id="chat-input"
+						type="text"
+						placeholder="Enter message..."
+						autocomplete="off"
+						maxlength="500"
+						data-i18n-placeholder="game.chat.input.placeholder">
 
-				<button
-					type="button"
-					id="chat-emoji-toggle"
-					class="chat-emoji-toggle"
-					aria-expanded="false"
-					aria-controls="emoji-picker"
-					title="Insert emoji"
-					aria-label="Insert emoji"
-					data-i18n-title="game.chat.emoji.toggle.title"
-					data-i18n-aria-label="game.chat.emoji.toggle.ariaLabel"
-					disabled>
-					<svg viewBox="0 0 24 24" aria-hidden="true">
-						<circle cx="12" cy="12" r="9" />
-						<circle cx="9" cy="10" r="1" fill="currentColor" stroke="none" />
-						<circle cx="15" cy="10" r="1" fill="currentColor" stroke="none" />
-						<path d="M8.5 14.5a4.5 4.5 0 0 0 7 0" />
-					</svg>
-				</button>
+					<button
+						type="button"
+						id="chat-emoji-toggle"
+						class="chat-emoji-toggle"
+						aria-expanded="false"
+						aria-controls="emoji-picker"
+						title="Insert emoji"
+						aria-label="Insert emoji"
+						data-i18n-title="game.chat.emoji.toggle.title"
+						data-i18n-aria-label="game.chat.emoji.toggle.ariaLabel"
+						disabled>
+						<svg viewBox="0 0 24 24" aria-hidden="true">
+							<circle cx="12" cy="12" r="9" />
+							<circle cx="9" cy="10" r="1" fill="currentColor" stroke="none" />
+							<circle cx="15" cy="10" r="1" fill="currentColor" stroke="none" />
+							<path d="M8.5 14.5a4.5 4.5 0 0 0 7 0" />
+						</svg>
+					</button>
+				</div>
+
+				<div id="chat-attachment" class="chat-attachment" hidden>
+					<img id="chat-attachment-image" class="chat-attachment-image" alt="">
+					<span class="chat-attachment-label" data-i18n="chat.attachment.screenshot">Screenshot attached</span>
+					<button
+						type="button"
+						id="chat-attachment-remove"
+						class="chat-attachment-remove"
+						aria-label="Remove screenshot"
+						title="Remove screenshot"
+						data-i18n-aria-label="chat.attachment.remove"
+						data-i18n-title="chat.attachment.remove">&times;</button>
+				</div>
 
 			</form>
 
@@ -689,6 +703,30 @@
         <p class="frames-note" data-i18n="frames.note">
             Frames are not kept when you reload the page. Save a set to your favorites to use it again.
         </p>
+    </div>
+</div>
+
+<!--SCREENSHOT PREVIEW WINDOW-->
+<div id="screenshot-preview-modal" class="screenshots-modal" hidden>
+    <div class="screenshots-dialog screenshot-preview-dialog" role="dialog"
+         aria-modal="true" aria-labelledby="screenshot-preview-title">
+
+        <div class="screenshots-header">
+            <h2 id="screenshot-preview-title" data-i18n="screenshot.preview.title">Screenshot</h2>
+            <button id="screenshot-preview-close" type="button"
+                    aria-label="Close"
+                    data-i18n-aria-label="account.close">&times;</button>
+        </div>
+
+        <div class="screenshot-preview-body">
+            <img id="screenshot-preview-image" class="screenshot-preview-image" alt="">
+            <p id="screenshot-preview-error" class="screenshot-preview-error" hidden></p>
+        </div>
+
+        <div class="screenshot-preview-actions">
+            <button id="screenshot-preview-save" type="button" class="screenshot-preview-btn" data-i18n="screenshot.preview.save">Save to computer</button>
+            <button id="screenshot-preview-send" type="button" class="screenshot-preview-btn screenshot-preview-btn--primary" data-i18n="screenshot.preview.send">Send in chat</button>
+        </div>
     </div>
 </div>
 

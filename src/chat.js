@@ -11,12 +11,12 @@ import { upgradeChatInputElement } from "./chat-input.js";
 import { fetchUsernameById } from "./api-users.js";
 import { handleChatCommand, showIntroductionMessagesIfEnabled as showEnabledIntroductionMessages } from "./commands/index.js";
 import { SHARE_MESSAGE_REGEX, renderShareMessage, shareMessageText } from "./sprite-share.js";
+import { parseCaptureMessage, formatOutgoingMessage } from "./capture-message.js";
 
 // Pixels the message log scrolls per Up/Down key press in the chat input
 const ARROW_SCROLL_STEP = 40;
 
-// Regex to match capture references: [14-char-alphanumeric]
-const CAPTURE_REF_REGEX = /^\[([A-Za-z0-9]{14})\]$/;
+export { parseCaptureMessage, formatOutgoingMessage };
 
 /**
  * Normalize an author id coming from the game/server to a lookup key.
@@ -71,6 +71,7 @@ export class ChatController {
 	#isAuthorMuted = null;
 	#onToggleMuteAuthor = null;
 	#getUsernameById = null;
+	#attachedCapture = null;
 
 	/** Optional observers, used to mirror the chat into the in-game (integrated) chat */
 	onMessageDisplayed = null;
@@ -146,8 +147,66 @@ export class ChatController {
 			this.#showGlobal = this.#elements.showGlobalToggle.checked;
 			this.#refreshVisibility();
 		});
+		this.#elements.chatAttachmentRemove?.addEventListener("click", () => {
+			this.clearAttachedScreenshot();
+			this.focusInput();
+		});
 
 		this.#updateScopeButton();
+	}
+
+	get attachedCaptureId() {
+		return this.#attachedCapture?.captureId ?? null;
+	}
+
+	/**
+	 * Attach a screenshot capture to the chat input without inserting its tag
+	 * into the text box.
+	 *
+	 * @param {string} captureId - 14-character capture identifier
+	 * @param {string} [previewUrl=""] - Optional image URL for thumbnail preview
+	 * @param {{ revokeOnClear?: boolean }} [options]
+	 */
+	attachScreenshot(captureId, previewUrl = "", { revokeOnClear = false } = {}) {
+		if (typeof captureId !== "string" || !/^[A-Za-z0-9]{14}$/.test(captureId)) {
+			if (revokeOnClear && previewUrl) {
+				URL.revokeObjectURL(previewUrl);
+			}
+			return;
+		}
+		this.clearAttachedScreenshot();
+		this.#attachedCapture = { captureId, previewUrl, revokeOnClear: Boolean(revokeOnClear) };
+
+		if (this.#elements.chatAttachment) {
+			this.#elements.chatAttachment.hidden = false;
+		}
+		if (this.#elements.chatAttachmentImage) {
+			if (previewUrl) {
+				this.#elements.chatAttachmentImage.src = previewUrl;
+				this.#elements.chatAttachmentImage.hidden = false;
+			} else {
+				this.#elements.chatAttachmentImage.removeAttribute("src");
+				this.#elements.chatAttachmentImage.hidden = true;
+			}
+		}
+		this.focusInput();
+	}
+
+	/**
+	 * Remove any currently attached screenshot from the chat input.
+	 */
+	clearAttachedScreenshot() {
+		if (this.#attachedCapture?.revokeOnClear && this.#attachedCapture.previewUrl) {
+			URL.revokeObjectURL(this.#attachedCapture.previewUrl);
+		}
+		this.#attachedCapture = null;
+		if (this.#elements.chatAttachment) {
+			this.#elements.chatAttachment.hidden = true;
+		}
+		if (this.#elements.chatAttachmentImage) {
+			this.#elements.chatAttachmentImage.removeAttribute("src");
+			this.#elements.chatAttachmentImage.hidden = true;
+		}
 	}
 
 	setConnection(connected) {
@@ -453,19 +512,33 @@ export class ChatController {
 		const textElement = document.createElement("span");
 		textElement.className = "message-text";
 
-		// Check if message is a capture reference
-		const captureMatch = data.message.match(CAPTURE_REF_REGEX);
+		// Check if message is a capture reference (with optional caption text)
+		const captureParsed = parseCaptureMessage(data.message);
 		// A sprite tool sent to the chat (see sprite-share.js): a card with an Add button
-		const shareMatch = captureMatch ? null : data.message.match(SHARE_MESSAGE_REGEX);
+		const shareMatch = captureParsed ? null : data.message.match(SHARE_MESSAGE_REGEX);
 		if (shareMatch) {
 			renderShareMessage(textElement, shareMatch[1], shareMatch[2], () => {
 				appendMessageWithEmojis(textElement, data.message, this.#emojiRegistry);
 			});
-		} else if (captureMatch) {
-			const captureId = captureMatch[1];
+		} else if (captureParsed) {
+			const { captureId, text: captionText } = captureParsed;
 			const gameId = getGameName();
 			if (gameId) {
-				await this.#renderCapture(captureId, gameId, textElement);
+				if (captionText) {
+					if (this.#emojiRegistry && !this.#emojiRegistry.isLoaded) {
+						await this.#emojiRegistry.ready;
+					}
+					const captionElement = document.createElement("span");
+					captionElement.className = "message-capture-caption";
+					appendMessageWithEmojis(captionElement, captionText, this.#emojiRegistry);
+
+					const captureSlot = document.createElement("div");
+					captureSlot.className = "message-capture-slot";
+					textElement.append(captionElement, captureSlot);
+					await this.#renderCapture(captureId, gameId, captureSlot);
+				} else {
+					await this.#renderCapture(captureId, gameId, textElement);
+				}
 			} else {
 				textElement.textContent = data.message;
 			}
@@ -690,12 +763,19 @@ export class ChatController {
 				isGlobal = true;
 				message = message.slice(1).trim();
 			}
-			if (!message) return;
+			const captureId = this.#attachedCapture?.captureId ?? null;
+			if (!message && !captureId) return;
 
-			this.#emojiRegistry?.recordEmojisInMessage(message);
+			if (message) {
+				this.#emojiRegistry?.recordEmojisInMessage(message);
+			}
 
+			const outgoingMessage = formatOutgoingMessage(message, captureId);
 			if (typeof this.#onSend === "function") {
-				this.#onSend(message, isGlobal);
+				this.#onSend(outgoingMessage, isGlobal);
+			}
+			if (captureId) {
+				this.clearAttachedScreenshot();
 			}
 		}
 
