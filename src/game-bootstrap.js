@@ -53,6 +53,7 @@ import { initPlayerIframe, whenPlayerReady } from "./game-player.js";
 import { 
 	captureGameScreenshot,
 	downloadGameScreenshot, 
+	uploadCapturedFrame,
 	createFullscreenApi, 
 	setupScreenshotButton, 
 	setupFullscreenButton
@@ -1051,6 +1052,9 @@ function makePlayerNameElement(entry) {
 	window.EasyRPGMultiplayer.openScreenshotPreview = async () => {
 		const capture = await captureGameScreenshot(playerFrame, gameId);
 		screenshotPreview.open(capture);
+		if (capture.rawBuffer) {
+			await uploadCapturedFrame(capture.rawBuffer, gameId).catch(() => {});
+		}
 	};
 
 	const fullscreenApi = createFullscreenApi(gameMain);

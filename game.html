@@ -312,6 +312,69 @@
 		</aside>
 		</div>
 
+		<!--SCREENSHOT PREVIEW WINDOW-->
+		<div id="screenshot-preview-modal" class="screenshots-modal" hidden>
+		    <div class="screenshots-dialog screenshot-preview-dialog" role="dialog"
+		         aria-modal="true" aria-labelledby="screenshot-preview-title">
+
+		        <div class="screenshots-header">
+		            <h2 id="screenshot-preview-title" data-i18n="screenshot.preview.title">Screenshot</h2>
+		            <button id="screenshot-preview-close" type="button"
+		                    aria-label="Close"
+		                    data-i18n-aria-label="account.close">&times;</button>
+		        </div>
+
+		        <div class="screenshot-preview-body">
+		            <img id="screenshot-preview-image" class="screenshot-preview-image" alt="">
+		            <p id="screenshot-preview-error" class="screenshot-preview-error" hidden></p>
+		        </div>
+
+		        <div class="screenshot-preview-actions">
+		            <button id="screenshot-preview-save" type="button" class="screenshot-preview-btn" data-i18n="screenshot.preview.save">Save to computer</button>
+		            <button id="screenshot-preview-send" type="button" class="screenshot-preview-btn screenshot-preview-btn--primary" data-i18n="screenshot.preview.send">Send in chat</button>
+		        </div>
+		    </div>
+		</div>
+
+		<!--SAVED SCREENSHOTS WINDOW-->
+		<div id="screenshots-modal" class="screenshots-modal" hidden>
+		    <div class="screenshots-dialog" role="dialog"
+		         aria-modal="true" aria-labelledby="screenshots-title">
+
+		        <div class="screenshots-header">
+		            <h2 id="screenshots-title" data-i18n="screenshots.title">Saved Screenshots</h2>
+		            <button id="screenshots-close" type="button"
+		                    aria-label="Close"
+		                    data-i18n-aria-label="account.close">&times;</button>
+		        </div>
+
+		        <div id="screenshots-grid" class="screenshots-grid"></div>
+
+		        <div class="screenshots-footer">
+		            <div class="screenshots-pagination">
+		                <button id="screenshots-prev" type="button" data-i18n="screenshots.prev">Previous</button>
+		                <span id="screenshots-page">
+		                    <span id="screenshots-page-current">1</span><span id="screenshots-page-total"> / 1</span>
+		                </span>
+		                <button id="screenshots-next" type="button" data-i18n="screenshots.next">Next</button>
+		            </div>
+		        </div>
+		    </div>
+		</div>
+
+		<!--SCREENSHOT DELETE CONFIRMATION-->
+		<dialog id="screenshots-confirm" class="screenshots-confirm" aria-labelledby="screenshots-confirm-title">
+			<div class="screenshots-confirm-wrapper">
+		    	<h3 id="screenshots-confirm-title" data-i18n="screenshots.delete.confirm.title">Delete screenshot?</h3>
+		    	<p data-i18n="screenshots.delete.confirm.message">This screenshot will be permanently deleted.</p>
+		    	<img id="screenshots-confirm-image" class="screenshots-confirm-image" alt="" hidden>
+		    	<div class="screenshots-confirm-actions">
+		    	    <button id="screenshots-confirm-cancel" type="button" data-i18n="screenshots.delete.confirm.cancel">Cancel</button>
+		    	    <button id="screenshots-confirm-ok" type="button" class="screenshots-confirm-ok" data-i18n="screenshots.delete.confirm.confirm">Delete</button>
+		    	</div>
+			</div>
+		</dialog>
+
 	</main>
 
 	<footer class="footer">
@@ -725,69 +788,6 @@
         </p>
     </div>
 </div>
-
-<!--SCREENSHOT PREVIEW WINDOW-->
-<div id="screenshot-preview-modal" class="screenshots-modal" hidden>
-    <div class="screenshots-dialog screenshot-preview-dialog" role="dialog"
-         aria-modal="true" aria-labelledby="screenshot-preview-title">
-
-        <div class="screenshots-header">
-            <h2 id="screenshot-preview-title" data-i18n="screenshot.preview.title">Screenshot</h2>
-            <button id="screenshot-preview-close" type="button"
-                    aria-label="Close"
-                    data-i18n-aria-label="account.close">&times;</button>
-        </div>
-
-        <div class="screenshot-preview-body">
-            <img id="screenshot-preview-image" class="screenshot-preview-image" alt="">
-            <p id="screenshot-preview-error" class="screenshot-preview-error" hidden></p>
-        </div>
-
-        <div class="screenshot-preview-actions">
-            <button id="screenshot-preview-save" type="button" class="screenshot-preview-btn" data-i18n="screenshot.preview.save">Save to computer</button>
-            <button id="screenshot-preview-send" type="button" class="screenshot-preview-btn screenshot-preview-btn--primary" data-i18n="screenshot.preview.send">Send in chat</button>
-        </div>
-    </div>
-</div>
-
-<!--SAVED SCREENSHOTS WINDOW-->
-<div id="screenshots-modal" class="screenshots-modal" hidden>
-    <div class="screenshots-dialog" role="dialog"
-         aria-modal="true" aria-labelledby="screenshots-title">
-
-        <div class="screenshots-header">
-            <h2 id="screenshots-title" data-i18n="screenshots.title">Saved Screenshots</h2>
-            <button id="screenshots-close" type="button"
-                    aria-label="Close"
-                    data-i18n-aria-label="account.close">&times;</button>
-        </div>
-
-        <div id="screenshots-grid" class="screenshots-grid"></div>
-
-        <div class="screenshots-footer">
-            <div class="screenshots-pagination">
-                <button id="screenshots-prev" type="button" data-i18n="screenshots.prev">Previous</button>
-                <span id="screenshots-page">
-                    <span id="screenshots-page-current">1</span><span id="screenshots-page-total"> / 1</span>
-                </span>
-                <button id="screenshots-next" type="button" data-i18n="screenshots.next">Next</button>
-            </div>
-        </div>
-    </div>
-</div>
-
-<!--SCREENSHOT DELETE CONFIRMATION-->
-<dialog id="screenshots-confirm" class="screenshots-confirm" aria-labelledby="screenshots-confirm-title">
-	<div class="screenshots-confirm-wrapper">
-    	<h3 id="screenshots-confirm-title" data-i18n="screenshots.delete.confirm.title">Delete screenshot?</h3>
-    	<p data-i18n="screenshots.delete.confirm.message">This screenshot will be permanently deleted.</p>
-    	<img id="screenshots-confirm-image" class="screenshots-confirm-image" alt="" hidden>
-    	<div class="screenshots-confirm-actions">
-    	    <button id="screenshots-confirm-cancel" type="button" data-i18n="screenshots.delete.confirm.cancel">Cancel</button>
-    	    <button id="screenshots-confirm-ok" type="button" class="screenshots-confirm-ok" data-i18n="screenshots.delete.confirm.confirm">Delete</button>
-    	</div>
-	</div>
-</dialog>
 
 	<script>
 		(function () {
