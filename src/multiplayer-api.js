@@ -103,13 +103,14 @@ export function createMultiplayerApi(chat, auth, options = {}) {
 			chat.focusInput();
 		},
 
-		async setSystemTheme(systemName) {
+		// stretch: how the game draws window backgrounds (0 stretch, 1 tiled, 2 none)
+		async setSystemTheme(systemName, stretch) {
 			const gameId = window.gameId;
 			if (!gameId) {
 				console.warn("No gameId available for setSystemTheme");
 				return;
 			}
-			await setSystemImageStyles(gameId, systemName);
+			await setSystemImageStyles(gameId, systemName, stretch);
 		},
 
 		getLanguage() {

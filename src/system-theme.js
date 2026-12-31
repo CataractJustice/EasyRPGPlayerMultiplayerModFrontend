@@ -1,6 +1,7 @@
 import { loadXYZ } from "./xyz-loader.js";
 import { readPalettedPNG } from "./png-palette.js";
 import { BORDER_TILE, cropTile, removeFakeTransparency, measureBorder } from "./system-border.js";
+import { systemPalette, applyChatSystemPalette, applyWindowStretch, frameStrip, applyScrollThumb } from "./chat-system-style.js";
 
 const BORDER_MODES = ["outside", "overlay", "off"];
 
@@ -48,7 +49,7 @@ export function buildSystemBorder(sheet) {
 	const tile = cropTile(sheet, BORDER_TILE.x, BORDER_TILE.y, BORDER_TILE.size);
 	const fake = removeFakeTransparency(tile);
 	const { empty, sides } = measureBorder(tile);
-	return { url: toCanvas(tile).toDataURL("image/png"), empty, sides, fake };
+	return { url: toCanvas(tile).toDataURL("image/png"), tile, empty, sides, fake };
 }
 
 /**
@@ -136,8 +137,11 @@ export async function loadSystemSheet(url) {
  *
  * @param {string} gameId
  * @param {string} systemName
+ * @param {number} [stretch] how the game draws window backgrounds (0 stretch,
+ *   1 tiled, 2 none), given by the game. Unknown before the game runs.
  */
-export async function setSystemImageStyles(gameId, systemName) {
+export async function setSystemImageStyles(gameId, systemName, stretch) {
+	applyWindowStretch(stretch);
 	try {
 		const basePath = `/games/${encodeURIComponent(gameId)}`;
 		const response = await fetch(`${basePath}/index.json`);
@@ -170,7 +174,14 @@ export async function setSystemImageStyles(gameId, systemName) {
 		root.style.setProperty("--system-text-background-image", `url("${textBackground}")`);
 
 		// The frame around the player iframe
-		applySystemBorder(buildSystemBorder(sheet));
+		const border = buildSystemBorder(sheet);
+		applySystemBorder(border);
+		const strip = border.tile && !border.empty ? frameStrip(border.tile, border.sides.left) : null;
+		applyScrollThumb(strip && toCanvas(strip).toDataURL("image/png"), strip);
+
+		// Colours and selection cursor of the game styled chat. The cursor comes from
+		// the sheet, which has the game's transparency applied (its middle is see-through)
+		applyChatSystemPalette(systemPalette(sheet), toCanvas(cropTile(sheet, 64, 0, 32)).toDataURL("image/png"));
 	} catch (error) {
 		console.warn("Could not apply system theme images", error);
 	}

@@ -1,0 +1,228 @@
+/*
+ * Game styled web chat (footer menu switch, src/chat-system-style.js).
+ *
+ * The chat is drawn like a window of the game's current system graphic:
+ *   - the window background stretched over the chat, as the game does
+ *   - a strip of the window frame between game and chat, cut from the same
+ *     tile and at the same scale as the frame around both (styles/system.css)
+ *   - the system font colours for text, names and times
+ *   - the selection cursor for the active tab
+ * Everything is drawn at the game's scale (--system-border-scale, the player
+ * scale), so the chat's pattern, cursor and margins match the game's windows.
+ * Everything else keeps its layout: only the colour variables of the chat are
+ * replaced, so lists, menus and popups follow without rules of their own.
+ * Off: html lacks .chat-system-palette (no system graphic yet) or #game-main
+ * lacks .chat-system-style (switched off).
+ */
+
+html.chat-system-palette #game-main.chat-system-style .chat-container {
+	/* Shades only for buttons and inputs, dark ones; the window itself shows as it is */
+	--sys-chat-soft: rgb(0 0 0 / 0.28);
+	--sys-chat-line: color-mix(in srgb, var(--sys-chat-frame) 45%, transparent);
+
+	--color-bg-body: transparent;
+	--color-bg-panel: color-mix(in srgb, var(--sys-chat-bg) 88%, black);
+	--color-bg-panel-hover: var(--sys-chat-soft);
+	--color-bg-input: rgb(0 0 0 / 0.3);
+	--color-bg-input-disabled: rgb(0 0 0 / 0.15);
+	--color-bg-button: var(--sys-chat-soft);
+	--color-bg-button-hover: rgb(0 0 0 / 0.42);
+	--color-bg-button-active: rgb(0 0 0 / 0.55);
+	--color-bg-button-disabled: transparent;
+
+	--color-border-subtle: var(--sys-chat-line);
+	--color-border-default: var(--sys-chat-line);
+	--color-border-button: var(--sys-chat-line);
+	--color-border-accent: var(--sys-chat-frame);
+
+	--color-text-primary: var(--sys-chat-text);
+	--color-text-secondary: color-mix(in srgb, var(--sys-chat-text) 80%, var(--sys-chat-bg));
+	--color-text-muted: var(--sys-chat-muted);
+	--color-text-dim: color-mix(in srgb, var(--sys-chat-muted) 70%, var(--sys-chat-bg));
+	--color-text-info: var(--sys-chat-name);
+	--color-accent-info: var(--sys-chat-name);
+
+	--color-chat-bg: transparent;
+	--color-chat-border: transparent;
+	--color-chat-local: var(--sys-chat-name);
+	--color-chat-global: var(--sys-chat-highlight);
+	--color-chat-system: var(--sys-chat-muted);
+	--color-chat-time: var(--sys-chat-muted);
+
+	color: var(--sys-chat-text);
+	background: transparent;
+	isolation: isolate;
+	/* Like the game's text, a soft shadow keeps letters apart from the pattern */
+	text-shadow: 1px 1px 0 rgb(var(--sys-chat-shadow, 0 0 0) / 0.55);
+	image-rendering: pixelated !important;
+}
+
+/* The window background, on a layer under the chat's content */
+html.chat-system-palette #game-main.chat-system-style .chat-container::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	background-color: var(--sys-chat-bg);
+	background-image: var(--system-background-image);
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+	image-rendering: pixelated;
+	pointer-events: none;
+}
+
+/* Scrollbars: the thumb is a strip of the frame's left edge, its stroke only
+   (src/chat-system-style.js frameStrip), at the game's scale, on an invisible
+   track: the frame itself, as thick as around game and chat. */
+html.chat-system-palette #game-main.chat-system-style .chat-container ::-webkit-scrollbar {
+	width: calc((var(--sys-chat-thumb-width, 2) + 2) * var(--system-border-scale) * 1px);
+	height: calc((var(--sys-chat-thumb-width, 2) + 2) * var(--system-border-scale) * 1px);
+}
+
+html.chat-system-palette #game-main.chat-system-style .chat-container ::-webkit-scrollbar-track,
+html.chat-system-palette #game-main.chat-system-style .chat-container ::-webkit-scrollbar-corner {
+	background: transparent;
+}
+
+html.chat-system-palette #game-main.chat-system-style .chat-container ::-webkit-scrollbar-thumb {
+	border-left: calc(var(--system-border-scale) * 1px) solid transparent;
+	border-right: calc(var(--system-border-scale) * 1px) solid transparent;
+	background-image: var(--sys-chat-thumb);
+	background-size:
+		calc(var(--sys-chat-thumb-width) * var(--system-border-scale) * 1px)
+		calc(var(--sys-chat-thumb-height) * var(--system-border-scale) * 1px);
+	background-repeat: repeat-y;
+	background-origin: padding-box;
+	background-clip: padding-box;
+	image-rendering: pixelated;
+}
+
+html.chat-system-palette #game-main.chat-system-style .chat-container ::-webkit-scrollbar-thumb:hover {
+	filter: brightness(1.25);
+}
+
+html.chat-system-palette #game-main.chat-system-style .chat-container ::-webkit-scrollbar-button {
+	display: none;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+	html.chat-system-palette #game-main.chat-system-style .chat-container * {
+		scrollbar-width: thin;
+		scrollbar-color: var(--sys-chat-frame) transparent;
+	}
+}
+
+/* The game tiles its window background: tiles of the game's pixel size */
+html.chat-system-palette[data-system-stretch="tiled"] #game-main.chat-system-style .chat-container::before {
+	background-size: calc(32px * var(--system-border-scale));
+	background-repeat: repeat;
+}
+
+html.chat-system-palette[data-system-stretch="none"] #game-main.chat-system-style .chat-container::before {
+	background-image: none;
+}
+
+/* Text keeps smooth rendering; only the window background is pixel art */
+html.chat-system-palette #game-main.chat-system-style .chat-container > * {
+	image-rendering: auto;
+}
+
+/* Frame strip between game and chat: the left edge of the window frame, the
+   same pixels and scale as the frame around both */
+html.chat-system-palette #game-main.chat-system-style #player-wrapper.system-border-ready .chat-container {
+	box-sizing: border-box;
+	border-style: solid;
+	border-color: transparent;
+	border-width: 0 0 0 calc(var(--sb-left) * var(--system-border-scale) * 1px);
+	border-image-source: var(--system-border-source);
+	border-image-slice: var(--system-border-slice, 8);
+	border-image-width: 0 0 0 calc(var(--system-border-slice, 8) * var(--system-border-scale) * 1px);
+	border-image-outset: 0 0 0 calc(var(--sb-out-left) * var(--system-border-scale) * 1px);
+	border-image-repeat: repeat;
+}
+
+/* Header, tabs and form sit on the window like the game's own lines */
+html.chat-system-palette #game-main.chat-system-style .chat-header {
+	background: transparent;
+	border-bottom-color: var(--sys-chat-line);
+}
+
+html.chat-system-palette #game-main.chat-system-style :is(.chat-form, .username-prompt) {
+	background: transparent;
+	border-top: 1px solid var(--sys-chat-line);
+}
+
+/* Messages: no boxes and no lines; groups (src/chat-grouping.js) are set apart
+   by space, a slim bar on the left in the scope colour (local: names colour,
+   global: highlight colour, system: disabled colour) runs along each group. */
+html.chat-system-palette #game-main.chat-system-style .chat-message {
+	border: none;
+	border-left: 2px solid var(--color-chat-local);
+	border-radius: 0;
+	background: transparent;
+	padding: 2px var(--space-md) 2px calc(var(--space-md) - 2px);
+	margin-top: calc(3px * var(--system-border-scale));
+}
+
+html.chat-system-palette #game-main.chat-system-style .chat-message--global {
+	border-left-color: var(--color-chat-global);
+}
+
+html.chat-system-palette #game-main.chat-system-style .chat-message--personal {
+	border-left-color: var(--color-chat-personal, #a855f7);
+}
+
+html.chat-system-palette #game-main.chat-system-style .chat-message--system {
+	border-left-color: var(--color-chat-system);
+}
+
+/* Tabs: the active one wears the game's selection cursor */
+html.chat-system-palette #game-main.chat-system-style :is(.chat-tab, .players-mode, .friends-mode) {
+	min-height: calc(16px * var(--system-border-scale));
+	border-color: transparent;
+	background: transparent;
+	color: var(--sys-chat-muted);
+}
+
+html.chat-system-palette #game-main.chat-system-style :is(.chat-tab, .players-mode, .friends-mode):hover {
+	color: var(--sys-chat-text);
+}
+
+html.chat-system-palette #game-main.chat-system-style :is(.chat-tab, .players-mode, .friends-mode).active {
+	color: var(--sys-chat-text);
+	border-style: solid;
+	border-width: 4px;
+	border-image-source: var(--sys-chat-cursor);
+	border-image-slice: 8 fill;
+	/* The game's scale: the cursor of a 16 pixel menu row, like in the game */
+	border-image-width: calc(8px * var(--system-border-scale));
+	border-image-repeat: stretch;
+	image-rendering: pixelated;
+}
+
+/* Room inside the window, like the game keeps between its frame and the text:
+   4 game pixels at the sides, the scrollbar sits in that margin */
+html.chat-system-palette #game-main.chat-system-style .chat-container {
+	padding: calc(2px * var(--system-border-scale)) calc(4px * var(--system-border-scale));
+}
+
+/* Follow-up messages (same author and scope, within minutes; src/chat-grouping.js)
+   sit under the first one without repeating its header, and without a line
+   between them: one line per run of messages */
+html.chat-system-palette #game-main.chat-system-style .chat-message--continued .message-meta {
+	display: none;
+}
+
+html.chat-system-palette #game-main.chat-system-style .chat-message--continued {
+	margin-top: 0;
+	padding-top: 0;
+}
+
+/* Jump to present: a small window of the theme instead of a web pill */
+html.chat-system-palette #game-main.chat-system-style .chat-jump-present {
+	border: 1px solid var(--sys-chat-frame);
+	border-radius: 2px;
+	background: var(--sys-chat-bg);
+	color: var(--sys-chat-text);
+	box-shadow: 0 2px 6px rgb(0 0 0 / 0.5);
+}

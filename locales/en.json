@@ -62,6 +62,8 @@
   "chat.scope.title.personal": "Personal message sent directly to you",
   "chat.author.unknown": "Unknown",
   "chat.pfp.show": "Show profile pictures",
+  "chat.systemStyle.label": "Theme-styled chat",
+  "chat.systemStyle.title": "Show the chat in the current theme's window style",
   "chat.map.wiki.title": "View {name} on the wiki",
   "chat.capture.show": "Show screenshot",
   "chat.capture.loading": "Loading...",

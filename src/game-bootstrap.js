@@ -64,6 +64,8 @@ import { setupBeforeUnloadGuard, reloadPage, startPlaytimeTracker } from "./game
 import { initI18n, t, applyTranslations, onLanguageChange, getLanguage, setLanguage } from "./i18n.js";
 import { setupLanguageSelector } from "./language-selector.js";
 import { setupVolumeControl } from "./volume-control.js";
+import { setupChatSystemStyle } from "./chat-system-style.js";
+import { setupChatGrouping } from "./chat-grouping.js";
 
 export function isIntegratedChatMode() {
 	const params = new URLSearchParams(window.location.search);
@@ -1111,6 +1113,9 @@ function makePlayerNameElement(entry) {
 		() => playerFrame.contentWindow?.easyrpgPlayer ?? null,
 		window.EasyRPGMultiplayer
 	);
+
+	setupChatSystemStyle(document.getElementById("chat-system-style-toggle"), gameMain);
+	setupChatGrouping(document.getElementById("chat-messages"));
 
 	const chatPfpToggle = document.getElementById("chat-pfp-toggle");
 	if (chatPfpToggle) {

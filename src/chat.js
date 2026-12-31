@@ -782,6 +782,9 @@ export class ChatController {
 		if (data.accountId != null) {
 			messageElement.dataset.accountId = String(data.accountId);
 		}
+		if (data.createdAt != null) {
+			messageElement.dataset.createdAt = String(data.createdAt);
+		}
 
 		const metaElement = document.createElement("div");
 		metaElement.className = "message-meta";
