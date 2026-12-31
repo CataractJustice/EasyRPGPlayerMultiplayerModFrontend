@@ -2,7 +2,8 @@
  * Game styled web chat (footer menu switch, src/chat-system-style.js).
  *
  * The chat is drawn like a window of the game's current system graphic:
- *   - the window background in tiles of the game's pixel size
+ *   - the window background in tiles of the game's pixel size, or stretched
+ *     over the chat when the theme stretches it
  *   - a strip of the window frame between game and chat, cut from the same
  *     tile and at the same scale as the frame around both (styles/system.css)
  *   - the system font colours for text, names and times
@@ -111,6 +112,12 @@ html.chat-system-palette #game-main.chat-system-style .chat-container ::-webkit-
 		scrollbar-width: thin;
 		scrollbar-color: var(--sys-chat-frame) transparent;
 	}
+}
+
+/* The theme stretches its window background over the window, as the game does */
+html.chat-system-palette[data-system-stretch="stretch"] #game-main.chat-system-style .chat-container::before {
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
 }
 
 html.chat-system-palette[data-system-stretch="none"] #game-main.chat-system-style .chat-container::before {
