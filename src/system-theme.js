@@ -1,5 +1,6 @@
 import { loadXYZ } from "./xyz-loader.js";
 import { readPalettedPNG } from "./png-palette.js";
+import { readPalettedBMP } from "./bmp-palette.js";
 import { BORDER_TILE, cropTile, removeFakeTransparency, measureBorder } from "./system-border.js";
 import { systemPalette, applyChatSystemPalette, applyWindowStretch, frameStrip, applyScrollThumb } from "./chat-system-style.js";
 
@@ -109,8 +110,12 @@ export async function loadSystemSheet(url) {
 			console.warn("Could not read system graphic palette, using the browser image", error);
 		}
 	} else if (extension === "bmp") {
-		// The browser decodes it (without the palette's transparency)
 		imageUrl = url;
+		try {
+			sheet = readPalettedBMP(new Uint8Array(await (await fetch(url)).arrayBuffer()));
+		} catch (error) {
+			console.warn("Could not read system graphic palette, using the browser image", error);
+		}
 	} else {
 		return null;
 	}
