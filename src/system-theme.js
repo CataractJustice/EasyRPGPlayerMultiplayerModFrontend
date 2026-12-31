@@ -94,12 +94,13 @@ export async function loadSystemSheet(url) {
 	let imageUrl;
 	// The system graphic with RPG Maker's transparency applied (palette index 0)
 	let sheet = null;
-	if (url.endsWith(".xyz")) {
+	const extension = url.toLowerCase().split(".").pop();
+	if (extension === "xyz") {
 		const canvas = await loadXYZ(url);
 		imageUrl = canvas.toDataURL("image/png");
 		const { width, height } = canvas;
 		sheet = { width, height, data: canvas.getContext("2d").getImageData(0, 0, width, height).data };
-	} else if (url.endsWith(".png")) {
+	} else if (extension === "png") {
 		imageUrl = url;
 		try {
 			const bytes = new Uint8Array(await (await fetch(url)).arrayBuffer());
@@ -107,6 +108,9 @@ export async function loadSystemSheet(url) {
 		} catch (error) {
 			console.warn("Could not read system graphic palette, using the browser image", error);
 		}
+	} else if (extension === "bmp") {
+		// The browser decodes it (without the palette's transparency)
+		imageUrl = url;
 	} else {
 		return null;
 	}
@@ -133,6 +137,19 @@ export async function loadSystemSheet(url) {
 }
 
 /**
+ * File name of a system graphic in the game's index.json. The index keys are
+ * lower case, with and without extension; the game gives the name as written
+ * in its database (any case, sometimes with an extension).
+ */
+export function findSystemFile(systemCache, systemName) {
+	if (!systemCache || !systemName) return null;
+	const key = systemName.toLowerCase();
+	return systemCache[systemName] ?? systemCache[key] ?? systemCache[key.replace(/\.[^.]*$/, "")] ?? null;
+}
+
+let latestRequest = 0;
+
+/**
  * Load the system theme images for a game and apply them as CSS variables.
  *
  * @param {string} gameId
@@ -141,16 +158,25 @@ export async function loadSystemSheet(url) {
  *   1 tiled, 2 none), given by the game. Unknown before the game runs.
  */
 export async function setSystemImageStyles(gameId, systemName, stretch) {
+	// The page's first guess (no stretch, before the game runs) never replaces a
+	// theme the game asked for
+	if (stretch === undefined && latestRequest) return;
+	// Themes can change faster than their images load: only the latest applies
+	const request = ++latestRequest;
 	applyWindowStretch(stretch);
 	try {
 		const basePath = `/games/${encodeURIComponent(gameId)}`;
 		const response = await fetch(`${basePath}/index.json`);
 		const index = await response.json();
-		const filename = index.cache.system[systemName];
-		const url = `${basePath}/System/${filename}`;
+		const filename = findSystemFile(index.cache.system, systemName);
+		if (!filename) {
+			console.warn("System graphic not in the game index", systemName);
+			return;
+		}
+		const url = `${basePath}/System/${encodeURIComponent(filename)}`;
 
 		const loaded = await loadSystemSheet(url);
-		if (!loaded) {
+		if (!loaded || request !== latestRequest) {
 			return;
 		}
 		const { img, sheet } = loaded;
