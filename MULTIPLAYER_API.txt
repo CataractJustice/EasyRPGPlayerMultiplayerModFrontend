@@ -179,10 +179,11 @@ EasyRPGMultiplayer.getUsernameById(accountId)
 EasyRPGMultiplayer.setConnection(id)
   Updates the "Connection" display in the chat header.
 
-EasyRPGMultiplayer.setMapIdStatus(id)
+EasyRPGMultiplayer.setMapIdStatus(id, mapName)
   Updates the "Location" display in the chat header and the map id used by the
   Players tab when its scope is set to "Map". Called by the player whenever the
-  current map changes.
+  current map changes. The header shows the location name from the game's
+  maps.json, else `mapName` (the map's name in the game's map tree), else the id.
 
 EasyRPGMultiplayer.receiveMessage(data)
   Appends a message to the chat log.

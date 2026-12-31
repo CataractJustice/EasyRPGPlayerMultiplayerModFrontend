@@ -1,4 +1,4 @@
-import { getMapLocationByGameIdAndMapId } from './map-names.js';
+import { getMapLocationByGameIdAndMapId, mapLabel } from './map-names.js';
 import { getGameName } from "./url.js";
 import { createSmoothScroller } from "./smooth-scroll.js";
 import { renderCaptureToPng } from "./capture-render.js";
@@ -246,14 +246,19 @@ export class ChatController {
 		this.#commandAutocomplete?.close();
 	}
 
-	async setMapId(id) {
+	/**
+	 * @param {string|number|null} id current map id
+	 * @param {string} [gameMapName] the map's name in the game, shown when
+	 *   maps.json has no location for it
+	 */
+	async setMapId(id, gameMapName) {
 		const status = this.#elements.mapIdStatus;
 		if (!status) {
 			return;
 		}
 
 		const requestId = ++this.#mapRequestId;
-		status.textContent = id ?? t("game.map.none");
+		this.#showMapLabel(status, mapLabel(null, gameMapName, id), id);
 
 		const location = await getMapLocationByGameIdAndMapId(getGameName(), id);
 
@@ -262,10 +267,27 @@ export class ChatController {
 			return;
 		}
 
-		status.textContent = location?.name ?? (id ?? t("game.map.none"));
+		this.#showMapLabel(status, mapLabel(location, gameMapName, id), id);
 		window.dispatchEvent(new CustomEvent("easyrpg:map-change", {
 			detail: { gameId: getGameName(), mapId: id },
 		}));
+	}
+
+	/** The location name, a link to its wiki page when maps.json has one */
+	#showMapLabel(status, { name, wiki }, id) {
+		const text = name ?? t("game.map.none");
+		if (wiki) {
+			const link = document.createElement("a");
+			link.className = "connection-map-link";
+			link.href = wiki;
+			link.target = "_blank";
+			link.rel = "noopener noreferrer";
+			link.textContent = text;
+			status.replaceChildren(link);
+		} else {
+			status.textContent = text;
+		}
+		status.title = id === null || id === undefined || id === "" ? text : `${text} · ${t("game.map.number", { id })}`;
 	}
 
 	toggleScope() {

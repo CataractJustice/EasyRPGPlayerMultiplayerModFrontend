@@ -64,6 +64,22 @@ export async function getMapLocationByGameIdAndMapId(gameId, mapId) {
 }
 
 /**
+ * What the chat header shows for the current map: the location name from
+ * maps.json, else the map's own name in the game (sent by the engine), else
+ * its number.
+ *
+ * @param {Object|null} location entry from maps.json
+ * @param {string|null|undefined} gameMapName the map's name in the game's map tree
+ * @param {number|string|null|undefined} mapId
+ * @returns {{name: string|null, wiki: string|null}}
+ */
+export function mapLabel(location, gameMapName, mapId) {
+	const name = location?.name?.trim() || gameMapName?.trim() || (mapId ?? "") !== "" && String(mapId) || null;
+	const wiki = location?.name?.trim() && typeof location.wiki === "string" && /^https?:\/\//.test(location.wiki) ? location.wiki : null;
+	return { name, wiki };
+}
+
+/**
  * Load all map/location entries for a game.
  *
  * @param {string} gameId

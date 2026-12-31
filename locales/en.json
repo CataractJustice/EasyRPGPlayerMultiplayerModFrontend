@@ -22,6 +22,7 @@
   "game.connection.connected": "Connected",
   "game.connection.disconnected": "Disconnected",
   "game.map.none": "none",
+  "game.map.number": "Map {id}",
   "game.chat.tab.chat": "Chat",
   "game.chat.tab.players": "Players",
   "game.chat.tab.friends": "Friends",

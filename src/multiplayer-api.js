@@ -13,8 +13,8 @@ export function createMultiplayerApi(chat, auth, options = {}) {
 	let guestUsernameCallback = options.onGuestUsername || (() => {});
 
 	return {
-		setMapIdStatus(id) {
-			chat.setMapId(id);
+		setMapIdStatus(id, mapName) {
+			chat.setMapId(id, mapName);
 		},
 
 		setConnection(status) {

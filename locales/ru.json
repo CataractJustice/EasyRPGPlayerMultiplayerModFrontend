@@ -22,6 +22,7 @@
 	"game.connection.connected": "Подключено",
 	"game.connection.disconnected": "Отключено",
 	"game.map.none": "нет",
+	"game.map.number": "Карта {id}",
 	"game.chat.tab.chat": "Чат",
 	"game.chat.tab.players": "Игроки",
 	"game.chat.tab.friends": "Друзья",

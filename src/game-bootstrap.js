@@ -1025,9 +1025,9 @@ function makePlayerNameElement(entry) {
 	});
 
 	const setMapIdStatus = window.EasyRPGMultiplayer.setMapIdStatus.bind(window.EasyRPGMultiplayer);
-	window.EasyRPGMultiplayer.setMapIdStatus = (id) => {
+	window.EasyRPGMultiplayer.setMapIdStatus = (id, mapName) => {
 		currentMapId = id;
-		setMapIdStatus(id);
+		setMapIdStatus(id, mapName);
 		if (currentPlayersMode === "map" && !playersList.hidden) {
 			renderPlayers();
 		}
