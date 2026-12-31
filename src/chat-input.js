@@ -1,6 +1,7 @@
 const savedRanges = new WeakMap();
 
 const CARET_ANCHOR = "\u200B";
+const NEWLINE_PLACEHOLDER = "\u2060";
 const EMOJI_QUERY_REGEX = /(?:^|[\s\u00a0\u200B]):([^\s:\u00a0\u200B]+)$/;
 
 function isEmojiImg(node) {
@@ -24,7 +25,7 @@ export function serializeChatInputNode(node, { display = false } = {}) {
 	}
 
 	if (node.nodeType === Node.TEXT_NODE) {
-		return (node.textContent ?? "").replace(/\u00a0/g, " ").replace(/\u200B/g, "");
+		return (node.textContent ?? "").replace(/\u00a0/g, " ").replace(/\u200B/g, "").replace(/\u2060/g, "");
 	}
 
 	if (node.nodeType === Node.ELEMENT_NODE) {
@@ -95,17 +96,17 @@ function findDomPointAtOffset(root, targetOffset) {
 			return;
 		}
 		if (node.nodeType === Node.TEXT_NODE) {
-			const text = node.textContent ?? "";
-			const serialized = text.replace(/\u00a0/g, " ").replace(/\u200B/g, "");
-			if (targetOffset <= currentOffset + serialized.length) {
-				let originalOffset = 0;
-				let visibleOffset = 0;
-				while (originalOffset < text.length && visibleOffset < targetOffset - currentOffset) {
-					if (text[originalOffset] !== "\u200B") {
-						visibleOffset++;
-					}
-					originalOffset++;
-				}
+const text = node.textContent ?? "";
+const serialized = text.replace(/\u00a0/g, " ").replace(/\u200B/g, "").replace(/\u2060/g, "");
+if (targetOffset <= currentOffset + serialized.length) {
+	let originalOffset = 0;
+	let visibleOffset = 0;
+	while (originalOffset < text.length && visibleOffset < targetOffset - currentOffset) {
+		if (text[originalOffset] !== "\u200B" && text[originalOffset] !== "\u2060") {
+			visibleOffset++;
+		}
+		originalOffset++;
+	}
 				result = { node, offset: originalOffset };
 				return;
 			}
@@ -359,6 +360,26 @@ function normalizeEmptyEditor(editor) {
 	}
 }
 
+function ensureTrailingNewlinePlaceholder(editor) {
+	if (!editor.isContentEditable) {
+		return;
+	}
+	if (!serializeChatInputNode(editor).endsWith("\n")) {
+		return;
+	}
+	const last = editor.lastChild;
+	if (last?.nodeType === Node.TEXT_NODE && last.textContent === NEWLINE_PLACEHOLDER) {
+		return;
+	}
+	if (last?.nodeType === Node.TEXT_NODE) {
+		const text = last.textContent ?? "";
+		if (text.endsWith(NEWLINE_PLACEHOLDER) && serializeChatInputNode(last).endsWith("\n")) {
+			return;
+		}
+	}
+	editor.appendChild(editor.ownerDocument.createTextNode(NEWLINE_PLACEHOLDER));
+}
+
 function getSelectionInside(editor) {
 	const selection = editor.ownerDocument?.getSelection?.();
 	if (!selection || selection.rangeCount === 0) {
@@ -575,6 +596,7 @@ function insertPlainTextAtRange(editor, text, maxLength, overrideRange = null) {
 	}
 	savedRanges.set(editor, range.cloneRange());
 	normalizeEmptyEditor(editor);
+	ensureTrailingNewlinePlaceholder(editor);
 	editor.dispatchEvent(new Event("input", { bubbles: true }));
 }
 
@@ -603,7 +625,7 @@ export function upgradeChatInputElement(inputEl, options = {}) {
 	editor.className = [inputEl.className, "chat-input"].filter(Boolean).join(" ");
 	editor.dataset.richChatInput = "true";
 	editor.setAttribute("role", "textbox");
-	editor.setAttribute("aria-multiline", "false");
+	editor.setAttribute("aria-multiline", window.matchMedia("(hover: hover) and (pointer: fine)").matches ? "true" : "false");
 	editor.setAttribute("spellcheck", "true");
 
 	if (inputEl.dataset.i18nPlaceholder) {
@@ -640,6 +662,7 @@ export function upgradeChatInputElement(inputEl, options = {}) {
 				if (str) {
 					editor.appendChild(doc.createTextNode(str));
 				}
+				ensureTrailingNewlinePlaceholder(editor);
 				savedRanges.delete(editor);
 			},
 		},
@@ -670,10 +693,11 @@ export function upgradeChatInputElement(inputEl, options = {}) {
 		},
 	});
 
+	syncDisabledState();
 	if (inputEl.value) {
 		editor.value = inputEl.value;
 	}
-	syncDisabledState();
+	ensureTrailingNewlinePlaceholder(editor);
 
 	for (const eventName of ["keyup", "mouseup", "pointerup", "focus"]) {
 		editor.addEventListener(eventName, () => {
@@ -712,12 +736,18 @@ export function upgradeChatInputElement(inputEl, options = {}) {
 
 	editor.addEventListener("input", () => {
 		syncEmojiCaretAnchors(editor);
+		ensureTrailingNewlinePlaceholder(editor);
 		saveSelectionRange(editor);
 	});
 
 	editor.addEventListener("keydown", (event) => {
 		if (event.key === "Enter" && !event.isComposing) {
 			event.preventDefault();
+			const multiline = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+			if (event.shiftKey && !event.ctrlKey && !event.altKey && !event.metaKey && multiline) {
+				insertPlainTextAtRange(editor, "\n", maxLength);
+				return;
+			}
 			if (!event.shiftKey && !event.ctrlKey && !event.altKey && !event.metaKey) {
 				editor.closest("form")?.requestSubmit();
 			}

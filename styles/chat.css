@@ -7,6 +7,8 @@
 	position: relative;
 	grid-column: 3;
 
+	--chat-form-height: var(--form-height);
+
 	width: var(--chat-width);
 	height: var(--player-height);
 
@@ -451,6 +453,7 @@
 
 .chat-message .message-text {
 	color: var(--color-text-primary);
+	white-space: pre-wrap;
 }
 
 /* Capture spoiler: a wide button that reveals the screenshot on click */
@@ -1509,4 +1512,56 @@ a.player-entry-name {
 .chat-message .message-share-add.is-added {
 	opacity: 1;
 	color: var(--color-success, #6fcf7f);
+}
+
+@media (hover: hover) and (pointer: fine) {
+	.chat-form-row {
+		min-height: var(--form-height);
+		height: auto;
+		align-items: flex-end;
+	}
+
+	.chat-form .chat-input {
+		height: auto;
+		min-height: var(--form-height);
+		max-height: 160px;
+		line-height: var(--form-height);
+		white-space: pre-wrap;
+		overflow-x: auto;
+		overflow-y: auto;
+		scrollbar-width: thin;
+	}
+
+	.chat-form .chat-input::-webkit-scrollbar {
+		display: block;
+	}
+
+	.chat-form .chat-input::-webkit-scrollbar-thumb {
+		background: var(--color-border-default);
+		border-radius: 999px;
+	}
+
+	.chat-scope-toggle,
+	.chat-emoji-toggle {
+		height: var(--form-height);
+		align-self: flex-end;
+	}
+
+	.emoji-picker,
+	.emoji-search,
+	.command-suggestions {
+		bottom: var(--chat-form-height);
+	}
+
+	.emoji-picker {
+		max-height: min(280px, calc(100% - var(--chat-form-height) - 48px));
+	}
+
+	.emoji-search {
+		max-height: min(220px, calc(100% - var(--chat-form-height) - 48px));
+	}
+
+	.chat-jump-present {
+		bottom: calc(var(--chat-form-height) + var(--space-md));
+	}
 }

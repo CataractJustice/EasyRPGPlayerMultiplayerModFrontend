@@ -88,6 +88,7 @@ export class ChatController {
 	#pfpCache = new Map();
 	#pfpPending = new Map();
 	#messageChain = Promise.resolve();
+	#formResizeObserver = null;
 
 	/** Optional observers, used to mirror the chat into the in-game (integrated) chat */
 	onMessageDisplayed = null;
@@ -158,6 +159,15 @@ export class ChatController {
 		this.#elements.chatForm.addEventListener("submit", (event) => this.#onSubmit(event));
 		this.#elements.chatInput.addEventListener("keydown", (event) => this.#onInputKeyDown(event));
 		this.#elements.chatInput.addEventListener("input", () => this.#reportTyping());
+		if (this.#isDesktopLayout()) {
+			this.#autogrowChatInput();
+			this.#elements.chatInput.addEventListener("input", () => this.#autogrowChatInput());
+			if (this.#elements.chatForm) {
+				this.#formResizeObserver = new ResizeObserver(() => this.#syncChatFormHeight());
+				this.#formResizeObserver.observe(this.#elements.chatForm);
+				this.#syncChatFormHeight();
+			}
+		}
 		this.#elements.chatScopeToggle?.addEventListener("click", () => this.toggleScope());
 		this.#elements.showGlobalToggle?.addEventListener("change", () => {
 			this.#showGlobal = this.#elements.showGlobalToggle.checked;
@@ -1207,6 +1217,7 @@ export class ChatController {
 		}
 
 		this.#elements.chatInput.value = "";
+		this.#autogrowChatInput();
 		this.#reportTyping();
 		this.#elements.chatInput.focus();
 		// Show the conversation again, the own message arrives at the bottom
@@ -1226,6 +1237,29 @@ export class ChatController {
 		} else {
 			player?.stopOwnTyping?.();
 		}
+	}
+
+	#isDesktopLayout() {
+		return window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+	}
+
+	#autogrowChatInput() {
+		const input = this.#elements.chatInput;
+		if (!input) return;
+		if (!this.#isDesktopLayout()) {
+			input.style.height = "";
+			return;
+		}
+		input.style.height = "auto";
+		input.style.height = `${Math.min(input.scrollHeight, 160)}px`;
+	}
+
+	#syncChatFormHeight() {
+		const form = this.#elements.chatForm;
+		const container = form?.closest(".chat-container");
+		if (!form || !container) return;
+		if (form.offsetHeight === 0) return;
+		container.style.setProperty("--chat-form-height", `${form.offsetHeight}px`);
 	}
 
 	#onInputKeyDown(event) {
