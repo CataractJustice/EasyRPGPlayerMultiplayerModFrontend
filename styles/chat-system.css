@@ -2,7 +2,7 @@
  * Game styled web chat (footer menu switch, src/chat-system-style.js).
  *
  * The chat is drawn like a window of the game's current system graphic:
- *   - the window background stretched over the chat, as the game does
+ *   - the window background in tiles of the game's pixel size
  *   - a strip of the window frame between game and chat, cut from the same
  *     tile and at the same scale as the frame around both (styles/system.css)
  *   - the system font colours for text, names and times
@@ -65,8 +65,9 @@ html.chat-system-palette #game-main.chat-system-style .chat-container::before {
 	z-index: -1;
 	background-color: var(--sys-chat-bg);
 	background-image: var(--system-background-image);
-	background-size: 100% 100%;
-	background-repeat: no-repeat;
+	/* Same scale as the game: its 32px tile at the game's pixel size, repeated */
+	background-size: calc(32px * var(--system-border-scale));
+	background-repeat: repeat;
 	image-rendering: pixelated;
 	pointer-events: none;
 }
@@ -110,12 +111,6 @@ html.chat-system-palette #game-main.chat-system-style .chat-container ::-webkit-
 		scrollbar-width: thin;
 		scrollbar-color: var(--sys-chat-frame) transparent;
 	}
-}
-
-/* The game tiles its window background: tiles of the game's pixel size */
-html.chat-system-palette[data-system-stretch="tiled"] #game-main.chat-system-style .chat-container::before {
-	background-size: calc(32px * var(--system-border-scale));
-	background-repeat: repeat;
 }
 
 html.chat-system-palette[data-system-stretch="none"] #game-main.chat-system-style .chat-container::before {

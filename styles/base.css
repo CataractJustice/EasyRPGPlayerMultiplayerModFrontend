@@ -209,6 +209,9 @@ html.light #theme-toggle .theme-icon--dark {
 
 	align-items: center;
 	justify-content: center;
+	/* Wider than the window: start at the left edge and scroll, instead of
+	   centring and cutting the game off on the left where it can't be reached */
+	justify-content: safe center;
 
 	gap: 0;
 	min-height: var(--player-height);
@@ -555,6 +558,7 @@ html.light #theme-toggle .theme-icon--dark {
 	.workspace {
 		grid-template-columns: var(--player-width) var(--chat-width);
 		justify-content: center;
+		justify-content: safe center;
 		align-content: center;
 		overflow-x: auto;
 	}
