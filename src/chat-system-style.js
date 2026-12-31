@@ -8,6 +8,7 @@
  */
 
 import { loadItem, saveItem } from "./storage.js";
+import { PLAYER_BASE_WIDTH } from "./config.js";
 
 export const STORAGE_KEY_CHAT_SYSTEM_STYLE = "chat-system-style";
 
@@ -201,10 +202,31 @@ export function setupChatSystemStyle(toggle, gameMain) {
 	const apply = (on) => gameMain?.classList.toggle("chat-system-style", on);
 	const on = loadChatSystemStyle();
 	apply(on);
+	trackFullscreenScale(gameMain);
 	if (!toggle) return;
 	toggle.checked = on;
 	toggle.addEventListener("change", () => {
 		saveItem(STORAGE_KEY_CHAT_SYSTEM_STYLE, toggle.checked ? "1" : "0");
 		apply(toggle.checked);
 	});
+}
+
+/**
+ * In fullscreen the game grows to fill the screen, past the chosen player
+ * scale: the theme (chat background, frame strip, cursor, scrollbar) follows
+ * the game's real size there, the game's width over its 320 pixels.
+ */
+function trackFullscreenScale(gameMain) {
+	if (!gameMain) return;
+	const update = () => {
+		const player = gameMain.querySelector(".player-container");
+		if (document.fullscreenElement === gameMain && player && !gameMain.classList.contains("integrated-chat")) {
+			const scale = player.getBoundingClientRect().width / PLAYER_BASE_WIDTH;
+			gameMain.style.setProperty("--system-border-scale", String(scale));
+		} else {
+			gameMain.style.removeProperty("--system-border-scale");
+		}
+	};
+	document.addEventListener("fullscreenchange", update);
+	window.addEventListener("resize", update);
 }
