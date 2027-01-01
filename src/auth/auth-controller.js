@@ -51,6 +51,10 @@ export class AuthController {
 		return authSession.isAuthenticated;
 	}
 
+	get authToken() {
+		return authSession.authToken;
+	}
+
 	get expiresAt() {
 		return authSession.expiresAt;
 	}

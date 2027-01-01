@@ -40,6 +40,7 @@ import {
 	forwardLanguage,
 	forwardMutePlayer,
 	forwardName,
+	forwardReconnect,
 	forwardSetMutedPlayers,
 	forwardStartTrackingPlayer,
 	forwardStopTrackingPlayer,
@@ -797,6 +798,7 @@ function makePlayerNameElement(entry) {
 		});
 	}
 
+	let lastCredentialKey = null;
 	const auth = new AuthController({
 		usernameForm: document.getElementById("username-form"),
 		usernameInput: document.getElementById("username-input"),
@@ -806,6 +808,12 @@ function makePlayerNameElement(entry) {
 		chatForm: document.getElementById("chat-form"),
 		chatInput: document.getElementById("chat-input"),
 	}, (result) => {
+		const credentialKey = `${result.accountId ?? ""}:${auth.authToken ?? ""}`;
+		const credentialsChanged = credentialKey !== lastCredentialKey;
+		lastCredentialKey = credentialKey;
+		if (credentialsChanged) {
+			forwardReconnect(playerFrame);
+		}
 		currentUsername = result.username ?? null;
 		sendNameToPlayer();
 		updateAccountMenu(auth);

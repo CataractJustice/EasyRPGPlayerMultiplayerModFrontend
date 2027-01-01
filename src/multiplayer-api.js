@@ -214,3 +214,13 @@ export function forwardSetMutedPlayers(playerFrame, userIds) {
 	const csv = Array.isArray(userIds) ? userIds.filter(Boolean).join(",") : "";
 	playerFrame.contentWindow?.easyrpgPlayer?.setMutedPlayers?.(csv);
 }
+
+/**
+ * Convenience function to reconnect the player iframe's multiplayer connection
+ * so it picks up updated credentials.
+ *
+ * @param {HTMLIFrameElement} playerFrame
+ */
+export function forwardReconnect(playerFrame) {
+	playerFrame?.contentWindow?.easyrpgPlayer?.reconnect?.();
+}
