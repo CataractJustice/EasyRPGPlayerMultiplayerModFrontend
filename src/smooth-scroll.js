@@ -17,6 +17,7 @@ const SMOOTH_MIN_STEP = 40;
 const SPEED = 20;
 // How far scrollTop may differ from our animation before we assume an external move
 const RESYNC_THRESHOLD = 2;
+const BOTTOM_FOLLOW_THRESHOLD = 80;
 
 export function createSmoothScroller(element) {
 	let target = 0;
@@ -24,6 +25,7 @@ export function createSmoothScroller(element) {
 	let frame = 0;
 	let lastTime = 0;
 	let driving = false;
+	let followingBottom = false;
 
 	const maxScroll = () => Math.max(0, element.scrollHeight - element.clientHeight);
 
@@ -52,7 +54,7 @@ export function createSmoothScroller(element) {
 			resync();
 			return;
 		}
-		target = Math.min(target, maxScroll());
+		target = followingBottom ? maxScroll() : Math.min(target, maxScroll());
 		position += (target - position) * (1 - Math.exp(-dt * SPEED));
 		if (Math.abs(target - position) < 0.5) {
 			position = target;
@@ -64,7 +66,7 @@ export function createSmoothScroller(element) {
 		}
 	}
 
-	function scrollTo(value) {
+	function setTarget(value) {
 		if (!frame) {
 			// Start from wherever the log is now
 			position = element.scrollTop;
@@ -77,8 +79,22 @@ export function createSmoothScroller(element) {
 		}
 	}
 
+	function scrollTo(value) {
+		followingBottom = false;
+		setTarget(value);
+	}
+
 	function scrollBy(delta) {
 		scrollTo((frame ? target : element.scrollTop) + delta);
+	}
+
+	function scrollToBottom() {
+		followingBottom = true;
+		if (frame) {
+			stop();
+		}
+		target = position = maxScroll();
+		element.scrollTop = position;
 	}
 
 	// Any scroll we did not initiate (native trackpad/scrollbar) invalidates our
@@ -86,10 +102,19 @@ export function createSmoothScroller(element) {
 	function onScroll() {
 		if (driving) return;
 		if (Math.abs(element.scrollTop - position) > RESYNC_THRESHOLD) {
+			followingBottom = false;
 			resync();
 		}
 	}
 	element.addEventListener("scroll", onScroll, { passive: true });
+
+	if (typeof ResizeObserver === "function") {
+		new ResizeObserver(() => {
+			if (followingBottom) {
+				scrollToBottom();
+			}
+		}).observe(element);
+	}
 
 	element.addEventListener("wheel", (event) => {
 		// Ctrl + wheel zooms the page
@@ -105,6 +130,7 @@ export function createSmoothScroller(element) {
 		// Small steps come from trackpads: let the browser scroll natively and
 		// resync so we never glide toward a stale position.
 		if (Math.abs(delta) < SMOOTH_MIN_STEP) {
+			followingBottom = false;
 			if (frame) stop();
 			resync();
 			return;
@@ -120,12 +146,10 @@ export function createSmoothScroller(element) {
 
 	return {
 		scrollBy,
-		scrollToBottom() {
-			scrollTo(maxScroll());
-		},
+		scrollToBottom,
 		/** True when showing the newest messages (or gliding to them) */
 		isAtBottom() {
-			return maxScroll() - (frame ? target : element.scrollTop) < 8;
+			return maxScroll() - (frame ? target : element.scrollTop) <= BOTTOM_FOLLOW_THRESHOLD;
 		},
 	};
 }
