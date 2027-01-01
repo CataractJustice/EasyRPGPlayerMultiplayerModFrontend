@@ -30,6 +30,14 @@ function parseEventId(value) {
 	return Number.isSafeInteger(id) && id > 0 && id <= 2147483647 ? id : null;
 }
 
+function parsePageId(value) {
+	if (!/^\d+$/.test(value || "")) {
+		return null;
+	}
+	const id = Number(value);
+	return Number.isSafeInteger(id) && id <= 65535 ? id : null;
+}
+
 function createSyncCommand({ name, label, plural, key, usage }) {
 	return {
 		name,
@@ -159,23 +167,29 @@ export const eventLoggingCommand = {
 export const eventPageSyncCommand = {
 	name: "event-page-sync",
 	description: "Enable or disable event page synchronization on the current map.",
-	usage: "/event-page-sync <enable|disable> <event-id>",
+	usage: "/event-page-sync enable <event-id> <page-id>... | /event-page-sync disable <event-id> [page-id...]",
 	details: [
-		"Synchronizes the selected event's active page with players on the same map.",
+		"Enable requires a list of allowed page IDs for the event.",
+		"Page 0 means the event has no active page. Page IDs must be between 0 and 65535.",
+		"Disable with no page IDs removes all page sync for the event; with page IDs, it removes only those pages.",
 		"Event page sync uses the Variable and switch synchronization setting.",
-		"Selections are saved per map in the current game's sync-rules configuration.",
+		"Allowed pages are saved per event and map in the current game's sync-rules configuration.",
 	],
 	autocomplete: {
 		0: ["enable", "disable"],
 	},
 	run(context, args) {
-		const [action, rawId] = args;
+		const [action, rawId, ...rawPageIds] = args;
+		const normalizedAction = String(action).toLowerCase();
 		const eventId = parseId(rawId);
+		const pageIds = rawPageIds.map(parsePageId);
 		const mapId = Number(context.mapId);
 		if (
-			args.length !== 2 ||
-			!["enable", "disable"].includes(String(action).toLowerCase()) ||
-			eventId === null
+			args.length < 2 ||
+			!["enable", "disable"].includes(normalizedAction) ||
+			eventId === null ||
+			pageIds.some((pageId) => pageId === null) ||
+			(normalizedAction === "enable" && pageIds.length === 0)
 		) {
 			context.showMessage(`Usage: ${eventPageSyncCommand.usage}`);
 			return;
@@ -195,23 +209,44 @@ export const eventPageSyncCommand = {
 			const rules = loadSyncRules(gameId);
 			const eventMaps = new Map(rules.eventPageSync.map((entry) => [
 				entry.mapId,
-				new Set(entry.eventIds),
+				new Map(entry.events.map((event) => [event.eventId, new Set(event.pageIds)])),
 			]));
-			const eventIds = eventMaps.get(mapId) ?? new Set();
-			const enabled = action.toLowerCase() === "enable";
-			if (enabled) eventIds.add(eventId);
-			else eventIds.delete(eventId);
-			if (eventIds.size > 0) eventMaps.set(mapId, eventIds);
+			const events = eventMaps.get(mapId) ?? new Map();
+			const allowedPages = events.get(eventId) ?? new Set();
+			const enabled = normalizedAction === "enable";
+			if (enabled) {
+				for (const pageId of pageIds) allowedPages.add(pageId);
+				events.set(eventId, allowedPages);
+			} else if (pageIds.length === 0) {
+				events.delete(eventId);
+			} else {
+				for (const pageId of pageIds) allowedPages.delete(pageId);
+				if (allowedPages.size === 0) events.delete(eventId);
+				else events.set(eventId, allowedPages);
+			}
+			if (events.size > 0) eventMaps.set(mapId, events);
 			else eventMaps.delete(mapId);
 			rules.eventPageSync = [...eventMaps]
-				.map(([entryMapId, ids]) => ({ mapId: entryMapId, eventIds: [...ids] }));
+				.map(([entryMapId, mapEvents]) => ({
+					mapId: entryMapId,
+					events: [...mapEvents].map(([entryEventId, ids]) => ({
+						eventId: entryEventId,
+						pageIds: [...ids],
+					})),
+				}));
 
 			const normalized = saveSyncRules(gameId, rules);
 			applySyncRulesToPlayer(player, normalized);
 			saveSyncRules(gameId, normalized);
-			context.showMessage(
-				`Event #${eventId} on map #${mapId} ${enabled ? "added to" : "removed from"} event page sync.`
-			);
+			if (enabled) {
+				context.showMessage(
+					`Event #${eventId} on map #${mapId} now syncs allowed pages: ${[...new Set(pageIds)].join(", ")}.`
+				);
+			} else {
+				context.showMessage(pageIds.length === 0
+					? `All event page sync disabled for event #${eventId} on map #${mapId}.`
+					: `Allowed pages ${[...new Set(pageIds)].join(", ")} removed for event #${eventId} on map #${mapId}.`);
+			}
 		} catch (error) {
 			context.showMessage(error.message);
 		}

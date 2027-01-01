@@ -63,13 +63,26 @@ test("sync rules persist separately by game and validate imported IDs", () => {
 	first.variables = [3, 10000, 3];
 	first.mutedVariables = [{ id: 8, description: "quest flag" }];
 	first.eventLogging = [{ mapId: 12, eventIds: [9, 3, 9] }];
-	first.eventPageSync = [{ mapId: 12, eventIds: [12, 4, 12] }];
+	first.eventPageSync = [{
+		mapId: 12,
+		events: [
+			{ eventId: 12, pageIds: [5, 0, 5] },
+			{ eventId: 4, pageIds: [1, 0, 1] },
+			{ eventId: 12, pageIds: [3] },
+		],
+	}];
 	first.eventMovementBlacklist = [{ mapId: 12, eventIds: [5, 3, 5] }];
 	saveSyncRules("game-a", first);
 
 	assert.deepEqual(loadSyncRules("game-a").variables, [3, 10000]);
 	assert.deepEqual(loadSyncRules("game-a").eventLogging, [{ mapId: 12, eventIds: [3, 9] }]);
-	assert.deepEqual(loadSyncRules("game-a").eventPageSync, [{ mapId: 12, eventIds: [4, 12] }]);
+	assert.deepEqual(loadSyncRules("game-a").eventPageSync, [{
+		mapId: 12,
+		events: [
+			{ eventId: 4, pageIds: [0, 1] },
+			{ eventId: 12, pageIds: [0, 3, 5] },
+		],
+	}]);
 	assert.deepEqual(loadSyncRules("game-a").eventMovementBlacklist, [{ mapId: 12, eventIds: [3, 5] }]);
 	assert.deepEqual(loadSyncRules("game-b").variables, []);
 	assert.deepEqual(loadSyncRules("game-b").eventLogging, []);
@@ -85,6 +98,20 @@ test("sync rules persist separately by game and validate imported IDs", () => {
 			eventMovementBlacklist: [{ mapId: 12, eventIds: [65536] }],
 		}, "game-a"),
 		/invalid event ID/
+	);
+	assert.throws(
+		() => normalizeSyncRules({
+			...first,
+			eventPageSync: [{ mapId: 12, events: [{ eventId: 4, pageIds: [65536] }] }],
+		}, "game-a"),
+		/invalid page ID/
+	);
+	assert.deepEqual(
+		normalizeSyncRules({
+			...first,
+			eventPageSync: [{ mapId: 12, eventIds: [4] }],
+		}, "game-a").eventPageSync,
+		[]
 	);
 	restoreStorage();
 });
@@ -117,7 +144,7 @@ test("event-movement-blacklist edits the current map and validates packet event 
 	restoreStorage();
 });
 
-test("event-page-sync edits a per-map whitelist and enforces the sync ID limit", () => {
+test("event-page-sync requires and enforces per-event page allowlists", () => {
 	const restoreStorage = installStorage();
 	const gameId = "event-page-sync-game";
 	const player = createPlayer();
@@ -129,16 +156,30 @@ test("event-page-sync edits a per-map whitelist and enforces the sync ID limit",
 		getPlayer: () => player,
 	};
 
-	handleChatCommand("/event-page-sync enable 7", context);
-	handleChatCommand("/event-page-sync enable 9", { ...context, mapId: 15 });
-	handleChatCommand("/event-page-sync disable 7", context);
-	assert.deepEqual(loadSyncRules(gameId).eventPageSync, [{ mapId: 15, eventIds: [9] }]);
+	handleChatCommand("/event-page-sync enable 7 0 1 5", context);
+	handleChatCommand("/event-page-sync enable 9 2", { ...context, mapId: 15 });
+	handleChatCommand("/event-page-sync disable 7 1", context);
+	assert.deepEqual(loadSyncRules(gameId).eventPageSync, [
+		{ mapId: 12, events: [{ eventId: 7, pageIds: [0, 5] }] },
+		{ mapId: 15, events: [{ eventId: 9, pageIds: [2] }] },
+	]);
 	assert.deepEqual(
 		player.calls.filter(([kind]) => kind === "eventPageSync").at(-1)[1],
-		[{ mapId: 15, eventIds: [9] }]
+		[
+			{ mapId: 12, events: [{ eventId: 7, pageIds: [0, 5] }] },
+			{ mapId: 15, events: [{ eventId: 9, pageIds: [2] }] },
+		]
 	);
-	assert.match(messages[0], /Event #7 on map #12 added/);
-	handleChatCommand("/event-page-sync enable 10001", context);
+	assert.match(messages[0], /Event #7 on map #12 now syncs allowed pages: 0, 1, 5/);
+	handleChatCommand("/event-page-sync enable 7", context);
+	assert.match(messages.at(-1), /^Usage:/);
+	handleChatCommand("/event-page-sync enable 7 65536", context);
+	assert.match(messages.at(-1), /^Usage:/);
+	handleChatCommand("/event-page-sync disable 7", context);
+	assert.deepEqual(loadSyncRules(gameId).eventPageSync, [
+		{ mapId: 15, events: [{ eventId: 9, pageIds: [2] }] },
+	]);
+	handleChatCommand("/event-page-sync enable 10001 0", context);
 	assert.match(messages.at(-1), /^Usage:/);
 	restoreStorage();
 });

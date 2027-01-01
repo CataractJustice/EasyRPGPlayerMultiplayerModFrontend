@@ -196,6 +196,9 @@ export async function initGamePage() {
 	let latestServerSyncRulesUpdatedAt = 0;
 	let requiredServerSyncRulesUpdatedAt = 0;
 	let pendingServerSyncRules = null;
+	let pendingLocalSyncRules = null;
+	let playerMapStarted = false;
+	let initialSyncRulesApplied = false;
 	const serverSyncRulesPromise = fetchServerSyncRules(gameId).catch((error) => {
 		console.warn("Could not load server sync rules", error);
 		chat.receiveSystemMessage(`Could not load server sync rules: ${error.message}`);
@@ -213,6 +216,28 @@ export async function initGamePage() {
 		latestServerSyncRulesUpdatedAt = envelope.updatedAt;
 		pendingServerSyncRules = envelope;
 		return true;
+	}
+
+	function applyPendingInitialSyncRules(player) {
+		if (!player || !playerMapStarted || initialSyncRulesApplied) {
+			return false;
+		}
+		if (pendingServerSyncRules?.rules) {
+			if (applyServerSyncRules(pendingServerSyncRules, player)) {
+				initialSyncRulesApplied = true;
+				pendingLocalSyncRules = null;
+				return true;
+			}
+			return false;
+		}
+		if (pendingLocalSyncRules) {
+			const rules = applySyncRulesToPlayer(player, pendingLocalSyncRules);
+			saveSyncRules(gameId, rules);
+			pendingLocalSyncRules = null;
+			initialSyncRulesApplied = true;
+			return true;
+		}
+		return false;
 	}
 
 	async function receiveServerSyncRulesUpdate(rawUpdate) {
@@ -236,8 +261,9 @@ export async function initGamePage() {
 				pendingServerSyncRules = envelope;
 			}
 			const player = playerFrame?.contentWindow?.easyrpgPlayer;
-			if (player) {
-				applyServerSyncRules(envelope, player);
+			if (player && playerMapStarted && applyServerSyncRules(envelope, player)) {
+				initialSyncRulesApplied = true;
+				pendingLocalSyncRules = null;
 			}
 		} catch (error) {
 			console.error("Could not refresh server sync rules:", error);
@@ -1114,6 +1140,17 @@ function makePlayerNameElement(entry) {
 	const setMapIdStatus = window.EasyRPGMultiplayer.setMapIdStatus.bind(window.EasyRPGMultiplayer);
 	window.EasyRPGMultiplayer.setMapIdStatus = (id, mapName) => {
 		currentMapId = id;
+		if (!playerMapStarted) {
+			playerMapStarted = true;
+			setTimeout(() => {
+				try {
+					applyPendingInitialSyncRules(playerFrame?.contentWindow?.easyrpgPlayer);
+				} catch (error) {
+					console.error("Could not apply initial sync rules:", error);
+					chat.receiveSystemMessage(`Could not load sync rules: ${error.message}`);
+				}
+			}, 0);
+		}
 		setMapIdStatus(id, mapName);
 		if (currentPlayersMode === "map" && !playersList.hidden) {
 			renderPlayers();
@@ -1271,15 +1308,22 @@ function makePlayerNameElement(entry) {
 			const player = playerFrame.contentWindow?.easyrpgPlayer;
 			if (!player) return;
 			try {
-				const serverRules = pendingServerSyncRules ?? await serverSyncRulesPromise;
-				if (serverRules?.rules && applyServerSyncRules(serverRules, player)) {
+				if (initialSyncRulesApplied) return;
+				let serverRules = pendingServerSyncRules ?? await serverSyncRulesPromise;
+				if (pendingServerSyncRules &&
+					(!serverRules || pendingServerSyncRules.updatedAt >= serverRules.updatedAt)) {
+					serverRules = pendingServerSyncRules;
+				}
+				if (serverRules?.rules) {
+					pendingServerSyncRules = serverRules;
+					applyPendingInitialSyncRules(player);
 					return;
 				}
-				if (latestServerSyncRulesUpdatedAt > 0) {
+				if (latestServerSyncRulesUpdatedAt > 0 || requiredServerSyncRulesUpdatedAt > 0) {
 					return;
 				}
-				const rules = applySyncRulesToPlayer(player, loadSyncRules(gameId));
-				saveSyncRules(gameId, rules);
+				pendingLocalSyncRules = loadSyncRules(gameId);
+				applyPendingInitialSyncRules(player);
 			} catch (error) {
 				console.error("Could not load variable/switch sync rules:", error);
 				chat.receiveSystemMessage(`Could not load sync rules: ${error.message}`);
