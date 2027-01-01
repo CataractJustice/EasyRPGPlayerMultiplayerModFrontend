@@ -10,9 +10,32 @@ import { partyCommand } from "./party.js";
 import { pathCommand } from "./path.js";
 import { clearPathCommand } from "./clearpath.js";
 import { autoExploreCommand } from "./autoexplore.js";
+import {
+	muteSwitchCommand,
+	muteSwitchListCommand,
+	muteVariableCommand,
+	muteVariableListCommand,
+} from "./change-mutes.js";
 import { parseCommand, CommandParseError } from "./parse.js";
 
-export const COMMANDS = [helpCommand, infoCommand, infoMessagesCommand, clearCommand, clearPathCommand, autoExploreCommand, lookCommand, pathCommand, spinCommand, whisperCommand, teleportCommand, partyCommand];
+export const COMMANDS = [
+	helpCommand,
+	infoCommand,
+	infoMessagesCommand,
+	clearCommand,
+	clearPathCommand,
+	autoExploreCommand,
+	lookCommand,
+	pathCommand,
+	spinCommand,
+	whisperCommand,
+	teleportCommand,
+	partyCommand,
+	muteVariableCommand,
+	muteSwitchCommand,
+	muteVariableListCommand,
+	muteSwitchListCommand,
+];
 
 export function handleChatCommand(input, { showMessage, clearMessages, getPlayer, sendMessage } = {}) {
 	const show = typeof showMessage === "function" ? showMessage : () => {};
