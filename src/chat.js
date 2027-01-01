@@ -163,7 +163,7 @@ export class ChatController {
 		this.#scroller = createSmoothScroller(this.#elements.chatMessages);
 
 		this.#elements.chatForm.addEventListener("submit", (event) => this.#onSubmit(event));
-		this.#elements.chatInput.addEventListener("keydown", (event) => this.#onInputKeyDown(event));
+		this.#elements.chatInput.addEventListener("keydown", (event) => this.#onInputKeyDown(event), { capture: true });
 		this.#elements.chatInput.addEventListener("input", () => this.#reportTyping());
 		if (this.#isDesktopLayout()) {
 			this.#autogrowChatInput();

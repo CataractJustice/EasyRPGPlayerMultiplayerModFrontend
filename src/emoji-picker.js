@@ -196,7 +196,14 @@ export class EmojiPickerController {
 	 */
 	handleInputKeyDown(event) {
 		if (this.#isSearchOpen && this.#searchResults.length > 0) {
-			if (event.key === "Tab" && !event.shiftKey && !event.ctrlKey && !event.altKey && !event.metaKey) {
+			if (
+				(event.key === "Tab" || event.key === "Enter") &&
+				!event.isComposing &&
+				!event.shiftKey &&
+				!event.ctrlKey &&
+				!event.altKey &&
+				!event.metaKey
+			) {
 				event.preventDefault();
 				this.#selectSearchIndex(this.#activeSearchIndex);
 				return true;

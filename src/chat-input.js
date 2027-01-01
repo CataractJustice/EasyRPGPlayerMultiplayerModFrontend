@@ -741,6 +741,9 @@ export function upgradeChatInputElement(inputEl, options = {}) {
 	});
 
 	editor.addEventListener("keydown", (event) => {
+		if (event.defaultPrevented) {
+			return;
+		}
 		if (event.key === "Enter" && !event.isComposing) {
 			event.preventDefault();
 			const multiline = window.matchMedia("(hover: hover) and (pointer: fine)").matches;

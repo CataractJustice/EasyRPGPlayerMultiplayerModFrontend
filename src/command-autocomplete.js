@@ -123,7 +123,14 @@ export class CommandAutocompleteController {
 		if (this.#popup?.hidden || this.#suggestions.length === 0) {
 			return false;
 		}
-		if (event.key === "Tab" && !event.shiftKey && !event.ctrlKey && !event.altKey && !event.metaKey) {
+		if (
+			(event.key === "Tab" || event.key === "Enter") &&
+			!event.isComposing &&
+			!event.shiftKey &&
+			!event.ctrlKey &&
+			!event.altKey &&
+			!event.metaKey
+		) {
 			event.preventDefault();
 			this.#complete(this.#activeIndex);
 			return true;
