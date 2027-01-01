@@ -2,17 +2,17 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { handleChatCommand } from "../src/commands/index.js";
 
-test("mute commands validate IDs and pass descriptions to the current-map player API", () => {
+test("mute commands validate IDs and mute globally for this game session", () => {
 	const messages = [];
 	const calls = [];
 	const context = {
 		showMessage: (message) => messages.push(message),
 		getPlayer: () => ({
-			muteVariableForCurrentMap: (...args) => {
+			muteVariable: (...args) => {
 				calls.push(["variable", ...args]);
 				return true;
 			},
-			muteSwitchForCurrentMap: (...args) => {
+			muteSwitch: (...args) => {
 				calls.push(["switch", ...args]);
 				return true;
 			},
@@ -25,8 +25,8 @@ test("mute commands validate IDs and pass descriptions to the current-map player
 		["variable", 12, "quest state"],
 		["switch", 7, "door locked"],
 	]);
-	assert.match(messages[0], /Variable #12 muted on the current map/);
-	assert.match(messages[1], /Switch #7 muted on the current map/);
+	assert.match(messages[0], /Variable #12 muted for this game session/);
+	assert.match(messages[1], /Switch #7 muted for this game session/);
 
 	handleChatCommand("/mute-var 0 invalid", context);
 	handleChatCommand("/mute-switch nope", context);
@@ -35,36 +35,36 @@ test("mute commands validate IDs and pass descriptions to the current-map player
 	assert.match(messages[3], /^Usage:/);
 });
 
-test("mute list commands show descriptions and all-map scope", () => {
+test("mute list commands show global mute descriptions", () => {
 	const messages = [];
 	const calls = [];
 	const context = {
 		showMessage: (message) => messages.push(message),
 		getPlayer: () => ({
-			getMutedVariableList: (allMaps) => {
-				calls.push(["variables", allMaps]);
+			getMutedVariableList: () => {
+				calls.push(["variables"]);
 				return JSON.stringify([
-					{ mapId: 3, id: 12, description: "quest state" },
-					{ mapId: 8, id: 5, description: "" },
+					{ id: 12, description: "quest state" },
+					{ id: 5, description: "" },
 				]);
 			},
-			getMutedSwitchList: (allMaps) => {
-				calls.push(["switches", allMaps]);
-				return JSON.stringify([{ mapId: 3, id: 7, description: "door locked" }]);
+			getMutedSwitchList: () => {
+				calls.push(["switches"]);
+				return JSON.stringify([{ id: 7, description: "door locked" }]);
 			},
 		}),
 	};
 
 	handleChatCommand("/mute-var-list", context);
-	handleChatCommand("/mute-switch-list all", context);
+	handleChatCommand("/mute-switch-list", context);
 
-	assert.deepEqual(calls, [["variables", false], ["switches", true]]);
+	assert.deepEqual(calls, [["variables"], ["switches"]]);
 	assert.deepEqual(messages, [
-		"Muted variables on the current map:",
-		"Map 3 - variable #12: quest state",
-		"Map 8 - variable #5: (no description)",
-		"Muted switches across all maps:",
-		"Map 3 - switch #7: door locked",
+		"Muted variables:",
+		"Variable #12: quest state",
+		"Variable #5: (no description)",
+		"Muted switches:",
+		"Switch #7: door locked",
 	]);
 });
 
@@ -75,9 +75,9 @@ test("mute list commands reject unknown options and handle empty lists", () => {
 		getPlayer: () => ({ getMutedVariableList: () => "[]" }),
 	};
 
-	handleChatCommand("/mute-var-list other", context);
+	handleChatCommand("/mute-var-list all", context);
 	handleChatCommand("/mute-var-list", context);
 
 	assert.match(messages[0], /^Usage:/);
-	assert.equal(messages[1], "No variables are muted on the current map.");
+	assert.equal(messages[1], "No variables are muted.");
 });

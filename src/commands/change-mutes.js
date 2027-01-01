@@ -14,11 +14,11 @@ function parseId(value) {
 function createMuteCommand({ name, label, muteMethod, usage }) {
 	return {
 		name,
-		description: `Disable change logging for a ${label} on the current map.`,
+		description: `Disable change logging for a ${label} for this game session.`,
 		usage,
 		details: [
 			"The optional description is shown by the matching list command.",
-			"Muting only applies to the current map.",
+			"Muting applies everywhere in the game for this session.",
 		],
 		run(context, args) {
 			const id = parseId(args[0]);
@@ -33,11 +33,11 @@ function createMuteCommand({ name, label, muteMethod, usage }) {
 			}
 			const description = args.slice(1).join(" ");
 			if (!player[muteMethod](id, description)) {
-				context.showMessage(`Could not mute ${label} #${id} on the current map.`);
+				context.showMessage(`Could not mute ${label} #${id}.`);
 				return;
 			}
 			const suffix = description ? ` Description: ${description}` : "";
-			context.showMessage(`${label[0].toUpperCase()}${label.slice(1)} #${id} muted on the current map.${suffix}`);
+			context.showMessage(`${label[0].toUpperCase()}${label.slice(1)} #${id} muted for this game session.${suffix}`);
 		},
 	};
 }
@@ -47,11 +47,8 @@ function createMuteListCommand({ name, label, plural, listMethod, usage }) {
 		name,
 		description: `List muted ${plural} and their descriptions.`,
 		usage,
-		autocomplete: {
-			0: ["all"],
-		},
 		run(context, args) {
-			if (args.length > 1 || args.length === 1 && args[0].toLowerCase() !== "all") {
+			if (args.length !== 0) {
 				context.showMessage(`Usage: ${usage}`);
 				return;
 			}
@@ -61,10 +58,9 @@ function createMuteListCommand({ name, label, plural, listMethod, usage }) {
 				return;
 			}
 
-			const allMaps = args.length === 1;
 			let entries;
 			try {
-				const result = player[listMethod](allMaps);
+				const result = player[listMethod]();
 				entries = typeof result === "string" ? JSON.parse(result) : result;
 			} catch {
 				context.showMessage(`Could not read the muted ${label} list.`);
@@ -75,24 +71,16 @@ function createMuteListCommand({ name, label, plural, listMethod, usage }) {
 				return;
 			}
 			if (entries.length === 0) {
-				context.showMessage(
-					allMaps
-						? `No ${plural} are muted on any map.`
-						: `No ${plural} are muted on the current map.`
-				);
+				context.showMessage(`No ${plural} are muted.`);
 				return;
 			}
 
-			context.showMessage(
-				allMaps
-					? `Muted ${plural} across all maps:`
-					: `Muted ${plural} on the current map:`
-			);
+			context.showMessage(`Muted ${plural}:`);
 			for (const entry of entries) {
 				const description = typeof entry.description === "string" && entry.description
 					? entry.description
 					: "(no description)";
-				context.showMessage(`Map ${entry.mapId} - ${label} #${entry.id}: ${description}`);
+				context.showMessage(`${label[0].toUpperCase()}${label.slice(1)} #${entry.id}: ${description}`);
 			}
 		},
 	};
@@ -101,14 +89,14 @@ function createMuteListCommand({ name, label, plural, listMethod, usage }) {
 export const muteVariableCommand = createMuteCommand({
 	name: "mute-var",
 	label: "variable",
-	muteMethod: "muteVariableForCurrentMap",
+	muteMethod: "muteVariable",
 	usage: "/mute-var <variable-id> [description]",
 });
 
 export const muteSwitchCommand = createMuteCommand({
 	name: "mute-switch",
 	label: "switch",
-	muteMethod: "muteSwitchForCurrentMap",
+	muteMethod: "muteSwitch",
 	usage: "/mute-switch <switch-id> [description]",
 });
 
@@ -117,7 +105,7 @@ export const muteVariableListCommand = createMuteListCommand({
 	label: "variable",
 	plural: "variables",
 	listMethod: "getMutedVariableList",
-	usage: "/mute-var-list [all]",
+	usage: "/mute-var-list",
 });
 
 export const muteSwitchListCommand = createMuteListCommand({
@@ -125,5 +113,5 @@ export const muteSwitchListCommand = createMuteListCommand({
 	label: "switch",
 	plural: "switches",
 	listMethod: "getMutedSwitchList",
-	usage: "/mute-switch-list [all]",
+	usage: "/mute-switch-list",
 });
