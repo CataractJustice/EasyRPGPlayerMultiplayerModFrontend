@@ -4,10 +4,10 @@ import { getApiBaseUrl } from "./config.js";
  * Fetch paginated global chat history for a game.
  *
  * @param {string} gameId
- * @param {{ before?: number|null, limit?: number }} [options]
+ * @param {{ before?: number|null, aroundId?: number|null, limit?: number }} [options]
  * @returns {Promise<{ messages: Array<object>, hasMore: boolean }>}
  */
-export async function fetchGlobalChatHistory(gameId, { before = null, limit = 50 } = {}) {
+export async function fetchGlobalChatHistory(gameId, { before = null, aroundId = null, limit = 50 } = {}) {
 	if (!gameId) {
 		return { messages: [], hasMore: false };
 	}
@@ -18,6 +18,8 @@ export async function fetchGlobalChatHistory(gameId, { before = null, limit = 50
 	});
 	if (before !== null && before !== undefined) {
 		params.set("before", String(before));
+	} else if (aroundId !== null && aroundId !== undefined) {
+		params.set("aroundId", String(aroundId));
 	}
 
 	const base = getApiBaseUrl();

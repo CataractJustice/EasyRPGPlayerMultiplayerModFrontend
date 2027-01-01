@@ -173,6 +173,9 @@ export async function initGamePage() {
 		chatAttachment: document.getElementById("chat-attachment"),
 		chatAttachmentImage: document.getElementById("chat-attachment-image"),
 		chatAttachmentRemove: document.getElementById("chat-attachment-remove"),
+		chatReply: document.getElementById("chat-reply"),
+		chatReplyLabel: document.getElementById("chat-reply-label"),
+		chatReplyCancel: document.getElementById("chat-reply-cancel"),
 		jumpToPresent: document.getElementById("chat-jump-present"),
 	}, (message, isGlobal) => {
 		forwardChatMessage(playerFrame, message, auth.username, isGlobal);

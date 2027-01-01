@@ -17,6 +17,7 @@ export class ChatHistoryStore {
 	#windowEnd = 0;
 	#maxRendered;
 	#batchSize;
+	#detachedBackup = null;
 
 	constructor({
 		maxRendered = DEFAULT_MAX_RENDERED_MESSAGES,
@@ -50,8 +51,12 @@ export class ChatHistoryStore {
 		return this.#hasMoreFromServer;
 	}
 
+	get isDetached() {
+		return this.#detachedBackup !== null;
+	}
+
 	get isAtPresentWindow() {
-		return this.#windowEnd >= this.#entries.length;
+		return this.#detachedBackup === null && this.#windowEnd >= this.#entries.length;
 	}
 
 	get hasOlderCached() {
@@ -111,10 +116,16 @@ export class ChatHistoryStore {
 
 	/**
 	 * Append a live chat or system entry at the end of the local store.
+	 * When viewing a detached historical jump window, appends to the backed-up
+	 * live timeline so returning to present preserves live messages.
 	 *
 	 * @param {object} entry
 	 */
 	appendEntry(entry) {
+		if (this.#detachedBackup !== null) {
+			this.#detachedBackup.entries.push(entry);
+			return;
+		}
 		this.#entries.push(entry);
 	}
 
@@ -174,16 +185,92 @@ export class ChatHistoryStore {
 	}
 
 	/**
-	 * Reset the rendered window to the latest `maxRendered` entries.
+	 * Reset the rendered window to the latest `maxRendered` entries,
+	 * restoring the live timeline if currently in a detached historical jump.
 	 *
 	 * @returns {Array<object>}
 	 */
 	resetWindowToPresent() {
+		if (this.#detachedBackup !== null) {
+			this.#entries = this.#detachedBackup.entries;
+			this.#seenServerIds = this.#detachedBackup.seenServerIds;
+			this.#oldestServerId = this.#detachedBackup.oldestServerId;
+			this.#hasMoreFromServer = this.#detachedBackup.hasMoreFromServer;
+			this.#detachedBackup = null;
+		}
 		const nextStart = Math.max(0, this.#entries.length - this.#maxRendered);
 		const nextEnd = this.#entries.length;
 		this.#windowStart = nextStart;
 		this.#windowEnd = nextEnd;
 		return this.#entries.slice(nextStart, nextEnd);
+	}
+
+	/**
+	 * Switch into a detached window around an older historical target,
+	 * preserving the live timeline for `resetWindowToPresent()`.
+	 *
+	 * @param {Array<object>} messages
+	 * @param {boolean} hasMore
+	 * @returns {Array<object>}
+	 */
+	enterDetachedWindow(messages, hasMore) {
+		if (this.#detachedBackup === null) {
+			this.#detachedBackup = {
+				entries: this.#entries,
+				seenServerIds: this.#seenServerIds,
+				oldestServerId: this.#oldestServerId,
+				hasMoreFromServer: this.#hasMoreFromServer,
+			};
+		}
+		this.#entries = [];
+		this.#seenServerIds = new Set();
+		this.#oldestServerId = null;
+		this.#hasMoreFromServer = Boolean(hasMore);
+		this.#windowStart = 0;
+		this.#windowEnd = 0;
+		this.prependHistory(messages, hasMore);
+		this.#windowStart = 0;
+		this.#windowEnd = this.#entries.length;
+		return this.#entries;
+	}
+
+	/**
+	 * Find the index of the most recent entry matching `predicate`.
+	 *
+	 * @param {(entry: object) => boolean} predicate
+	 * @returns {number}
+	 */
+	findEntryIndex(predicate) {
+		for (let i = this.#entries.length - 1; i >= 0; i--) {
+			if (predicate(this.#entries[i])) {
+				return i;
+			}
+		}
+		return -1;
+	}
+
+	/**
+	 * Ensure the entry at `index` is inside the rendered window.
+	 *
+	 * @param {number} index
+	 * @returns {{ alreadyRendered: boolean, items: Array<object>|null } | null}
+	 */
+	focusEntryAt(index) {
+		if (!Number.isInteger(index) || index < 0 || index >= this.#entries.length) {
+			return null;
+		}
+		if (index >= this.#windowStart && index < this.#windowEnd) {
+			return { alreadyRendered: true, items: null };
+		}
+		const half = Math.floor(this.#maxRendered / 2);
+		const nextStart = Math.max(0, Math.min(index - half, this.#entries.length - this.#maxRendered));
+		const nextEnd = Math.min(this.#entries.length, nextStart + this.#maxRendered);
+		this.#windowStart = nextStart;
+		this.#windowEnd = nextEnd;
+		return {
+			alreadyRendered: false,
+			items: this.#entries.slice(nextStart, nextEnd),
+		};
 	}
 
 	clear() {
@@ -193,5 +280,6 @@ export class ChatHistoryStore {
 		this.#hasMoreFromServer = false;
 		this.#windowStart = 0;
 		this.#windowEnd = 0;
+		this.#detachedBackup = null;
 	}
 }

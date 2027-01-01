@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 
 import { ChatHistoryStore } from "../src/chat-history.js";
+import { parseReplyMessage, formatReplyMessage } from "../src/reply-message.js";
 
 function makeHistoryPage(startId, count) {
 	return Array.from({ length: count }, (_, i) => ({
@@ -73,4 +74,41 @@ test("ChatHistoryStore deduplicates history and windows DOM load/unload", () => 
 	assert.equal(store.windowStart, 11);
 	assert.equal(store.windowEnd, 21);
 	assert.equal(store.isAtPresentWindow, true);
+});
+
+test("ChatHistoryStore detached aroundId jump preserves live timeline on resetWindowToPresent", () => {
+	const store = new ChatHistoryStore({ maxRendered: 10, batchSize: 4 });
+	store.prependHistory(makeHistoryPage(91, 10), true);
+	store.resetWindowToPresent();
+
+	// Jump to an old detached window around id 5
+	const detached = store.enterDetachedWindow(makeHistoryPage(3, 5), true);
+	assert.equal(detached.length, 5);
+	assert.equal(store.isDetached, true);
+	assert.equal(store.isAtPresentWindow, false);
+	assert.equal(store.oldestServerId, 3);
+
+	// Live message arrives while viewing old history
+	store.appendEntry({ kind: "chat", data: { id: null, author: "Live", message: "hi", createdAt: 999999 } });
+
+	// Jumping back to present restores the live timeline including the new live message
+	const restored = store.resetWindowToPresent();
+	assert.equal(store.isDetached, false);
+	assert.equal(store.isAtPresentWindow, true);
+	assert.equal(restored.length, 10);
+	assert.equal(restored[restored.length - 1].data.message, "hi");
+});
+
+test("reply-message formats compact id replies and parses authoritative wire replies", () => {
+	assert.equal(
+		formatReplyMessage({ id: 42, author: "Alice", snippet: "hello" }, "world"),
+		"[reply:42] world"
+	);
+	assert.deepEqual(parseReplyMessage("[reply:42|Alice|hello] world"), {
+		ref: "id:42",
+		replyToId: 42,
+		author: "Alice",
+		snippet: "hello",
+		body: "world",
+	});
 });

@@ -12,6 +12,7 @@ import { fetchUsernameById } from "./api-users.js";
 import { handleChatCommand, showIntroductionMessagesIfEnabled as showEnabledIntroductionMessages } from "./commands/index.js";
 import { SHARE_MESSAGE_REGEX, renderShareMessage, shareMessageText } from "./sprite-share.js";
 import { parseCaptureMessage, formatOutgoingMessage } from "./capture-message.js";
+import { parseReplyMessage, formatReplyMessage } from "./reply-message.js";
 import { fetchGlobalChatHistory } from "./api-chat.js";
 import { ChatHistoryStore } from "./chat-history.js";
 import { loadItem, saveItem } from "./storage.js";
@@ -80,6 +81,11 @@ export class ChatController {
 	#getUsernameById = null;
 	#onViewScreenshot = null;
 	#attachedCapture = null;
+	#replyTarget = null;
+	#replyIdPromise = null;
+	#jumpGeneration = 0;
+	#highlightTimer = null;
+	#highlightElement = null;
 	#history = new ChatHistoryStore();
 	#historyGameId = null;
 	#historyInitPromise = null;
@@ -183,6 +189,10 @@ export class ChatController {
 			this.clearAttachedScreenshot();
 			this.focusInput();
 		});
+		this.#elements.chatReplyCancel?.addEventListener("click", () => {
+			this.clearReply();
+			this.focusInput();
+		});
 		this.#elements.chatMessages?.addEventListener("scroll", () => this.#onMessagesScroll(), { passive: true });
 		this.#elements.jumpToPresent?.addEventListener("click", () => {
 			void this.jumpToPresent();
@@ -242,6 +252,91 @@ export class ChatController {
 		if (this.#elements.chatAttachmentImage) {
 			this.#elements.chatAttachmentImage.removeAttribute("src");
 			this.#elements.chatAttachmentImage.hidden = true;
+		}
+	}
+
+	/**
+	 * Set the global chat message being replied to and show the reply bar.
+	 *
+	 * @param {{ id?: string|number|null, createdAt?: number|null, author: string, authorId?: string|null, rawMessage?: string, snippet: string, data?: object, element?: HTMLElement }} target
+	 */
+	setReply(target) {
+		if (!target) {
+			this.clearReply();
+			return;
+		}
+		if (!this.#isGlobal) {
+			this.setScope(true);
+		}
+		const replyTarget = {
+			id: target.id ?? null,
+			createdAt: target.createdAt ?? null,
+			author: target.author || t("chat.author.unknown"),
+			authorId: target.authorId ?? null,
+			rawMessage: target.rawMessage ?? "",
+			snippet: target.snippet || "",
+		};
+		this.#replyTarget = replyTarget;
+		if (this.#elements.chatReplyLabel) {
+			this.#elements.chatReplyLabel.textContent = replyTarget.snippet
+				? t("chat.reply.preview", { author: replyTarget.author, message: replyTarget.snippet })
+				: t("chat.reply.previewAuthor", { author: replyTarget.author });
+		}
+		if (this.#elements.chatReply) {
+			this.#elements.chatReply.hidden = false;
+		}
+		if (replyTarget.id == null && this.#historyGameId) {
+			this.#replyIdPromise = this.#resolveReplyTargetId(replyTarget, target.data, target.element);
+		} else {
+			this.#replyIdPromise = null;
+		}
+		this.focusInput();
+	}
+
+	async #resolveReplyTargetId(replyTarget, entryData, element) {
+		try {
+			const { messages } = await fetchGlobalChatHistory(this.#historyGameId, { limit: 20 });
+			let bestMatch = null;
+			let bestDiff = Infinity;
+			for (const msg of messages) {
+				if (!msg || msg.id == null) continue;
+				if (msg.message !== replyTarget.rawMessage) continue;
+				if (replyTarget.authorId && msg.authorId && String(msg.authorId) !== String(replyTarget.authorId)) {
+					continue;
+				}
+				if (!replyTarget.authorId && msg.author && replyTarget.author && msg.author !== replyTarget.author) {
+					continue;
+				}
+				const diff = replyTarget.createdAt != null && msg.createdAt != null
+					? Math.abs(msg.createdAt - replyTarget.createdAt)
+					: 0;
+				if (diff < bestDiff) {
+					bestDiff = diff;
+					bestMatch = msg;
+				}
+			}
+			if (bestMatch) {
+				replyTarget.id = bestMatch.id;
+				if (entryData) {
+					entryData.id = bestMatch.id;
+				}
+				if (element) {
+					element.dataset.messageId = String(bestMatch.id);
+				}
+			}
+		} catch {
+			// Best-effort resolution; falls back to ts: if offline/unavailable.
+		}
+	}
+
+	clearReply() {
+		this.#replyTarget = null;
+		this.#replyIdPromise = null;
+		if (this.#elements.chatReply) {
+			this.#elements.chatReply.hidden = true;
+		}
+		if (this.#elements.chatReplyLabel) {
+			this.#elements.chatReplyLabel.textContent = "";
 		}
 	}
 
@@ -308,11 +403,17 @@ export class ChatController {
 
 	toggleScope() {
 		this.#isGlobal = !this.#isGlobal;
+		if (!this.#isGlobal && this.#replyTarget) {
+			this.clearReply();
+		}
 		this.#updateScopeButton();
 	}
 
 	setScope(isGlobal) {
 		this.#isGlobal = !!isGlobal;
+		if (!this.#isGlobal && this.#replyTarget) {
+			this.clearReply();
+		}
 		this.#updateScopeButton();
 	}
 
@@ -823,6 +924,9 @@ export class ChatController {
 		if (data.createdAt != null) {
 			messageElement.dataset.createdAt = String(data.createdAt);
 		}
+		if (data.id != null) {
+			messageElement.dataset.messageId = String(data.id);
+		}
 
 		const metaElement = document.createElement("div");
 		metaElement.className = "message-meta";
@@ -874,6 +978,40 @@ export class ChatController {
 
 		metaElement.append(timeElement);
 
+		const replyParsed = data.replyTo
+			? {
+				ref: `id:${data.replyTo.id}`,
+				replyToId: Number(data.replyTo.id),
+				author: data.replyTo.author || t("chat.author.unknown"),
+				snippet: data.replyTo.snippet || "",
+				body: data.message,
+			}
+			: parseReplyMessage(data.message);
+		const messageBody = replyParsed ? replyParsed.body : data.message;
+		const messageSnippet = this.#extractMessageSnippet(messageBody);
+		messageElement.dataset.rawSnippet = messageSnippet;
+
+		if (isGlobal) {
+			const replyButton = document.createElement("button");
+			replyButton.type = "button";
+			replyButton.className = "message-reply-btn";
+			replyButton.textContent = t("chat.reply.button");
+			replyButton.title = t("chat.reply.buttonTitle", { name: authorName || t("chat.author.unknown") });
+			replyButton.addEventListener("click", () => {
+				this.setReply({
+					id: data.id ?? null,
+					createdAt: data.createdAt ?? null,
+					author: authorName || t("chat.author.unknown"),
+					authorId,
+					rawMessage: messageBody,
+					snippet: messageSnippet,
+					data,
+					element: messageElement,
+				});
+			});
+			metaElement.append(replyButton);
+		}
+
 		if (authorName || authorId || data.accountId != null) {
 			const isSelf = (this.#selfAccountId && authorId && String(this.#selfAccountId) === authorId)
 				|| (this.#selfAccountId && data.accountId != null && String(this.#selfAccountId) === String(data.accountId))
@@ -918,12 +1056,12 @@ export class ChatController {
 		textElement.className = "message-text";
 
 		// Check if message is a capture reference (with optional caption text)
-		const captureParsed = parseCaptureMessage(data.message);
+		const captureParsed = parseCaptureMessage(messageBody);
 		// A sprite tool sent to the chat (see sprite-share.js): a card with an Add button
-		const shareMatch = captureParsed ? null : data.message.match(SHARE_MESSAGE_REGEX);
+		const shareMatch = captureParsed ? null : messageBody.match(SHARE_MESSAGE_REGEX);
 		if (shareMatch) {
 			renderShareMessage(textElement, shareMatch[1], shareMatch[2], () => {
-				appendMessageWithEmojis(textElement, data.message, this.#emojiRegistry);
+				appendMessageWithEmojis(textElement, messageBody, this.#emojiRegistry);
 			});
 		} else if (captureParsed) {
 			const { captureId, text: captionText } = captureParsed;
@@ -945,13 +1083,13 @@ export class ChatController {
 					await this.#renderCapture(captureId, gameId, textElement);
 				}
 			} else {
-				textElement.textContent = data.message;
+				textElement.textContent = messageBody;
 			}
 		} else {
 			if (this.#emojiRegistry && !this.#emojiRegistry.isLoaded) {
 				await this.#emojiRegistry.ready;
 			}
-			appendMessageWithEmojis(textElement, data.message, this.#emojiRegistry);
+			appendMessageWithEmojis(textElement, messageBody, this.#emojiRegistry);
 		}
 
 		// Only show a pfp on the first message of a run of consecutive messages
@@ -975,13 +1113,34 @@ export class ChatController {
 
 		const body = document.createElement("div");
 		body.className = "message-body";
-		body.append(metaElement, textElement);
+		body.append(metaElement);
+		if (replyParsed) {
+			const replyQuote = document.createElement("button");
+			replyQuote.type = "button";
+			replyQuote.className = "message-reply-quote";
+			replyQuote.title = t("chat.reply.jumpTitle");
+			const replyText = replyParsed.snippet
+				? t("chat.reply.quote", { author: replyParsed.author, message: replyParsed.snippet })
+				: t("chat.reply.quoteAuthor", { author: replyParsed.author });
+			replyQuote.textContent = replyText;
+			replyQuote.addEventListener("click", () => {
+				void this.#scrollToReplyTarget(replyParsed);
+			});
+			body.append(replyQuote);
+		}
+		body.append(textElement);
 		messageElement.append(body);
+		const baseDisplayMessage = shareMatch ? shareMessageText(messageBody) : messageBody;
+		const displayMessage = replyParsed
+			? `${replyParsed.snippet
+				? t("chat.reply.quote", { author: replyParsed.author, message: replyParsed.snippet })
+				: t("chat.reply.quoteAuthor", { author: replyParsed.author })} ${baseDisplayMessage}`
+			: baseDisplayMessage;
 		return {
 			element: messageElement,
 			displayInfo: {
 				author: authorElement.textContent,
-				message: shareMatch ? shareMessageText(data.message) : data.message,
+				message: displayMessage,
 				isGlobal,
 				isPersonal
 			},
@@ -1149,8 +1308,184 @@ export class ChatController {
 		return renderCaptureToPng(player, captureId, gameId);
 	}
 
+	#extractMessageSnippet(messageBody) {
+		const captureParsed = parseCaptureMessage(messageBody);
+		if (captureParsed) {
+			return captureParsed.text || t("chat.capture.alt");
+		}
+		if (SHARE_MESSAGE_REGEX.test(messageBody)) {
+			return shareMessageText(messageBody);
+		}
+		return messageBody;
+	}
+
+	#matchesReplyEntry(entry, reply) {
+		if (!entry || entry.kind !== "chat" || !entry.data) {
+			return false;
+		}
+		const data = entry.data;
+		if (reply.ref.startsWith("id:")) {
+			const targetId = reply.ref.slice(3);
+			if (data.id != null) {
+				return String(data.id) === targetId;
+			}
+			const rawBody = parseReplyMessage(data.message)?.body ?? data.message;
+			const snippet = this.#extractMessageSnippet(rawBody);
+			const cleanSnippet = (reply.snippet || "").replace(/\u2026$/, "");
+			if (cleanSnippet && snippet.startsWith(cleanSnippet)) {
+				if (!reply.author || !data.author || data.author === reply.author) {
+					return true;
+				}
+			}
+			return false;
+		}
+		if (reply.ref.startsWith("ts:")) {
+			const targetTs = reply.ref.slice(3);
+			if (data.createdAt != null && String(data.createdAt) === targetTs) {
+				return true;
+			}
+			const tsNum = Number(targetTs);
+			if (Number.isFinite(tsNum) && data.createdAt != null && Math.abs(data.createdAt - tsNum) < 10000) {
+				const rawBody = parseReplyMessage(data.message)?.body ?? data.message;
+				const snippet = this.#extractMessageSnippet(rawBody);
+				if (reply.snippet && snippet.startsWith(reply.snippet.replace(/\u2026$/, ""))) {
+					return true;
+				}
+			}
+		}
+		return false;
+	}
+
+	#findReplyElement(reply) {
+		const container = this.#elements.chatMessages;
+		if (!container) return null;
+		const messages = container.querySelectorAll(".chat-message");
+		const cleanSnippet = (reply.snippet || "").replace(/\u2026$/, "");
+		if (reply.ref.startsWith("id:")) {
+			const targetId = reply.ref.slice(3);
+			for (const el of messages) {
+				if (el.dataset.messageId === targetId) return el;
+			}
+			if (cleanSnippet) {
+				for (let i = messages.length - 1; i >= 0; i--) {
+					const el = messages[i];
+					if (el.dataset.messageId) continue;
+					const snippet = el.dataset.rawSnippet ?? "";
+					if (snippet.startsWith(cleanSnippet) && (!reply.author || !el.dataset.author || el.dataset.author === reply.author)) {
+						return el;
+					}
+				}
+			}
+		} else if (reply.ref.startsWith("ts:")) {
+			const targetTs = reply.ref.slice(3);
+			for (const el of messages) {
+				if (el.dataset.createdAt === targetTs) return el;
+			}
+			const tsNum = Number(targetTs);
+			if (Number.isFinite(tsNum)) {
+				for (const el of messages) {
+					const elTs = Number(el.dataset.createdAt);
+					if (Number.isFinite(elTs) && Math.abs(elTs - tsNum) < 10000) {
+						const snippet = el.dataset.rawSnippet ?? (el.querySelector(".message-text")?.textContent ?? "");
+						if (cleanSnippet && snippet.startsWith(cleanSnippet)) {
+							return el;
+						}
+					}
+				}
+			}
+		}
+		return null;
+	}
+
+	async #scrollToReplyTarget(reply) {
+		if (!reply?.ref || !this.#elements.chatMessages) return;
+		const generation = ++this.#jumpGeneration;
+
+		let targetEl = this.#findReplyElement(reply);
+		if (!targetEl) {
+			let index = this.#history.findEntryIndex((entry) => this.#matchesReplyEntry(entry, reply));
+			let pagesFetched = 0;
+			while (index < 0 && this.#history.hasMoreFromServer && this.#historyGameId && pagesFetched < 5) {
+				pagesFetched++;
+				try {
+					const { messages, hasMore } = await fetchGlobalChatHistory(this.#historyGameId, {
+						before: this.#history.oldestServerId,
+						limit: 100,
+					});
+					if (generation !== this.#jumpGeneration) return;
+					this.#history.prependHistory(messages, hasMore);
+					index = this.#history.findEntryIndex((entry) => this.#matchesReplyEntry(entry, reply));
+				} catch {
+					break;
+				}
+			}
+
+			let itemsToRender = null;
+			if (index >= 0) {
+				const focused = this.#history.focusEntryAt(index);
+				if (focused && !focused.alreadyRendered && focused.items) {
+					itemsToRender = focused.items;
+				}
+			} else if (reply.replyToId != null && this.#historyGameId) {
+				try {
+					const { messages, hasMore } = await fetchGlobalChatHistory(this.#historyGameId, {
+						aroundId: reply.replyToId,
+						limit: 50,
+					});
+					if (generation !== this.#jumpGeneration) return;
+					if (messages.length > 0) {
+						itemsToRender = this.#history.enterDetachedWindow(messages, hasMore);
+					}
+				} catch {
+					// Ignore network error; target remains unreachable.
+				}
+			}
+
+			if (itemsToRender) {
+				const built = await this.#buildBatch(itemsToRender);
+				if (generation !== this.#jumpGeneration) return;
+				const fragment = document.createDocumentFragment();
+				for (const item of built) {
+					if (item?.element) {
+						fragment.appendChild(item.element);
+					}
+				}
+				this.#elements.chatMessages.replaceChildren(fragment);
+				this.#refreshVisibility();
+				this.#updateJumpButton();
+			}
+			targetEl = this.#findReplyElement(reply);
+		}
+
+		if (!targetEl || generation !== this.#jumpGeneration) return;
+
+		if (targetEl.hasAttribute("hidden") && !this.#showGlobal) {
+			this.setShowGlobal(true);
+			if (this.#elements.showGlobalToggle) {
+				this.#elements.showGlobalToggle.checked = true;
+			}
+		}
+		targetEl.scrollIntoView({ behavior: "smooth", block: "center" });
+		if (this.#highlightTimer) {
+			window.clearTimeout(this.#highlightTimer);
+			this.#highlightElement?.classList.remove("chat-message--highlight");
+		}
+		targetEl.classList.remove("chat-message--highlight");
+		void targetEl.offsetWidth;
+		targetEl.classList.add("chat-message--highlight");
+		this.#highlightElement = targetEl;
+		this.#highlightTimer = window.setTimeout(() => {
+			targetEl.classList.remove("chat-message--highlight");
+			if (this.#highlightElement === targetEl) {
+				this.#highlightElement = null;
+				this.#highlightTimer = null;
+			}
+		}, 1600);
+	}
+
 	clearMessages() {
 		this.#history.clear();
+		this.clearReply();
 		this.#elements.chatMessages.replaceChildren();
 		this.#updateJumpButton();
 		this.onMessagesCleared?.();
@@ -1252,12 +1587,27 @@ export class ChatController {
 				this.#emojiRegistry?.recordEmojisInMessage(message);
 			}
 
-			const outgoingMessage = formatOutgoingMessage(message, captureId);
-			if (typeof this.#onSend === "function") {
-				this.#onSend(outgoingMessage, isGlobal);
-			}
+			let outgoingMessage = formatOutgoingMessage(message, captureId);
+			const replyTarget = this.#replyTarget;
+			const replyIdPromise = this.#replyIdPromise;
 			if (captureId) {
 				this.clearAttachedScreenshot();
+			}
+			if (replyTarget) {
+				this.clearReply();
+			}
+			if (replyTarget) {
+				void (async () => {
+					if (replyTarget.id == null && replyIdPromise) {
+						await replyIdPromise;
+					}
+					const formatted = formatReplyMessage(replyTarget, outgoingMessage);
+					if (typeof this.#onSend === "function") {
+						this.#onSend(formatted, true);
+					}
+				})();
+			} else if (typeof this.#onSend === "function") {
+				this.#onSend(outgoingMessage, isGlobal);
 			}
 		}
 
@@ -1312,6 +1662,11 @@ export class ChatController {
 			return;
 		}
 		if (this.#emojiPicker?.handleInputKeyDown(event)) {
+			return;
+		}
+		if (event.key === "Escape" && this.#replyTarget) {
+			event.preventDefault();
+			this.clearReply();
 			return;
 		}
 		if (!this.arrowKeysScrollLog || event.shiftKey || event.ctrlKey || event.altKey || event.metaKey) {
