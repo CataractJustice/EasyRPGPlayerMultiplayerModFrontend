@@ -1,6 +1,7 @@
 import { SCREENSHOTS_PER_PAGE } from "./config.js";
 import { getSavedCaptures, deleteCapture } from "./api-captures.js";
 import { renderCaptureToPng } from "./capture-render.js";
+import { createSendIcon } from "./sprite-share.js";
 import { t } from "./i18n.js";
 
 /**
@@ -192,10 +193,31 @@ export class ScreenshotsController {
 					this.#requestRemove(capture.captureId, event.shiftKey, image);
 				});
 
+				const downloadButton = document.createElement("button");
+				downloadButton.type = "button";
+				downloadButton.className = "screenshot-cell-action screenshot-cell-action--download";
+				downloadButton.appendChild(this.#createDownloadIcon());
+				downloadButton.setAttribute("aria-label", t("chat.capture.download"));
+				downloadButton.title = t("chat.capture.download");
+				downloadButton.addEventListener("click", (event) => {
+					event.preventDefault();
+					event.stopPropagation();
+					const imageSrc = cell.querySelector(".screenshot-cell-image")?.src;
+					if (!imageSrc) return;
+					const link = document.createElement("a");
+					link.href = imageSrc;
+					link.download = `capture-${capture.captureId}.png`;
+					document.body.append(link);
+					link.click();
+					link.remove();
+				});
+
 				const chatButton = document.createElement("button");
 				chatButton.type = "button";
 				chatButton.className = "screenshot-cell-action screenshot-cell-action--chat";
-				chatButton.textContent = "\u2192";
+				const sendIcon = createSendIcon();
+				sendIcon.classList.add("screenshot-cell-action-icon");
+				chatButton.appendChild(sendIcon);
 				chatButton.setAttribute("aria-label", t("screenshots.addToChat"));
 				chatButton.title = t("screenshots.addToChat");
 				chatButton.addEventListener("click", (event) => {
@@ -205,7 +227,7 @@ export class ScreenshotsController {
 					this.#addToChat(capture.captureId, image);
 				});
 
-				actions.append(removeButton, chatButton);
+				actions.append(removeButton, downloadButton, chatButton);
 				cell.appendChild(actions);
 			}
 
@@ -324,13 +346,21 @@ export class ScreenshotsController {
 	}
 
 	#createTrashIcon() {
+		return this.#createActionIcon("M5 7h14M10 7V4.5h4V7m-7.5 0 1 12.5h9l1-12.5");
+	}
+
+	#createDownloadIcon() {
+		return this.#createActionIcon("M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14");
+	}
+
+	#createActionIcon(pathData) {
 		const svgNs = "http://www.w3.org/2000/svg";
 		const svg = document.createElementNS(svgNs, "svg");
 		svg.setAttribute("viewBox", "0 0 24 24");
 		svg.setAttribute("aria-hidden", "true");
 		svg.classList.add("screenshot-cell-action-icon");
 		const path = document.createElementNS(svgNs, "path");
-		path.setAttribute("d", "M5 7h14M10 7V4.5h4V7m-7.5 0 1 12.5h9l1-12.5");
+		path.setAttribute("d", pathData);
 		svg.appendChild(path);
 		return svg;
 	}

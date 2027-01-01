@@ -1070,7 +1070,7 @@ export class ChatController {
 					const downloadButton = document.createElement("button");
 					downloadButton.type = "button";
 					downloadButton.className = "message-capture-action";
-					downloadButton.textContent = "\u2193";
+					downloadButton.appendChild(this.#createDownloadIcon());
 					downloadButton.setAttribute("aria-label", t("chat.capture.download"));
 					downloadButton.title = t("chat.capture.download");
 					downloadButton.addEventListener("click", (event) => {
@@ -1116,13 +1116,21 @@ export class ChatController {
 	}
 
 	#createBookmarkIcon() {
+		return this.#createActionIcon("M6 3.5h12a1 1 0 0 1 1 1v16l-7-4.5-7 4.5v-16a1 1 0 0 1 1-1Z");
+	}
+
+	#createDownloadIcon() {
+		return this.#createActionIcon("M12 4v11m-4.5-4.5L12 15l4.5-4.5M5 19.5h14");
+	}
+
+	#createActionIcon(pathData) {
 		const svgNs = "http://www.w3.org/2000/svg";
 		const svg = document.createElementNS(svgNs, "svg");
 		svg.setAttribute("viewBox", "0 0 24 24");
 		svg.setAttribute("aria-hidden", "true");
 		svg.classList.add("message-capture-action-icon");
 		const path = document.createElementNS(svgNs, "path");
-		path.setAttribute("d", "M6 3.5h12a1 1 0 0 1 1 1v16l-7-4.5-7 4.5v-16a1 1 0 0 1 1-1Z");
+		path.setAttribute("d", pathData);
 		svg.appendChild(path);
 		return svg;
 	}
