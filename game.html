@@ -362,6 +362,21 @@
 		    </div>
 		</div>
 
+		<!--SCREENSHOT VIEWER WINDOW-->
+		<div id="screenshot-viewer-modal" class="screenshots-modal screenshot-viewer-modal" hidden>
+		    <div class="screenshot-viewer-toolbar" role="toolbar" aria-label="Screenshot viewer controls" data-i18n-aria-label="screenshot.viewer.controls">
+		        <div class="screenshot-viewer-zoom-controls">
+		            <button id="screenshot-viewer-zoom-out" type="button" class="screenshot-viewer-btn" aria-label="Zoom out" title="Zoom out" data-i18n-aria-label="screenshot.viewer.zoomOut" data-i18n-title="screenshot.viewer.zoomOut">&minus;</button>
+		            <button id="screenshot-viewer-zoom-reset" type="button" class="screenshot-viewer-btn screenshot-viewer-btn--reset" aria-label="Reset zoom" title="Reset zoom" data-i18n-aria-label="screenshot.viewer.resetZoom" data-i18n-title="screenshot.viewer.resetZoom">100%</button>
+		            <button id="screenshot-viewer-zoom-in" type="button" class="screenshot-viewer-btn" aria-label="Zoom in" title="Zoom in" data-i18n-aria-label="screenshot.viewer.zoomIn" data-i18n-title="screenshot.viewer.zoomIn">+</button>
+		        </div>
+		        <button id="screenshot-viewer-close" type="button" class="screenshot-viewer-btn screenshot-viewer-btn--close" aria-label="Close" title="Close" data-i18n-aria-label="account.close" data-i18n-title="account.close">&times;</button>
+		    </div>
+		    <div id="screenshot-viewer-viewport" class="screenshot-viewer-viewport">
+		        <img id="screenshot-viewer-image" class="screenshot-viewer-image" alt="" draggable="false">
+		    </div>
+		</div>
+
 		<!--SCREENSHOT DELETE CONFIRMATION-->
 		<dialog id="screenshots-confirm" class="screenshots-confirm" aria-labelledby="screenshots-confirm-title">
 			<div class="screenshots-confirm-wrapper">

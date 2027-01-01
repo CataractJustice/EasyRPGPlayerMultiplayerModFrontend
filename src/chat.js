@@ -78,6 +78,7 @@ export class ChatController {
 	#isAuthorMuted = null;
 	#onToggleMuteAuthor = null;
 	#getUsernameById = null;
+	#onViewScreenshot = null;
 	#attachedCapture = null;
 	#history = new ChatHistoryStore();
 	#historyGameId = null;
@@ -117,6 +118,8 @@ export class ChatController {
 	 * @param {Function} [options.getUsernameById] - Look up a user by account
 	 *   id; defaults to the cached server lookup in api-users.js. Used to
 	 *   resolve a chat message's authorId to a display name.
+	 * @param {Function} [options.onViewScreenshot] - Called with (src, alt) when
+	 *   a rendered chat screenshot is clicked.
 	 */
 	constructor(elements, onSend, options = {}) {
 		this.#elements = { ...elements };
@@ -125,6 +128,9 @@ export class ChatController {
 		this.#getUsernameById = typeof options.getUsernameById === "function"
 			? options.getUsernameById
 			: fetchUsernameById;
+		this.#onViewScreenshot = typeof options.onViewScreenshot === "function"
+			? options.onViewScreenshot
+			: null;
 		this.#emojiRegistry = options.emojiRegistry ?? new EmojiRegistry();
 		void this.#emojiRegistry.load();
 
@@ -1026,7 +1032,16 @@ export class ChatController {
 
 					const wrapper = document.createElement("div");
 					wrapper.className = "message-capture";
-					wrapper.appendChild(img);
+
+					const trigger = document.createElement("button");
+					trigger.type = "button";
+					trigger.className = "message-capture-trigger";
+					trigger.setAttribute("aria-label", t("screenshots.open"));
+					trigger.appendChild(img);
+					trigger.addEventListener("click", () => {
+						this.#onViewScreenshot?.(img.src, img.alt);
+					});
+					wrapper.appendChild(trigger);
 
 					const actions = document.createElement("div");
 					actions.className = "message-capture-actions";
@@ -1034,14 +1049,15 @@ export class ChatController {
 					const saveButton = document.createElement("button");
 					saveButton.type = "button";
 					saveButton.className = "message-capture-action";
-					saveButton.textContent = "+";
+					saveButton.appendChild(this.#createBookmarkIcon());
 					saveButton.setAttribute("aria-label", t("chat.capture.save"));
 					saveButton.title = t("chat.capture.save");
-					saveButton.addEventListener("click", async () => {
+					saveButton.addEventListener("click", async (event) => {
+						event.preventDefault();
+						event.stopPropagation();
 						saveButton.disabled = true;
 						try {
 							await saveCapture(captureId, gameId);
-							saveButton.textContent = "\u2713";
 							saveButton.classList.add("is-saved");
 						} catch (error) {
 							console.error("Failed to save capture:", error);
@@ -1088,6 +1104,27 @@ export class ChatController {
 				button.textContent = t("chat.capture.show");
 			}
 		});
+	}
+
+	/**
+	 * Set the callback used to open a chat screenshot in the screenshot viewer.
+	 *
+	 * @param {Function|null} handler
+	 */
+	setScreenshotViewer(handler) {
+		this.#onViewScreenshot = typeof handler === "function" ? handler : null;
+	}
+
+	#createBookmarkIcon() {
+		const svgNs = "http://www.w3.org/2000/svg";
+		const svg = document.createElementNS(svgNs, "svg");
+		svg.setAttribute("viewBox", "0 0 24 24");
+		svg.setAttribute("aria-hidden", "true");
+		svg.classList.add("message-capture-action-icon");
+		const path = document.createElementNS(svgNs, "path");
+		path.setAttribute("d", "M6 3.5h12a1 1 0 0 1 1 1v16l-7-4.5-7 4.5v-16a1 1 0 0 1 1-1Z");
+		svg.appendChild(path);
+		return svg;
 	}
 
 	/**

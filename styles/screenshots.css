@@ -94,11 +94,15 @@ html.light .screenshots-modal {
 	overflow-wrap: anywhere;
 }
 
-/* The link overlay makes the whole cell clickable when an image is present */
+/* The button overlay makes the whole cell clickable when an image is present */
 .screenshot-cell-link {
 	position: absolute;
 	inset: 0;
 	z-index: 1;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	cursor: inherit;
 }
 
 .screenshot-cell:not(:has(.screenshot-cell-image)) .screenshot-cell-link {
@@ -142,6 +146,17 @@ html.light .screenshots-modal {
 
 .screenshot-cell-action:hover {
 	background: var(--color-bg-button-hover);
+}
+
+.screenshot-cell-action-icon {
+	display: block;
+	width: 16px;
+	height: 16px;
+	fill: none;
+	stroke: currentColor;
+	stroke-width: 2;
+	stroke-linecap: round;
+	stroke-linejoin: round;
 }
 
 .screenshot-cell-action--remove:hover {
@@ -358,4 +373,93 @@ html.light .screenshots-modal {
 
 .screenshot-preview-btn--primary {
 	border-color: var(--color-border-accent);
+}
+
+/* Screenshot viewer modal (zoom & pan lightbox) */
+
+.screenshot-viewer-modal {
+	z-index: 10010;
+	display: flex;
+	flex-direction: column;
+	padding: 0;
+}
+
+.screenshot-viewer-toolbar {
+	position: relative;
+	z-index: 2;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-md);
+	padding: var(--space-lg) var(--space-xl);
+	background: var(--color-bg-panel);
+	border-bottom: 1px solid var(--color-border-default);
+}
+
+.screenshot-viewer-zoom-controls {
+	display: flex;
+	align-items: center;
+	gap: var(--space-sm);
+}
+
+.screenshot-viewer-btn {
+	min-width: 36px;
+	height: 36px;
+	padding: 0 var(--space-md);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	background: var(--color-bg-button);
+	color: var(--color-text-primary);
+	font-size: var(--font-size-lg);
+	font-weight: 600;
+	line-height: 1;
+	cursor: pointer;
+	transition: var(--theme-transition);
+}
+
+.screenshot-viewer-btn:hover:not(:disabled) {
+	background: var(--color-bg-button-hover);
+}
+
+.screenshot-viewer-btn:disabled {
+	opacity: 0.4;
+	cursor: not-allowed;
+}
+
+.screenshot-viewer-btn--reset {
+	min-width: 60px;
+	font-size: var(--font-size-md);
+}
+
+.screenshot-viewer-btn--close {
+	font-size: var(--font-size-2xl);
+}
+
+.screenshot-viewer-viewport {
+	position: relative;
+	flex: 1;
+	width: 100%;
+	min-height: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	overflow: hidden;
+	touch-action: none;
+	user-select: none;
+	cursor: grab;
+}
+
+.screenshot-viewer-viewport.is-dragging {
+	cursor: grabbing;
+}
+
+.screenshot-viewer-image {
+	display: block;
+	max-width: 92vw;
+	max-height: calc(100vh - 80px);
+	object-fit: contain;
+	image-rendering: pixelated;
+	transform-origin: center center;
+	will-change: transform;
+	box-shadow: var(--shadow-dialog);
 }

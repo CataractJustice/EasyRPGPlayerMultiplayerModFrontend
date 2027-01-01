@@ -18,6 +18,7 @@ export class ScreenshotsController {
 	#elements = {};
 	#getPlayerFrame = null;
 	#onAddToChat = null;
+	#onOpenScreenshot = null;
 	#pendingDeleteId = null;
 
 	/**
@@ -30,11 +31,13 @@ export class ScreenshotsController {
 	 * @param {HTMLButtonElement} elements.close
 	 * @param {Function} getPlayerFrame - Returns the player iframe element.
 	 * @param {Function} [onAddToChat] - Called with (captureId, imageSrc) when adding to chat.
+	 * @param {Function} [onOpenScreenshot] - Called with (imageSrc, alt) when opening a screenshot.
 	 */
-	constructor(elements, getPlayerFrame, onAddToChat = null) {
+	constructor(elements, getPlayerFrame, onAddToChat = null, onOpenScreenshot = null) {
 		this.#elements = elements;
 		this.#getPlayerFrame = getPlayerFrame;
 		this.#onAddToChat = onAddToChat;
+		this.#onOpenScreenshot = onOpenScreenshot;
 
 		this.#elements.prev.addEventListener("click", () => this.#prevPage());
 		this.#elements.next.addEventListener("click", () => this.#nextPage());
@@ -60,6 +63,7 @@ export class ScreenshotsController {
 
 		document.addEventListener("keydown", (event) => {
 			if (
+				!event.defaultPrevented &&
 				event.key === "Escape" &&
 				!this.#elements.modal.hidden &&
 				!this.#elements.confirmDialog?.open
@@ -160,13 +164,16 @@ export class ScreenshotsController {
 				placeholder.textContent = t("screenshots.loading");
 				cell.appendChild(placeholder);
 
-				const link = document.createElement("a");
-				link.className = "screenshot-cell-link";
-				link.href = `/captures/${encodeURIComponent(this.#gameId)}/${encodeURIComponent(capture.captureId)}`;
-				link.target = "_blank";
-				link.rel = "noopener noreferrer";
-				link.setAttribute("aria-label", t("screenshots.open"));
-				cell.appendChild(link);
+				const openButton = document.createElement("button");
+				openButton.type = "button";
+				openButton.className = "screenshot-cell-link";
+				openButton.setAttribute("aria-label", t("screenshots.open"));
+				openButton.addEventListener("click", () => {
+					const image = cell.querySelector(".screenshot-cell-image");
+					if (!image?.src) return;
+					this.#onOpenScreenshot?.(image.src, image.alt || t("screenshots.alt"));
+				});
+				cell.appendChild(openButton);
 
 				// Overlay action buttons (remove / add to chat).
 				const actions = document.createElement("div");
@@ -175,7 +182,7 @@ export class ScreenshotsController {
 				const removeButton = document.createElement("button");
 				removeButton.type = "button";
 				removeButton.className = "screenshot-cell-action screenshot-cell-action--remove";
-				removeButton.textContent = "\u00d7";
+				removeButton.appendChild(this.#createTrashIcon());
 				removeButton.setAttribute("aria-label", t("screenshots.remove"));
 				removeButton.title = t("screenshots.remove");
 				removeButton.addEventListener("click", (event) => {
@@ -240,7 +247,6 @@ export class ScreenshotsController {
 			img.loading = "lazy";
 
 			const link = cell.querySelector(".screenshot-cell-link");
-			link.href = img.src;
 			cell.querySelector(".screenshot-cell-placeholder")?.remove();
 			cell.insertBefore(img, link);
 		} catch (error) {
@@ -315,6 +321,18 @@ export class ScreenshotsController {
 			}
 		}
 		this.close();
+	}
+
+	#createTrashIcon() {
+		const svgNs = "http://www.w3.org/2000/svg";
+		const svg = document.createElementNS(svgNs, "svg");
+		svg.setAttribute("viewBox", "0 0 24 24");
+		svg.setAttribute("aria-hidden", "true");
+		svg.classList.add("screenshot-cell-action-icon");
+		const path = document.createElementNS(svgNs, "path");
+		path.setAttribute("d", "M5 7h14M10 7V4.5h4V7m-7.5 0 1 12.5h9l1-12.5");
+		svg.appendChild(path);
+		return svg;
 	}
 
 	#prevPage() {

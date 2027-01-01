@@ -33,6 +33,7 @@ import { loadCharsetCatalog } from "./charset-catalog.js";
 import { AccountSpriteSync } from "./account-sync.js";
 import { ScreenshotsController } from "./screenshots.js";
 import { ScreenshotPreviewController } from "./screenshot-preview.js";
+import { ScreenshotViewerController } from "./screenshot-viewer.js";
 import {
 	createMultiplayerApi,
 	forwardChatMessage,
@@ -974,6 +975,17 @@ function makePlayerNameElement(entry) {
 		close: () => spriteOverrides.close()
 	});
 
+	const screenshotViewer = new ScreenshotViewerController({
+		modal: document.getElementById("screenshot-viewer-modal"),
+		viewport: document.getElementById("screenshot-viewer-viewport"),
+		image: document.getElementById("screenshot-viewer-image"),
+		zoomIn: document.getElementById("screenshot-viewer-zoom-in"),
+		zoomOut: document.getElementById("screenshot-viewer-zoom-out"),
+		zoomReset: document.getElementById("screenshot-viewer-zoom-reset"),
+		close: document.getElementById("screenshot-viewer-close"),
+	});
+	chat.setScreenshotViewer((src, alt) => screenshotViewer.open(src, alt));
+
 	const screenshots = new ScreenshotsController({
 		modal: document.getElementById("screenshots-modal"),
 		grid: document.getElementById("screenshots-grid"),
@@ -987,6 +999,8 @@ function makePlayerNameElement(entry) {
 		confirmCancel: document.getElementById("screenshots-confirm-cancel")
 	}, () => playerFrame, (captureId, imageSrc) => {
 		chat.attachScreenshot(captureId, imageSrc);
+	}, (imageSrc, alt) => {
+		screenshotViewer.open(imageSrc, alt);
 	});
 
 	const screenshotPreview = new ScreenshotPreviewController({
