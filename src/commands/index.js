@@ -16,6 +16,16 @@ import {
 	muteVariableCommand,
 	muteVariableListCommand,
 } from "./change-mutes.js";
+import {
+	exportSyncRulesCommand,
+	eventMovementBlacklistCommand,
+	eventLoggingCommand,
+	eventPageSyncCommand,
+	importSyncRulesCommand,
+	uploadSyncRulesCommand,
+	switchSyncCommand,
+	variableSyncCommand,
+} from "./sync-rules.js";
 import { parseCommand, CommandParseError } from "./parse.js";
 
 export const COMMANDS = [
@@ -35,9 +45,17 @@ export const COMMANDS = [
 	muteSwitchCommand,
 	muteVariableListCommand,
 	muteSwitchListCommand,
+	variableSyncCommand,
+	switchSyncCommand,
+	eventLoggingCommand,
+	eventPageSyncCommand,
+	eventMovementBlacklistCommand,
+	exportSyncRulesCommand,
+	importSyncRulesCommand,
+	uploadSyncRulesCommand,
 ];
 
-export function handleChatCommand(input, { showMessage, clearMessages, getPlayer, sendMessage } = {}) {
+export function handleChatCommand(input, { showMessage, clearMessages, getPlayer, sendMessage, gameId, mapId } = {}) {
 	const show = typeof showMessage === "function" ? showMessage : () => {};
 
 	let parsed;
@@ -57,7 +75,7 @@ export function handleChatCommand(input, { showMessage, clearMessages, getPlayer
 		return true;
 	}
 
-	command.run({ showMessage: show, clearMessages, getPlayer, sendMessage, commands: COMMANDS }, parsed.args);
+	command.run({ showMessage: show, clearMessages, getPlayer, sendMessage, gameId, mapId, commands: COMMANDS }, parsed.args);
 	return true;
 }
 

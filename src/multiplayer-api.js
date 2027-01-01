@@ -11,6 +11,7 @@ export function createMultiplayerApi(chat, auth, options = {}) {
 	let sendMessageCallback = options.onSendMessage || (() => {});
 	let authResolvedCallback = options.onAuthResolved || (() => {});
 	let guestUsernameCallback = options.onGuestUsername || (() => {});
+	let syncRulesUpdateCallback = options.onSyncRulesUpdate || (() => {});
 
 	return {
 		setMapIdStatus(id, mapName) {
@@ -41,6 +42,17 @@ export function createMultiplayerApi(chat, auth, options = {}) {
 				throw new TypeError("Guest username callback must be a function.");
 			}
 			guestUsernameCallback = callback;
+		},
+
+		setOnSyncRulesUpdateCallback(callback) {
+			if (typeof callback !== "function") {
+				throw new TypeError("Sync-rules update callback must be a function.");
+			}
+			syncRulesUpdateCallback = callback;
+		},
+
+		receiveSyncRulesUpdate(update) {
+			syncRulesUpdateCallback(update);
 		},
 
 		getUsername() {

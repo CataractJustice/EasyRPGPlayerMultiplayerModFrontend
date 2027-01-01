@@ -73,6 +73,7 @@ export class ChatController {
 	#commandAutocomplete = null;
 	#canModerate = false;
 	#selfUsername = null;
+	#currentMapId = null;
 	#selfAccountId = null;
 	#previousSelfAccountIds = new Set();
 	#onBanAuthor = null;
@@ -363,6 +364,7 @@ export class ChatController {
 	 *   maps.json has no location for it
 	 */
 	async setMapId(id, gameMapName) {
+		this.#currentMapId = id;
 		const status = this.#elements.mapIdStatus;
 		if (!status) {
 			return;
@@ -1573,6 +1575,8 @@ export class ChatController {
 				clearMessages: () => this.clearMessages(),
 				getPlayer: () => document.getElementById("Player")?.contentWindow?.easyrpgPlayer,
 				sendMessage: this.#onSend,
+				gameId: window.gameId,
+				mapId: this.#currentMapId,
 			});
 		} else {
 			// "!" at the start sends this one message to the global chat

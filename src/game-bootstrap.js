@@ -17,6 +17,7 @@ import {
 	removeFriend
 } from "./api-players.js";
 import { fetchBans, unbanPlayer } from "./api-bans.js";
+import { fetchServerSyncRules } from "./api-sync-rules.js";
 import { getMutes, addMute, removeMute } from "./api-mutes.js";
 import { BanDialogController } from "./ban-dialog.js";
 import { PLAYER_LIST_REFRESH_MS } from "./config.js";
@@ -69,6 +70,12 @@ import { setupLanguageSelector } from "./language-selector.js";
 import { setupVolumeControl } from "./volume-control.js";
 import { setupChatSystemStyle } from "./chat-system-style.js";
 import { setupChatGrouping } from "./chat-grouping.js";
+import {
+	applySyncRulesToPlayer,
+	loadSyncRules,
+	normalizeSyncRules,
+	saveSyncRules,
+} from "./sync-rules.js";
 
 export function isIntegratedChatMode() {
 	const params = new URLSearchParams(window.location.search);
@@ -186,6 +193,58 @@ export async function initGamePage() {
 		defaultGlobal: !integratedChatEnabled,
 	});
 
+	let latestServerSyncRulesUpdatedAt = 0;
+	let requiredServerSyncRulesUpdatedAt = 0;
+	let pendingServerSyncRules = null;
+	const serverSyncRulesPromise = fetchServerSyncRules(gameId).catch((error) => {
+		console.warn("Could not load server sync rules", error);
+		chat.receiveSystemMessage(`Could not load server sync rules: ${error.message}`);
+		return null;
+	});
+
+	function applyServerSyncRules(envelope, player) {
+		if (!envelope?.rules || envelope.updatedAt < latestServerSyncRulesUpdatedAt ||
+			envelope.updatedAt < requiredServerSyncRulesUpdatedAt) {
+			return false;
+		}
+		const rules = normalizeSyncRules(envelope.rules, gameId);
+		applySyncRulesToPlayer(player, rules, { setEnabled: true });
+		saveSyncRules(gameId, rules);
+		latestServerSyncRulesUpdatedAt = envelope.updatedAt;
+		pendingServerSyncRules = envelope;
+		return true;
+	}
+
+	async function receiveServerSyncRulesUpdate(rawUpdate) {
+		try {
+			const update = typeof rawUpdate === "string" ? JSON.parse(rawUpdate) : rawUpdate;
+			if (!Number.isSafeInteger(update?.updatedAt) || update.updatedAt < 1) {
+				throw new Error("The server sent an invalid sync-rules update.");
+			}
+			if (update.updatedAt <= Math.max(
+				latestServerSyncRulesUpdatedAt,
+				requiredServerSyncRulesUpdatedAt
+			)) {
+				return;
+			}
+			requiredServerSyncRulesUpdatedAt = update.updatedAt;
+			const envelope = await fetchServerSyncRules(gameId);
+			if (!envelope.rules || envelope.updatedAt < update.updatedAt) {
+				throw new Error("The server returned an older sync-rules configuration.");
+			}
+			if (!pendingServerSyncRules || envelope.updatedAt >= pendingServerSyncRules.updatedAt) {
+				pendingServerSyncRules = envelope;
+			}
+			const player = playerFrame?.contentWindow?.easyrpgPlayer;
+			if (player) {
+				applyServerSyncRules(envelope, player);
+			}
+		} catch (error) {
+			console.error("Could not refresh server sync rules:", error);
+			chat.receiveSystemMessage(`Could not refresh server sync rules: ${error.message}`);
+		}
+	}
+
 const chatMessages = document.getElementById("chat-messages");
 const playersList = document.getElementById("players-list");
 const friendsList = document.getElementById("friends-list");
@@ -278,6 +337,7 @@ const trackedPlayers = new Set();
 			handleChatCommand(`/tp ${String(playerId)}`, {
 				showMessage: (line) => chat.receiveSystemMessage(line),
 				getPlayer: () => playerFrame.contentWindow?.easyrpgPlayer,
+				gameId,
 			});
 		});
 	}
@@ -1047,7 +1107,8 @@ function makePlayerNameElement(entry) {
 	window.EasyRPGMultiplayer = createMultiplayerApi(chat, auth, {
 		onSendMessage: (message, username, isGlobal) => {
 			forwardChatMessage(playerFrame, message, username, isGlobal);
-		}
+		},
+		onSyncRulesUpdate: (update) => { void receiveServerSyncRulesUpdate(update); },
 	});
 
 	const setMapIdStatus = window.EasyRPGMultiplayer.setMapIdStatus.bind(window.EasyRPGMultiplayer);
@@ -1070,6 +1131,7 @@ function makePlayerNameElement(entry) {
 			handleChatCommand(`/tp ${teleportTarget}`, {
 				showMessage: (line) => chat.receiveSystemMessage(line),
 				getPlayer: () => playerFrame.contentWindow?.easyrpgPlayer,
+				gameId,
 			});
 		}
 	};
@@ -1205,6 +1267,24 @@ function makePlayerNameElement(entry) {
 		});
 		whenPlayerReady(playerFrame, sendNameToPlayer);
 		whenPlayerReady(playerFrame, syncMutesToPlayer);
+		whenPlayerReady(playerFrame, async () => {
+			const player = playerFrame.contentWindow?.easyrpgPlayer;
+			if (!player) return;
+			try {
+				const serverRules = pendingServerSyncRules ?? await serverSyncRulesPromise;
+				if (serverRules?.rules && applyServerSyncRules(serverRules, player)) {
+					return;
+				}
+				if (latestServerSyncRulesUpdatedAt > 0) {
+					return;
+				}
+				const rules = applySyncRulesToPlayer(player, loadSyncRules(gameId));
+				saveSyncRules(gameId, rules);
+			} catch (error) {
+				console.error("Could not load variable/switch sync rules:", error);
+				chat.receiveSystemMessage(`Could not load sync rules: ${error.message}`);
+			}
+		});
 		whenPlayerReady(playerFrame, () => forwardLanguage(playerFrame, getLanguage()));
 		onLanguageChange((lang) => forwardLanguage(playerFrame, lang));
 		window.addEventListener("storage", (event) => {
