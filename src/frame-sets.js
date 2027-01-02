@@ -10,7 +10,7 @@ import { MAX_ID_LENGTH, isCleanText, withoutControlCharacters } from "./account-
 const MAX_SETS = 64;
 const MAX_FRAMES = 16;
 const MAX_NAME = 40;
-const MAX_SHEET_NAME = 63;
+const MAX_SHEET_NAME = 128;
 // A multi-directional set: 4 rows (up, right, down, left, as in a charset sprite) of 3 walk steps
 export const DIRECTIONAL_FRAMES = 12;
 // The frame a directional set shows as its picture: facing down, standing

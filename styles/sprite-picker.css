@@ -404,6 +404,41 @@ html.light .sprite-item .sprite-favorite.favorited:hover {
 	display: none;
 }
 
+.sprite-filter-bar {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: var(--space-xl);
+	flex-basis: 100%;
+	width: 100%;
+}
+
+.sprite-filter-bar[hidden] {
+	display: none;
+}
+
+.sprite-game-filter {
+	display: flex;
+	align-items: center;
+}
+
+.sprite-game-filter select {
+	padding: 8px var(--space-lg);
+	border: 1px solid var(--color-border-default);
+	border-radius: var(--radius-md);
+	background: var(--color-bg-input);
+	color: var(--color-text-primary);
+	font-family: inherit;
+	font-size: var(--font-size-md);
+	cursor: pointer;
+}
+
+.sprite-game-filter select:focus {
+	outline: none;
+	border-color: var(--color-border-accent);
+}
+
 .sprite-search {
 	position: relative;
 	display: flex;

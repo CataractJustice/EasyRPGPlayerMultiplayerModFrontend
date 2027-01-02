@@ -13,7 +13,7 @@ import { findSheet, foldSheetName, loadCharsetImage, sheetGrid } from "./charset
 export const SPRITE_EMOJI_MARK = "#";
 // Shown until the sheet is loaded
 export const SPRITE_EMOJI_PENDING = "data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";
-const MAX_SHEET_NAME = 63;
+const MAX_SHEET_NAME = 128;
 const SEARCH_SHEETS = 8;
 
 // Row of a sprite that faces the viewer (the rows are up, right, down, left) and its standing column

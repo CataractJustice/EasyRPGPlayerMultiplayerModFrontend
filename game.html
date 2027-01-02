@@ -561,18 +561,29 @@
                 <span id="sprite-overrides-count" class="count-badge" hidden>0</span>
             </button>
 
-            <div class="sprite-search">
-                <input id="sprite-sheet-search" type="text"
-                       autocomplete="off" spellcheck="false"
-                       data-i18n-placeholder="overrides.sheet.placeholder"
-                       data-i18n-aria-label="overrides.sheet.placeholder"
-                       placeholder="Sheet name"
-                       aria-label="Sheet name">
-                <button id="sprite-sheet-search-clear" type="button"
-                        class="sprite-search-clear"
-                        data-i18n-aria-label="sprite.search.clear"
-                        aria-label="Clear search"
-                        hidden>&times;</button>
+            <div class="sprite-filter-bar" id="sprite-filter-bar">
+                <div class="sprite-game-filter">
+                    <select id="sprite-game-select"
+                            data-i18n-aria-label="sprite.game.label"
+                            aria-label="Game">
+                        <option value="current" data-i18n="sprite.game.current">Current game</option>
+                        <option value="all" data-i18n="sprite.game.all">All games</option>
+                    </select>
+                </div>
+
+                <div class="sprite-search">
+                    <input id="sprite-sheet-search" type="text"
+                           autocomplete="off" spellcheck="false"
+                           data-i18n-placeholder="overrides.sheet.placeholder"
+                           data-i18n-aria-label="overrides.sheet.placeholder"
+                           placeholder="Sheet name"
+                           aria-label="Sheet name">
+                    <button id="sprite-sheet-search-clear" type="button"
+                            class="sprite-search-clear"
+                            data-i18n-aria-label="sprite.search.clear"
+                            aria-label="Clear search"
+                            hidden>&times;</button>
+                </div>
             </div>
         </div>
 

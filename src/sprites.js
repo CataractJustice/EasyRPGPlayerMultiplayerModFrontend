@@ -7,6 +7,7 @@ import {
 	removeSpriteFavorite
 } from "./api-sprite-favorites.js";
 import { fetchCustomCharsets } from "./api-customcharsets.js";
+import { fetchGameList } from "./api-games.js";
 import {
 	loadCharsetCatalog,
 	loadCharsetImage,
@@ -287,6 +288,8 @@ export class SpritePickerController {
     #indexPromise = null;
     #catalogPromise = null;
     #searchQuery = "";
+    #selectedGame = "current";
+    #games = [];
     // Cards of the "Frame sets" tab: {set, button, canvas, image, cell}
     #frameSetCards = [];
     #frameSetTimer = null;
@@ -389,9 +392,19 @@ export class SpritePickerController {
 
         const sheetSearch = this.#elements.sheetSearch ?? document.getElementById("sprite-sheet-search");
         const sheetSearchClear = this.#elements.sheetSearchClear ?? document.getElementById("sprite-sheet-search-clear");
+        const gameSelect = this.#elements.gameSelect ?? document.getElementById("sprite-game-select");
+        const filterBar = this.#elements.filterBar ?? document.getElementById("sprite-filter-bar");
         this.#elements.sheetSearch = sheetSearch;
         this.#elements.sheetSearchClear = sheetSearchClear;
         this.#elements.searchWrap = sheetSearch?.closest(".sprite-search") ?? null;
+        this.#elements.gameSelect = gameSelect;
+        this.#elements.filterBar = filterBar;
+
+        gameSelect?.addEventListener("change", () => {
+            this.#selectedGame = gameSelect.value || "current";
+            this.#pageIndex = 0;
+            this.#renderPage();
+        });
 
         if (sheetSearch) {
             sheetSearch.addEventListener("input", () => {
@@ -463,6 +476,7 @@ export class SpritePickerController {
             this.#updateSearchClear();
         } else if (gameChanged) {
             this.#searchQuery = "";
+            this.#selectedGame = "current";
             if (this.#elements.sheetSearch) {
                 this.#elements.sheetSearch.value = "";
             }
@@ -489,8 +503,26 @@ export class SpritePickerController {
         }
 
         try {
+            if (!this.#games.length) {
+                this.#games = await fetchGameList();
+            }
+            this.#populateGameSelect();
+
             this.#gameIndex = await gameIndexPromise;
             const charset = this.#gameIndex?.cache?.charset || {};
+            const otherGameIds = this.#games
+                .map((game) => game.id)
+                .filter((id) => id && id !== this.#gameId)
+                .sort((a, b) => b.length - a.length);
+
+            const detectGame = (filename) => {
+                for (const otherId of otherGameIds) {
+                    if (filename.startsWith(`${otherId}_`) || filename.startsWith(`$${otherId}_`)) {
+                        return otherId;
+                    }
+                }
+                return this.#gameId;
+            };
 
             // The index lists every file twice (with and without its extension) and also
             // holds entries that are not sprite sheets (_dirname, Thumbs.db). Only the key
@@ -503,14 +535,37 @@ export class SpritePickerController {
                     !IMAGE_FILE.test(sheet)
                 )
                 .flatMap(
-                ([sheet, filename]) =>
-                    Array.from({ length: 8 }, (_, index) => ({
+                ([sheet, filename]) => {
+                    const game = detectGame(filename);
+                    return Array.from({ length: 8 }, (_, index) => ({
                         sheet,
                         filename,
                         index,
-                        source: "game"
-                    }))
+                        source: "game",
+                        game
+                    }));
+                }
             );
+
+            if (typeof search === "string" && this.#selectedGame === "current") {
+                const foldedSearch = foldSheetName(search.trim());
+                if (foldedSearch) {
+                    const hasInCurrent = this.#items.some(
+                        (item) => item.game === this.#gameId && foldSheetName(item.sheet).includes(foldedSearch)
+                    );
+                    if (!hasInCurrent) {
+                        const matchOther = this.#items.find(
+                            (item) => item.game !== this.#gameId && foldSheetName(item.sheet).includes(foldedSearch)
+                        );
+                        if (matchOther) {
+                            this.#selectedGame = matchOther.game;
+                            if (this.#elements.gameSelect) {
+                                this.#elements.gameSelect.value = this.#selectedGame;
+                            }
+                        }
+                    }
+                }
+            }
 
             const totalPages = Math.max(1, Math.ceil(this.#items.length / SPRITES_PER_PAGE));
             this.#pageIndex = Math.min(this.#pageIndex, totalPages - 1);
@@ -1486,6 +1541,35 @@ export class SpritePickerController {
         }
     }
 
+    #populateGameSelect() {
+        const select = this.#elements.gameSelect;
+        if (!select) return;
+        const previous = this.#selectedGame;
+        select.replaceChildren();
+
+        const currentOption = document.createElement("option");
+        currentOption.value = "current";
+        currentOption.textContent = t("sprite.game.current");
+        select.appendChild(currentOption);
+
+        const allOption = document.createElement("option");
+        allOption.value = "all";
+        allOption.textContent = t("sprite.game.all");
+        select.appendChild(allOption);
+
+        for (const game of this.#games) {
+            if (!game?.id || game.id === this.#gameId) continue;
+            const option = document.createElement("option");
+            option.value = game.id;
+            option.textContent = game.title || game.id;
+            select.appendChild(option);
+        }
+
+        const validValues = new Set(Array.from(select.options, (opt) => opt.value));
+        this.#selectedGame = validValues.has(previous) ? previous : "current";
+        select.value = this.#selectedGame;
+    }
+
     #getVisibleItems() {
         let items = this.#items.filter(sprite => !this.#isKnownEmpty(sprite));
 
@@ -1496,6 +1580,14 @@ export class SpritePickerController {
             );
         } else if (this.#category === "custom") {
             items = items.filter(sprite => sprite.source === "custom");
+        }
+
+        if (this.#category !== "custom") {
+            if (this.#selectedGame === "current") {
+                items = items.filter(sprite => sprite.source === "custom" || sprite.game === this.#gameId);
+            } else if (this.#selectedGame !== "all") {
+                items = items.filter(sprite => sprite.source !== "custom" && sprite.game === this.#selectedGame);
+            }
         }
 
         const tokens = foldSheetName(this.#searchQuery.trim()).split(/\s+/).filter(Boolean);
@@ -1538,6 +1630,9 @@ export class SpritePickerController {
 
         this.#setPaginationVisible(category !== "frames" && category !== "overrides");
 
+        if (this.#elements.filterBar) {
+            this.#elements.filterBar.hidden = category === "frames" || category === "overrides";
+        }
         if (this.#elements.searchWrap) {
             this.#elements.searchWrap.hidden = category === "frames" || category === "overrides";
         }

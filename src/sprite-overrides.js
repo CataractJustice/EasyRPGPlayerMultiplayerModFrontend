@@ -25,7 +25,7 @@ const MAX_RULES = 100;
 // Packs group overrides so they can be turned on and off together (each one still has its own switch)
 const MAX_PACKS = 20;
 const MAX_PACK_NAME = 40;
-const MAX_SHEET_NAME = 63;
+const MAX_SHEET_NAME = 128;
 // An override can show a saved frame set (custom frames) in place of a sprite: a copy of its
 // frames is kept in the rule ("toFrames", and its name in "toName")
 const MAX_FRAMES = 16;
